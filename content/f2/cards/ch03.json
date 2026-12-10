@@ -142,12 +142,12 @@
     "explanation_fr": "Une obligation contractuelle de remettre de la trésorerie fait un passif. Le remboursement la crée, tout comme un dividende fixe cumulatif à verser plus tard. Sans remboursement et avec dividende entièrement discrétionnaire, il n'y a pas d'obligation : capitaux propres.",
     "question_fr": "Parmi les instruments suivants émis par une entité, lesquels seraient classés en passifs financiers selon IAS 32 (deux réponses) ?",
     "options_fr": [
-      "Actions de préférence non cumulatives irrémissibles à dividende entièrement discrétionnaire",
+      "Actions de préférence non cumulatives non remboursables à dividende entièrement discrétionnaire",
       "Actions de préférence remboursables en numéraire dans cinq ans",
-      "Actions de préférence cumulatives irrémissibles à dividende fixe",
+      "Actions de préférence cumulatives non remboursables à dividende fixe",
       "Actions ordinaires à dividendes discrétionnaires"
     ],
-    "trap": "Croire qu'une action irrémissible est toujours un instrument de capitaux propres."
+    "trap": "Croire qu'une action non remboursable est toujours un instrument de capitaux propres."
   },
   {
     "id": "f2-ch03-008",
@@ -443,7 +443,7 @@
       "Sa valeur varie en fonction d'un sous-jacent tel qu'un prix ou un taux",
       "Il donne toujours des droits de vote au détenteur",
       "Il est réglé à une date future",
-      "Elle exige un investissement initial important égal à l'exposition sous-jacente"
+      "Il exige un investissement initial important égal à l'exposition sous-jacente"
     ],
     "trap": "Penser qu'un dérivé exige un investissement initial élevé."
   },

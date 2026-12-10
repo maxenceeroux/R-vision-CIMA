@@ -47,7 +47,7 @@ export default function ExamResult() {
           </p>
         )}
         <p className="mt-2 text-xs text-muted">
-          Estimation non officielle : CIMA met le score à l'échelle sans publier la conversion. Vise au moins {Math.round(TARGET_RATIO * 100)} % en examen blanc.
+          Estimation non officielle : CIMA met le score à l'échelle sans publier la conversion. Vise au moins {Math.round(TARGET_RATIO * 100)}&nbsp;% en examen blanc.
         </p>
       </Panel>
 

@@ -84,8 +84,8 @@ export function QuestionStep({
       <div className="flex-1 space-y-4">
         {pretest ? (
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-warn-soft px-3 py-1 text-sm font-bold text-warn">
-              <LIcon name="bulb" size={16} /> Devine !
+            <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-warn-soft px-3 py-1 text-sm font-bold text-warn">
+              <LIcon name="bulb" size={16} /> Devine !
             </span>
             <span className="text-sm text-muted">Aucune pénalité : essayer avant d’apprendre aide à retenir.</span>
           </div>

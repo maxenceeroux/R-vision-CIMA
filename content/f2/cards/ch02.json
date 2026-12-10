@@ -110,7 +110,7 @@
     "unit": "%",
     "explanation_en": "Dividend = 8% x $1 = 8 cents. kp = 0.08 / 0.80 = 10.0%. No tax adjustment: preference dividends are not tax deductible.",
     "explanation_fr": "Dividende = 8 % x 1 $ = 8 cents. kp = 0,08 / 0,80 = 10,0 %. Pas d'ajustement fiscal : les dividendes de préférence ne sont pas déductibles.",
-    "question_fr": "Orbit Co a émis des actions de préférence irrémissibles (irredeemable) à 8 % de 1 $ de nominal. Elles sont cotées 80 cents ex div.\n\nQuel est le coût des actions de préférence (en %, à 1 décimale) ?",
+    "question_fr": "Orbit Co a émis des actions de préférence non remboursables (irredeemable) à 8 % de 1 $ de nominal. Elles sont cotées 80 cents ex div.\n\nQuel est le coût des actions de préférence (en %, à 1 décimale) ?",
     "trap": "Diviser par le nominal (8 %) ou appliquer (1 - T)."
   },
   {
@@ -129,7 +129,7 @@
     "unit": "%",
     "explanation_en": "kd = i(1 - T) / P0 = 6 x 0.75 / 80 = 5.6%.",
     "explanation_fr": "kd = i(1 - T) / P0 = 6 x 0,75 / 80 = 5,6 %.",
-    "question_fr": "Une entité a émis des obligations irrémissibles à 6 % cotées 80 $ pour 100 $ de nominal ex intérêts. Le taux d'impôt sur les sociétés est de 25 %.\n\nQuel est le coût de la dette après impôt (en %, à 1 décimale) ?",
+    "question_fr": "Une entité a émis des obligations non remboursables à 6 % cotées 80 $ pour 100 $ de nominal ex intérêts. Le taux d'impôt sur les sociétés est de 25 %.\n\nQuel est le coût de la dette après impôt (en %, à 1 décimale) ?",
     "trap": "Diviser les intérêts avant impôt par le cours (7,5 %) ou par le nominal (4,5 %)."
   },
   {
@@ -224,7 +224,7 @@
     "unit": "%",
     "explanation_en": "ke = 0.18 x 1.05/2.40 + 0.05 = 12.9%. kd = 8 x 0.75/95 = 6.3%. Equity MV = 2.5m x 2.40 = $6.0m; bonds MV = 1.5m x 0.95 = $1.425m. WACC = (6.0 x 12.875% + 1.425 x 6.316%) / 7.425 = 11.6%.",
     "explanation_fr": "ke = 0,18 x 1,05/2,40 + 0,05 = 12,9 %. kd = 8 x 0,75/95 = 6,3 %. VM fonds propres = 2,5 M x 2,40 = 6,0 M$ ; VM obligations = 1,5 M x 0,95 = 1,425 M$. WACC = (6,0 x 12,875 % + 1,425 x 6,316 %) / 7,425 = 11,6 %.",
-    "question_fr": "Quill Co a 2,5 millions d'actions ordinaires cotées 2,40 $ ex div. Le dividende qui vient d'être versé est de 18 cents par action et devrait croître de 5 % par an. Elle a aussi 1,5 M$ nominal d'obligations irrémissibles à 8 % cotées 95 $ pour 100 $ de nominal ex intérêts. Le taux d'impôt est de 25 %.\n\nQuel est le coût moyen pondéré du capital (weighted average cost of capital, WACC) de Quill Co (en %, à 1 décimale), en valeurs de marché ?",
+    "question_fr": "Quill Co a 2,5 millions d'actions ordinaires cotées 2,40 $ ex div. Le dividende qui vient d'être versé est de 18 cents par action et devrait croître de 5 % par an. Elle a aussi 1,5 M$ nominal d'obligations non remboursables à 8 % cotées 95 $ pour 100 $ de nominal ex intérêts. Le taux d'impôt est de 25 %.\n\nQuel est le coût moyen pondéré du capital (weighted average cost of capital, WACC) de Quill Co (en %, à 1 décimale), en valeurs de marché ?",
     "trap": "Pondérer par les valeurs comptables ou par le nominal des obligations (1,5 M$)."
   },
   {
@@ -243,7 +243,7 @@
     "unit": "%",
     "explanation_en": "kp = 10/80 = 12.5% (no tax relief). kd = 6 x 0.8/95 = 5.05%. MVs: equity 3.6m, preference 0.8m, bonds 2.0m x 0.95 = 1.9m, total 6.3m. WACC = (3.6 x 13% + 0.8 x 12.5% + 1.9 x 5.05%) / 6.3 = 10.5%.",
     "explanation_fr": "kp = 10/80 = 12,5 % (pas d'économie d'impôt). kd = 6 x 0,8/95 = 5,05 %. VM : fonds propres 3,6 M, préférence 0,8 M, obligations 2,0 M x 0,95 = 1,9 M, total 6,3 M. WACC = (3,6 x 13 % + 0,8 x 12,5 % + 1,9 x 5,05 %) / 6,3 = 10,5 %.",
-    "question_fr": "Ravel Co a la structure de capital suivante en valeurs de marché : actions ordinaires 3,6 M$ (coût des fonds propres 13 %), actions de préférence à 10 % de 1,0 M$ de nominal cotées à 80 % du nominal, et obligations irrémissibles à 6 % de 2,0 M$ de nominal cotées 95 $ pour 100 $. Le taux d'impôt est de 20 %.\n\nQuel est le WACC (en %, à 1 décimale) ?",
+    "question_fr": "Ravel Co a la structure de capital suivante en valeurs de marché : actions ordinaires 3,6 M$ (coût des fonds propres 13 %), actions de préférence à 10 % de 1,0 M$ de nominal cotées à 80 % du nominal, et obligations non remboursables à 6 % de 2,0 M$ de nominal cotées 95 $ pour 100 $. Le taux d'impôt est de 20 %.\n\nQuel est le WACC (en %, à 1 décimale) ?",
     "trap": "Utiliser le nominal des actions de préférence (1,0 M$) comme poids, ou ajuster kp de l'impôt."
   },
   {
@@ -281,7 +281,7 @@
     "unit": "%",
     "explanation_en": "YTM = annual interest / market price = 5.50 / 88 = 6.25%. No tax adjustment: the investor receives pre-tax interest.",
     "explanation_fr": "YTM = intérêt annuel / cours = 5,50 / 88 = 6,25 %. Pas d'ajustement fiscal : l'investisseur reçoit l'intérêt avant impôt.",
-    "question_fr": "Une obligation irrémissible verse un coupon annuel de 5,5 % sur 100 $ de nominal. Son cours actuel est de 88 $.\n\nQuel est le rendement actuariel (yield to maturity, YTM) (en %, à 2 décimales) ?",
+    "question_fr": "Une obligation non remboursable verse un coupon annuel de 5,5 % sur 100 $ de nominal. Son cours actuel est de 88 $.\n\nQuel est le rendement actuariel (yield to maturity, YTM) (en %, à 2 décimales) ?",
     "trap": "Appliquer (1 - T) comme pour le coût de la dette : le YTM est avant impôt."
   },
   {

@@ -402,7 +402,7 @@
             },
             {
               "qtype": "truefalse",
-              "question": "Suppliers mainly contribute custom and cash flow, and expect resources in return.",
+              "question": "Suppliers mainly contribute resources, and expect custom and cash flow in return.",
               "question_fr": "Les fournisseurs attendent surtout du chiffre d'affaires et des flux réguliers et apportent des ressources.",
               "options": [
                 "True",

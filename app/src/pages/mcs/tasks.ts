@@ -64,7 +64,8 @@ function points(o: Raw): McsPoint[] {
     if (typeof p === 'string') return p.trim() ? [{ text: p, marks: 1 }] : []
     if (!p || typeof p !== 'object') return []
     const r = p as Raw
-    const text = str(r, 'point', 'criterion', 'text', 'description', 'label', 'en')
+    // Le contenu suffixe parfois le barème « (n) » : redondant avec « n pts », et parfois faux.
+    const text = str(r, 'point', 'criterion', 'text', 'description', 'label', 'en')?.replace(/\s*\(\d+\)\s*$/, '')
     return text ? [{ text, marks: num(r, 'marks', 'max', 'points', 'mark') ?? 1 }] : []
   })
 }

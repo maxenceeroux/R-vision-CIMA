@@ -151,10 +151,10 @@
       2
     ],
     "options_fr": [
-      "La méthode du compte de résultat fondée sur les décalages",
+      "La méthode du compte de résultat fondée sur les décalages temporaires (timing differences)",
       "La méthode de la provision partielle",
       "La méthode bilantielle fondée sur les différences temporelles",
-      "La méthode du report variable sans impôt différé"
+      "La méthode de l'impôt exigible (flow-through), sans impôt différé"
     ],
     "explanation_en": "IAS 12 compares the carrying amount of each asset and liability with its tax base and provides in full on temporary differences. Partial provision was the old UK approach.",
     "explanation_fr": "IAS 12 compare la valeur comptable de chaque actif/passif à sa base fiscale et provisionne intégralement les différences temporelles.",

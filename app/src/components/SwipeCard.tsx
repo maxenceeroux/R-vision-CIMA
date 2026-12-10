@@ -136,10 +136,10 @@ export const SwipeCard = forwardRef<
 function CardMeta({ card, lang, onLang }: { card: Card; lang: QuestionLang; onLang: (l: QuestionLang) => void }) {
   return (
     <div className="flex items-center gap-2 px-5 pb-3 pt-4 text-xs font-medium text-muted">
-      <span className="rounded-full bg-accent-soft px-2.5 py-1 font-semibold text-accent">
+      <span className="shrink-0 whitespace-nowrap rounded-full bg-accent-soft px-2.5 py-1 font-semibold text-accent">
         {card.subject} · Ch. {card.chapter} · {card.section}
       </span>
-      <span className="truncate">{card.topic}</span>
+      <span className="min-w-0 truncate">{card.topic}</span>
       <span className="ml-auto flex shrink-0 items-center gap-2">
         <LangToggle card={card} lang={lang} onChange={onLang} />
       </span>

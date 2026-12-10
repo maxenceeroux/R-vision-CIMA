@@ -7,7 +7,7 @@ import { useDailyPlan } from '../../components/lesson/useDailyPlan'
 import { deckLink } from '../../lib/dailySession'
 import { lessonPath } from '../../lib/lessons'
 
-const plural = (n: number, w: string) => `${n} ${w}${n > 1 ? 's' : ''}`
+const plural = (n: number, w: string) => `${n} ${n > 1 ? w.split(' ').map((p) => p + 's').join(' ') : w}`
 
 /** /apprendre/session : la session du jour, étape par étape (leçon puis cartes). */
 export default function DailySession() {

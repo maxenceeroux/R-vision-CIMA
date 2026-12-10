@@ -335,8 +335,8 @@
         {
           "type": "check",
           "qtype": "mcq",
-          "question": "Which TWO are benefits of <IR>?",
-          "question_fr": "Lesquels sont des avantages de l'<IR> ?",
+          "question": "Which pair of benefits of <IR> is correct?",
+          "question_fr": "Quelle paire d'avantages de l'<IR> est correcte ?",
           "options": [
             "Elimination of the annual audit",
             "Guaranteed higher profits",

@@ -894,7 +894,7 @@
               "unit": "years",
               "explain_fr": "2 + 25/40.",
               "blank": true,
-              "tolerance": 0
+              "tolerance": 0.03
             },
             {
               "label": "Cost variance",
@@ -978,7 +978,7 @@
             },
             {
               "qtype": "truefalse",
-              "question": "Actual $110k against budget $100k gives a cost variance of about 9.1% when divided by the actual.",
+              "question": "Actual $110k against budget $100k: the percentage cost variance should be calculated by dividing by the actual, giving about 9.1%.",
               "question_fr": "Réel 110 k$ contre budget 100 k$ : un écart d'environ 9,1 % (division par le réel) est la bonne méthode.",
               "options": [
                 "True",

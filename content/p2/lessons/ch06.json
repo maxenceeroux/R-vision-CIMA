@@ -718,7 +718,7 @@
             {
               "label": "T0: WC needed for year 1",
               "label_fr": "T0 : BFR pour l'année 1",
-              "formula": "10% x 100,000",
+              "formula": "-(10% x 100,000)",
               "value": -10000,
               "unit": "$",
               "explain_fr": "Sortie initiale.",
@@ -728,7 +728,7 @@
             {
               "label": "T1: change to level for year 2",
               "label_fr": "T1 : variation pour l'année 2",
-              "formula": "12,000 - 10,000",
+              "formula": "10,000 - 12,000",
               "value": -2000,
               "unit": "$",
               "explain_fr": "Hausse du BFR : sortie.",
@@ -738,7 +738,7 @@
             {
               "label": "T2: change to level for year 3",
               "label_fr": "T2 : variation pour l'année 3",
-              "formula": "9,000 - 12,000",
+              "formula": "12,000 - 9,000",
               "value": 3000,
               "unit": "$",
               "explain_fr": "Baisse du BFR : entrée.",
@@ -1018,7 +1018,7 @@
         },
         {
           "type": "case",
-          "scenario_md": "You are the management accountant at Marren Components. A colleague has finished the NPV above but forgot T3 (the last tax flows). He gets NPV = -$6,244.",
+          "scenario_md": "You are the management accountant at Marren Components. A colleague has finished the NPV above but forgot T3 (the last tax flows). He gets NPV = -$6,243.",
           "scenario_fr_md": "Vous êtes contrôleur de gestion chez Marren Components. Un collègue a terminé la VAN ci-dessus mais a oublié T3 (derniers flux d'impôt). Il obtient une VAN de -6 243 $.",
           "qtype": "mcq",
           "question": "What is the effect of including T3 (+$894)?",

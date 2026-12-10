@@ -9,7 +9,7 @@ export default function McsList() {
       <PageHeader back="/examen" title="Entraînement MCS" subtitle="Exercices rédigés chronométrés, barème et réponse modèle." />
       <Panel>
         <p className="text-sm text-muted">
-          Lis le contexte, lance le minuteur et rédige ta réponse (sauvegardée sur cet appareil). À la fin, compare-toi à la réponse modèle et
+          Lis le contexte, lance le minuteur et rédige ta réponse (sauvegardée automatiquement). À la fin, compare-toi à la réponse modèle et
           coche chaque point du barème que ta copie couvre vraiment. Le jour J : 3 heures, seuil 80/150, et une tâche soumise est verrouillée.
         </p>
       </Panel>

@@ -213,8 +213,8 @@
             },
             {
               "qtype": "mcq",
-              "question": "Which TWO are normally NOT related parties merely because of normal dealings?",
-              "question_fr": "Lesquels sont normalement NON liés du seul fait de leurs relations d'affaires ?",
+              "question": "Which pair is normally NOT related parties merely because of normal dealings?",
+              "question_fr": "Quelle paire n'est normalement PAS liée du seul fait de relations d'affaires normales ?",
               "options": [
                 "KMP and close family",
                 "Associate and joint venture",
@@ -394,8 +394,8 @@
           "questions": [
             {
               "qtype": "mcq",
-              "question": "Which THREE are disclosed for related party transactions?",
-              "question_fr": "Lesquels sont publiés ?",
+              "question": "Which set of THREE items is disclosed for related party transactions?",
+              "question_fr": "Quel ensemble de TROIS éléments est publié pour les transactions avec des parties liées ?",
               "options": [
                 "Amount, outstanding balance, nature of relationship",
                 "Staff turnover, tax rate, share price",

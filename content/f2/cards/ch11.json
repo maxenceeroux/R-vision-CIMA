@@ -83,7 +83,7 @@
     "topic": "Non-controlling interest",
     "type": "numeric",
     "difficulty": 3,
-    "question": "Jasper Co owns 70% of Onyx Co, acquired at the start of the current year. At the year end Onyx's share capital is $100,000 and retained earnings are $350,000. At acquisition a plant had a fair value $60,000 above carrying amount, with a remaining life of 5 years, and Onyx's books were not adjusted. Two years have passed since acquisition. NCI is measured at the proportionate share of net assets.\n\nWhat is the NCI in the consolidated statement of financial position (in $)?",
+    "question": "Jasper Co owns 70% of Onyx Co, acquired two years ago. At the year end Onyx's share capital is $100,000 and retained earnings are $350,000. At acquisition a plant had a fair value $60,000 above carrying amount, with a remaining life of 5 years, and Onyx's books were not adjusted. NCI is measured at the proportionate share of net assets.\n\nWhat is the NCI in the consolidated statement of financial position (in $)?",
     "answer": [
       145800
     ],
@@ -91,7 +91,7 @@
     "unit": "$",
     "explanation_en": "Net assets at the year end at fair value = 100,000 + 350,000 + 60,000 uplift - 24,000 extra depreciation (60,000 / 5 x 2) = 486,000. NCI = 30% x 486,000 = 145,800.",
     "explanation_fr": "Actif net de clôture à la juste valeur = 100 000 + 350 000 + 60 000 - 24 000 = 486 000. NCI = 30 % x 486 000 = 145 800.",
-    "question_fr": "Jasper Co détient 70 % d'Onyx Co, acquise en début d'exercice. À la clôture, le capital d'Onyx est de 100 000 $ et les résultats non distribués de 350 000 $. À l'acquisition, une installation avait une juste valeur supérieure de 60 000 $ à sa valeur comptable, pour une durée résiduelle de 5 ans, et les comptes d'Onyx n'ont pas été ajustés. Deux ans se sont écoulés depuis l'acquisition. Les NCI sont évalués à la quote-part de l'actif net.\n\nQuel est le montant des NCI à l'état consolidé de la situation financière (en $) ?",
+    "question_fr": "Jasper Co détient 70 % d'Onyx Co, acquise il y a deux ans. À la clôture, le capital d'Onyx est de 100 000 $ et les résultats non distribués de 350 000 $. À l'acquisition, une installation avait une juste valeur supérieure de 60 000 $ à sa valeur comptable, pour une durée résiduelle de 5 ans, et les comptes d'Onyx n'ont pas été ajustés. Les NCI sont évalués à la quote-part de l'actif net.\n\nQuel est le montant des NCI à l'état consolidé de la situation financière (en $) ?",
     "trap": "Ne pas retrancher l'amortissement supplémentaire de la plus-value (NCI de 153 000)."
   },
   {

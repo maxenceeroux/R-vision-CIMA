@@ -258,19 +258,19 @@
           "question_fr": "Dans TARA, quand fixe-t-on les objectifs de la période suivante ?",
           "options": [
             "At Review",
-            "At the start (Targets)",
+            "In the Action plan, after the Review",
             "Never"
           ],
           "options_fr": [
             "Au Review",
-            "Au début (Targets)",
+            "Dans l'Action plan, après le Review",
             "Jamais"
           ],
           "answer": [
             1
           ],
-          "explanation_en": "T is the first step.",
-          "explanation_fr": "T est la première étape."
+          "explanation_en": "After reviewing the period, manager and employee agree in the Action plan the new targets for the coming period.",
+          "explanation_fr": "Après le bilan de la période, manager et salarié conviennent dans l'Action plan des nouveaux objectifs de la période suivante."
         },
         {
           "type": "concept",

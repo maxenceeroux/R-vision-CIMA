@@ -11,7 +11,7 @@ describe('exercices MCS', () => {
           time_minutes: 30,
           scenario: 'ctx',
           requirements: ['a', 'b'],
-          rubric: [{ criterion: 'NPV', marks: 3 }, 'Ethics', { text: '' }],
+          rubric: [{ criterion: 'NPV (2)', marks: 3 }, 'Ethics', { text: '' }],
           model_answer: 'm',
         },
       ],

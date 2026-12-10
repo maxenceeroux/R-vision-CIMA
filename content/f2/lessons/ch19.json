@@ -530,13 +530,13 @@
           "question": "Which is the denominator of gearing (debt / ...)?",
           "question_fr": "Quel est le dénominateur du gearing (dette / ...) ?",
           "options": [
-            "Equity",
+            "Current liabilities",
             "Total assets",
             "Revenue",
             "Debt + equity"
           ],
           "options_fr": [
-            "Capitaux propres",
+            "Passifs courants",
             "Total actif",
             "CA",
             "Dette + capitaux propres"
@@ -860,8 +860,8 @@
         {
           "type": "check",
           "qtype": "mcq",
-          "question": "Which TWO are limitations of ratio analysis?",
-          "question_fr": "Lesquelles sont des limites ?",
+          "question": "Which pair of limitations of ratio analysis is correct?",
+          "question_fr": "Quelle paire de limites de l'analyse par ratios est correcte ?",
           "options": [
             "Historic data and differing accounting policies",
             "They ignore interest",

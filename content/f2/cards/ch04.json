@@ -269,7 +269,7 @@
     "unit": "cents",
     "explanation_en": "Earnings for ordinary shareholders = 750,000 - preference dividend (5% x 1,000,000 = 50,000) = 700,000. EPS = 700,000 / 3,500,000 = 20.0c.",
     "explanation_fr": "Résultat des ordinaires = 750 000 - dividende de préférence (5 % x 1 000 000 = 50 000) = 700 000. EPS = 700 000 / 3 500 000 = 20,0 c.",
-    "question_fr": "Corvo plc a réalisé un résultat net de 750 000 $. Elle a en circulation toute l'année 1 000 000 d'actions de préférence cumulatives irrémissibles de 1 $ à 5 % et 3 500 000 actions ordinaires.\n\nQuel est l'EPS de base (en cents) ?",
+    "question_fr": "Corvo plc a réalisé un résultat net de 750 000 $. Elle a en circulation toute l'année 1 000 000 d'actions de préférence cumulatives non remboursables de 1 $ à 5 % et 3 500 000 actions ordinaires.\n\nQuel est l'EPS de base (en cents) ?",
     "trap": "Oublier de déduire le dividende de préférence (21,4 c)."
   },
   {
@@ -292,13 +292,13 @@
       3
     ],
     "explanation_en": "Earnings = profit attributable to ordinary equity holders of the parent: deduct NCI share and irredeemable preference dividends. Ordinary dividends are a distribution, not a deduction. Tax is already deducted in profit after tax.",
-    "explanation_fr": "Résultat = bénéfice revenant aux actionnaires ordinaires de la mère : on déduit la part des minoritaires et les dividendes de préférence irrémissibles. Les dividendes ordinaires sont une distribution, non une déduction. L'impôt est déjà déduit.",
+    "explanation_fr": "Résultat = bénéfice revenant aux actionnaires ordinaires de la mère : on déduit la part des minoritaires et les dividendes de préférence non remboursables. Les dividendes ordinaires sont une distribution, non une déduction. L'impôt est déjà déduit.",
     "question_fr": "Quels éléments sont déduits du résultat net du groupe pour calculer le résultat servant au calcul de l'EPS de base (deux réponses) ?",
     "options_fr": [
       "Le résultat revenant aux participations ne donnant pas le contrôle",
       "Les dividendes versés sur les actions ordinaires",
       "La charge d'impôt sur le résultat",
-      "Les dividendes des actions de préférence irrémissibles"
+      "Les dividendes des actions de préférence non remboursables"
     ],
     "trap": "Déduire les dividendes ordinaires."
   },

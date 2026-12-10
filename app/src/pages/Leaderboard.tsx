@@ -79,6 +79,12 @@ export default function Leaderboard() {
     }
   }, [])
 
+  // Onglet actif toujours visible dans la barre défilante (swipe ou onglet mémorisé hors écran sur mobile).
+  useEffect(() => {
+    if (state !== 'ready') return
+    document.getElementById(`tab-${CATEGORIES[tab].id}`)?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }, [tab, state])
+
   if (!session) return <GuestView canSignUp={enabled} onSignUp={() => void signOut()} />
 
   const cat = CATEGORIES[tab]
