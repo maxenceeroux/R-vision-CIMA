@@ -8,9 +8,9 @@ import path from 'node:path'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 
-// GitHub Pages: https://<user>.github.io/R-vision-CIMA/
+// GitHub Pages: https://<user>.github.io/Revision-CIMA/
 export default defineConfig(({ command }) => {
-  const base = command === 'build' ? '/R-vision-CIMA/' : '/'
+  const base = command === 'build' ? '/Revision-CIMA/' : '/'
   return {
     base,
     plugins: [

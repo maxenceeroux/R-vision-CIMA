@@ -7,7 +7,7 @@ Vite + React 19 + TypeScript strict, Tailwind CSS v4, Motion, React Router (Hash
 cd app && cp .env.example .env.local   # facultatif : sans variables = mode invité
 npm run dev        # http://localhost:5173
 npm test           # vitest (logique)
-npm run build      # tsc --noEmit + build (base /R-vision-CIMA/ pour GitHub Pages)
+npm run build      # tsc --noEmit + build (base /Revision-CIMA/ pour GitHub Pages)
 ```
 Aucune clé en dur : uniquement `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY`.
 

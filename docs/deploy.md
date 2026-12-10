@@ -2,9 +2,9 @@
 
 Ce guide va pas à pas. Il ne suppose aucune expérience de Supabase ni de GitHub Actions.
 
-- Dépôt : https://github.com/maxenceeroux/R-vision-CIMA
-- URL publique de l'app : https://maxenceeroux.github.io/R-vision-CIMA/
-- Base path de l'app : `/R-vision-CIMA/`
+- Dépôt : https://github.com/maxenceeroux/Revision-CIMA
+- URL publique de l'app : https://maxenceeroux.github.io/Revision-CIMA/
+- Base path de l'app : `/Revision-CIMA/`
 
 > Sans Supabase configuré, l'app fonctionne quand même en **mode invité** : la progression reste dans le navigateur (localStorage). Supabase ajoute les comptes, la synchronisation entre appareils et le classement de la classe.
 
@@ -80,9 +80,9 @@ Les emails de connexion locaux sont visibles sur http://localhost:54324.
 ### 3.2 URLs de redirection
 
 1. Allez dans **Authentication** puis **URL Configuration**.
-2. **Site URL** : `https://maxenceeroux.github.io/R-vision-CIMA/`
+2. **Site URL** : `https://maxenceeroux.github.io/Revision-CIMA/`
 3. **Redirect URLs** : cliquez sur **Add URL** et ajoutez exactement ces deux URL :
-   - `https://maxenceeroux.github.io/R-vision-CIMA/**`
+   - `https://maxenceeroux.github.io/Revision-CIMA/**`
    - `http://localhost:5173/**` (pour le développement local)
 4. Cliquez sur **Save**.
 
@@ -126,7 +126,7 @@ Le classement n'affiche que les membres qui ont le même `class_code`. L'app peu
 
 ## 5. Mettre les clés dans les secrets GitHub
 
-1. Sur https://github.com/maxenceeroux/R-vision-CIMA, ouvrez **Settings**, puis **Secrets and variables**, puis **Actions**.
+1. Sur https://github.com/maxenceeroux/Revision-CIMA, ouvrez **Settings**, puis **Secrets and variables**, puis **Actions**.
 2. Cliquez sur **New repository secret** et créez :
    - `VITE_SUPABASE_URL` : la Project URL ;
    - `VITE_SUPABASE_ANON_KEY` : la clé anon.
@@ -153,12 +153,12 @@ Le workflow `.github/workflows/deploy.yml` fait tout automatiquement à chaque p
 1. Ouvrez **Settings**, puis **Pages**.
 2. Sous **Build and deployment**, puis **Source**, choisissez **GitHub Actions**.
 3. Poussez sur `master`, ou lancez le workflow à la main : **Actions**, puis **Deploy to GitHub Pages**, puis **Run workflow**.
-4. Après 1 à 2 minutes, l'app est en ligne sur https://maxenceeroux.github.io/R-vision-CIMA/.
+4. Après 1 à 2 minutes, l'app est en ligne sur https://maxenceeroux.github.io/Revision-CIMA/.
 
 ### Deux points techniques indispensables
 
-- **Base path** : l'app n'est pas servie à la racine du domaine mais sous `/R-vision-CIMA/`. Il faut donc `base: '/R-vision-CIMA/'` dans `app/vite.config.ts`, et le routeur doit utiliser la même base (par exemple `basename={import.meta.env.BASE_URL}`). Sinon la page reste blanche, car les fichiers JS et CSS sont introuvables.
-- **Fallback 404.html** : GitHub Pages ne connaît pas les routes de l'app. Une URL comme `/R-vision-CIMA/revision` rechargée directement renverrait une erreur 404. La copie de `index.html` en `404.html` fait charger l'app, qui affiche alors la bonne page. Cette copie est déjà faite par le workflow.
+- **Base path** : l'app n'est pas servie à la racine du domaine mais sous `/Revision-CIMA/`. Il faut donc `base: '/Revision-CIMA/'` dans `app/vite.config.ts`, et le routeur doit utiliser la même base (par exemple `basename={import.meta.env.BASE_URL}`). Sinon la page reste blanche, car les fichiers JS et CSS sont introuvables.
+- **Fallback 404.html** : GitHub Pages ne connaît pas les routes de l'app. Une URL comme `/Revision-CIMA/revision` rechargée directement renverrait une erreur 404. La copie de `index.html` en `404.html` fait charger l'app, qui affiche alors la bonne page. Cette copie est déjà faite par le workflow.
 
 ---
 
