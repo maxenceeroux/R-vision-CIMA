@@ -1,0 +1,426 @@
+[
+  {
+    "id": "f2-ch16-001",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Translation of profit",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Parent Zed (presentation currency $) owns Yuma, whose functional currency is the franc (Fr). Yuma's profit for the year was Fr 600,000. The average rate for the year was $1 = Fr 4.0 and the closing rate was $1 = Fr 4.2.\n\nAt what amount is Yuma's profit included in the consolidation (in $000)?",
+    "answer": [
+      150
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Income and expenses are translated at the average rate: 600 / 4.0 = $150,000.",
+    "explanation_fr": "Produits et charges sont convertis au taux moyen : 600 / 4,0 = 150 000 $.",
+    "trap": "Utiliser le taux de clôture (142,9).",
+    "question_fr": "La mère Zed (monnaie de présentation : $) détient Yuma, dont la monnaie fonctionnelle est le franc (Fr). Le résultat de Yuma est de Fr 600 000. Le taux moyen de l'exercice est de 1 $ = Fr 4,0 et le taux de clôture de 1 $ = Fr 4,2.\n\nÀ quel montant le résultat de Yuma est-il intégré à la consolidation (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch16-002",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Translation of net assets",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Yuma's closing net assets are Fr 1,260,000. The closing rate is $1 = Fr 4.2 and the average rate is $1 = Fr 4.0.\n\nWhat are Yuma's net assets in the translated statement of financial position (in $000)?",
+    "answer": [
+      300
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Assets and liabilities at closing rate: 1,260 / 4.2 = 300.",
+    "explanation_fr": "Actifs et passifs au taux de clôture : 1 260 / 4,2 = 300.",
+    "trap": "Utiliser le taux moyen (315).",
+    "question_fr": "L'actif net de clôture de Yuma est de Fr 1 260 000. Le taux de clôture est de 1 $ = Fr 4,2 et le taux moyen de 1 $ = Fr 4,0.\n\nQuel est l'actif net de Yuma dans le bilan converti (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch16-003",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Rate for goodwill",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Under the closing rate method, goodwill arising on acquisition of a foreign subsidiary is translated at:",
+    "options": [
+      "The rate at the date of acquisition, kept unchanged",
+      "The opening rate of the year",
+      "The average rate for the year",
+      "The closing rate"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Goodwill is treated as an asset of the foreign operation and retranslated at the closing rate each year.",
+    "explanation_fr": "Le goodwill est un actif de l'entité étrangère, reconverti chaque année au cours de clôture.",
+    "trap": "Garder le goodwill au cours historique comme un élément non monétaire.",
+    "question_fr": "Selon la méthode du cours de clôture, le goodwill issu de l'acquisition d'une filiale étrangère est converti au :",
+    "options_fr": [
+      "Cours à la date d'acquisition, inchangé",
+      "Cours d'ouverture de l'exercice",
+      "Cours moyen de l'exercice",
+      "Cours de clôture"
+    ]
+  },
+  {
+    "id": "f2-ch16-004",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Exchange difference on net assets",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Kilo's foreign subsidiary (in francs) had opening net assets of Fr 800,000 and total comprehensive income of Fr 200,000, with no dividends, giving closing net assets of Fr 1,000,000. Rates: opening $1 = Fr 5.0; average $1 = Fr 4.8; closing $1 = Fr 4.5.\n\nWhat exchange gain arises on translating net assets (in $000, to one decimal place)?",
+    "answer": [
+      20.6
+    ],
+    "tolerance": 0.1,
+    "unit": "$000",
+    "explanation_en": "Closing 1,000/4.5 = 222.2; opening 800/5.0 = 160.0; income 200/4.8 = 41.7. Gain = 222.2 - 160.0 - 41.7 = 20.6.",
+    "explanation_fr": "Clôture 1 000/4,5 = 222,2 ; ouverture 800/5,0 = 160,0 ; résultat 200/4,8 = 41,7. Gain = 222,2 - 160,0 - 41,7 = 20,6.",
+    "trap": "Oublier de convertir le résultat au taux moyen.",
+    "question_fr": "La filiale étrangère de Kilo (en francs) avait un actif net d'ouverture de Fr 800 000 et un résultat global de Fr 200 000, sans dividende, soit un actif net de clôture de Fr 1 000 000. Taux : ouverture 1 $ = Fr 5,0 ; moyen 1 $ = Fr 4,8 ; clôture 1 $ = Fr 4,5.\n\nQuel gain de change naît de la conversion de l'actif net (en milliers de $, à une décimale) ?"
+  },
+  {
+    "id": "f2-ch16-005",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Exchange difference on goodwill",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Goodwill on the acquisition of a foreign subsidiary is Fr 90,000 and has not been impaired. The opening rate is $1 = Fr 4.2 and the closing rate is $1 = Fr 4.5.\n\nWhat is the exchange loss on goodwill for the year (in $000, to one decimal place)?",
+    "answer": [
+      1.4
+    ],
+    "tolerance": 0.1,
+    "unit": "$000",
+    "explanation_en": "Opening 90/4.2 = 21.4; closing 90/4.5 = 20.0; loss = 1.4 (the franc weakened).",
+    "explanation_fr": "Ouverture 90/4,2 = 21,4 ; clôture 90/4,5 = 20,0 ; perte = 1,4 (le franc s'est déprécié).",
+    "trap": "Utiliser le taux d'acquisition au lieu du taux d'ouverture.",
+    "question_fr": "Le goodwill de l'acquisition d'une filiale étrangère est de Fr 90 000 et n'a pas été déprécié. Le taux d'ouverture est de 1 $ = Fr 4,2 et le taux de clôture de 1 $ = Fr 4,5.\n\nQuelle perte de change sur goodwill de l'exercice (en milliers de $, à une décimale) ?"
+  },
+  {
+    "id": "f2-ch16-006",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Presentation of exchange differences",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Exchange differences arising on translating a foreign subsidiary's financial statements are recognised:",
+    "options": [
+      "As a liability",
+      "In consolidated profit or loss",
+      "In other comprehensive income and a translation reserve in equity",
+      "As an adjustment to goodwill only"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "They are not realised gains or losses of the group: taken to other comprehensive income and accumulated in a separate component of equity.",
+    "explanation_fr": "Ce ne sont pas des gains ou pertes réalisés : ils vont en autres éléments du résultat global et s'accumulent en réserve de conversion.",
+    "trap": "Confondre avec les écarts de change sur transactions (IAS 21, en résultat).",
+    "question_fr": "Les écarts de conversion des états financiers d'une filiale étrangère sont comptabilisés :",
+    "options_fr": [
+      "En dettes",
+      "Dans le résultat consolidé",
+      "En autres éléments du résultat global, dans une réserve de conversion des capitaux propres",
+      "Uniquement en ajustement du goodwill"
+    ]
+  },
+  {
+    "id": "f2-ch16-007",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "NCI and goodwill exchange difference",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Where the NCI is measured at the proportionate share of net assets, the exchange difference on goodwill is allocated to:",
+    "options": [
+      "Between parent and NCI by shareholding",
+      "Entirely to the NCI",
+      "Entirely to the parent",
+      "Neither: it is expensed"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Only the parent's share of goodwill is recognised, so the whole exchange difference on goodwill belongs to the parent.",
+    "explanation_fr": "Seul le goodwill de la mère est comptabilisé : tout l'écart de change sur le goodwill lui revient.",
+    "trap": "En juste valeur, il serait partagé avec les NCI.",
+    "question_fr": "Lorsque les NCI sont évalués à leur quote-part d'actif net, l'écart de change sur le goodwill est imputé :",
+    "options_fr": [
+      "Entre mère et NCI selon la participation",
+      "Entièrement aux NCI",
+      "Entièrement à la mère",
+      "À aucun : il est passé en charge"
+    ]
+  },
+  {
+    "id": "f2-ch16-008",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Exchange difference and profit or loss",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: exchange differences on the translation of a foreign subsidiary's net assets are included in the group's profit for the year.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. They go to other comprehensive income (translation reserve).",
+    "explanation_fr": "Faux. Ils vont en autres éléments du résultat global (réserve de conversion).",
+    "question_fr": "Vrai ou faux : les écarts de conversion sur l'actif net d'une filiale étrangère sont inclus dans le résultat du groupe de l'exercice.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch16-009",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Split of exchange difference",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "The exchange gain on translating a foreign subsidiary's net assets is $40,000. The parent owns 70% of the subsidiary.\n\nWhat part of this gain is attributable to the NCI (in $000)?",
+    "answer": [
+      12
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Exchange difference on net assets is split by shareholding: 30% x 40 = 12.",
+    "explanation_fr": "L'écart sur actif net est réparti selon les participations : 30 % x 40 = 12.",
+    "trap": "Prendre 28 (part de la mère).",
+    "question_fr": "Le gain de change sur la conversion de l'actif net d'une filiale étrangère est de 40 000 $. La mère détient 70 % de la filiale.\n\nQuelle part de ce gain revient aux NCI (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch16-010",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Fair value adjustment translation",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Parent Alpha's PPE is $800,000. Its subsidiary's PPE is Fr 1,200,000. At acquisition a fair value uplift of Fr 300,000 was made on plant; cumulative depreciation on the uplift to date is Fr 60,000. The closing rate is $1 = Fr 4.0.\n\nWhat is consolidated PPE (in $000)?",
+    "answer": [
+      1160
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Subsidiary PPE at closing rate: (1,200 + 300 - 60)/4.0 = 360. Total = 800 + 360 = 1,160.",
+    "explanation_fr": "Immobilisations de la filiale au taux de clôture : (1 200 + 300 - 60)/4,0 = 360. Total = 800 + 360 = 1 160.",
+    "trap": "Omettre l'ajustement de juste valeur (1 100).",
+    "question_fr": "Les immobilisations corporelles de la mère Alpha sont de 800 000 $. Celles de sa filiale sont de Fr 1 200 000. À l'acquisition, une réévaluation à la juste valeur de Fr 300 000 a été constatée sur des machines ; l'amortissement cumulé de cet ajustement est de Fr 60 000. Le taux de clôture est de 1 $ = Fr 4,0.\n\nQuel est le montant des immobilisations consolidées (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch16-011",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Impairment rate",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An impairment loss on goodwill of a foreign subsidiary is recognised in the year in consolidated profit or loss. At which rate is it translated?",
+    "options": [
+      "Average rate",
+      "Opening rate",
+      "Closing rate",
+      "Acquisition rate"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "As an expense of the year it is translated at the average rate (unless the question says otherwise); the difference on carried-forward goodwill uses the closing rate.",
+    "explanation_fr": "Charge de l'exercice, elle est convertie au cours moyen (sauf indication contraire) ; le goodwill reporté l'est au cours de clôture.",
+    "question_fr": "Une perte de valeur sur le goodwill d'une filiale étrangère est comptabilisée dans l'exercice en résultat consolidé. À quel cours est-elle convertie ?",
+    "options_fr": [
+      "Cours moyen",
+      "Cours d'ouverture",
+      "Cours de clôture",
+      "Cours d'acquisition"
+    ]
+  },
+  {
+    "id": "f2-ch16-012",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Goodwill at acquisition",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Parent Beta acquired a foreign subsidiary for Fr 600,000. The NCI had a fair value of Fr 150,000 and the fair value of the subsidiary's net assets was Fr 650,000. Group policy is to measure NCI at fair value. At the reporting date the closing rate is $1 = Fr 5.0 and there has been no impairment.\n\nWhat is goodwill in the consolidated statement of financial position (in $000)?",
+    "answer": [
+      20
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Goodwill in francs = 600 + 150 - 650 = 100; at closing rate 100/5.0 = 20.",
+    "explanation_fr": "Goodwill en francs = 600 + 150 - 650 = 100 ; au cours de clôture 100/5,0 = 20.",
+    "trap": "Oublier les NCI : le goodwill serait négatif (-50 Fr).",
+    "question_fr": "La mère Beta a acquis une filiale étrangère pour Fr 600 000. Les NCI avaient une juste valeur de Fr 150 000 et l'actif net de la filiale une juste valeur de Fr 650 000. Le groupe évalue les NCI à la juste valeur. À la clôture, le cours est de 1 $ = Fr 5,0, sans dépréciation.\n\nQuel est le goodwill au bilan consolidé (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch16-013",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Functional currency",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "IAS 21 defines an entity's functional currency as:",
+    "options": [
+      "The currency used in the group's presentation",
+      "The currency of the primary economic environment in which it operates",
+      "The currency in which shares are listed",
+      "The currency of the parent's country"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The currency of the primary economic environment in which the entity operates, typically where it generates and spends cash.",
+    "explanation_fr": "La monnaie de l'environnement économique principal dans lequel l'entité opère, là où elle génère et dépense l'essentiel de sa trésorerie.",
+    "question_fr": "IAS 21 définit la monnaie fonctionnelle d'une entité comme :",
+    "options_fr": [
+      "La monnaie de présentation du groupe",
+      "La monnaie de l'environnement économique principal dans lequel elle opère",
+      "La monnaie de cotation des actions",
+      "La monnaie du pays de la mère"
+    ]
+  },
+  {
+    "id": "f2-ch16-014",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Items at closing rate",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE items of a foreign subsidiary are translated at the closing rate?",
+    "options": [
+      "Inventory",
+      "Trade payables",
+      "Goodwill on acquisition",
+      "Revenue"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Assets, liabilities and goodwill use the closing rate. Revenue and expenses use the average rate.",
+    "explanation_fr": "Actifs, passifs et goodwill sont au cours de clôture. Produits et charges au cours moyen.",
+    "question_fr": "Quels éléments (TROIS réponses) d'une filiale étrangère sont convertis au cours de clôture ?",
+    "options_fr": [
+      "Stocks",
+      "Dettes fournisseurs",
+      "Goodwill d'acquisition",
+      "Chiffre d'affaires"
+    ]
+  },
+  {
+    "id": "f2-ch16-015",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Total exchange difference",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "For the year, a foreign subsidiary gives an exchange gain of $20,556 on net assets and an exchange loss of $1,429 on goodwill.\n\nWhat total exchange gain is reported in other comprehensive income (in $, rounded to the nearest $100)?",
+    "answer": [
+      19100
+    ],
+    "tolerance": 100,
+    "unit": "$",
+    "explanation_en": "Net gain = 20,556 - 1,429 = 19,127, i.e. about 19,100.",
+    "explanation_fr": "Gain net = 20 556 - 1 429 = 19 127, soit environ 19 100.",
+    "trap": "Additionner les deux (22 000).",
+    "question_fr": "Sur l'exercice, une filiale étrangère génère un gain de change de 20 556 $ sur l'actif net et une perte de change de 1 429 $ sur le goodwill.\n\nQuel gain de change total est présenté en autres éléments du résultat global (en $, arrondi à la centaine) ?"
+  },
+  {
+    "id": "f2-ch16-016",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Opening rate",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Opening net assets of a foreign subsidiary are translated, when calculating the exchange difference for the year, at:",
+    "options": [
+      "Average rate for the year",
+      "Current closing rate",
+      "Rate at acquisition",
+      "Previous year's closing rate"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "They were reported last year at last year's closing rate, which is the opening rate for the current year.",
+    "explanation_fr": "Il figurait l'an dernier au cours de clôture de l'an dernier, qui est le cours d'ouverture de cette année.",
+    "question_fr": "Pour calculer l'écart de change de l'exercice, l'actif net d'ouverture d'une filiale étrangère est converti au :",
+    "options_fr": [
+      "Cours moyen de l'exercice",
+      "Cours de clôture actuel",
+      "Cours d'acquisition",
+      "Cours de clôture de l'exercice précédent"
+    ]
+  },
+  {
+    "id": "f2-ch16-017",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "NCI share of translated profit",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A 75%-owned foreign subsidiary made a profit of Fr 360,000. The average rate was $1 = Fr 4.5.\n\nWhat profit for the year is attributable to the NCI (in $000)?",
+    "answer": [
+      20
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Translate at average rate: 360/4.5 = 80; NCI 25% x 80 = 20.",
+    "explanation_fr": "Conversion au cours moyen : 360/4,5 = 80 ; NCI 25 % x 80 = 20.",
+    "trap": "Prendre 75 % (60).",
+    "question_fr": "Une filiale étrangère détenue à 75 % a dégagé un résultat de Fr 360 000. Le taux moyen est de 1 $ = Fr 4,5.\n\nQuel résultat de l'exercice est attribuable aux NCI (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch16-018",
+    "subject": "F2",
+    "chapter": 16,
+    "section": "C",
+    "topic": "Disposal of a foreign operation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When a parent disposes of a foreign subsidiary, the cumulative exchange differences held in the translation reserve are:",
+    "options": [
+      "Reclassified to profit or loss on disposal",
+      "Transferred to the NCI",
+      "Left in equity permanently",
+      "Written off against goodwill"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "On disposal the cumulative differences are reclassified from equity to profit or loss as part of the gain or loss on disposal.",
+    "explanation_fr": "À la cession, les écarts cumulés sont reclassés des capitaux propres en résultat, dans le profit ou la perte de cession.",
+    "question_fr": "Lorsqu'une mère cède une filiale étrangère, les écarts de conversion cumulés de la réserve de conversion sont :",
+    "options_fr": [
+      "Reclassés en résultat à la cession",
+      "Transférés aux NCI",
+      "Laissés en capitaux propres",
+      "Imputés sur le goodwill"
+    ]
+  }
+]

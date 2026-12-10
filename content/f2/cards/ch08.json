@@ -1,0 +1,570 @@
+[
+  {
+    "id": "f2-ch08-001",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Development costs",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Halden Co is developing a new battery. Costs incurred on the project during the year ended 31 December 20X6:\n\n| Period | Activity | $ |\n|---|---|---|\n| Jan-Mar | Research into materials | 120,000 |\n| Apr-Jun | Development, before all recognition criteria were met | 80,000 |\n| Jul-Dec | Development, after all recognition criteria were met on 1 July | 150,000 |\n\nWhat amount is capitalised as an intangible asset at 31 December 20X6 (in $)?",
+    "answer": [
+      150000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Research (120,000) is expensed. Development before the criteria are met (80,000) is expensed and cannot be reinstated later. Only development from the date all criteria are met is capitalised: 150,000.",
+    "explanation_fr": "La recherche (120 000) est en charges. Le développement avant satisfaction des critères (80 000) est en charges et ne peut pas être réactivé. Seul le développement postérieur au respect de tous les critères est immobilisé : 150 000.",
+    "question_fr": "Halden Co met au point une nouvelle batterie. Coûts engagés sur le projet pendant l'exercice clos le 31 décembre 20X6 :\n\n| Période | Activité | $ |\n|---|---|---|\n| Janv.-mars | Recherche sur les matériaux | 120,000 |\n| Avr.-juin | Développement, avant que tous les critères de comptabilisation soient remplis | 80,000 |\n| Juil.-déc. | Développement, après que tous les critères ont été remplis le 1er juillet | 150,000 |\n\nQuel montant est inscrit à l'actif en immobilisation incorporelle (intangible asset) au 31 décembre 20X6 (en $) ?",
+    "trap": "Ajouter les 80 000 de développement antérieurs : IAS 38 interdit de réactiver des coûts déjà passés en charges."
+  },
+  {
+    "id": "f2-ch08-002",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Development costs",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Using the Halden Co project data (research $120,000; development before criteria met $80,000; development after criteria met $150,000), what total is charged to profit or loss for the year in respect of the project?",
+    "options": [
+      "$200,000",
+      "$120,000",
+      "$350,000",
+      "$80,000"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "200 000 $",
+      "120 000 $",
+      "350 000 $",
+      "80 000 $"
+    ],
+    "explanation_en": "Expensed = research 120,000 + pre-criteria development 80,000 = 200,000. The 150,000 is capitalised (before amortisation).",
+    "explanation_fr": "Charges = recherche 120 000 + développement pré-critères 80 000 = 200 000. Les 150 000 sont immobilisés (avant amortissement).",
+    "question_fr": "En reprenant les données du projet de Halden Co (recherche 120 000 $ ; développement avant critères 80 000 $ ; développement après critères 150 000 $), quel total est comptabilisé en résultat de l'exercice au titre du projet ?",
+    "trap": "Oublier que le développement antérieur aux critères reste en charges."
+  },
+  {
+    "id": "f2-ch08-003",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Amortisation",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Dorne Co capitalised development costs of $360,000. Commercial production started on 1 October 20X5 and the product is expected to be sold for 6 years. Dorne amortises on a straight-line basis, time-apportioned, with no residual value. The year end is 31 December.\n\nWhat is the carrying amount of the asset at 31 December 20X6 (in $)?",
+    "answer": [
+      285000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Annual amortisation = 360,000 / 6 = 60,000. 20X5: 3 months = 15,000. 20X6: 60,000. Carrying amount = 360,000 - 15,000 - 60,000 = 285,000.",
+    "explanation_fr": "Amortissement annuel = 360 000 / 6 = 60 000. 20X5 : 3 mois = 15 000. 20X6 : 60 000. Valeur comptable = 360 000 - 15 000 - 60 000 = 285 000.",
+    "question_fr": "Dorne Co a immobilisé 360 000 $ de frais de développement. La production commerciale a débuté le 1er octobre 20X5 et le produit sera vendu pendant 6 ans. Dorne amortit linéairement, au prorata temporis, sans valeur résiduelle. La clôture est au 31 décembre.\n\nQuelle est la valeur comptable (carrying amount) de l'actif au 31 décembre 20X6 (en $) ?",
+    "trap": "Démarrer l'amortissement au premier jour de l'exercice 20X5 : il commence quand l'actif est prêt à être utilisé/vendu (1er octobre)."
+  },
+  {
+    "id": "f2-ch08-004",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Amortisation",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 July 20X4 Ferro Co bought a patent for $240,000. The patent has 10 years of legal life remaining, but Ferro expects to benefit from it for 8 years only. Ferro's year end is 31 December.\n\nWhat is the amortisation charge for the year ended 31 December 20X4 (in $)?",
+    "answer": [
+      15000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Amortise over the shorter useful life (8 years): 240,000 / 8 = 30,000 a year. Six months owned: 30,000 x 6/12 = 15,000.",
+    "explanation_fr": "Amortissement sur la durée d'utilité la plus courte (8 ans) : 240 000 / 8 = 30 000 par an. Six mois de détention : 30 000 x 6/12 = 15 000.",
+    "question_fr": "Le 1er juillet 20X4, Ferro Co a acheté un brevet pour 240 000 $. Il reste 10 ans de protection légale, mais Ferro n'en attend des avantages que pendant 8 ans. La clôture est au 31 décembre.\n\nQuelle est la dotation aux amortissements de l'exercice clos le 31 décembre 20X4 (en $) ?",
+    "trap": "Utiliser la durée légale de 10 ans ou oublier le prorata de 6 mois."
+  },
+  {
+    "id": "f2-ch08-005",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Revaluation model",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Lyra Co bought a licence for $200,000 on 1 January 20X1, amortised straight line over 10 years. On 1 January 20X5 the licence is revalued to $150,000 using prices in an active market for identical licences. (Lyra uses the revaluation model.)\n\nWhat revaluation surplus is recognised in other comprehensive income (in $)?",
+    "answer": [
+      30000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Carrying amount before revaluation = 200,000 - 4 x 20,000 = 120,000. Surplus = 150,000 - 120,000 = 30,000, credited to OCI / revaluation surplus.",
+    "explanation_fr": "Valeur comptable avant réévaluation = 200 000 - 4 x 20 000 = 120 000. Écart = 150 000 - 120 000 = 30 000, crédité en OCI / écart de réévaluation.",
+    "question_fr": "Lyra Co a acquis une licence pour 200 000 $ le 1er janvier 20X1, amortie linéairement sur 10 ans. Le 1er janvier 20X5, la licence est réévaluée à 150 000 $ sur la base de prix d'un marché actif pour des licences identiques. (Lyra applique le modèle de la réévaluation.)\n\nQuel écart de réévaluation (revaluation surplus) est comptabilisé en autres éléments du résultat global (en $) ?",
+    "trap": "Comparer 150 000 au coût (200 000) au lieu de la valeur comptable nette (120 000)."
+  },
+  {
+    "id": "f2-ch08-006",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Revaluation model",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Following the revaluation of Lyra Co's licence to $150,000 on 1 January 20X5 (6 years of useful life remaining at that date), what is the amortisation charge for the year ended 31 December 20X5 (in $)?",
+    "answer": [
+      25000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Amortisation is based on the revalued carrying amount over the remaining life: 150,000 / 6 = 25,000.",
+    "explanation_fr": "L'amortissement porte sur la valeur réévaluée, sur la durée restante : 150 000 / 6 = 25 000.",
+    "question_fr": "Suite à la réévaluation de la licence de Lyra Co à 150 000 $ au 1er janvier 20X5 (6 ans de durée d'utilité restants à cette date), quelle est la dotation aux amortissements de l'exercice clos le 31 décembre 20X5 (en $) ?",
+    "trap": "Continuer à amortir 20 000 (ancienne base)."
+  },
+  {
+    "id": "f2-ch08-007",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Derecognition",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Nimbus Co bought software for $300,000 on 1 January 20X2, amortised straight line over 5 years with no residual value. On 31 December 20X4 it was sold for $140,000.\n\nWhat gain on disposal is recognised in profit or loss (in $)?",
+    "answer": [
+      20000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Amortisation to disposal = 300,000 / 5 x 3 = 180,000. Carrying amount = 120,000. Gain = 140,000 - 120,000 = 20,000.",
+    "explanation_fr": "Amortissement cumulé = 300 000 / 5 x 3 = 180 000. Valeur comptable = 120 000. Profit = 140 000 - 120 000 = 20 000.",
+    "question_fr": "Nimbus Co a acheté un logiciel pour 300 000 $ le 1er janvier 20X2, amorti linéairement sur 5 ans sans valeur résiduelle. Le 31 décembre 20X4 il est cédé pour 140 000 $.\n\nQuel profit de cession est comptabilisé en résultat (en $) ?",
+    "trap": "Comparer le prix de cession au coût d'origine (perte de 160 000)."
+  },
+  {
+    "id": "f2-ch08-008",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Recognition",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Under IAS 38, which of the following internally generated items may NEVER be recognised as an intangible asset?",
+    "options": [
+      "A development project meeting all recognition criteria",
+      "A patent registered after successful development",
+      "A brand name",
+      "A software product for sale that is technically feasible"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Un projet de développement satisfaisant tous les critères",
+      "Un brevet enregistré après un développement abouti",
+      "Une marque",
+      "Un logiciel destiné à la vente et techniquement réalisable"
+    ],
+    "explanation_en": "Internally generated brands, mastheads, publishing titles and customer lists cannot be distinguished from the cost of developing the business as a whole, so they are never capitalised. Compare an acquired brand, which is recognised.",
+    "explanation_fr": "Les marques, titres de presse et fichiers clients générés en interne ne se distinguent pas du coût de développement de l'activité : jamais immobilisés. Une marque acquise, elle, est comptabilisée.",
+    "question_fr": "Selon IAS 38, lequel des éléments suivants, générés en interne, ne peut JAMAIS être comptabilisé en immobilisation incorporelle ?",
+    "trap": "Penser que la marque est activable dès que ses coûts sont mesurables."
+  },
+  {
+    "id": "f2-ch08-009",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Research and development",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "How should research costs be treated under IAS 38?",
+    "options": [
+      "Capitalised and amortised over 5 years",
+      "Expensed to profit or loss when incurred",
+      "Capitalised if the project is expected to be profitable",
+      "Capitalised and tested annually for impairment"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Immobilisés et amortis sur 5 ans",
+      "Comptabilisés en charges lorsqu'ils sont encourus",
+      "Immobilisés si le projet devrait être rentable",
+      "Immobilisés et soumis à un test de dépréciation annuel"
+    ],
+    "explanation_en": "Research cannot demonstrate future economic benefits, so it is always expensed.",
+    "explanation_fr": "La recherche ne peut démontrer d'avantages économiques futurs : toujours en charges.",
+    "question_fr": "Comment les coûts de recherche doivent-ils être traités selon IAS 38 ?"
+  },
+  {
+    "id": "f2-ch08-010",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Useful life",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An entity holds a purchased trademark that it can renew indefinitely at negligible cost and which will generate cash flows for an unforeseeable period. How is it accounted for?",
+    "options": [
+      "Not amortised; tested for impairment annually and whenever there is an indication of impairment",
+      "Amortised over a maximum of 20 years",
+      "Expensed immediately as it has no fixed life",
+      "Amortised over 40 years as a rebuttable presumption"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Non amortie ; test de dépréciation annuel et dès indice de perte de valeur",
+      "Amortie sur 20 ans maximum",
+      "Passée immédiatement en charges car sans durée fixe",
+      "Amortie sur 40 ans par présomption réfutable"
+    ],
+    "explanation_en": "An intangible with an indefinite useful life is not amortised. IAS 36 requires an impairment test every year and whenever there is an indication. The life is also reviewed each year to confirm it is still indefinite.",
+    "explanation_fr": "Une incorporelle à durée d'utilité indéterminée n'est pas amortie. IAS 36 impose un test chaque année et en cas d'indice. La durée est réexaminée chaque année.",
+    "question_fr": "Une entité détient une marque achetée qu'elle peut renouveler indéfiniment pour un coût négligeable et qui générera des flux pour une période imprévisible. Quel est son traitement ?",
+    "trap": "Croire qu'IAS 38 impose un plafond de 20 ans (ancienne règle supprimée)."
+  },
+  {
+    "id": "f2-ch08-011",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Goodwill",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which standard governs the accounting for purchased goodwill arising on a business combination?",
+    "options": [
+      "IAS 38 Intangible assets",
+      "IAS 36 Impairment of assets only",
+      "IFRS 10 Consolidated financial statements",
+      "IFRS 3 Business combinations"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "IAS 38 Immobilisations incorporelles",
+      "IAS 36 Dépréciation des actifs uniquement",
+      "IFRS 10 États financiers consolidés",
+      "IFRS 3 Regroupements d'entreprises"
+    ],
+    "explanation_en": "Goodwill is not identifiable (not separable and no legal right), so it is outside IAS 38. IFRS 3 measures it; IAS 36 tests it annually for impairment.",
+    "explanation_fr": "Le goodwill n'est pas identifiable : hors IAS 38. IFRS 3 le mesure ; IAS 36 impose un test annuel de dépréciation.",
+    "question_fr": "Quelle norme régit la comptabilisation du goodwill acquis lors d'un regroupement d'entreprises ?"
+  },
+  {
+    "id": "f2-ch08-012",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Revaluation model",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An entity wants to use the revaluation model for a class of intangible assets. Which condition must be met?",
+    "options": [
+      "The assets must have been internally generated",
+      "Revaluation is performed only when values rise",
+      "Fair value is measured by reference to an active market",
+      "An independent valuer must be appointed each year"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Les actifs doivent avoir été générés en interne",
+      "La réévaluation n'est faite que lorsque les valeurs augmentent",
+      "La juste valeur est déterminée par référence à un marché actif",
+      "Un expert indépendant doit être nommé chaque année"
+    ],
+    "explanation_en": "IAS 38 allows revaluation only if an active market exists (homogeneous items, willing buyers and sellers, public prices). This is rare for intangibles. If one asset of a class is revalued, all assets of that class are revalued.",
+    "explanation_fr": "IAS 38 n'autorise la réévaluation que s'il existe un marché actif (biens homogènes, acheteurs et vendeurs consentants, prix publics). Rare pour les incorporelles. Toute la catégorie doit être réévaluée.",
+    "question_fr": "Une entité souhaite appliquer le modèle de la réévaluation à une catégorie d'immobilisations incorporelles. Quelle condition doit être remplie ?",
+    "trap": "Penser que la réévaluation est possible sans marché actif (comme pour les immobilisations corporelles)."
+  },
+  {
+    "id": "f2-ch08-013",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Useful life",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "At the start of year 4, management reduces the estimated remaining useful life of a capitalised patent from 6 years to 3 years. How is this treated?",
+    "options": [
+      "A prior period error: restate the comparatives",
+      "A change in estimate: the carrying amount is amortised over the new remaining life",
+      "A change in accounting policy: adjust opening retained earnings",
+      "Ignored until the asset is next impaired"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Une erreur d'exercice antérieur : retraiter les comparatifs",
+      "Un changement d'estimation : la valeur comptable est amortie sur la nouvelle durée restante",
+      "Un changement de méthode : ajuster les réserves d'ouverture",
+      "Ignoré jusqu'à la prochaine dépréciation"
+    ],
+    "explanation_en": "Amortisation period and method are reviewed at least each year. A change is a change in accounting estimate under IAS 8, applied prospectively from the current year.",
+    "explanation_fr": "Durée et mode d'amortissement sont revus au moins chaque année. Un changement est un changement d'estimation (IAS 8), appliqué prospectivement.",
+    "question_fr": "Au début de l'année 4, la direction ramène la durée d'utilité restante d'un brevet immobilisé de 6 ans à 3 ans. Quel est le traitement ?"
+  },
+  {
+    "id": "f2-ch08-014",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Recognition",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which cost is recognised as an expense when incurred, even if it relates to an intangible benefit?",
+    "options": [
+      "Staff training costs",
+      "Purchase price of an acquired licence",
+      "Legal fees to register a purchased patent",
+      "Development cost once all criteria are met"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Les coûts de formation du personnel",
+      "Prix d'achat d'une licence acquise",
+      "Frais juridiques d'enregistrement d'un brevet acheté",
+      "Coûts de développement une fois tous les critères remplis"
+    ],
+    "explanation_en": "Training, advertising and promotion, start-up and relocation costs are expensed under IAS 38. They do not create a controlled, identifiable resource.",
+    "explanation_fr": "Formation, publicité, coûts de démarrage et de déménagement sont en charges (IAS 38) : ils ne créent pas de ressource contrôlée et identifiable.",
+    "question_fr": "Quel coût est comptabilisé en charges lorsqu'il est encouru, même s'il se rapporte à un avantage incorporel ?"
+  },
+  {
+    "id": "f2-ch08-015",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Amortisation",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "When does amortisation of an intangible asset with a finite life begin?",
+    "options": [
+      "When the cash is paid to acquire it",
+      "At the start of the next financial year",
+      "When the asset first generates profit",
+      "When the asset is available for use"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Lorsque le prix est payé",
+      "Au début de l'exercice suivant",
+      "Lorsque l'actif génère son premier profit",
+      "Lorsque l'actif est disponible pour être utilisé"
+    ],
+    "explanation_en": "Amortisation starts when the asset is in the location and condition to be used as management intends, not when cash is paid or profit arises.",
+    "explanation_fr": "L'amortissement débute quand l'actif est en état et en lieu d'être utilisé comme prévu par la direction, pas au paiement ni au premier profit.",
+    "question_fr": "À quel moment commence l'amortissement d'une immobilisation incorporelle à durée finie ?"
+  },
+  {
+    "id": "f2-ch08-016",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Business combinations",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Rowan Co acquires Beech Co. Beech owns a customer-relationship intangible and a brand that it developed internally and therefore never recorded. How are they treated in Rowan's consolidated accounts?",
+    "options": [
+      "Ignored: internally generated intangibles cannot be recognised in a group",
+      "Included in goodwill with no separate recognition",
+      "Recognised at fair value at the acquisition date if identifiable",
+      "Recognised at Beech's carrying amount of nil"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Ignorées : une incorporelle générée en interne ne peut être activée dans un groupe",
+      "Incluses dans le goodwill sans comptabilisation séparée",
+      "Comptabilisées à la juste valeur à la date d'acquisition si elles sont identifiables",
+      "Comptabilisées à la valeur comptable de Beech, soit zéro"
+    ],
+    "explanation_en": "In a business combination the acquirer recognises the acquiree's identifiable intangibles at fair value, even those never on the acquiree's books. This reduces the residual goodwill.",
+    "explanation_fr": "Dans un regroupement, l'acquéreur comptabilise à la juste valeur les incorporelles identifiables de l'acquise, même hors bilan. Cela réduit le goodwill résiduel.",
+    "question_fr": "Rowan Co acquiert Beech Co. Beech possède une relation clientèle et une marque développées en interne, donc jamais comptabilisées. Comment sont-elles traitées dans les comptes consolidés de Rowan ?",
+    "trap": "Appliquer l'interdiction d'IAS 38 sur les actifs générés en interne : elle ne vaut pas dans un regroupement."
+  },
+  {
+    "id": "f2-ch08-017",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Development costs",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are criteria that must ALL be demonstrated before development expenditure is capitalised under IAS 38? Select ALL that apply.",
+    "options": [
+      "Technical feasibility of completing the asset",
+      "Intention and ability to use or sell the asset",
+      "Probable future economic benefits, e.g. an existing market",
+      "Research phase completed within the same financial year",
+      "Reliable measurement of the expenditure"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "options_fr": [
+      "Faisabilité technique d'achèvement de l'actif",
+      "Intention et capacité d'utiliser ou de vendre l'actif",
+      "Avantages économiques futurs probables, p. ex. un marché existant",
+      "Phase de recherche achevée dans le même exercice",
+      "Évaluation fiable des dépenses"
+    ],
+    "explanation_en": "The six criteria (PIRATE): Probable benefits, Intention to complete, Resources available, Ability to use or sell, Technical feasibility, Expenditure measurable. There is no requirement on the timing of the research phase.",
+    "explanation_fr": "Six critères (PIRATE) : avantages probables, intention d'achever, ressources disponibles, capacité d'utiliser/vendre, faisabilité technique, dépenses mesurables. Aucune condition de calendrier sur la recherche.",
+    "question_fr": "Parmi les éléments suivants, lesquels sont des critères qui doivent TOUS être démontrés avant d'immobiliser des dépenses de développement selon IAS 38 ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch08-018",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Recognition",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following would be recognised as intangible assets in the statement of financial position? Select ALL that apply.",
+    "options": [
+      "A taxi licence bought from another operator",
+      "An internally generated customer list",
+      "A trademark purchased for cash",
+      "Advertising campaign costs"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "options_fr": [
+      "Une licence de taxi achetée à un autre exploitant",
+      "Un fichier clients généré en interne",
+      "Une marque achetée au comptant",
+      "Les coûts d'une campagne publicitaire"
+    ],
+    "explanation_en": "Purchased licences and trademarks meet the definition and are measured reliably at cost. Internally generated customer lists are prohibited, and advertising is expensed.",
+    "explanation_fr": "Licences et marques achetées répondent à la définition et sont mesurées au coût. Fichier clients interne interdit ; publicité en charges.",
+    "question_fr": "Lesquels des éléments suivants seraient comptabilisés en immobilisations incorporelles à l'état de la situation financière ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch08-019",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Amortisation",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following statements about amortisation of intangible assets with finite lives are correct? Select ALL that apply.",
+    "options": [
+      "The residual value is normally assumed to be nil",
+      "The method must reflect the pattern of consumption of benefits",
+      "Amortisation stops once the asset has been revalued",
+      "The period and method are reviewed at least annually"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "La valeur résiduelle est normalement supposée nulle",
+      "Le mode doit refléter le rythme de consommation des avantages",
+      "L'amortissement cesse après une réévaluation",
+      "La durée et le mode sont revus au moins chaque année"
+    ],
+    "explanation_en": "Residual value is normally zero unless a third party commits to buy or an active market exists. Amortisation continues after revaluation, based on the revalued amount.",
+    "explanation_fr": "Valeur résiduelle normalement nulle sauf engagement d'un tiers ou marché actif. L'amortissement continue après réévaluation, sur la valeur réévaluée.",
+    "question_fr": "Lesquelles des affirmations suivantes sur l'amortissement des incorporelles à durée finie sont correctes ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch08-020",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Development costs",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Development costs that were expensed in an earlier period because the recognition criteria were not met may be reinstated as an asset once the criteria are subsequently met.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "IAS 38 prohibits reinstating expenditure previously recognised as an expense. Capitalisation starts only from the date the criteria are met.",
+    "explanation_fr": "IAS 38 interdit de réactiver des dépenses déjà passées en charges. L'activation ne commence qu'à la date où les critères sont remplis.",
+    "question_fr": "Les frais de développement passés en charges lors d'une période antérieure car les critères n'étaient pas remplis peuvent être réactivés une fois les critères ultérieurement remplis."
+  },
+  {
+    "id": "f2-ch08-021",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Definition",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "An asset is identifiable under IAS 38 if it is separable or arises from contractual or other legal rights.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "Identifiability is met by either separability (can be sold or licensed separately) or legal/contractual rights. Goodwill meets neither.",
+    "explanation_fr": "L'identifiabilité est remplie par la séparabilité ou par des droits légaux/contractuels. Le goodwill ne remplit ni l'un ni l'autre.",
+    "question_fr": "Un actif est identifiable selon IAS 38 s'il est séparable ou résulte de droits contractuels ou légaux."
+  },
+  {
+    "id": "f2-ch08-022",
+    "subject": "F2",
+    "chapter": 8,
+    "section": "B",
+    "topic": "Revaluation model",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "An intangible asset is revalued downwards. The revaluation surplus on that asset has a balance of $8,000 and the asset is revalued down by $12,000. How is the decrease treated?",
+    "options": [
+      "$8,000 against the revaluation surplus in OCI and $4,000 expensed in profit or loss",
+      "$12,000 expensed in profit or loss",
+      "$12,000 debited to the revaluation surplus, creating a debit balance",
+      "$4,000 against retained earnings and $8,000 in profit or loss"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "8 000 $ imputés sur l'écart de réévaluation en OCI et 4 000 $ en charges",
+      "12 000 $ en charges",
+      "12 000 $ imputés sur l'écart, créant un solde débiteur",
+      "4 000 $ sur les réserves et 8 000 $ en charges"
+    ],
+    "explanation_en": "A decrease is first set against any surplus on the same asset (in OCI). Only the excess (12,000 - 8,000 = 4,000) goes to profit or loss.",
+    "explanation_fr": "Une baisse s'impute d'abord sur l'écart existant du même actif (OCI). Seul l'excédent (12 000 - 8 000 = 4 000) va en résultat.",
+    "question_fr": "Une immobilisation incorporelle est réévaluée à la baisse. Son écart de réévaluation s'élève à 8 000 $ et la baisse est de 12 000 $. Quel est le traitement ?",
+    "trap": "Passer toute la baisse en résultat sans utiliser l'écart."
+  }
+]

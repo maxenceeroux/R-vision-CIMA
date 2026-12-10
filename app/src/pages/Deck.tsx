@@ -26,6 +26,14 @@ export default function DeckPage() {
   return <Deck key={`${search}#${k}`} onRestart={() => setK((x) => x + 1)} />
 }
 
+/** Matière : `subject` explicite, sinon celle des cartes `ids`, sinon P2 (liens historiques). */
+function deckSubject(params: URLSearchParams): string {
+  const explicit = params.get('subject')
+  if (explicit) return explicit.toUpperCase()
+  const first = params.get('ids')?.split(',').find(Boolean)
+  return (first && CARD_BY_ID.get(first)?.subject) || 'P2'
+}
+
 function Deck({ onRestart }: { onRestart: () => void }) {
   const [params] = useSearchParams()
   const nav = useNavigate()
@@ -35,6 +43,7 @@ function Deck({ onRestart }: { onRestart: () => void }) {
   // la session est figée au montage (les états changent pendant la révision)
   const [queue, setQueue] = useState<Card[]>(() =>
     buildSession(CARDS, data.states, {
+      subject: deckSubject(params),
       chapter: params.get('ch') ? Number(params.get('ch')) : null,
       section: params.get('sec'),
       topic: params.get('topic'),

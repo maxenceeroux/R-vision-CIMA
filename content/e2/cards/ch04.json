@@ -1,0 +1,705 @@
+[
+  {
+    "id": "e2-ch04-001",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Leadership and management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement about leadership and management is correct?",
+    "options": [
+      "Every manager is automatically a leader, but not every leader is a manager",
+      "A leader can be a manager, but a manager is not necessarily a leader",
+      "Leadership and management are two words for exactly the same role",
+      "Leadership only occurs at the top of an organisation"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A manager holds a position with prescribed roles. A leader gets people to do things willingly and can appear at any level. A manager shows leadership when they influence others without relying on formal authority.",
+    "explanation_fr": "Un manager occupe un poste aux rôles définis. Un leader amène les autres à agir de bon gré, à tout niveau. Un manager fait preuve de leadership quand il influence sans s'appuyer sur l'autorité formelle.",
+    "question_fr": "Quelle affirmation sur le leadership et le management est exacte ?",
+    "options_fr": [
+      "Tout manager est automatiquement un leader, mais tout leader n'est pas un manager",
+      "Un leader peut être un manager, mais un manager n'est pas forcément un leader",
+      "Leadership et management sont deux mots pour exactement le même rôle",
+      "Le leadership n'existe qu'au sommet de l'organisation"
+    ]
+  },
+  {
+    "id": "e2-ch04-002",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Fayol",
+    "type": "multi",
+    "difficulty": 1,
+    "question": "Which THREE of the following are among Fayol's five common features of management?",
+    "options": [
+      "Commanding",
+      "Co-ordinating",
+      "Controlling",
+      "Communicating",
+      "Contracting"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Fayol's five features are planning, organising, co-ordinating, commanding and controlling. Communicating and contracting are not in the list.",
+    "explanation_fr": "Les cinq fonctions de Fayol : planifier, organiser, coordonner, commander, contrôler. Communiquer et contractualiser n'y figurent pas.",
+    "question_fr": "Lesquels des éléments suivants font partie des cinq fonctions communes du management selon Fayol ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Commander",
+      "Coordonner",
+      "Contrôler",
+      "Communiquer",
+      "Contractualiser"
+    ]
+  },
+  {
+    "id": "e2-ch04-003",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Mintzberg's managerial roles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A finance director attends a ceremony to hand out long-service awards, and signs legal documents on behalf of the company.\nWhich Mintzberg role is she mainly performing?",
+    "options": [
+      "Disturbance handler",
+      "Monitor",
+      "Entrepreneur",
+      "Figurehead"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The figurehead role is symbolic: ceremonial, social, inspirational and legal duties. It belongs to the interpersonal group, with leader and liaison.",
+    "explanation_fr": "Le rôle de figure de proue est symbolique : devoirs cérémoniels, sociaux, inspirants et juridiques. Il appartient au groupe interpersonnel.",
+    "question_fr": "Une directrice financière assiste à une cérémonie de remise de médailles d'ancienneté et signe des documents juridiques au nom de la société.\nQuel rôle de Mintzberg exerce-t-elle principalement ?",
+    "options_fr": [
+      "Régulateur des perturbations (disturbance handler)",
+      "Observateur (monitor)",
+      "Entrepreneur",
+      "Figure de proue (figurehead)"
+    ]
+  },
+  {
+    "id": "e2-ch04-004",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Power",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Staff work hard for their department head because they admire her and want to be like her, even when she is not in the room.\nWhich of French and Raven's bases of power is this?",
+    "options": [
+      "Legitimate power",
+      "Reward power",
+      "Referent power",
+      "Coercive power"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Referent power rests on identification with, or admiration for, a person with charisma. It is perhaps the most extensive because it works even when the holder is absent.",
+    "explanation_fr": "Le pouvoir de référence repose sur l'identification à une personne charismatique. C'est peut-être le plus étendu car il agit même en l'absence du détenteur.",
+    "trap": "Légitime : il vient du poste occupé, pas de l'admiration.",
+    "question_fr": "Le personnel travaille dur pour sa directrice de département parce qu'il l'admire et veut lui ressembler, même en son absence.\nDe quelle base de pouvoir de French et Raven s'agit-il ?",
+    "options_fr": [
+      "Pouvoir légitime",
+      "Pouvoir de récompense",
+      "Pouvoir de référence (referent power)",
+      "Pouvoir coercitif"
+    ]
+  },
+  {
+    "id": "e2-ch04-005",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Power",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A tax specialist is asked for advice on tax law and colleagues follow it. The same colleagues ignore her suggestions on marketing strategy.\nWhat does this show about expert power?",
+    "options": [
+      "It is unlimited once a person is qualified",
+      "It only extends to the expert's own field of expertise",
+      "It depends on the ability to punish others",
+      "It is the same as rational-legal authority"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Expert power is based on doing what the expert says because they are the expert, so it only extends to their field.",
+    "explanation_fr": "Le pouvoir d'expert repose sur la reconnaissance d'une expertise : il se limite au domaine de l'expert.",
+    "question_fr": "Une spécialiste fiscale est consultée sur le droit fiscal et ses collègues suivent ses conseils. Les mêmes collègues ignorent ses suggestions sur la stratégie marketing.\nQue montre cela du pouvoir d'expert (expert power) ?",
+    "options_fr": [
+      "Il est illimité dès lors qu'une personne est qualifiée",
+      "Il ne s'étend qu'au domaine de compétence de l'expert",
+      "Il dépend de la capacité de punir les autres",
+      "Il est identique à l'autorité rationnelle-légale"
+    ]
+  },
+  {
+    "id": "e2-ch04-006",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Authority",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In a public agency, officials issue instructions that others follow because of the position each holds and a written set of rules, not because of personality or tradition.\nWhich of Weber's types of authority is this?",
+    "options": [
+      "Rational-legal",
+      "Charismatic",
+      "Traditional",
+      "Referent"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Rational-legal authority comes from the individual's position in the hierarchy and a set of written rules; it is impersonal and is the basis of Weber's bureaucracy.",
+    "explanation_fr": "L'autorité rationnelle-légale découle de la position dans la hiérarchie et de règles écrites ; elle est impersonnelle et fonde la bureaucratie de Weber.",
+    "question_fr": "Dans un organisme public, les agents donnent des instructions que d'autres suivent en raison du poste occupé et d'un ensemble de règles écrites, non de la personnalité ou de la tradition.\nDe quel type d'autorité de Weber s'agit-il ?",
+    "options_fr": [
+      "Rationnelle-légale (rational-legal)",
+      "Charismatique",
+      "Traditionnelle",
+      "De référence"
+    ]
+  },
+  {
+    "id": "e2-ch04-007",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Delegation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A finance manager is responsible for the induction of a new analyst and delegates the task to a senior accountant. The induction is badly done.\nWho remains responsible and accountable to the finance director?",
+    "options": [
+      "The senior accountant only",
+      "The new analyst",
+      "Nobody, because the task was delegated",
+      "The finance manager"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Authority can be delegated but responsibility can never be. The delegator stays responsible and is accountable for the outcome.",
+    "explanation_fr": "L'autorité peut être déléguée, jamais la responsabilité. Le délégant reste responsable et doit rendre des comptes.",
+    "trap": "Penser que déléguer une tâche transfère aussi la responsabilité.",
+    "question_fr": "Un responsable financier est chargé de l'accueil d'un nouvel analyste et délègue cette tâche à un comptable senior. L'accueil est mal réalisé.\nQui reste responsable et comptable de cela devant le directeur financier ?",
+    "options_fr": [
+      "Le comptable senior uniquement",
+      "Le nouvel analyste",
+      "Personne, car la tâche a été déléguée",
+      "Le responsable financier"
+    ]
+  },
+  {
+    "id": "e2-ch04-008",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Authority, responsibility, accountability",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following statements are correct?",
+    "options": [
+      "Authority can be delegated to a subordinate",
+      "Responsibility can never be delegated",
+      "Accountability means being called to account for one's actions and results",
+      "Authority is the ability to exert influence over others",
+      "Responsibility is the right to exercise power"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Authority is the right to exercise power; the ability to exert influence is power. Responsibility is the obligation to perform duties.",
+    "explanation_fr": "L'autorité est le droit d'exercer le pouvoir ; la capacité d'influence est le pouvoir. La responsabilité est l'obligation d'accomplir des tâches.",
+    "question_fr": "Lesquelles des affirmations suivantes sont exactes ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "L'autorité peut être déléguée à un subordonné",
+      "La responsabilité ne peut jamais être déléguée",
+      "L'imputabilité (accountability) consiste à devoir rendre compte de ses actes et résultats",
+      "L'autorité est la capacité d'exercer une influence sur autrui",
+      "La responsabilité est le droit d'exercer le pouvoir"
+    ]
+  },
+  {
+    "id": "e2-ch04-009",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Empowerment",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Empowering staff requires management to trust their capabilities and to set clear boundaries within which employees may decide for themselves.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Managers must trust staff and let them decide within set limits. Benefits include less micro-management and more motivated, valued employees.",
+    "explanation_fr": "La direction doit faire confiance et laisser décider dans des limites fixées. Bénéfices : moins de micro-management et des salariés plus motivés.",
+    "question_fr": "Donner de l'autonomie aux équipes (empowerment) suppose que la direction ait confiance en leurs capacités et fixe des limites claires dans lesquelles les salariés décident eux-mêmes.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch04-010",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Classical theories",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A manager uses time-and-motion studies to find the single best method for each task and pays workers on a piece-rate basis, believing money is the main motivator.\nWhich school of thought is this?",
+    "options": [
+      "Scientific management",
+      "Human relations",
+      "Systems theory",
+      "Contingency theory"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Taylor's scientific management seeks one best approach through work study, training and piece-rate pay. Modern views see money as only one factor in motivation.",
+    "explanation_fr": "Le management scientifique de Taylor cherche la meilleure méthode par l'étude du travail, la formation et la rémunération aux pièces. Aujourd'hui, l'argent n'est qu'un facteur parmi d'autres.",
+    "question_fr": "Un responsable utilise des études de temps et mouvements pour trouver la meilleure méthode unique pour chaque tâche et rémunère les ouvriers aux pièces, convaincu que l'argent est le principal moteur de motivation.\nDe quelle école de pensée s'agit-il ?",
+    "options_fr": [
+      "Management scientifique (scientific management)",
+      "Relations humaines",
+      "Théorie des systèmes",
+      "Théorie de la contingence"
+    ]
+  },
+  {
+    "id": "e2-ch04-011",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Herzberg",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "According to Herzberg, which of the following is a motivating factor (rather than a hygiene factor)?",
+    "options": [
+      "An appropriate salary level for the job",
+      "Pleasant physical working conditions",
+      "Company policies on staff treatment",
+      "Recognition of good work"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Motivators satisfy a need for growth: achievement, recognition, responsibility, career advancement and the job itself. Pay, conditions, supervision and policies are hygiene factors that only prevent dissatisfaction.",
+    "explanation_fr": "Les motivateurs répondent à un besoin de développement : réussite, reconnaissance, responsabilité, carrière, intérêt du poste. Salaire, conditions et politiques sont des facteurs d'hygiène.",
+    "trap": "Le salaire : intuitivement motivant, mais chez Herzberg il empêche surtout l'insatisfaction.",
+    "question_fr": "Selon Herzberg, lequel des éléments suivants est un facteur de motivation (et non un facteur d'hygiène) ?",
+    "options_fr": [
+      "Un niveau de salaire approprié pour le poste",
+      "Des conditions physiques de travail agréables",
+      "Les politiques de l'entreprise sur le traitement du personnel",
+      "La reconnaissance du bon travail"
+    ]
+  },
+  {
+    "id": "e2-ch04-012",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Herzberg",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following are hygiene factors in Herzberg's theory?",
+    "options": [
+      "Suitable quality of supervision",
+      "Increasing levels of responsibility",
+      "Pleasant physical working conditions",
+      "A sense of accomplishment from targets"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation_en": "Hygiene factors (supervision, policies, conditions, salary, team working) avoid dissatisfaction but give no long-term motivation. Responsibility and achievement are motivators.",
+    "explanation_fr": "Les facteurs d'hygiène (supervision, politiques, conditions, salaire, travail d'équipe) évitent l'insatisfaction sans motiver durablement. Responsabilité et réussite sont des motivateurs.",
+    "question_fr": "Lesquels des éléments suivants sont des facteurs d'hygiène dans la théorie de Herzberg ? Sélectionnez les DEUX bonnes réponses.",
+    "options_fr": [
+      "Une qualité de supervision adaptée",
+      "Des niveaux de responsabilité croissants",
+      "Des conditions physiques de travail agréables",
+      "Un sentiment de réussite grâce aux objectifs"
+    ]
+  },
+  {
+    "id": "e2-ch04-013",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Maslow",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Rumours of redundancies are circulating, and a long-serving employee is visibly anxious about job security. Management offers her a development programme to boost her career.\nWhy is this unlikely to motivate her under Maslow's hierarchy?",
+    "options": [
+      "Because career development is a basic need that is already satisfied",
+      "Because lower-level needs such as job security must be met before higher-level needs motivate",
+      "Because Maslow says training never motivates anyone",
+      "Because only managers have higher-level needs"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Lower needs must be satisfied first; only then can the individual move to the next level. Management should find where individuals are on the hierarchy and address the next level.",
+    "explanation_fr": "Les besoins inférieurs doivent être satisfaits en premier. La direction doit repérer où se situent les individus dans la hiérarchie et viser le niveau suivant.",
+    "question_fr": "Des rumeurs de licenciements circulent et une salariée de longue date s'inquiète visiblement pour son emploi. La direction lui propose un programme de développement pour sa carrière.\nPourquoi cela a-t-il peu de chances de la motiver selon la hiérarchie de Maslow ?",
+    "options_fr": [
+      "Parce que le développement de carrière est un besoin de base déjà satisfait",
+      "Parce que les besoins de niveau inférieur comme la sécurité de l'emploi doivent être satisfaits avant que les besoins supérieurs motivent",
+      "Parce que Maslow affirme que la formation ne motive jamais",
+      "Parce que seuls les managers ont des besoins de niveau supérieur"
+    ]
+  },
+  {
+    "id": "e2-ch04-014",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Systems theory",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A mining firm introduces new cutting machinery scientifically and efficiently, but breaks up close-knit work groups. Morale falls and absenteeism rises.\nWhat lesson from Trist and Bamforth does this illustrate?",
+    "options": [
+      "Social and technical factors are interlinked and cannot be treated in isolation",
+      "Technical efficiency alone guarantees higher productivity",
+      "Payment schemes are the only cause of low morale",
+      "Specialisation always improves group relationships"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Socio-technical systems theory says that the interaction between people and technology must be managed together. Ignoring group needs when changing technology causes problems.",
+    "explanation_fr": "La théorie socio-technique veut que l'interaction entre personnes et technologie soit gérée conjointement. Ignorer les besoins du groupe lors d'un changement technique crée des problèmes.",
+    "question_fr": "Une entreprise minière introduit de nouvelles machines de coupe de façon scientifique et efficace, mais disloque des équipes soudées. Le moral baisse et l'absentéisme augmente.\nQuelle leçon de Trist et Bamforth cela illustre-t-il ?",
+    "options_fr": [
+      "Les facteurs sociaux et techniques sont liés et ne peuvent être traités séparément",
+      "L'efficacité technique suffit à garantir une meilleure productivité",
+      "Les systèmes de rémunération sont la seule cause du moral bas",
+      "La spécialisation améliore toujours les relations de groupe"
+    ]
+  },
+  {
+    "id": "e2-ch04-015",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Contingency theory",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A software start-up operates in a market where technology and customer needs change every few months.\nAccording to Burns and Stalker, which structure is most appropriate?",
+    "options": [
+      "Mechanistic, with clearly defined tasks and strict hierarchy",
+      "Bureaucratic, with loyalty and obedience emphasised",
+      "Either, because structure has no link with the environment",
+      "Organic, with consultation, lateral communication and commitment to task achievement"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Organic organisations are more responsive to change and suit rapid change in technology or markets. Mechanistic ones suit stable conditions and resemble Weber's bureaucracy.",
+    "explanation_fr": "Les organisations organiques réagissent mieux au changement et conviennent aux évolutions rapides. Les organisations mécanistes conviennent aux conditions stables.",
+    "question_fr": "Une start-up de logiciels évolue sur un marché où la technologie et les besoins clients changent tous les quelques mois.\nSelon Burns et Stalker, quelle structure convient le mieux ?",
+    "options_fr": [
+      "Mécaniste, avec des tâches clairement définies et une hiérarchie stricte",
+      "Bureaucratique, avec accent mis sur la loyauté et l'obéissance",
+      "L'une ou l'autre, car la structure n'a pas de lien avec l'environnement",
+      "Organique, avec consultation, communication latérale et engagement dans la réalisation des tâches"
+    ]
+  },
+  {
+    "id": "e2-ch04-016",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Contingency theory",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Contingency theory holds that one leadership style is best in all circumstances.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The contingency view rejects one best way: the effectiveness of a style depends on the situation, and a good leader adapts style to the context.",
+    "explanation_fr": "La contingence rejette l'idée d'une meilleure méthode unique : l'efficacité d'un style dépend de la situation et un bon leader adapte son style.",
+    "question_fr": "La théorie de la contingence soutient qu'un style de leadership unique est le meilleur dans toutes les circonstances.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch04-017",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "McGregor",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A production manager believes her staff dislike work, avoid responsibility and must be closely supervised and threatened to deliver effort.\nWhich theory do her assumptions reflect and what style follows?",
+    "options": [
+      "Theory Y, leading to a democratic style",
+      "Theory X, leading to an authoritarian style",
+      "Theory Y, leading to a free-rein style",
+      "Theory X, leading to a participative style"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Theory X assumes people are lazy and need to be coerced and controlled, producing an authoritarian style. Theory Y assumes self-motivation and leads to a democratic style.",
+    "explanation_fr": "La théorie X suppose des salariés paresseux qu'il faut contraindre, d'où un style autoritaire. La théorie Y suppose l'auto-motivation et mène à un style démocratique.",
+    "question_fr": "Une responsable de production pense que ses équipes n'aiment pas le travail, évitent les responsabilités et doivent être étroitement surveillées et menacées pour fournir un effort.\nQuelle théorie ses hypothèses reflètent-elles et quel style en découle ?",
+    "options_fr": [
+      "Théorie Y, menant à un style démocratique",
+      "Théorie X, menant à un style autoritaire",
+      "Théorie Y, menant à un style de laisser-faire",
+      "Théorie X, menant à un style participatif"
+    ]
+  },
+  {
+    "id": "e2-ch04-018",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Lewin",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In Lewin's studies of leadership styles, which style produced the highest productivity and satisfaction?",
+    "options": [
+      "Democratic",
+      "Authoritarian",
+      "Laissez-faire",
+      "Impoverished"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The democratic style was the most productive and satisfying. Laissez-faire was next for productivity but with low satisfaction, and authoritarian was least productive with frustration and aggression.",
+    "explanation_fr": "Le style démocratique était le plus productif et satisfaisant. Le laisser-faire venait ensuite en productivité mais avec peu de satisfaction ; l'autoritaire était le moins productif.",
+    "trap": "Autoritaire : réussi dans certains cas (Steve Jobs), mais Lewin l'a trouvé le moins productif.",
+    "question_fr": "Dans les études de Lewin sur les styles de leadership, quel style a produit la plus forte productivité et la plus forte satisfaction ?",
+    "options_fr": [
+      "Démocratique",
+      "Autoritaire",
+      "Laisser-faire",
+      "Appauvri"
+    ]
+  },
+  {
+    "id": "e2-ch04-019",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Blake and Mouton",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A supervisor is warm and supportive, overlooks poor results because 'people are doing their best', and puts little pressure on output.\nWhere would Blake and Mouton place this supervisor on the managerial grid (concern for production, concern for people)?",
+    "options": [
+      "(9,1) task-oriented",
+      "(1,1) impoverished",
+      "(9,9) team style",
+      "(1,9) country club"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Country club management (1,9) has high concern for people and low concern for production; inadequacies are overlooked. It is an easy option that creates longer-term problems.",
+    "explanation_fr": "Le management « country club » (1,9) a un souci élevé des personnes et faible de la production ; les insuffisances sont tolérées.",
+    "trap": "Écrire (9,1) : l'ordre des chiffres est (production, personnes).",
+    "question_fr": "Un superviseur est chaleureux et soutient son équipe, ferme les yeux sur les mauvais résultats car « chacun fait de son mieux » et met peu de pression sur la production.\nOù Blake et Mouton le placeraient-ils sur la grille managériale (souci de la production, souci des personnes) ?",
+    "options_fr": [
+      "(9,1) orienté tâche",
+      "(1,1) appauvri",
+      "(9,9) style équipe",
+      "(1,9) club de campagne (country club)"
+    ]
+  },
+  {
+    "id": "e2-ch04-020",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Adair",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In Adair's action-centred leadership model, which three sets of needs must a leader balance?",
+    "options": [
+      "Power, authority and responsibility",
+      "Production, people and profit",
+      "Task, group and individual needs",
+      "Vision, strategy and execution"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Adair extends Blake and Mouton by adding the needs of the individuals within the group to the needs of the task and the group. The three can conflict, so the leader must balance them.",
+    "explanation_fr": "Adair prolonge Blake et Mouton en ajoutant les besoins des individus à ceux de la tâche et du groupe. Ils peuvent entrer en conflit : le leader doit les équilibrer.",
+    "question_fr": "Dans le modèle de leadership centré sur l'action d'Adair, quels trois ensembles de besoins un leader doit-il équilibrer ?",
+    "options_fr": [
+      "Le pouvoir, l'autorité et la responsabilité",
+      "La production, les personnes et le profit",
+      "Les besoins de la tâche, du groupe et de l'individu",
+      "La vision, la stratégie et l'exécution"
+    ]
+  },
+  {
+    "id": "e2-ch04-021",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Fiedler",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "In Fiedler's contingency model, which combination of factors determines how favourable a situation is for the leader?",
+    "options": [
+      "Task, group and individual needs",
+      "Leader-member relations, task structure and leader position power",
+      "Power, interest and urgency",
+      "Leader's age, experience and qualifications"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Fiedler's three situational factors are leader/member relations, task structure and leader position power. A psychologically distant (task-oriented) manager works best in very favourable or very unfavourable situations, a psychologically close one in moderately favourable situations.",
+    "explanation_fr": "Les trois facteurs situationnels de Fiedler : relations leader/membres, structure de la tâche, pouvoir de position. Un manager distant convient aux situations très favorables ou très défavorables, un manager proche aux situations modérément favorables.",
+    "trap": "Adair : ce sont ses trois cercles, pas les facteurs de Fiedler.",
+    "question_fr": "Dans le modèle de contingence de Fiedler, quelle combinaison de facteurs détermine le degré de faveur d'une situation pour le leader ?",
+    "options_fr": [
+      "Besoins de la tâche, du groupe et de l'individu",
+      "Relations leader-membres, structure de la tâche et pouvoir de position du leader",
+      "Pouvoir, intérêt et urgence",
+      "Âge, expérience et qualifications du leader"
+    ]
+  },
+  {
+    "id": "e2-ch04-022",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Transformational and transactional leadership",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A leader gives staff the bonuses and promotions they want in exchange for service, loyalty and compliance, and works within the existing culture.\nHow is this leader best described?",
+    "options": [
+      "Transactional",
+      "Transformational",
+      "Charismatic-traditional",
+      "Laissez-faire"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Transactional leaders trade rewards for compliance and work within the culture. Transformational leaders inspire people beyond compliance and seek to change the culture, which suits dynamic environments.",
+    "explanation_fr": "Les leaders transactionnels échangent des récompenses contre de la conformité. Les leaders transformationnels inspirent au-delà de la conformité et cherchent à changer la culture, ce qui convient aux environnements dynamiques.",
+    "question_fr": "Un dirigeant donne à son personnel les primes et promotions souhaitées en échange de service, de loyauté et de conformité, et agit dans le cadre de la culture existante.\nComment qualifier au mieux ce dirigeant ?",
+    "options_fr": [
+      "Transactionnel",
+      "Transformationnel",
+      "Charismatique-traditionnel",
+      "Laisser-faire"
+    ]
+  },
+  {
+    "id": "e2-ch04-023",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Goleman's styles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "According to Goleman, in which situation is the commanding style of leadership appropriate?",
+    "options": [
+      "To build harmony and repair trust after a conflict",
+      "To develop a self-motivated employee who wants to grow",
+      "When the team has strong initiative and needs freedom",
+      "In crises requiring rapid redirection and change"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The commanding style demands compliance and should only be used in crises needing rapid change. Affiliative suits repairing trust, coaching suits developing a motivated employee.",
+    "explanation_fr": "Le style directif exige la conformité et ne se justifie que dans les crises. Le style affiliatif convient pour restaurer la confiance, le coaching pour développer un salarié motivé.",
+    "question_fr": "Selon Goleman, dans quelle situation le style directif (commanding) est-il approprié ?",
+    "options_fr": [
+      "Pour rétablir l'harmonie et la confiance après un conflit",
+      "Pour développer un salarié autonome qui veut progresser",
+      "Quand l'équipe a une forte initiative et a besoin de liberté",
+      "Dans les crises exigeant une réorientation et un changement rapides"
+    ]
+  },
+  {
+    "id": "e2-ch04-024",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Virtual teams",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which is described as the foundation of effective leadership of a virtual team, and is made harder by limited face-to-face contact?",
+    "options": [
+      "Strict direct supervision",
+      "Reducing the number of meetings to zero",
+      "Building trust",
+      "Standardising everyone's working hours"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Trust lets people build relationships, communicate and share information freely. Leaders should be clear on expectations, agree rules of engagement, and create chances for team members to interact.",
+    "explanation_fr": "La confiance permet de nouer des relations et d'échanger librement. Le leader clarifie les attentes, convient de règles d'engagement et crée des occasions d'interaction.",
+    "question_fr": "Quel élément est présenté comme le fondement du leadership efficace d'une équipe virtuelle, et rendu plus difficile par le peu de contacts en face à face ?",
+    "options_fr": [
+      "Une supervision directe stricte",
+      "Supprimer toutes les réunions",
+      "Construire la confiance",
+      "Standardiser les horaires de tous"
+    ]
+  },
+  {
+    "id": "e2-ch04-025",
+    "subject": "E2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Leadership and ethics",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "'Tone from the middle' is as important as 'tone from the top', because employees see their line manager as the biggest enabler and teacher of ethics in the organisation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Research cited shows line managers have an essential role in communicating ethics messages and acting as role models, alongside the board and CEO setting an example.",
+    "explanation_fr": "Les recherches citées montrent que les managers de proximité jouent un rôle essentiel pour transmettre les messages éthiques et servir de modèles, aux côtés du conseil et de la direction générale.",
+    "question_fr": "Le « ton donné par l'encadrement intermédiaire » est aussi important que le « ton donné par la direction », car les salariés voient leur supérieur direct comme le principal vecteur et enseignant de l'éthique dans l'organisation.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  }
+]

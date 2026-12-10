@@ -1,7 +1,8 @@
 import { Link, useNavigate } from 'react-router-dom'
-import { CARDS } from '../content/load'
-import { SECTIONS } from '../content/types'
-import { EXAM_MINUTES, EXAM_QUESTIONS, P2_WEIGHTS, allocate, drawExam, estimateScaled, PASS_SCALED } from '../lib/exam'
+import { CARDS, cardsOf } from '../content/load'
+import { allocate, drawSubjectExam, estimateScaled, examDurationMs, examFormat, examWeights, PASS_SCALED } from '../lib/exam'
+import { sectionsOf, subjectConfig, useSubject } from '../lib/subjects'
+import { SubjectPicker } from '../components/SubjectPicker'
 import { useData } from '../state/store'
 import { loadRunning, saveRunning, uuid } from '../state/exam'
 import { Button, PageHeader, Panel } from '../components/ui'
@@ -11,45 +12,81 @@ export default function ExamHome() {
   const nav = useNavigate()
   const data = useData()
   const running = loadRunning()
-  const pool = CARDS.filter((c) => c.subject === 'P2')
-  const n = Math.min(EXAM_QUESTIONS, pool.length)
-  const quotas = allocate(n, P2_WEIGHTS)
+  const [subject, setSubject] = useSubject()
+  const cfg = subjectConfig(subject)
+  const header = <PageHeader title="Examen blanc" subtitle={cfg.exam ? `Simulation de l'Objective Test ${subject}.` : `${subject} : épreuve rédigée, sans Objective Test.`} />
+  const picker = <SubjectPicker value={subject} onChange={setSubject} />
+
+  if (!cfg.exam) {
+    return (
+      <div className="space-y-5">
+        {header}
+        {picker}
+        <Panel>
+          <p>
+            Le {cfg.name} est un cas rédigé de 3 heures corrigé par un humain : pas de QCM. Entraîne-toi sur des exercices chronométrés avec
+            barème et réponse modèle.
+          </p>
+          <Link to="/mcs" className="mt-4 flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-accent font-semibold text-accent-fg">
+            <Icon name="timer" /> Entraînement MCS
+          </Link>
+        </Panel>
+      </div>
+    )
+  }
+
+  const pool = cardsOf(subject)
+  const fmt = examFormat(subject)
+  const n = Math.min(fmt.questions, pool.length)
+  const quotas = allocate(n, examWeights(subject))
+  const tools = cfg.tables.length ? 'calculatrice, tables' : 'calculatrice'
 
   function start() {
-    const cards = drawExam(pool)
+    const cards = drawSubjectExam(CARDS, subject)
     saveRunning({
       id: uuid(),
-      subject: 'P2',
+      subject,
       card_ids: cards.map((c) => c.id),
       responses: cards.map(() => null),
       flags: cards.map(() => false),
       startedAt: Date.now(),
-      durationMs: Math.round((EXAM_MINUTES * 60_000 * cards.length) / EXAM_QUESTIONS),
+      durationMs: examDurationMs(subject, cards.length),
       current: 0,
     })
     nav('/examen/epreuve')
   }
 
-  const history = [...data.exams].filter((e) => e.subject === 'P2').reverse()
+  const history = [...data.exams].filter((e) => e.subject === subject).reverse()
 
   return (
     <div className="space-y-5">
-      <PageHeader title="Examen blanc" subtitle="Simulation de l'Objective Test P2." />
+      {header}
+      {picker}
       <Panel>
         <ul className="grid grid-cols-2 gap-3 text-sm md:grid-cols-4">
-          <Fact icon="timer" label="Durée" value={`${EXAM_MINUTES} min`} />
+          <Fact icon="timer" label="Durée" value={`${fmt.minutes} min`} />
           <Fact icon="cards" label="Questions" value={String(n)} />
           <Fact icon="flag" label="Navigation" value="libre + drapeaux" />
-          <Fact icon="calc" label="Outils" value="calculatrice, tables" />
+          <Fact icon="calc" label="Outils" value={tools} />
         </ul>
         <p className="mt-4 text-sm text-muted">
-          Tirage par section (blueprint 2026-27) : {SECTIONS.map((s) => `${s} ${quotas[s] ?? 0}`).join(' · ')}. Aucun feedback pendant l'épreuve,
-          pas de crédit partiel. Correction détaillée à la fin.
+          Tirage par section (blueprint 2026-27) : {sectionsOf(subject).map((s) => `${s} ${quotas[s] ?? 0}`).join(' · ')}. Aucun feedback pendant
+          l'épreuve, pas de crédit partiel. Correction détaillée à la fin.
         </p>
+        {n < fmt.questions && (
+          <p className="mt-2 text-sm text-warn">
+            {pool.length === 0
+              ? `Aucune carte ${subject} pour l'instant : l'examen sera disponible dès la publication du contenu.`
+              : `Seulement ${pool.length} carte(s) ${subject} disponibles : examen raccourci, durée proportionnelle.`}
+          </p>
+        )}
+        {running && running.subject !== subject && (
+          <p className="mt-4 text-sm text-muted">Un examen {running.subject} est déjà en cours : le recommencer l'abandonne.</p>
+        )}
         <div className="mt-5 grid gap-3 md:grid-cols-2">
           {running && (
             <Button onClick={() => nav('/examen/epreuve')}>
-              <Icon name="timer" /> Reprendre l'examen en cours
+              <Icon name="timer" /> Reprendre l'examen {running.subject} en cours
             </Button>
           )}
           <Button variant={running ? 'secondary' : 'primary'} onClick={start} disabled={pool.length === 0}>

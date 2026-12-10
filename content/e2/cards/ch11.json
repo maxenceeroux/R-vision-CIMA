@@ -1,0 +1,547 @@
+[
+  {
+    "id": "e2-ch11-001",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project roles",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Who initiates a project, appoints the project manager, approves the project plan and is responsible for the project budget?",
+    "options": [
+      "Project sponsor",
+      "Project champion",
+      "Project customer",
+      "Project team member"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The sponsor initiates the project, must be satisfied a business case exists, appoints the project manager, makes the yes/no decision, provides resources and gives senior management commitment.",
+    "explanation_fr": "Le sponsor lance le projet, nomme le chef de projet, décide du oui/non, fournit les ressources et apporte le soutien de la direction.",
+    "trap": "Champion : rôle informel sans pouvoir de décision.",
+    "question_fr": "Qui lance un projet, nomme le chef de projet, approuve le plan de projet et est responsable de son budget ?",
+    "options_fr": [
+      "Le sponsor du projet (project sponsor)",
+      "Le champion du projet (project champion)",
+      "Le client du projet",
+      "Un membre de l'équipe projet"
+    ]
+  },
+  {
+    "id": "e2-ch11-002",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project roles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A senior executive campaigns on behalf of a high-profile project at the highest levels of the organisation. This person has no decision-making or reporting responsibility on the project.\nWhat is this role?",
+    "options": [
+      "Project champion",
+      "Project sponsor",
+      "Project owner",
+      "Steering committee chair"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A project champion is an informal supporter who markets the project at every opportunity but holds no formal role. The sponsor, in contrast, has formal authority and responsibility for the budget.",
+    "explanation_fr": "Le champion est un soutien informel qui promeut le projet sans rôle formel. Le sponsor a une autorité formelle et la responsabilité du budget.",
+    "trap": "Sponsor : il a des responsabilités formelles.",
+    "question_fr": "Un dirigeant fait campagne en faveur d'un projet très visible au plus haut niveau de l'organisation. Cette personne n'a aucune responsabilité de décision ou de reporting sur le projet.\nQuel est ce rôle ?",
+    "options_fr": [
+      "Champion du projet (project champion)",
+      "Sponsor du projet",
+      "Propriétaire du projet (project owner)",
+      "Président du comité de pilotage"
+    ]
+  },
+  {
+    "id": "e2-ch11-003",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project roles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The head of the department for which a system is being built is mainly concerned with scope and functionality being delivered to meet the department's needs, rather than with the budget. She sits on the steering committee.\nWhich project role does she hold?",
+    "options": [
+      "Project owner",
+      "Project sponsor",
+      "Project manager",
+      "Project champion"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The project owner is the person for whom the project is carried out. They care about end results, scope and functionality more than budget, and usually sit on the steering committee.",
+    "explanation_fr": "Le propriétaire est celui pour qui le projet est réalisé ; il se soucie du résultat, du périmètre et des fonctionnalités plus que du budget.",
+    "trap": "Sponsor : celui-ci finance et décide, le propriétaire exprime le besoin.",
+    "question_fr": "Le responsable du service pour lequel un système est développé se préoccupe surtout du périmètre et des fonctionnalités livrées pour répondre aux besoins du service, plutôt que du budget. Elle siège au comité de pilotage.\nQuel rôle de projet occupe-t-elle ?",
+    "options_fr": [
+      "Propriétaire du projet (project owner)",
+      "Sponsor du projet",
+      "Chef de projet",
+      "Champion du projet"
+    ]
+  },
+  {
+    "id": "e2-ch11-004",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project roles",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are responsibilities of the project manager?\nSelect ALL that apply.",
+    "options": [
+      "Planning, monitoring and controlling the project",
+      "Selecting, building and motivating the project team",
+      "Communicating with the chain of command",
+      "Providing the project's funding and approving the business case",
+      "Making the yes/no decision to start the project"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "The project manager plans and controls, builds and motivates the team, and reports up the chain of command. Funding, business case and the go decision are the sponsor's responsibilities.",
+    "explanation_fr": "Le chef de projet planifie, pilote, constitue et motive l'équipe. Financement et décision de lancement relèvent du sponsor.",
+    "trap": "Confondre chef de projet et sponsor.",
+    "question_fr": "Lesquelles des responsabilités suivantes incombent au chef de projet ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Planifier, suivre et contrôler le projet",
+      "Sélectionner, constituer et motiver l'équipe projet",
+      "Communiquer avec la hiérarchie",
+      "Fournir le financement du projet et approuver le business case",
+      "Prendre la décision de lancer ou non le projet"
+    ]
+  },
+  {
+    "id": "e2-ch11-005",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Steering committee",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In a large project with both a project board and a steering committee, where do they sit in the project hierarchy?",
+    "options": [
+      "The project board sits above the steering committee and makes the overall high-level decisions",
+      "The steering committee sits above the project board",
+      "They are the same body with different names",
+      "Both report to the project manager"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Smaller projects have one or the other. In larger projects the board sits above the steering committee, meets less often and takes the high-level decisions. The project manager reports progress to them.",
+    "explanation_fr": "Dans les grands projets, le board est au-dessus du comité de pilotage, se réunit moins souvent et prend les décisions de haut niveau.",
+    "question_fr": "Dans un grand projet doté à la fois d'un comité de direction (project board) et d'un comité de pilotage (steering committee), quelle est leur position hiérarchique ?",
+    "options_fr": [
+      "Le project board est au-dessus du comité de pilotage et prend les décisions de haut niveau",
+      "Le comité de pilotage est au-dessus du project board",
+      "C'est le même organe sous deux noms",
+      "Les deux rendent compte au chef de projet"
+    ]
+  },
+  {
+    "id": "e2-ch11-006",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Role of management accountants",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "In which of the following roles might a management accountant be involved in a project?\nSelect ALL that apply.",
+    "options": [
+      "Project manager",
+      "Project sponsor",
+      "Member of the project team",
+      "Provider of financial information such as cost-benefit analysis and spend monitoring",
+      "Final authority on technical specifications"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Management accountants often act as project manager, sponsor (senior finance staff), team member, customer or user, and provide financial information throughout. Technical specifications are not their remit.",
+    "explanation_fr": "Le comptable de gestion peut être chef de projet, sponsor, membre d'équipe, utilisateur, et fournir l'information financière.",
+    "question_fr": "Dans lesquels des rôles suivants un comptable de gestion peut-il intervenir dans un projet ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Chef de projet",
+      "Sponsor du projet",
+      "Membre de l'équipe projet",
+      "Fournisseur d'informations financières (analyse coûts-bénéfices, suivi des dépenses)",
+      "Autorité finale sur les spécifications techniques"
+    ]
+  },
+  {
+    "id": "e2-ch11-007",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Stakeholder management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "At the start of a project, the project manager maps each stakeholder group according to its power and its interest, to decide how to manage each relationship.\nWhich tool, covered earlier in the syllabus, can be used?",
+    "options": [
+      "Mendelow's matrix",
+      "Belbin's team roles",
+      "The Thomas-Kilmann grid",
+      "The TARA risk matrix"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Mendelow's matrix maps stakeholders by power and interest and suggests an appropriate approach for each. It helps the project manager focus on critical stakeholder relationships.",
+    "explanation_fr": "La matrice de Mendelow classe les parties prenantes par pouvoir et intérêt et oriente l'approche à adopter.",
+    "trap": "TARA : c'est pour les risques, pas pour les parties prenantes.",
+    "question_fr": "Au début d'un projet, le chef de projet classe chaque groupe de parties prenantes selon son pouvoir et son intérêt afin de décider comment gérer chaque relation.\nQuel outil, vu plus tôt dans le programme, peut être utilisé ?",
+    "options_fr": [
+      "La matrice de Mendelow (Mendelow's matrix)",
+      "Les rôles d'équipe de Belbin",
+      "La grille de Thomas-Kilmann",
+      "La matrice de risques TARA"
+    ]
+  },
+  {
+    "id": "e2-ch11-008",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Stakeholder conflict",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are common reasons for conflict within projects?\nSelect ALL that apply.",
+    "options": [
+      "Unclear objectives",
+      "Role ambiguity within the team",
+      "A low level of authority given to the project manager",
+      "Interference from functional management",
+      "A clear and agreed schedule of performance targets"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Unclear objectives, role ambiguity, unclear schedules, low authority for the project manager, remote functional groups, interference from functional managers and personality clashes all cause conflict. A clear schedule reduces it.",
+    "explanation_fr": "Objectifs flous, rôles ambigus, faible autorité, interférences fonctionnelles, clashs de personnalités sont des causes ; un calendrier clair réduit les conflits.",
+    "question_fr": "Lesquelles des raisons suivantes sont des causes fréquentes de conflit dans les projets ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Objectifs flous",
+      "Ambiguïté des rôles dans l'équipe",
+      "Faible niveau d'autorité du chef de projet",
+      "Interférence de la hiérarchie fonctionnelle",
+      "Un calendrier d'objectifs de performance clair et approuvé"
+    ]
+  },
+  {
+    "id": "e2-ch11-009",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Dispute management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A neutral third party is brought in to help two stakeholders reach a mutually agreeable solution to a dispute on a project. The third party does not impose a decision.\nWhich dispute management technique is this?",
+    "options": [
+      "Mediation",
+      "Partnering",
+      "Compromise",
+      "Direct negotiation"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Mediation is assisted negotiation by a neutral third party. Partnering builds communication links towards a common goal; compromise means both parties sacrifice something.",
+    "explanation_fr": "La médiation est une négociation assistée par un tiers neutre. Le partenariat crée des liens de communication vers un but commun.",
+    "trap": "Partnering : il n'implique pas de tiers neutre.",
+    "question_fr": "Un tiers neutre intervient pour aider deux parties prenantes à parvenir à une solution mutuellement acceptable sur un différend. Le tiers n'impose pas de décision.\nDe quelle technique de gestion des litiges s'agit-il ?",
+    "options_fr": [
+      "Médiation (mediation)",
+      "Partenariat (partnering)",
+      "Compromis",
+      "Négociation directe"
+    ]
+  },
+  {
+    "id": "e2-ch11-010",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project manager skills",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are key skills of an effective project manager?\nSelect ALL that apply.",
+    "options": [
+      "Leadership",
+      "Negotiation",
+      "Delegation",
+      "Change management",
+      "Avoiding all communication with the customer until closure"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Leadership, communication, negotiation, delegation, problem solving and change management are the main skills. Customers should be kept informed throughout the project.",
+    "explanation_fr": "Leadership, communication, négociation, délégation, résolution de problèmes, gestion du changement. Le client doit être tenu informé tout au long.",
+    "question_fr": "Lesquelles des compétences suivantes sont essentielles pour un chef de projet efficace ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Leadership",
+      "Négociation",
+      "Délégation",
+      "Gestion du changement",
+      "Éviter toute communication avec le client jusqu'à la clôture"
+    ]
+  },
+  {
+    "id": "e2-ch11-011",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Change management",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "The later in the project life cycle a change is identified, the greater its likely impact on the project objective, usually affecting the budget and timescale.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. Late changes are more disruptive and costly, so the project manager must be skilled in managing and controlling change and keeping its impact to a minimum.",
+    "explanation_fr": "Vrai. Les changements tardifs sont plus perturbateurs et coûteux : le chef de projet doit les maîtriser pour minimiser leur impact.",
+    "question_fr": "Plus un changement est identifié tard dans le cycle de vie du projet, plus son impact probable sur l'objectif du projet est important, touchant généralement le budget et le calendrier.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch11-012",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Negotiation in projects",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A project manager needs a specialist from a functional department for six weeks. The specialist's line manager has no obligation to release the person.\nWith whom must the project manager negotiate, and what skill is being used?",
+    "options": [
+      "The line manager: negotiation over staff resources",
+      "The sponsor: delegation of authority",
+      "The customer: change management",
+      "The steering committee: problem solving"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Project managers often negotiate with people over whom they have no direct authority. Staff availability is negotiated with line managers.",
+    "explanation_fr": "Le chef de projet négocie souvent avec des personnes sur lesquelles il n'a pas d'autorité directe ; la disponibilité du personnel se négocie avec les supérieurs hiérarchiques.",
+    "question_fr": "Un chef de projet a besoin d'un spécialiste d'un service fonctionnel pendant six semaines. Le supérieur hiérarchique de ce spécialiste n'a aucune obligation de le libérer.\nAvec qui le chef de projet doit-il négocier et quelle compétence utilise-t-il ?",
+    "options_fr": [
+      "Le supérieur hiérarchique : négociation sur les ressources humaines",
+      "Le sponsor : délégation d'autorité",
+      "Le client : gestion du changement",
+      "Le comité de pilotage : résolution de problèmes"
+    ]
+  },
+  {
+    "id": "e2-ch11-013",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Leading project teams",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following actions help a project manager to lead and motivate a project team?\nSelect ALL that apply.",
+    "options": [
+      "Adopting a participative style and encouraging decision-making involvement",
+      "Holding regular one-to-one meetings with team members",
+      "Ensuring all required Belbin roles are covered",
+      "Making all decisions personally to ensure consistency",
+      "Leaving role boundaries unclear to encourage flexibility"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Participation, delegation, regular meetings, the right balance of roles and clarity of roles all motivate. Unclear roles cause conflict, and centralised decisions reduce ownership.",
+    "explanation_fr": "Participation, délégation, réunions régulières, bon équilibre de rôles et rôles clairs motivent. Des rôles flous génèrent des conflits.",
+    "trap": "Croire que flou = flexibilité : cela crée du conflit.",
+    "question_fr": "Lesquelles des actions suivantes aident un chef de projet à diriger et motiver son équipe ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Adopter un style participatif et encourager l'implication dans les décisions",
+      "Tenir des entretiens individuels réguliers avec les membres de l'équipe",
+      "S'assurer que tous les rôles de Belbin nécessaires sont couverts",
+      "Prendre personnellement toutes les décisions pour garantir la cohérence",
+      "Laisser les limites de rôle floues pour encourager la flexibilité"
+    ]
+  },
+  {
+    "id": "e2-ch11-014",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project team life cycle",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A project team has just been assembled from several departments. Members are unsure of their roles and look to the project manager for clear direction and an explanation of the project objectives.\nAt which stage of the team life cycle is the team?",
+    "options": [
+      "Forming",
+      "Storming",
+      "Norming",
+      "Adjourning"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "In forming, a collection of individuals is brought together and the project manager provides clear direction. Storming follows, with challenges to authority and roles.",
+    "explanation_fr": "En formation, des individus sont réunis et le chef de projet donne une direction claire. La confrontation vient ensuite.",
+    "question_fr": "Une équipe projet vient d'être constituée à partir de plusieurs services. Les membres sont incertains de leurs rôles et attendent du chef de projet une direction claire et l'explication des objectifs.\nÀ quelle étape du cycle de vie de l'équipe se trouve-t-elle ?",
+    "options_fr": [
+      "Formation (forming)",
+      "Confrontation (storming)",
+      "Normalisation (norming)",
+      "Dissolution (adjourning)"
+    ]
+  },
+  {
+    "id": "e2-ch11-015",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project team life cycle",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The project's objectives have been achieved. Team members return to their previous roles or move to another project.\nWhich stage of Tuckman's model does this represent?",
+    "options": [
+      "Adjourning",
+      "Performing",
+      "Norming",
+      "Storming"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Adjourning matches the closing stage of the project, when the team is disbanded and individuals go back or move on.",
+    "explanation_fr": "La dissolution correspond à la clôture du projet : l'équipe est dissoute.",
+    "question_fr": "Les objectifs du projet sont atteints. Les membres de l'équipe retrouvent leurs anciennes fonctions ou rejoignent un autre projet.\nQuelle étape du modèle de Tuckman cela représente-t-il ?",
+    "options_fr": [
+      "Dissolution (adjourning)",
+      "Performance (performing)",
+      "Normalisation (norming)",
+      "Confrontation (storming)"
+    ]
+  },
+  {
+    "id": "e2-ch11-016",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Matrix structure",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a recognised DISADVANTAGE of a matrix structure for project work?",
+    "options": [
+      "Employees may be confused by reporting to two managers",
+      "Poorer lateral communication between specialists",
+      "Reduced exposure of managers to company-wide problems",
+      "Weaker decision-making because fewer skills are available"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Dual reporting causes confusion and clashes of priority between project and function. The other options are the reverse of the matrix's benefits: better lateral communication, manager development and improved decisions.",
+    "explanation_fr": "Le double rattachement crée de la confusion et des conflits de priorités. Les autres options sont l'inverse des avantages de la matrice.",
+    "trap": "Prendre un avantage pour un inconvénient en inversant la phrase.",
+    "question_fr": "Lequel des éléments suivants est un INCONVÉNIENT reconnu de la structure matricielle pour le travail en projet ?",
+    "options_fr": [
+      "Les employés peuvent être déroutés par le double rattachement hiérarchique",
+      "Une moins bonne communication latérale entre spécialistes",
+      "Une moindre exposition des managers aux problèmes de l'ensemble de l'entreprise",
+      "Une prise de décision plus faible car moins de compétences sont disponibles"
+    ]
+  },
+  {
+    "id": "e2-ch11-017",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Matrix structure",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "For which of the following organisations is a matrix structure most suitable?\nSelect ALL that apply.",
+    "options": [
+      "One whose business is a series of projects, each needing staff from several functions",
+      "One whose projects have different start and end dates, so resources are continually reassigned",
+      "One with complex, customer-facing projects needing a single point of contact",
+      "One with a single stable product and no projects",
+      "One where every employee works within a single department only"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "A matrix suits project-based organisations whose projects draw on several functions, have staggered timelines, are complex and customer-facing. It adds little where there are no projects or no cross-functional work.",
+    "explanation_fr": "La matrice convient aux organisations par projets : ressources pluri-fonctionnelles, calendriers décalés, projets complexes orientés client.",
+    "question_fr": "Pour lesquelles des organisations suivantes une structure matricielle est-elle la plus adaptée ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Une organisation dont l'activité est une série de projets nécessitant chacun du personnel de plusieurs fonctions",
+      "Une organisation dont les projets ont des dates de début et de fin différentes, de sorte que les ressources sont réaffectées en permanence",
+      "Une organisation avec des projets complexes en contact avec les clients, nécessitant un interlocuteur unique",
+      "Une organisation avec un seul produit stable et aucun projet",
+      "Une organisation où chaque employé travaille dans un seul service"
+    ]
+  },
+  {
+    "id": "e2-ch11-018",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project team costs",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Four finance staff are each released from their normal duties for 30% of their time for 6 months to work on a project. Each costs the company $4,000 per month in salary.\nWhat is the cost of the team's time allocated to the project ($)?",
+    "answer": [
+      28800
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Cost = 4 people × 30% × 6 months × $4,000 = $28,800. This is a real cost of the project because the staff are taken from their own tasks.",
+    "explanation_fr": "Coût = 4 personnes × 30 % × 6 mois × 4 000 $ = 28 800 $. C'est un vrai coût du projet car ces personnes sont détournées de leurs tâches.",
+    "trap": "Compter 100 % du temps (96 000 $).",
+    "question_fr": "Quatre membres du service financier sont libérés de 30 % de leur temps normal pendant 6 mois pour travailler sur un projet. Chacun coûte $4,000 par mois en salaire à l'entreprise.\nQuel est le coût du temps de l'équipe affecté au projet ($) ?"
+  },
+  {
+    "id": "e2-ch11-019",
+    "subject": "E2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Project team costs",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A project team of 5 members each spends 40% of their time on the project for 8 months. The average monthly cost per member is $3,500.\nWhat is the total cost of the team's time on the project ($)?",
+    "answer": [
+      56000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Cost = 5 × 40% × 8 × $3,500 = 5 × 0.4 × 8 × 3,500 = $56,000.",
+    "explanation_fr": "Coût = 5 × 40 % × 8 × 3 500 = 56 000 $.",
+    "trap": "Oublier le taux d'affectation de 40 % (140 000 $).",
+    "question_fr": "Une équipe projet de 5 membres consacre chacun 40 % de son temps au projet pendant 8 mois. Le coût mensuel moyen par membre est de $3,500.\nQuel est le coût total du temps de l'équipe sur le projet ($) ?"
+  }
+]

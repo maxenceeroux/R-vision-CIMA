@@ -1,0 +1,593 @@
+[
+  {
+    "id": "e2-ch01-001",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Definition of ecosystems",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following best describes a business ecosystem?",
+    "options": [
+      "A linear chain of suppliers and distributors all owned by one parent company",
+      "A network of interdependent organisations that both compete and cooperate to create and allocate value",
+      "A group of competitors in one industry that compete purely on price",
+      "A market where buyers and sellers meet face to face and trade under supply and demand"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "An ecosystem is a web of interdependent participants (suppliers, customers, competitors, regulators) who compete and cooperate. The whole is worth more than the sum of the parts, which is why participants stay in it.",
+    "explanation_fr": "Un écosystème est un réseau de participants interdépendants qui se concurrencent et coopèrent. Le tout vaut plus que la somme des parties, ce qui incite les participants à y rester.",
+    "trap": "Confondre écosystème et marché traditionnel : dans un marché la concurrence domine, dans un écosystème la coopération s'ajoute à la concurrence.",
+    "question_fr": "Laquelle des propositions suivantes décrit le mieux un écosystème d'affaires (business ecosystem) ?",
+    "options_fr": [
+      "Une chaîne linéaire de fournisseurs et de distributeurs appartenant tous à une même société mère",
+      "Un réseau d'organisations interdépendantes qui à la fois se concurrencent et coopèrent pour créer et répartir de la valeur",
+      "Un groupe de concurrents d'un même secteur qui se font concurrence uniquement sur les prix",
+      "Un marché où acheteurs et vendeurs se rencontrent en personne et échangent selon l'offre et la demande"
+    ]
+  },
+  {
+    "id": "e2-ch01-002",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Orchestration and mutuality",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Zeta Mobility runs a platform that sets the rules, schedules and payment flows linking drivers, charging operators and insurers. The coordination of these participants is formal and led by Zeta.\nWhich defining characteristic of an ecosystem does this illustrate?",
+    "options": [
+      "Orchestration",
+      "Mutuality",
+      "Vertical integration",
+      "Disaggregation"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Orchestration is the formal or informal coordination of interactions among participants, here done by an explicit orchestrator. Mutuality is about shared ideals, standards or goals.",
+    "explanation_fr": "L'orchestration est la coordination formelle ou informelle des interactions entre participants, ici assurée par un orchestrateur explicite. La mutualité concerne des idéaux, normes ou objectifs partagés.",
+    "trap": "Choisir mutualité : elle porte sur les buts partagés, pas sur le rôle de coordinateur.",
+    "question_fr": "Zeta Mobility exploite une plateforme qui fixe les règles, les horaires et les flux de paiement reliant conducteurs, opérateurs de recharge et assureurs. La coordination de ces participants est formelle et pilotée par Zeta.\nQuelle caractéristique d'un écosystème cela illustre-t-il ?",
+    "options_fr": [
+      "Orchestration (orchestration)",
+      "Mutualité (mutuality)",
+      "Intégration verticale (vertical integration)",
+      "Désagrégation (disaggregation)"
+    ]
+  },
+  {
+    "id": "e2-ch01-003",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Value capture",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A city sells one pass that gives unlimited travel on trams, buses and metro. The pass revenue is then shared among the transport operators according to an agreed formula.\nHow does a tram operator capture value in this arrangement?",
+    "options": [
+      "Directly, because it is paid at the moment each passenger boards",
+      "It captures no value until it owns the pass platform",
+      "Directly, because it sets its own fares for pass holders",
+      "Indirectly, through a payment transferred by the orchestrator"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The consumer pays the orchestrator (pay to play), which then allocates payments to participants. For the participant that is indirect value capture. Direct capture happens when the participant is paid in the transaction itself.",
+    "explanation_fr": "Le client paie l'orchestrateur, qui répartit ensuite les paiements. Pour le participant, c'est une captation indirecte de valeur. La captation directe se fait dans la transaction elle-même.",
+    "trap": "Penser que tout paiement reçu est direct : ce qui compte est de savoir qui encaisse auprès du client.",
+    "question_fr": "Une ville vend un titre unique donnant accès illimité aux tramways, bus et métros. Le produit des ventes est ensuite réparti entre les opérateurs selon une formule convenue.\nComment un opérateur de tramway capte-t-il la valeur dans ce dispositif ?",
+    "options_fr": [
+      "Directement, car il est payé au moment où chaque passager monte",
+      "Il ne capte aucune valeur tant qu'il ne possède pas la plateforme du titre",
+      "Directement, car il fixe lui-même les tarifs des détenteurs du titre",
+      "Indirectement, par un paiement reversé par l'orchestrateur"
+    ]
+  },
+  {
+    "id": "e2-ch01-004",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Ecosystem archetypes",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An online marketplace for handmade goods has very low entry costs, many sellers of simple products and no dominant participant that can enforce rules on the others.\nWhich ecosystem archetype does this most closely resemble?",
+    "options": [
+      "Lion's Pride",
+      "Wolf Pack",
+      "Shark Tank",
+      "Hornet's Nest"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Loose orchestration and low complexity give the Shark Tank: a turbulent environment where each participant fends for itself and new entrants keep arriving.",
+    "explanation_fr": "Orchestration lâche et faible complexité donnent le Shark Tank : un environnement turbulent où chacun se débrouille seul et où de nouveaux entrants arrivent sans cesse.",
+    "trap": "Hornet's Nest : il combine aussi une orchestration lâche, mais avec une forte complexité.",
+    "question_fr": "Une place de marché en ligne d'objets artisanaux a des coûts d'entrée très bas, de nombreux vendeurs de produits simples et aucun acteur dominant capable d'imposer des règles aux autres.\nÀ quel archétype d'écosystème cela ressemble-t-il le plus ?",
+    "options_fr": [
+      "Lion's Pride (fierté du lion)",
+      "Wolf Pack (meute de loups)",
+      "Shark Tank (bassin de requins)",
+      "Hornet's Nest (nid de frelons)"
+    ]
+  },
+  {
+    "id": "e2-ch01-005",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Ecosystem archetypes",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A national health ecosystem is run by one orchestrator that formally manages and pays patients' providers, physicians and insurers. The activities are complex and very hard for newcomers to copy.\nWhich archetype is described?",
+    "options": [
+      "Shark Tank",
+      "Lion's Pride",
+      "Hornet's Nest",
+      "Wolf Pack"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Tight orchestration plus high complexity is the Lion's Pride: a winner-takes-all mentality, low threat of new entrants and a formal orchestrator who enables, monitors and remunerates participants.",
+    "explanation_fr": "Orchestration serrée et forte complexité : c'est le Lion's Pride, avec une logique du gagnant qui rafle tout, une faible menace d'entrants et un orchestrateur formel qui rémunère les participants.",
+    "question_fr": "Un écosystème national de santé est piloté par un seul orchestrateur qui gère formellement et rémunère les prestataires, médecins et assureurs. Les activités sont complexes et très difficiles à copier pour de nouveaux venus.\nQuel archétype est décrit ?",
+    "options_fr": [
+      "Shark Tank",
+      "Lion's Pride",
+      "Hornet's Nest",
+      "Wolf Pack"
+    ]
+  },
+  {
+    "id": "e2-ch01-006",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Ecosystem archetypes",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "In which archetype is tight orchestration combined with low complexity, so that barriers to entry are low but a strong orchestrator makes the overall system collaborative (for example, homes that both consume and produce energy)?",
+    "options": [
+      "Wolf Pack",
+      "Lion's Pride",
+      "Shark Tank",
+      "Hornet's Nest"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Wolf Pack = tight orchestration + low complexity: simple individual activities, but a strong orchestrator makes the whole promote collaboration.",
+    "explanation_fr": "Wolf Pack = orchestration serrée + faible complexité : des activités simples, mais un orchestrateur fort qui favorise la collaboration.",
+    "trap": "Lion's Pride : même orchestration serrée, mais la forte complexité protège les participants.",
+    "question_fr": "Dans quel archétype l'orchestration serrée se combine-t-elle à une faible complexité, de sorte que les barrières à l'entrée sont basses mais qu'un orchestrateur fort rend le système globalement collaboratif (par exemple des foyers à la fois consommateurs et producteurs d'énergie) ?",
+    "options_fr": [
+      "Wolf Pack",
+      "Lion's Pride",
+      "Shark Tank",
+      "Hornet's Nest"
+    ]
+  },
+  {
+    "id": "e2-ch01-007",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Ecosystem archetypes",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "A media streaming sector has loose orchestration and highly complex activities. Consumers refuse to be tied to one system and pay separately for the content they want.\nWhat is the typical competitive outcome in this archetype?",
+    "options": [
+      "Winner-takes-all dominance by one orchestrator",
+      "Strong collaboration driven by a central orchestrator",
+      "A turbulent market with very low barriers to entry",
+      "Fragmented competition, with most value paid directly for specific activities"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Loose orchestration with high complexity is the Hornet's Nest: fragmented competition in which value mostly moves through direct payment for specific activities.",
+    "explanation_fr": "Orchestration lâche et forte complexité : Hornet's Nest, avec une concurrence fragmentée où la valeur circule surtout par paiement direct d'activités précises.",
+    "question_fr": "Un secteur de diffusion de contenus a une orchestration lâche et des activités très complexes. Les consommateurs refusent d'être liés à un seul système et paient séparément le contenu voulu.\nQuel est le résultat concurrentiel typique de cet archétype ?",
+    "options_fr": [
+      "Domination d'un seul orchestrateur qui rafle tout",
+      "Forte collaboration pilotée par un orchestrateur central",
+      "Un marché turbulent avec de très faibles barrières à l'entrée",
+      "Concurrence fragmentée, la plupart de la valeur étant payée directement pour des activités précises"
+    ]
+  },
+  {
+    "id": "e2-ch01-008",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Regulating ecosystems",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following are challenges that ecosystems create for regulators? Select ALL that apply.",
+    "options": [
+      "Innovation moves faster than regulators can understand its effects",
+      "Product and market boundaries blur, so it is unclear which authority has jurisdiction",
+      "The variety of new business models makes a fair playing field harder to define",
+      "Ecosystems are too small to need any regulation",
+      "Ecosystems remove the need for data protection rules"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "The text lists speed of change, innovators finding workarounds, diversity of competitors and models, and innovations crossing jurisdictions. The last two options are false: ecosystems can be very large and data protection becomes more, not less, important.",
+    "explanation_fr": "Le cours cite la vitesse du changement, les contournements, la diversité des modèles et le franchissement des juridictions. Les deux dernières options sont fausses : la protection des données devient plus importante.",
+    "question_fr": "Lesquels des éléments suivants sont des difficultés que les écosystèmes posent aux régulateurs ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "L'innovation va plus vite que la compréhension de ses effets par les régulateurs",
+      "Les frontières entre produits et marchés s'estompent : on ne sait plus quelle autorité est compétente",
+      "La variété des nouveaux modèles économiques rend plus difficile la définition de règles du jeu équitables",
+      "Les écosystèmes sont trop petits pour nécessiter une régulation",
+      "Les écosystèmes suppriment le besoin de règles de protection des données"
+    ]
+  },
+  {
+    "id": "e2-ch01-009",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Digital customer",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Before booking a hotel, Rania reads dozens of guest ratings and comments on a review site and ignores the hotel's own brochure.\nWhich driver of digital customer demand does this behaviour show?",
+    "options": [
+      "Self-service",
+      "Peer review and advocacy",
+      "Seamless experience across channels",
+      "Contextualised interactions"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Digital customers weigh independent reviews from fellow customers more heavily than the supplier's own marketing. A poor review can seriously damage future sales.",
+    "explanation_fr": "Le client numérique accorde plus de poids aux avis d'autres clients qu'au marketing du fournisseur. Un mauvais avis peut fortement nuire aux ventes futures.",
+    "question_fr": "Avant de réserver un hôtel, Rania lit des dizaines de notes et commentaires de clients sur un site d'avis et ignore la brochure de l'hôtel.\nQuel facteur de la demande du client numérique ce comportement illustre-t-il ?",
+    "options_fr": [
+      "Libre-service (self-service)",
+      "Avis des pairs et recommandation (peer review and advocacy)",
+      "Expérience fluide entre les canaux (seamless experience)",
+      "Interactions contextualisées (contextualised interactions)"
+    ]
+  },
+  {
+    "id": "e2-ch01-010",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Interactions and dynamics",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "In a business ecosystem, competition disappears and is completely replaced by cooperation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Competition remains important. What changes is that cooperation and coordination are emphasised alongside it: participants compete and collaborate at the same time.",
+    "explanation_fr": "La concurrence reste importante. Ce qui change, c'est que la coopération et la coordination sont mises en avant en plus : on se concurrence et on collabore en même temps.",
+    "question_fr": "Dans un écosystème d'affaires, la concurrence disparaît et est entièrement remplacée par la coopération.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch01-011",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Participants and roles",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "An organisation can belong to several ecosystems at once, play different roles in each, and see its role change as an ecosystem evolves.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Participants may be part of one or many ecosystems, may hold different roles in different ones, and must adapt their roles as ecosystems evolve.",
+    "explanation_fr": "Les participants peuvent appartenir à un ou plusieurs écosystèmes, y avoir des rôles différents et doivent adapter ces rôles au fil de l'évolution.",
+    "question_fr": "Une organisation peut appartenir à plusieurs écosystèmes à la fois, y jouer des rôles différents et voir son rôle évoluer avec l'écosystème.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch01-012",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Complexity and orchestration",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "Which TWO statements about a LOW-complexity ecosystem environment are correct?",
+    "options": [
+      "Barriers to entry are low and the threat of new entrants is high",
+      "A participant's role is relatively secure because its capabilities are hard to replicate",
+      "A participant's position is vulnerable because its capabilities are easy to copy",
+      "Participants are protected by the sophistication of the activities they perform"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation_en": "Low complexity means activities are easy to copy (for example boutiques or bakeries), so barriers are low and positions vulnerable. High complexity gives the opposite (for example nuclear power).",
+    "explanation_fr": "Faible complexité = activités faciles à copier, donc barrières basses et positions vulnérables. La forte complexité donne l'inverse (par exemple le nucléaire).",
+    "question_fr": "Lesquelles des affirmations suivantes sur un environnement d'écosystème à FAIBLE complexité sont exactes ? Sélectionnez les DEUX bonnes réponses.",
+    "options_fr": [
+      "Les barrières à l'entrée sont basses et la menace de nouveaux entrants est forte",
+      "Le rôle d'un participant est relativement sûr car ses compétences sont difficiles à reproduire",
+      "La position d'un participant est vulnérable car ses compétences sont faciles à copier",
+      "Les participants sont protégés par la sophistication des activités qu'ils exercent"
+    ]
+  },
+  {
+    "id": "e2-ch01-013",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Platforms",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "According to the study material, which element is essential for a well-functioning platform?",
+    "options": [
+      "Ownership by the platform operator of all assets used by participants",
+      "A governance structure with protocols on who can participate, their roles and how disputes are resolved",
+      "A global digital infrastructure without which no platform can exist",
+      "A push-based forecast of customer demand"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A platform needs governance plus standards that ease connection, coordination and collaboration. Digital infrastructure helps scale a platform but is an enabler, not a prerequisite (Li & Fung began with telephone and fax).",
+    "explanation_fr": "Une plateforme a besoin de gouvernance et de normes facilitant connexion et coordination. L'infrastructure numérique est un facilitateur, pas un prérequis (Li & Fung a démarré par téléphone et fax).",
+    "trap": "Croire que le numérique est indispensable : c'est un accélérateur, pas une condition.",
+    "question_fr": "Selon le cours, quel élément est indispensable au bon fonctionnement d'une plateforme ?",
+    "options_fr": [
+      "La propriété par l'exploitant de tous les actifs utilisés par les participants",
+      "Une structure de gouvernance avec des protocoles sur qui peut participer, avec quels rôles, et comment les litiges se règlent",
+      "Une infrastructure numérique mondiale sans laquelle aucune plateforme n'existe",
+      "Une prévision de la demande des clients selon une logique de poussée (push)"
+    ]
+  },
+  {
+    "id": "e2-ch01-014",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Delivering value",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A retailer manufactures a large batch of goods based on a sales forecast and then pushes them to the market. A competitor makes nothing until real customer orders arrive.\nHow should the competitor's approach be described?",
+    "options": [
+      "Pull-based, because activity starts from actual demand signals",
+      "Push-based, because it ties up less inventory",
+      "Push-based, because it relies on a forecast",
+      "Pull-based, because it uses a platform owned by the retailer"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Pull-based systems start nothing until real demand signals arrive. Push-based systems depend on forecasts. Market-spanning platforms help take pull approaches to scale.",
+    "explanation_fr": "Un système tiré ne démarre rien avant de recevoir des signaux de demande réels. Un système poussé repose sur des prévisions.",
+    "question_fr": "Un distributeur fabrique un grand lot de produits à partir d'une prévision de ventes, puis les pousse sur le marché. Un concurrent ne produit rien tant que de vraies commandes clients ne sont pas arrivées.\nComment qualifier l'approche du concurrent ?",
+    "options_fr": [
+      "Tirée (pull), car l'activité part de signaux de demande réels",
+      "Poussée (push), car elle immobilise moins de stocks",
+      "Poussée (push), car elle repose sur une prévision",
+      "Tirée (pull), car elle utilise une plateforme appartenant au distributeur"
+    ]
+  },
+  {
+    "id": "e2-ch01-015",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Technology",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which technology is described as a highly secure, distributed record of events that lets people who do not know each other trust a shared ledger?",
+    "options": [
+      "Cloud computing",
+      "3-D printing",
+      "Bio-nanotechnology",
+      "Blockchain"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Blockchain is a distributed ledger in which blocks are linked and almost impossible to alter, giving transparency, traceability and security (for example, tracing food through a supply chain).",
+    "explanation_fr": "La blockchain est un registre distribué dont les blocs sont chaînés et quasi inaltérables, d'où transparence, traçabilité et sécurité.",
+    "question_fr": "Quelle technologie est décrite comme un registre distribué très sécurisé qui permet à des personnes qui ne se connaissent pas de se fier à un historique partagé ?",
+    "options_fr": [
+      "Informatique en nuage (cloud computing)",
+      "Impression 3D",
+      "Bio-nanotechnologie",
+      "Chaîne de blocs (blockchain)"
+    ]
+  },
+  {
+    "id": "e2-ch01-016",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Technology",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following technology descriptions are correct?",
+    "options": [
+      "Blockchain: a distributed ledger whose recorded blocks are hard to alter",
+      "Internet of things: connected smart devices with embedded software that monitor and exchange data",
+      "Data analytics: using robots to replace people on a production line",
+      "Cloud computing: flexible, scalable computing delivered on demand over the internet"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "Data analytics means collecting, organising and analysing large data sets to find patterns for decisions. Replacing production staff with machines is automation or robotics.",
+    "explanation_fr": "L'analyse de données consiste à collecter et analyser de gros volumes de données pour en tirer des motifs utiles. Remplacer des opérateurs par des machines relève de l'automatisation.",
+    "question_fr": "Lesquelles des descriptions de technologies suivantes sont exactes ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Blockchain : un registre distribué dont les blocs enregistrés sont difficiles à modifier",
+      "Internet des objets : des appareils connectés dotés de logiciels embarqués qui surveillent et échangent des données",
+      "Analyse de données : utiliser des robots pour remplacer des personnes sur une chaîne de production",
+      "Informatique en nuage : une puissance de calcul flexible et évolutive fournie à la demande via internet"
+    ]
+  },
+  {
+    "id": "e2-ch01-017",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Creating and capturing value",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "How does value creation in an ecosystem typically differ from value creation in a traditional market?",
+    "options": [
+      "It is linear in an ecosystem and networked in a traditional market",
+      "It is networked and mutual in an ecosystem and linear in a traditional market",
+      "It is created only by the orchestrator in an ecosystem",
+      "There is no difference, because both rely on supply and demand only"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Traditional markets tend toward linear value creation (B2B or B2C chains). Ecosystem value comes from partners collaborating, so it is networked and mutual.",
+    "explanation_fr": "Les marchés traditionnels tendent vers une création de valeur linéaire. Dans un écosystème, la valeur naît de la collaboration des partenaires : elle est en réseau et mutuelle.",
+    "question_fr": "En quoi la création de valeur dans un écosystème diffère-t-elle généralement de celle d'un marché traditionnel ?",
+    "options_fr": [
+      "Elle est linéaire dans un écosystème et en réseau dans un marché traditionnel",
+      "Elle est en réseau et mutuelle dans un écosystème, linéaire dans un marché traditionnel",
+      "Elle n'est créée que par l'orchestrateur dans un écosystème",
+      "Il n'y a pas de différence, car les deux reposent uniquement sur l'offre et la demande"
+    ]
+  },
+  {
+    "id": "e2-ch01-018",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Keeping ahead of customers",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A software firm releases a first version of its app that is only about 80% complete, to learn quickly from real users before building the second version.\nWhich approach to keeping ahead of customer expectations is this?",
+    "options": [
+      "Prototyping",
+      "Brand atomisation",
+      "Design thinking",
+      "Experiential pilots"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Prototyping stresses speed to market: an early, imperfect version gives vital feedback for the next one. Experiential pilots focus on observing customer reactions to new experiences.",
+    "explanation_fr": "Le prototypage privilégie la rapidité : une version imparfaite fournit un retour précieux pour la suivante. Les pilotes expérientiels observent les réactions des clients à de nouvelles expériences.",
+    "trap": "Pilotes expérientiels : très proche, mais ils visent l'observation des réactions, pas la sortie d'une version incomplète.",
+    "question_fr": "Une société de logiciels publie une première version de son application achevée à environ 80 % seulement, afin d'apprendre vite des utilisateurs réels avant de construire la seconde version.\nDe quelle approche pour anticiper les attentes des clients s'agit-il ?",
+    "options_fr": [
+      "Prototypage (prototyping)",
+      "Atomisation de la marque (brand atomisation)",
+      "Design thinking (réflexion centrée sur l'utilisateur)",
+      "Pilotes expérientiels (experiential pilots)"
+    ]
+  },
+  {
+    "id": "e2-ch01-019",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Barriers to entry",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "A thriving ecosystem can raise barriers to entry, because a newcomer must match not only the core product but also the whole network of complementary businesses and suppliers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Ecosystems create strong barriers to entry because entrants face the entire system of independent complementing businesses, not a single competitor.",
+    "explanation_fr": "Les écosystèmes créent de fortes barrières à l'entrée : l'entrant affronte tout un système d'entreprises complémentaires, pas un seul concurrent.",
+    "question_fr": "Un écosystème prospère peut relever les barrières à l'entrée, car un nouvel entrant doit égaler non seulement le produit de base mais aussi tout le réseau d'entreprises complémentaires et de fournisseurs.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch01-020",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Managing in a new world",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Why has owning key assets become less critical for many firms in an ecosystem setting?",
+    "options": [
+      "Mergers and acquisitions are now illegal in most industries",
+      "Customers no longer care where products are made",
+      "Falling transaction costs and better information flow make it easy to use assets without owning them",
+      "Regulators require firms to sell their assets to platform owners"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Advances in information and communications technology cut the transaction costs of dealing with outside parties, so many activities and assets are better sourced externally. Due diligence for deals now also considers the impact on the ecosystem.",
+    "explanation_fr": "Les progrès des technologies de l'information ont réduit les coûts de transaction avec l'extérieur : beaucoup d'actifs et d'activités peuvent être obtenus auprès de tiers.",
+    "question_fr": "Pourquoi posséder les actifs clés est-il devenu moins crucial pour de nombreuses entreprises dans un contexte d'écosystème ?",
+    "options_fr": [
+      "Les fusions-acquisitions sont désormais interdites dans la plupart des secteurs",
+      "Les clients ne se soucient plus du lieu de fabrication",
+      "La baisse des coûts de transaction et la meilleure circulation de l'information permettent d'utiliser des actifs sans les posséder",
+      "Les régulateurs obligent les entreprises à vendre leurs actifs aux propriétaires de plateformes"
+    ]
+  },
+  {
+    "id": "e2-ch01-021",
+    "subject": "E2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Definition of ecosystems",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which strategist adapted the biological idea of an ecosystem to business in a 1993 Harvard Business Review article, arguing that a company is part of an ecosystem that crosses several industries?",
+    "options": [
+      "Michael Porter",
+      "James Moore",
+      "Arthur Tansley",
+      "Henry Mintzberg"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "James Moore applied the concept to commerce. Arthur Tansley, a botanist, coined the word ecosystem in the 1930s.",
+    "explanation_fr": "James Moore a appliqué le concept au commerce. Arthur Tansley, botaniste, a inventé le mot écosystème dans les années 1930.",
+    "trap": "Tansley : c'est lui qui a forgé le terme, mais pour la biologie.",
+    "question_fr": "Quel stratège a transposé l'idée biologique d'écosystème au monde des affaires dans un article de la Harvard Business Review de 1993, en soutenant qu'une entreprise fait partie d'un écosystème qui traverse plusieurs secteurs ?",
+    "options_fr": [
+      "Michael Porter",
+      "James Moore",
+      "Arthur Tansley",
+      "Henry Mintzberg"
+    ]
+  }
+]

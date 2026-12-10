@@ -1,0 +1,449 @@
+[
+  {
+    "id": "f2-ch06-001",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "The five-step model",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following lists the five steps of IFRS 15 in the correct order?",
+    "options": [
+      "Identify the contract; identify performance obligations; determine the transaction price; allocate the price; recognise revenue",
+      "Identify the contract; determine the transaction price; identify performance obligations; recognise revenue; allocate the price",
+      "Identify performance obligations; identify the contract; allocate the price; determine the transaction price; recognise revenue",
+      "Determine the transaction price; identify the contract; allocate the price; identify performance obligations; recognise revenue"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The sequence is Contract, Obligations, Price, Allocate, Recognise (COPAR).",
+    "explanation_fr": "La séquence est Contrat, Obligations, Prix, Affectation, Reconnaissance (COPAR).",
+    "question_fr": "Laquelle des listes suivantes présente correctement les cinq étapes d'IFRS 15 dans l'ordre ?",
+    "options_fr": [
+      "Identifier le contrat ; identifier les obligations de prestation ; déterminer le prix de transaction ; affecter le prix ; comptabiliser le revenu",
+      "Identifier le contrat ; déterminer le prix de transaction ; identifier les obligations de prestation ; comptabiliser le revenu ; affecter le prix",
+      "Identifier les obligations de prestation ; identifier le contrat ; affecter le prix ; déterminer le prix de transaction ; comptabiliser le revenu",
+      "Déterminer le prix de transaction ; identifier le contrat ; affecter le prix ; identifier les obligations de prestation ; comptabiliser le revenu"
+    ],
+    "trap": "Inverser la détermination du prix et l'identification des obligations."
+  },
+  {
+    "id": "f2-ch06-002",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Identifying the contract",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "An entity may recognise revenue under IFRS 15 for a contract even if it is not probable that it will collect the consideration, provided the goods have been delivered.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Probable collection of the consideration is one of the five criteria for a contract to exist. If it fails, the contract cannot be accounted for and no revenue is recognised.",
+    "explanation_fr": "L'encaissement probable de la contrepartie est l'un des cinq critères d'existence du contrat. S'il n'est pas rempli, le contrat ne peut être comptabilisé et aucun revenu n'est constaté.",
+    "question_fr": "Une entité peut comptabiliser un revenu selon IFRS 15 pour un contrat même s'il n'est pas probable qu'elle encaissera la contrepartie, dès lors que les biens ont été livrés.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "trap": "Croire que la livraison suffit à constater le revenu."
+  },
+  {
+    "id": "f2-ch06-003",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Allocating the transaction price",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Hexa Co sells equipment and installation together for $225,000. Sold separately, the equipment is priced at $200,000 and the installation at $40,000. Installation is a distinct performance obligation.\n\nHow much of the transaction price (in $) is allocated to the equipment?",
+    "answer": [
+      187500
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Total stand-alone selling prices = 240,000. Equipment = 225,000 x 200/240 = $187,500. Installation = 225,000 x 40/240 = 37,500. The discount is shared pro rata.",
+    "explanation_fr": "Total des prix de vente spécifiques = 240 000. Équipement = 225 000 x 200/240 = 187 500 $. Installation = 225 000 x 40/240 = 37 500. La remise est répartie au prorata.",
+    "question_fr": "Hexa Co vend un équipement avec son installation pour 225 000 $. Vendus séparément, l'équipement est facturé 200 000 $ et l'installation 40 000 $. L'installation est une obligation de prestation distincte.\n\nQuelle part du prix de transaction (en $) est affectée à l'équipement ?",
+    "trap": "Affecter toute la remise à l'équipement (185 000 $)."
+  },
+  {
+    "id": "f2-ch06-004",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Allocating the transaction price",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Joro Co sells a machine and one year of technical support for $85,500. The machine normally sells for $80,000. Support is not sold separately, but Joro estimates its cost at $10,000 and adds a mark-up of 50% on cost for similar services.\n\nHow much of the transaction price (in $) is allocated to the machine?",
+    "answer": [
+      72000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Estimated stand-alone price of support = 10,000 x 1.5 = 15,000. Total = 80,000 + 15,000 = 95,000. Machine = 85,500 x 80/95 = $72,000. Support = 13,500.",
+    "explanation_fr": "Prix spécifique estimé de l'assistance = 10 000 x 1,5 = 15 000. Total = 80 000 + 15 000 = 95 000. Machine = 85 500 x 80/95 = 72 000 $. Assistance = 13 500.",
+    "question_fr": "Joro Co vend une machine et un an d'assistance technique pour 85 500 $. La machine se vend normalement 80 000 $. L'assistance n'est pas vendue séparément, mais Joro estime son coût à 10 000 $ et applique une marge de 50 % sur le coût pour des services similaires.\n\nQuelle part du prix de transaction (en $) est affectée à la machine ?",
+    "trap": "Utiliser le coût (10 000 $) au lieu du prix de vente estimé (coût + marge)."
+  },
+  {
+    "id": "f2-ch06-005",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Performance obligations satisfied over time",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 August 20X2 Nimbus Co agrees a 12-month cleaning service contract for $96,000, paid in advance. Nimbus's year end is 31 December 20X2.\n\nHow much revenue (in $) is recognised in the year ended 31 December 20X2?",
+    "answer": [
+      40000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "The customer receives and consumes the service as it is performed, so revenue is recognised over time: 96,000 x 5/12 = $40,000. The remaining $56,000 is a contract liability (deferred income).",
+    "explanation_fr": "Le client reçoit et consomme le service au fur et à mesure : revenu constaté dans le temps : 96 000 x 5/12 = 40 000 $. Les 56 000 $ restants sont un passif sur contrat (produits constatés d'avance).",
+    "question_fr": "Le 1er août 20X2, Nimbus Co conclut un contrat de nettoyage de 12 mois pour 96 000 $, payé d'avance. La clôture de Nimbus est le 31 décembre 20X2.\n\nQuel revenu (en $) est comptabilisé pour l'exercice clos le 31 décembre 20X2 ?",
+    "trap": "Comptabiliser les 96 000 $ reçus d'avance en revenu."
+  },
+  {
+    "id": "f2-ch06-006",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Variable consideration",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Pyra Co agrees a 12-month service contract for a fixed $500,000, plus a $60,000 bonus if a performance target is met. Pyra has strong experience of identical contracts and it is highly probable that the target will be met and that no significant revenue reversal will occur. The service is performed evenly. Four months have passed at the year end.\n\nHow much revenue (in $, to the nearest dollar) is recognised in the year?",
+    "answer": [
+      186667
+    ],
+    "tolerance": 2,
+    "unit": "$",
+    "explanation_en": "Variable consideration is included because a significant reversal is highly improbable. Transaction price = 500,000 + 60,000 = 560,000. Revenue = 560,000 x 4/12 = $186,667.",
+    "explanation_fr": "La contrepartie variable est incluse car une annulation significative est hautement improbable. Prix de transaction = 500 000 + 60 000 = 560 000. Revenu = 560 000 x 4/12 = 186 667 $.",
+    "question_fr": "Pyra Co conclut un contrat de service de 12 mois pour un prix fixe de 500 000 $, plus une prime de 60 000 $ si un objectif de performance est atteint. Pyra a une forte expérience de contrats identiques et il est hautement probable que l'objectif sera atteint, sans annulation significative de revenu. Le service est réalisé de façon régulière. Quatre mois se sont écoulés à la clôture.\n\nQuel revenu (en $, au dollar près) est comptabilisé sur l'exercice ?",
+    "trap": "Exclure la prime (166 667 $) ou la comptabiliser en totalité (560 000 $)."
+  },
+  {
+    "id": "f2-ch06-007",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Variable consideration",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Qell Co provides a service for $300,000 plus a $50,000 bonus if a target is met. Qell has no experience of this type of service and cannot say whether the target will be met. How should the bonus be treated at the year end?",
+    "options": [
+      "Include it in the transaction price at 50% probability ($25,000)",
+      "Exclude it from the transaction price until it is highly probable that no significant reversal will occur",
+      "Include it in full because it is possible",
+      "Recognise it as a contingent asset in revenue"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Variable consideration is included only to the extent that it is highly probable that a significant reversal of cumulative revenue will not occur. Without experience, the bonus is excluded.",
+    "explanation_fr": "La contrepartie variable n'est incluse que s'il est hautement probable qu'aucune annulation significative du revenu cumulé n'interviendra. Sans expérience, la prime est exclue.",
+    "question_fr": "Qell Co fournit un service pour 300 000 $ plus une prime de 50 000 $ si un objectif est atteint. Qell n'a aucune expérience de ce type de service et ne peut dire si l'objectif sera atteint. Comment traiter la prime à la clôture ?",
+    "options_fr": [
+      "L'inclure dans le prix de transaction à 50 % de probabilité (25 000 $)",
+      "L'exclure du prix de transaction tant qu'il n'est pas hautement probable qu'aucune annulation significative n'interviendra",
+      "L'inclure en totalité car elle est possible",
+      "La comptabiliser en revenu comme actif éventuel"
+    ],
+    "trap": "Appliquer un pourcentage de probabilité à la prime."
+  },
+  {
+    "id": "f2-ch06-008",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Rights of return",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Lumo Co sells 80 units at $500 each for cash. Customers may return units within 30 days for a full refund. Based on experience, Lumo expects 4 units to be returned.\n\nWhat refund liability (in $) is recognised?",
+    "answer": [
+      2000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Cash = 80 x 500 = 40,000. Expected returns 4 x 500 = 2,000 refund liability. Revenue = 38,000. Dr Cash 40,000 / Cr Revenue 38,000 / Cr Refund liability 2,000.",
+    "explanation_fr": "Trésorerie = 80 x 500 = 40 000. Retours attendus 4 x 500 = 2 000 de passif de remboursement. Revenu = 38 000. Dr Banque 40 000 / Cr Revenu 38 000 / Cr Passif de remboursement 2 000.",
+    "question_fr": "Lumo Co vend 80 unités à 500 $ chacune au comptant. Les clients peuvent retourner les unités sous 30 jours contre remboursement intégral. D'après son expérience, Lumo s'attend à 4 retours.\n\nQuel passif de remboursement (en $) est comptabilisé ?",
+    "trap": "Comptabiliser 40 000 $ de revenu et provisionner les retours séparément."
+  },
+  {
+    "id": "f2-ch06-009",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Significant financing component",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Brisa Co delivers goods on 1 January 20X1 and control passes immediately. The customer will pay $1,210,000 on 31 December 20X2. The rate at which the customer could borrow is 10%.\n\nWhat revenue (in $) is recognised on 1 January 20X1?",
+    "answer": [
+      1000000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Revenue is the present value of the consideration: 1,210,000 / 1.10^2 = $1,000,000. The remaining 210,000 is finance income over two years.",
+    "explanation_fr": "Le revenu est la valeur actuelle de la contrepartie : 1 210 000 / 1,10^2 = 1 000 000 $. Les 210 000 restants sont un produit financier sur deux ans.",
+    "question_fr": "Brisa Co livre des biens le 1er janvier 20X1 et le contrôle est transféré immédiatement. Le client paiera 1 210 000 $ le 31 décembre 20X2. Le taux auquel le client pourrait emprunter est de 10 %.\n\nQuel revenu (en $) est comptabilisé le 1er janvier 20X1 ?",
+    "trap": "Comptabiliser 1 210 000 $ de revenu."
+  },
+  {
+    "id": "f2-ch06-010",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Significant financing component",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Using the same Brisa Co data (revenue of $1,000,000 on 1 January 20X1, effective rate 10%), what finance income (in $) is recognised in the year ended 31 December 20X1?",
+    "answer": [
+      100000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Unwind the discount on the receivable: 1,000,000 x 10% = $100,000. Dr Receivable 100,000 / Cr Finance income 100,000. The receivable is a financial asset at amortised cost.",
+    "explanation_fr": "On dénoue l'actualisation de la créance : 1 000 000 x 10 % = 100 000 $. Dr Créance 100 000 / Cr Produit financier 100 000. La créance est un actif financier au coût amorti.",
+    "question_fr": "Avec les mêmes données Brisa Co (revenu de 1 000 000 $ le 1er janvier 20X1, taux effectif de 10 %), quel produit financier (en $) est comptabilisé pour l'exercice clos le 31 décembre 20X1 ?",
+    "trap": "Comptabiliser cet intérêt en revenu et non en produits financiers."
+  },
+  {
+    "id": "f2-ch06-011",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Principal and agent",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Trek Co runs an online booking platform and acts as agent for hotels. During the year customers paid $500,000 for rooms through the platform. Trek keeps a 12% commission and passes the rest to the hotels.\n\nWhat revenue (in $) should Trek recognise?",
+    "answer": [
+      60000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "An agent recognises only its fee or commission: 500,000 x 12% = $60,000. The remaining $440,000 belongs to the hotels (principals).",
+    "explanation_fr": "Un agent ne comptabilise que sa commission : 500 000 x 12 % = 60 000 $. Les 440 000 $ restants reviennent aux hôtels (mandants).",
+    "question_fr": "Trek Co exploite une plateforme de réservation en ligne et agit comme agent pour des hôtels. Durant l'année, les clients ont payé 500 000 $ de chambres via la plateforme. Trek conserve une commission de 12 % et reverse le reste aux hôtels.\n\nQuel revenu (en $) Trek doit-elle comptabiliser ?",
+    "trap": "Comptabiliser 500 000 $ en revenu brut."
+  },
+  {
+    "id": "f2-ch06-012",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Non-cash consideration",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Rune Co sells goods to Stone Co on 1 March 20X1 and receives 5,000 shares in Stone Co as payment. The shares have a fair value of $3.20 each on that date and $3.90 each at the year end.\n\nWhat revenue (in $) does Rune recognise?",
+    "answer": [
+      16000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Non-cash consideration is measured at fair value when control transfers: 5,000 x 3.20 = $16,000. The later change in fair value is accounted for under IFRS 9, not in revenue.",
+    "explanation_fr": "La contrepartie non monétaire est évaluée à la juste valeur au transfert du contrôle : 5 000 x 3,20 = 16 000 $. La variation ultérieure de juste valeur relève d'IFRS 9, pas du revenu.",
+    "question_fr": "Rune Co vend des biens à Stone Co le 1er mars 20X1 et reçoit en paiement 5 000 actions de Stone Co. Les actions valent 3,20 $ chacune à cette date et 3,90 $ à la clôture.\n\nQuel revenu (en $) Rune comptabilise-t-elle ?",
+    "trap": "Utiliser le cours de clôture (19 500 $)."
+  },
+  {
+    "id": "f2-ch06-013",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Consideration payable to a customer",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Atlas Co signs a 12-month contract to sell $40m of goods to a retailer. Atlas must pay the retailer $2m towards store refits. The payment is not for a distinct good or service. By the year end Atlas has transferred goods with a sales value of $10m.\n\nWhat revenue (in $m) should Atlas recognise?",
+    "answer": [
+      9.5
+    ],
+    "tolerance": 0.01,
+    "unit": "$m",
+    "explanation_en": "The $2m reduces the transaction price by 5% (2/40). Revenue = 10 x 95% = $9.5m.",
+    "explanation_fr": "Les 2 M$ réduisent le prix de transaction de 5 % (2/40). Revenu = 10 x 95 % = 9,5 M$.",
+    "question_fr": "Atlas Co signe un contrat de 12 mois pour vendre 40 M$ de biens à un distributeur. Atlas doit verser 2 M$ au distributeur pour des travaux d'aménagement de ses magasins. Ce paiement ne rémunère pas un bien ou service distinct. À la clôture, Atlas a transféré des biens d'une valeur de vente de 10 M$.\n\nQuel revenu (en M$) Atlas doit-elle comptabiliser ?",
+    "trap": "Comptabiliser 10 M$ de revenu et passer 2 M$ en charge."
+  },
+  {
+    "id": "f2-ch06-014",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Contracts over time: input method",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Dune Co builds an asset for a customer on land the customer controls, for a fixed price of $900,000. At the year end, costs incurred are $360,000 and estimated further costs to complete are $240,000. Progress is measured by costs incurred as a proportion of total expected costs.\n\nWhat profit (in $) is recognised in the year?",
+    "answer": [
+      180000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Total expected costs = 600,000; progress = 360/600 = 60%. Revenue = 900,000 x 60% = 540,000. Cost of sales = 360,000. Profit = $180,000.",
+    "explanation_fr": "Coûts totaux attendus = 600 000 ; avancement = 360/600 = 60 %. Revenu = 900 000 x 60 % = 540 000. Coût des ventes = 360 000. Profit = 180 000 $.",
+    "question_fr": "Dune Co construit un actif pour un client sur un terrain que celui-ci contrôle, pour un prix fixe de 900 000 $. À la clôture, les coûts engagés sont de 360 000 $ et les coûts restant à engager sont estimés à 240 000 $. L'avancement est mesuré par les coûts engagés rapportés aux coûts totaux attendus.\n\nQuel profit (en $) est comptabilisé sur l'exercice ?",
+    "trap": "Calculer le profit total attendu (300 000 $) sans le proratiser."
+  },
+  {
+    "id": "f2-ch06-015",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Contracts over time: second year",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Continuing the Dune Co contract (price $900,000; first-year revenue $540,000): in the second year costs incurred to date rise to $540,000 and estimated further costs to complete are $60,000.\n\nWhat revenue (in $) is recognised in the second year?",
+    "answer": [
+      270000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Total costs = 600,000; cumulative progress = 540/600 = 90%. Cumulative revenue = 810,000. Second-year revenue = 810,000 - 540,000 = $270,000.",
+    "explanation_fr": "Coûts totaux = 600 000 ; avancement cumulé = 540/600 = 90 %. Revenu cumulé = 810 000. Revenu de l'année 2 = 810 000 - 540 000 = 270 000 $.",
+    "question_fr": "Suite du contrat Dune Co (prix 900 000 $ ; revenu de la première année 540 000 $) : la deuxième année, les coûts engagés cumulés passent à 540 000 $ et les coûts restant à engager sont estimés à 60 000 $.\n\nQuel revenu (en $) est comptabilisé la deuxième année ?",
+    "trap": "Calculer 90 % du prix sans déduire le revenu de l'an dernier (810 000 $)."
+  },
+  {
+    "id": "f2-ch06-016",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Loss-making contracts",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Echo Co has a construction contract for $600,000 where control passes over time. Costs incurred to date are $420,000 and estimated costs to complete are $280,000. Progress is measured on costs incurred. This is the first year of the contract.\n\nWhat cost of sales (in $) is charged in the year, so that the whole expected loss is recognised?",
+    "answer": [
+      460000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Total costs = 700,000 against price 600,000: loss of 100,000. Progress = 420/700 = 60%, revenue = 360,000. Cost of sales is the balancing figure so that the full loss shows: 360,000 + 100,000 = $460,000.",
+    "explanation_fr": "Coûts totaux = 700 000 pour un prix de 600 000 : perte de 100 000. Avancement = 420/700 = 60 %, revenu = 360 000. Le coût des ventes est la valeur d'équilibre pour constater toute la perte : 360 000 + 100 000 = 460 000 $.",
+    "question_fr": "Echo Co a un contrat de construction de 600 000 $ dont le contrôle est transféré progressivement. Les coûts engagés à ce jour sont de 420 000 $ et les coûts restant à engager sont estimés à 280 000 $. L'avancement est mesuré sur les coûts engagés. C'est la première année du contrat.\n\nQuel coût des ventes (en $) est comptabilisé sur l'exercice pour constater la totalité de la perte attendue ?",
+    "trap": "Ne passer en charges que les coûts engagés (420 000 $) : toute la perte attendue doit être constatée immédiatement."
+  },
+  {
+    "id": "f2-ch06-017",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Contracts with uncertain outcome",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A construction contract is at an early stage and its outcome cannot be reliably estimated. Costs incurred to date of $150,000 are expected to be recoverable. How much revenue and profit are recognised?",
+    "options": [
+      "Revenue $150,000, profit nil",
+      "Revenue nil, profit nil",
+      "Revenue $150,000, profit equal to the expected margin",
+      "Revenue equal to the contract price, profit nil"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "If the outcome cannot be measured, revenue is recognised only to the extent of recoverable costs incurred. No profit is recognised.",
+    "explanation_fr": "Si l'issue ne peut être mesurée, le revenu n'est comptabilisé que dans la limite des coûts engagés recouvrables. Aucun profit n'est constaté.",
+    "question_fr": "Un contrat de construction en est à un stade précoce et son issue ne peut être estimée de façon fiable. Les coûts engagés de 150 000 $ devraient être recouvrables. Quels revenu et profit sont comptabilisés ?",
+    "options_fr": [
+      "Revenu 150 000 $, profit nul",
+      "Revenu nul, profit nul",
+      "Revenu 150 000 $, profit égal à la marge attendue",
+      "Revenu égal au prix du contrat, profit nul"
+    ],
+    "trap": "Comptabiliser une marge sans visibilité sur l'issue."
+  },
+  {
+    "id": "f2-ch06-018",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Satisfying obligations over time",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following indicate that a performance obligation is satisfied over time?",
+    "options": [
+      "The customer receives and consumes the benefits as the entity performs, such as a cleaning service",
+      "The customer obtains legal title to a standard product on delivery",
+      "The entity's performance creates an asset the customer controls as it is created",
+      "The customer accepts a finished off-the-shelf item in a shop"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation_en": "Over time criteria: simultaneous receipt and consumption, creation of a customer-controlled asset, or no alternative use plus an enforceable right to payment. Legal title and acceptance of a finished product point to a point in time.",
+    "explanation_fr": "Critères du transfert progressif : réception et consommation simultanées, création d'un actif contrôlé par le client, ou absence d'usage alternatif avec droit exécutoire à paiement. Titre de propriété et acceptation d'un produit fini indiquent un transfert à un instant donné.",
+    "question_fr": "Lesquels des éléments suivants indiquent qu'une obligation de prestation est satisfaite progressivement (deux réponses) ?",
+    "options_fr": [
+      "Le client reçoit et consomme les avantages au fur et à mesure de l'exécution, comme un service de nettoyage",
+      "Le client obtient le titre de propriété d'un produit standard à la livraison",
+      "La prestation de l'entité crée un actif que le client contrôle au fur et à mesure",
+      "Le client accepte un article standard fini dans un magasin"
+    ],
+    "trap": "Confondre indicateurs de transfert à un instant donné et critères du transfert progressif."
+  },
+  {
+    "id": "f2-ch06-019",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Point in time",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following is an indicator that control of an asset has passed to the customer at a point in time?",
+    "options": [
+      "The entity has a present right to payment and the customer has legal title and possession",
+      "The contract has been signed but nothing has been delivered",
+      "The entity has issued an invoice",
+      "The entity has started manufacturing the asset"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Indicators: present right to payment, legal title, physical possession, risks and rewards, and acceptance. A signature, an invoice or the start of production does not transfer control.",
+    "explanation_fr": "Indicateurs : droit actuel à paiement, titre juridique, possession physique, risques et avantages, acceptation. Une signature, une facture ou le début de la production ne transfèrent pas le contrôle.",
+    "question_fr": "Lequel des éléments suivants est un indicateur du transfert du contrôle d'un actif au client à un instant donné ?",
+    "options_fr": [
+      "L'entité a un droit actuel à paiement et le client détient le titre juridique et la possession",
+      "Le contrat est signé mais rien n'a été livré",
+      "L'entité a émis une facture",
+      "L'entité a commencé à fabriquer l'actif"
+    ],
+    "trap": "Considérer la facture comme preuve du transfert."
+  },
+  {
+    "id": "f2-ch06-020",
+    "subject": "F2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Warranties and bundles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company sells a product together with a separately priced extended warranty. How is the warranty treated under IFRS 15?",
+    "options": [
+      "As a separate performance obligation, with part of the transaction price allocated to it and revenue recognised over the warranty period",
+      "As a provision under IAS 37 at the date of sale",
+      "As part of the product, with all revenue recognised at delivery",
+      "As a contingent asset"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A warranty sold as part of a package is another performance obligation in a bundled sale. The expected cost of repairs under a standard warranty is a separate IAS 37 matter.",
+    "explanation_fr": "Une garantie vendue dans un lot est une autre obligation de prestation d'une vente groupée. Le coût attendu des réparations d'une garantie standard relève d'IAS 37.",
+    "question_fr": "Une société vend un produit avec une garantie étendue facturée séparément. Comment la garantie est-elle traitée selon IFRS 15 ?",
+    "options_fr": [
+      "Comme une obligation de prestation distincte, avec une part du prix affectée et un revenu constaté sur la période de garantie",
+      "Comme une provision selon IAS 37 à la date de vente",
+      "Comme une partie du produit, avec tout le revenu constaté à la livraison",
+      "Comme un actif éventuel"
+    ],
+    "trap": "Confondre vente de garantie (IFRS 15) et coût des réparations (IAS 37)."
+  }
+]

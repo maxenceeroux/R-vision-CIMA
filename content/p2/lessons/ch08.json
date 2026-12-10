@@ -1,0 +1,997 @@
+{
+  "subject": "P2",
+  "chapter": 8,
+  "section": "C",
+  "title": "Responsibility centres",
+  "title_fr": "Les centres de responsabilité",
+  "lessons": [
+    {
+      "id": "p2-ch08-l1",
+      "title": "Responsibility centres and controllability",
+      "title_fr": "Centres de responsabilité et contrôlabilité",
+      "objective_fr": "Identifier le type de centre et juger un manager sur ce qu'il contrôle.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A regional sales office is judged only on the revenue it earns. It does not set product costs. Which centre is it?",
+          "question_fr": "Un bureau commercial régional est jugé uniquement sur le chiffre d'affaires. Il ne fixe pas les coûts des produits. Quel centre est-ce ?",
+          "options": [
+            "Revenue centre",
+            "Cost centre",
+            "Profit centre",
+            "Investment centre"
+          ],
+          "options_fr": [
+            "Centre de recettes",
+            "Centre de coûts",
+            "Centre de profit",
+            "Centre d'investissement"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A manager responsible only for revenue runs a revenue centre.",
+          "explanation_fr": "Un responsable des seules recettes dirige un centre de recettes."
+        },
+        {
+          "type": "concept",
+          "title": "Four types of centre",
+          "title_fr": "Quatre types de centre",
+          "body_md": "What the manager answers for decides the centre:\n\n- **Cost centre**: costs only\n- **Revenue centre**: sales only\n- **Profit centre**: costs and revenues\n- **Investment centre**: costs, revenues **and** capital investment\n\nThe more the manager controls, the more complete the performance measure can be (ROI and RI only suit investment centres).",
+          "body_fr_md": "Ce dont le manager répond définit le centre :\n\n- **Centre de coûts** : les coûts seulement\n- **Centre de recettes** : les ventes seulement\n- **Centre de profit** : coûts et recettes\n- **Centre d'investissement** : coûts, recettes **et** capital investi\n\nPlus le manager contrôle, plus la mesure peut être complète (ROI et RI ne conviennent qu'aux centres d'investissement).",
+          "key_terms": [
+            {
+              "en": "cost centre",
+              "fr": "centre de coûts"
+            },
+            {
+              "en": "investment centre",
+              "fr": "centre d'investissement"
+            }
+          ],
+          "analogy_fr": "Un chef de rayon sans pouvoir sur les prix est un centre de coûts ; le directeur du magasin, avec les prix et les achats, un centre de profit."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A division manager can set prices, choose suppliers and approve new equipment. Which centre?",
+          "question_fr": "Un directeur de division fixe les prix, choisit les fournisseurs et valide les nouveaux équipements. Quel centre ?",
+          "options": [
+            "Investment centre",
+            "Profit centre",
+            "Cost centre",
+            "Revenue centre"
+          ],
+          "options_fr": [
+            "Centre d'investissement",
+            "Centre de profit",
+            "Centre de coûts",
+            "Centre de recettes"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Control over capital investment makes it an investment centre.",
+          "explanation_fr": "Le contrôle de l'investissement en fait un centre d'investissement."
+        },
+        {
+          "type": "concept",
+          "title": "Controllability and decentralisation",
+          "title_fr": "Contrôlabilité et décentralisation",
+          "body_md": "**Controllability principle**: judge managers only on items they can influence. Use **controllable profit** for the manager, and profit after **traceable** costs for the division as an investment.\n\n**Decentralisation** gives motivation, faster local decisions, less head-office load and management training. Its main risk is **dysfunctional decisions**: a lack of goal congruence with the group.",
+          "body_fr_md": "**Principe de contrôlabilité** : on juge un manager sur ce qu'il peut influencer. On utilise le **résultat contrôlable** pour le manager, et le résultat après coûts **traçables** pour la division.\n\n**La décentralisation** apporte motivation, décisions locales plus rapides, moins de charge pour le siège et formation des managers. Son risque principal : des **décisions dysfonctionnelles** (manque de convergence des objectifs).",
+          "key_terms": [
+            {
+              "en": "controllable profit",
+              "fr": "résultat contrôlable"
+            },
+            {
+              "en": "goal congruence",
+              "fr": "convergence des objectifs"
+            }
+          ],
+          "analogy_fr": "On ne note pas un élève sur la météo du jour de l'examen."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO are benefits of decentralisation?",
+          "question_fr": "Quels DEUX sont des avantages de la décentralisation ?",
+          "options": [
+            "Faster local decisions",
+            "Better goal congruence guaranteed",
+            "Managers get training and motivation",
+            "No risk of dysfunctional decisions"
+          ],
+          "options_fr": [
+            "Décisions locales plus rapides",
+            "Convergence des objectifs garantie",
+            "Les managers se forment et se motivent",
+            "Aucun risque de décisions dysfonctionnelles"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation_en": "Congruence is a risk, not a guarantee, when authority is delegated.",
+          "explanation_fr": "La convergence est un risque, pas une garantie, quand on délègue."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Alder plc. Division North reports revenue $500k, controllable costs $300k, traceable but non-controllable costs $40k (a lease fixed by head office) and apportioned head-office costs $60k.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Alder plc. La division Nord a un CA de 500 k$, des coûts contrôlables de 300 k$, des coûts traçables non contrôlables de 40 k$ (un bail fixé par le siège) et des frais de siège répartis de 60 k$.",
+          "qtype": "numeric",
+          "question": "What is the controllable profit used to assess the division MANAGER? ($k)",
+          "question_fr": "Quel est le résultat contrôlable utilisé pour juger le MANAGER de la division ? (k$)",
+          "answer": [
+            200
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "500 - 300 = 200. Non-controllable lease and head-office charges are excluded for the manager.",
+          "explanation_fr": "500 - 300 = 200. Le bail et les frais de siège non contrôlables sont exclus pour le manager."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Four centres: cost, revenue, profit, investment.",
+            "Judge managers on controllable items only.",
+            "Judge the division on profit after traceable costs.",
+            "Decentralisation helps motivation and speed but risks lack of goal congruence."
+          ],
+          "bullets_fr": [
+            "Quatre centres : coûts, recettes, profit, investissement.",
+            "Juger les managers sur le contrôlable uniquement.",
+            "Juger la division sur le résultat après coûts traçables.",
+            "La décentralisation motive et accélère mais risque de perdre la convergence."
+          ],
+          "trap_fr": "Ne pas déduire les frais de siège répartis quand la question porte sur le manager."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "ROI and RI are only suitable for which type of centre?",
+              "question_fr": "ROI et RI ne conviennent qu'à quel type de centre ?",
+              "options": [
+                "Investment centre",
+                "Cost centre",
+                "Revenue centre",
+                "Any centre"
+              ],
+              "options_fr": [
+                "Centre d'investissement",
+                "Centre de coûts",
+                "Centre de recettes",
+                "Tout centre"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "They need a capital base, which only investment centres control.",
+              "explanation_fr": "Ils exigent une base de capital, que seuls les centres d'investissement maîtrisent."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A manager should be assessed on costs allocated by head office, even if they cannot influence them.",
+              "question_fr": "Un manager doit être jugé sur les coûts imputés par le siège, même s'il ne peut pas les influencer.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Controllability principle: only items the manager can influence.",
+              "explanation_fr": "Principe de contrôlabilité : seulement ce que le manager peut influencer."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is the main risk of decentralisation?",
+              "question_fr": "Quel est le principal risque de la décentralisation ?",
+              "options": [
+                "Dysfunctional decisions",
+                "Slower decisions",
+                "Less motivation",
+                "More head-office bureaucracy"
+              ],
+              "options_fr": [
+                "Des décisions dysfonctionnelles",
+                "Des décisions plus lentes",
+                "Moins de motivation",
+                "Plus de bureaucratie au siège"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Divisions may act for their own results at the group's expense.",
+              "explanation_fr": "Les divisions peuvent servir leur résultat au détriment du groupe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch08-l2",
+      "title": "ROI versus residual income",
+      "title_fr": "ROI contre revenu résiduel",
+      "objective_fr": "Calculer ROI et RI et voir pourquoi ils peuvent donner des décisions opposées.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A division earns an ROI of 20%. Its cost of capital is 12%. A project would earn 15%. Will a manager judged on ROI accept it?",
+          "question_fr": "Une division a un ROI de 20 %. Son coût du capital est de 12 %. Un projet rapporterait 15 %. Un manager jugé sur le ROI l'acceptera-t-il ?",
+          "options": [
+            "Probably not: it lowers the divisional ROI",
+            "Yes: 15% is above the cost of capital, so ROI rises",
+            "Yes: ROI is unaffected by projects",
+            "It depends only on tax"
+          ],
+          "options_fr": [
+            "Probablement pas : il fait baisser le ROI",
+            "Oui : 15 % dépasse le coût du capital, donc le ROI monte",
+            "Oui : le ROI n'est pas affecté",
+            "Cela dépend uniquement de l'impôt"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "15% is below the current 20%, so the average falls, although 15% beats the 12% cost of capital.",
+          "explanation_fr": "15 % est sous les 20 % actuels : la moyenne baisse, même si 15 % dépasse le coût du capital de 12 %."
+        },
+        {
+          "type": "concept",
+          "title": "ROI and RI",
+          "title_fr": "ROI et RI",
+          "body_md": "- **ROI** = controllable profit ÷ capital employed x 100. A %, so it compares divisions of different sizes.\n- **RI** = controllable profit - (capital employed x imputed rate). An absolute $ figure.\n\nROI can make managers reject projects above the cost of capital. RI favours any project that beats the cost of capital, and the rate can be risk-adjusted, but it is weak for comparing sizes.",
+          "body_fr_md": "- **ROI** = résultat contrôlable ÷ capital investi x 100. Un %, donc comparable entre divisions de tailles différentes.\n- **RI** = résultat contrôlable - (capital investi x taux imputé). Un montant en $.\n\nLe ROI peut faire refuser des projets supérieurs au coût du capital. Le RI favorise tout projet qui bat le coût du capital et le taux peut être ajusté au risque, mais il compare mal des tailles différentes.",
+          "key_terms": [
+            {
+              "en": "return on investment",
+              "fr": "rentabilité de l'investissement"
+            },
+            {
+              "en": "residual income",
+              "fr": "revenu résiduel"
+            }
+          ],
+          "analogy_fr": "Un loyer imaginaire : le RI est ce qui reste après avoir « payé » le capital utilisé."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "ROI is an absolute $ measure, so it cannot compare divisions of different sizes.",
+          "question_fr": "Le ROI est une mesure absolue en $, il ne peut pas comparer des divisions de tailles différentes.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "ROI is a percentage: it suits comparisons. RI is the absolute one.",
+          "explanation_fr": "Le ROI est un pourcentage : il convient aux comparaisons. C'est le RI qui est absolu."
+        },
+        {
+          "type": "worked",
+          "title": "ROI and RI: watch",
+          "title_fr": "ROI et RI : observez",
+          "context_md": "Division A has controllable profit $180k and capital employed $900k. The imputed rate is 12%. A project costs $100k and earns $15k a year.",
+          "context_fr_md": "La division A a un résultat contrôlable de 180 k$ et un capital investi de 900 k$. Le taux imputé est de 12 %. Un projet coûte 100 k$ et rapporte 15 k$ par an.",
+          "rows": [
+            {
+              "label": "ROI now",
+              "label_fr": "ROI actuel",
+              "formula": "180 / 900 x 100",
+              "value": 20,
+              "unit": "%",
+              "explain_fr": "180 sur 900 = 20 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "RI now",
+              "label_fr": "RI actuel",
+              "formula": "180 - 900 x 12%",
+              "value": 72,
+              "unit": "$k",
+              "explain_fr": "Charge de capital = 108.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "ROI with project",
+              "label_fr": "ROI avec projet",
+              "formula": "(180 + 15) / (900 + 100) x 100",
+              "value": 19.5,
+              "unit": "%",
+              "explain_fr": "Le ROI baisse : le manager risque de refuser.",
+              "blank": false,
+              "tolerance": 0.01
+            },
+            {
+              "label": "RI with project",
+              "label_fr": "RI avec projet",
+              "formula": "195 - 1,000 x 12%",
+              "value": 75,
+              "unit": "$k",
+              "explain_fr": "Le RI monte de 3 : le projet bat le coût du capital (15 % > 12 %).",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "ROI and RI: your turn",
+          "title_fr": "ROI et RI : à vous",
+          "context_md": "Division B has controllable profit $96k and capital employed $600k. The imputed rate is 14%. A project costs $80k and earns $14.4k a year.",
+          "context_fr_md": "La division B a un résultat contrôlable de 96 k$ et un capital investi de 600 k$. Taux imputé de 14 %. Un projet coûte 80 k$ et rapporte 14,4 k$ par an.",
+          "rows": [
+            {
+              "label": "ROI now",
+              "label_fr": "ROI actuel",
+              "formula": "96 / 600 x 100",
+              "value": 16,
+              "unit": "%",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "RI now",
+              "label_fr": "RI actuel",
+              "formula": "96 - 600 x 14%",
+              "value": 12,
+              "unit": "$k",
+              "explain_fr": "96 - 84.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "ROI with project",
+              "label_fr": "ROI avec projet",
+              "formula": "(96 + 14.4) / 680 x 100",
+              "value": 16.24,
+              "unit": "%",
+              "explain_fr": "110,4 / 680 = 16,24 %.",
+              "blank": true,
+              "tolerance": 0.01
+            },
+            {
+              "label": "RI with project",
+              "label_fr": "RI avec projet",
+              "formula": "110.4 - 680 x 14%",
+              "value": 15.2,
+              "unit": "$k",
+              "explain_fr": "110,4 - 95,2.",
+              "blank": true,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "ROCE and its drivers",
+          "title_fr": "ROCE et ses leviers",
+          "body_md": "**ROCE** = operating profit margin x asset turnover.\n\n- Margin = profit ÷ sales\n- Asset turnover = sales ÷ capital employed\n\nExample: profit 180, sales 1,200, capital 900. Margin 15%, turnover 1.33, ROCE = 15% x 1.33 = 20%.\n\nWarning: ROI rises as assets age at net book value, which can discourage replacing old equipment.",
+          "body_fr_md": "**ROCE** = marge opérationnelle x rotation des actifs.\n\n- Marge = résultat ÷ ventes\n- Rotation = ventes ÷ capital investi\n\nExemple : résultat 180, ventes 1 200, capital 900. Marge 15 %, rotation 1,33, ROCE = 15 % x 1,33 = 20 %.\n\nAttention : le ROI monte quand les actifs vieillissent à la valeur nette comptable, ce qui décourage le renouvellement.",
+          "key_terms": [
+            {
+              "en": "asset turnover",
+              "fr": "rotation des actifs"
+            },
+            {
+              "en": "net book value",
+              "fr": "valeur nette comptable"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Sales are $800k, operating profit $80k, capital employed $400k. What is ROCE?",
+          "question_fr": "Ventes 800 k$, résultat opérationnel 80 k$, capital investi 400 k$. Quel est le ROCE ?",
+          "answer": [
+            20
+          ],
+          "tolerance": 0.01,
+          "unit": "%",
+          "explanation_en": "Margin 10% x turnover 2.0 = 20%. Directly 80 / 400 = 20%.",
+          "explanation_fr": "Marge 10 % x rotation 2,0 = 20 %. Directement 80 / 400 = 20 %."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Orion Ltd. Division C has ROI 22% and an imputed rate of 10%. A new project would earn 14% on its capital. The divisional manager's bonus is based on ROI.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Orion Ltd. La division C a un ROI de 22 % et un taux imputé de 10 %. Un projet rapporterait 14 %. La prime du manager dépend du ROI.",
+          "qtype": "mcq",
+          "question": "What is the best advice to head office?",
+          "question_fr": "Quel est le meilleur conseil à donner au siège ?",
+          "options": [
+            "Assess managers on RI, so they accept projects above 10%",
+            "Keep ROI: it prevents all dysfunctional decisions",
+            "Raise the imputed rate to 22%",
+            "Ignore the project"
+          ],
+          "options_fr": [
+            "Évaluer les managers sur le RI pour qu'ils acceptent les projets au-dessus de 10 %",
+            "Garder le ROI : il évite toute décision dysfonctionnelle",
+            "Relever le taux imputé à 22 %",
+            "Ignorer le projet"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The project beats the 10% cost of capital but dilutes the ROI. Under RI the manager accepts it, which is good for the group.",
+          "explanation_fr": "Le projet bat le coût du capital de 10 % mais dilue le ROI. Avec le RI le manager l'accepte, ce qui sert le groupe."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "ROI = profit / capital x 100 (a %). RI = profit - capital x rate ($).",
+            "A project can lower ROI and still raise RI.",
+            "RI encourages any project above the cost of capital.",
+            "ROCE = margin x asset turnover."
+          ],
+          "bullets_fr": [
+            "ROI = résultat / capital x 100 (%). RI = résultat - capital x taux ($).",
+            "Un projet peut baisser le ROI et augmenter le RI.",
+            "Le RI encourage tout projet supérieur au coût du capital.",
+            "ROCE = marge x rotation des actifs."
+          ],
+          "trap_fr": "Utiliser la base de capital donnée par la question : début, fin ou moyenne."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Controllable profit $150k, capital employed $1,000k, imputed rate 11%. What is the RI in $k?",
+              "question_fr": "Résultat contrôlable 150 k$, capital investi 1 000 k$, taux imputé 11 %. Quel est le RI en k$ ?",
+              "answer": [
+                40
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "150 - 1,000 x 11% = 150 - 110 = 40.",
+              "explanation_fr": "150 - 1 000 x 11 % = 40."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which measure best compares divisions of very different sizes?",
+              "question_fr": "Quelle mesure compare le mieux des divisions de tailles très différentes ?",
+              "options": [
+                "ROI",
+                "RI",
+                "Absolute profit",
+                "Total capital"
+              ],
+              "options_fr": [
+                "ROI",
+                "RI",
+                "Le profit absolu",
+                "Le capital total"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "A percentage removes the size effect.",
+              "explanation_fr": "Un pourcentage supprime l'effet de taille."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "As assets age and their net book value falls, ROI tends to rise.",
+              "question_fr": "À mesure que les actifs vieillissent et que leur valeur nette baisse, le ROI tend à monter.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The capital base shrinks while profit is unchanged, which can discourage reinvestment.",
+              "explanation_fr": "La base de capital baisse à profit constant, ce qui peut décourager le réinvestissement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch08-l3",
+      "title": "Economic value added (EVA)",
+      "title_fr": "La valeur ajoutée économique (EVA)",
+      "objective_fr": "Calculer le NOPAT puis l'EVA et interpréter le résultat.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "EVA is positive. What does this say?",
+          "question_fr": "L'EVA est positive. Que cela signifie-t-il ?",
+          "options": [
+            "Shareholder value was created after charging for capital",
+            "The division made an accounting profit",
+            "The division beat its budget",
+            "Cash rose"
+          ],
+          "options_fr": [
+            "De la valeur actionnariale a été créée après charge du capital",
+            "La division a un bénéfice comptable",
+            "La division a dépassé son budget",
+            "La trésorerie a augmenté"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "EVA is profit left after a charge for all capital at the WACC.",
+          "explanation_fr": "L'EVA est le profit restant après une charge sur tout le capital au WACC."
+        },
+        {
+          "type": "concept",
+          "title": "EVA in one idea",
+          "title_fr": "L'EVA en une idée",
+          "body_md": "**EVA** = **NOPAT** - (opening economic capital x WACC).\n\nIt is residual income on **economic** figures: accounting profit is adjusted to remove accounting distortions, and capital is valued at replacement cost. Positive EVA = value created.",
+          "body_fr_md": "**EVA** = **NOPAT** - (capital économique d'ouverture x WACC).\n\nC'est un revenu résiduel sur des données **économiques** : le résultat comptable est corrigé des distorsions comptables et le capital est valorisé au coût de remplacement. EVA positive = valeur créée.",
+          "key_terms": [
+            {
+              "en": "NOPAT",
+              "fr": "résultat opérationnel net après impôt"
+            },
+            {
+              "en": "WACC",
+              "fr": "coût moyen pondéré du capital"
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Building NOPAT",
+          "title_fr": "Construire le NOPAT",
+          "body_md": "Start from accounting profit, then:\n\n- **add** interest (net of tax: interest x (1 - t))\n- **add** accounting depreciation, **subtract** economic depreciation\n- **add** an increase in the doubtful debt provision\n- **add** value-building spend (development, goodwill amortisation)\n\nUse **opening** capital at **replacement** value.",
+          "body_fr_md": "Partir du résultat comptable, puis :\n\n- **ajouter** les intérêts (nets d'impôt : intérêts x (1 - t))\n- **ajouter** l'amortissement comptable, **retrancher** l'amortissement économique\n- **ajouter** une hausse de la provision pour créances douteuses\n- **ajouter** les dépenses créatrices de valeur (développement, amortissement du goodwill)\n\nCapital d'**ouverture**, à la valeur de **remplacement**."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Interest is $20k and the tax rate is 30%. How much interest is added back (net of tax)? ($k)",
+          "question_fr": "Les intérêts sont de 20 k$ et le taux d'impôt de 30 %. Quel montant d'intérêts réintègre-t-on (net d'impôt) ? (k$)",
+          "answer": [
+            14
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "20 x (1 - 0.30) = 14.",
+          "explanation_fr": "20 x (1 - 0,30) = 14."
+        },
+        {
+          "type": "worked",
+          "title": "EVA: watch",
+          "title_fr": "EVA : observez",
+          "context_md": "Profit is $150k after interest of $20k and accounting depreciation of $40k. Economic depreciation is $55k and the doubtful debt provision rose by $6k. Opening economic capital is $1,200k and the WACC is 9%. Ignore tax.",
+          "context_fr_md": "Le résultat est de 150 k$ après 20 k$ d'intérêts et 40 k$ d'amortissement comptable. L'amortissement économique est de 55 k$ et la provision pour créances douteuses a augmenté de 6 k$. Capital économique d'ouverture 1 200 k$, WACC 9 %. Ignorer l'impôt.",
+          "rows": [
+            {
+              "label": "NOPAT",
+              "label_fr": "NOPAT",
+              "formula": "150 + 20 + 40 - 55 + 6",
+              "value": 161,
+              "unit": "$k",
+              "explain_fr": "On ajoute intérêts, amortissement comptable et hausse de provision ; on retranche l'amortissement économique.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Capital charge",
+              "label_fr": "Charge de capital",
+              "formula": "1,200 x 9%",
+              "value": 108,
+              "unit": "$k",
+              "explain_fr": "Capital x WACC.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EVA",
+              "label_fr": "EVA",
+              "formula": "161 - 108",
+              "value": 53,
+              "unit": "$k",
+              "explain_fr": "Positif : valeur créée.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "EVA: your turn",
+          "title_fr": "EVA : à vous",
+          "context_md": "Profit is $90k after interest of $12k and accounting depreciation of $30k. Economic depreciation is $38k and the provision rose by $4k. Opening economic capital is $800k, WACC 10%. Ignore tax.",
+          "context_fr_md": "Résultat de 90 k$ après 12 k$ d'intérêts et 30 k$ d'amortissement comptable. Amortissement économique 38 k$, provision en hausse de 4 k$. Capital économique d'ouverture 800 k$, WACC 10 %. Ignorer l'impôt.",
+          "rows": [
+            {
+              "label": "NOPAT",
+              "label_fr": "NOPAT",
+              "formula": "90 + 12 + 30 - 38 + 4",
+              "value": 98,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Capital charge",
+              "label_fr": "Charge de capital",
+              "formula": "800 x 10%",
+              "value": 80,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "EVA",
+              "label_fr": "EVA",
+              "formula": "98 - 80",
+              "value": 18,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which capital figure is used in the EVA charge?",
+          "question_fr": "Quel capital utilise-t-on dans la charge de l'EVA ?",
+          "options": [
+            "Opening capital at replacement value",
+            "Closing book value",
+            "Average historic cost",
+            "Share capital only"
+          ],
+          "options_fr": [
+            "Capital d'ouverture à la valeur de remplacement",
+            "Valeur comptable de clôture",
+            "Coût historique moyen",
+            "Capital social seul"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Economic capital, measured at the start of the year, at replacement value.",
+          "explanation_fr": "Capital économique, mesuré en début d'année, à la valeur de remplacement."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Delta plc. Division E reports accounting profit of $60k and RI of $12k on book capital. After EVA adjustments its NOPAT is $75k and its charge is $80k.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Delta plc. La division E affiche un résultat comptable de 60 k$ et un RI de 12 k$ sur capital comptable. Après ajustements EVA, son NOPAT est de 75 k$ et sa charge de capital de 80 k$.",
+          "qtype": "numeric",
+          "question": "What is the EVA of Division E? ($k)",
+          "question_fr": "Quelle est l'EVA de la division E ? (k$)",
+          "answer": [
+            -5
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "75 - 80 = -5. Despite a positive RI, economic value was destroyed.",
+          "explanation_fr": "75 - 80 = -5. Malgré un RI positif, de la valeur économique a été détruite."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "EVA = NOPAT - opening economic capital x WACC.",
+            "NOPAT: add interest net of tax, accounting depreciation, provision increases; subtract economic depreciation.",
+            "Positive EVA means value created for shareholders.",
+            "EVA and RI can disagree because the inputs differ."
+          ],
+          "bullets_fr": [
+            "EVA = NOPAT - capital économique d'ouverture x WACC.",
+            "NOPAT : ajouter intérêts nets d'impôt, amortissement comptable, hausse de provision ; retrancher l'amortissement économique.",
+            "EVA positive = valeur créée pour les actionnaires.",
+            "EVA et RI peuvent diverger car les données diffèrent."
+          ],
+          "trap_fr": "Une hausse de provision pour créances douteuses est AJOUTÉE, pas retranchée."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "NOPAT is $210k, opening economic capital $1,500k, WACC 12%. What is EVA in $k?",
+              "question_fr": "NOPAT 210 k$, capital économique d'ouverture 1 500 k$, WACC 12 %. EVA en k$ ?",
+              "answer": [
+                30
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "1,500 x 12% = 180. 210 - 180 = 30.",
+              "explanation_fr": "1 500 x 12 % = 180. 210 - 180 = 30."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which adjustment is made when moving from accounting profit to NOPAT?",
+              "question_fr": "Quel ajustement fait-on pour passer du résultat comptable au NOPAT ?",
+              "options": [
+                "Subtract economic depreciation after adding back accounting depreciation",
+                "Subtract the doubtful debt provision increase",
+                "Add the dividend",
+                "Subtract interest"
+              ],
+              "options_fr": [
+                "Retrancher l'amortissement économique après réintégration du comptable",
+                "Retrancher la hausse de provision",
+                "Ajouter le dividende",
+                "Retrancher les intérêts"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Accounting depreciation is replaced by economic depreciation.",
+              "explanation_fr": "L'amortissement comptable est remplacé par l'amortissement économique."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A negative EVA means the division made an accounting loss.",
+              "question_fr": "Une EVA négative signifie que la division a une perte comptable.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It can show an accounting profit that is below the required return on economic capital.",
+              "explanation_fr": "Elle peut accompagner un bénéfice comptable inférieur au rendement exigé sur le capital économique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch08-l4",
+      "title": "Reports and data visualisation",
+      "title_fr": "Rapports et visualisation de données",
+      "objective_fr": "Choisir le bon graphique et appliquer les cinq principes de visualisation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "You must show how budget profit turns into actual profit through several variances. Which visual fits best?",
+          "question_fr": "Vous devez montrer comment le profit budgété devient le profit réel à travers plusieurs écarts. Quel visuel convient ?",
+          "options": [
+            "Waterfall chart",
+            "Pie chart",
+            "Map",
+            "Line chart of 5 years"
+          ],
+          "options_fr": [
+            "Graphique en cascade",
+            "Camembert",
+            "Carte",
+            "Courbe sur 5 ans"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A waterfall shows a start value, increments and an end value.",
+          "explanation_fr": "Une cascade montre une valeur initiale, des variations et une valeur finale."
+        },
+        {
+          "type": "concept",
+          "title": "Five visualisation principles",
+          "title_fr": "Les cinq principes de visualisation",
+          "body_md": "1. **Optimise the data**: reliable, common standards\n2. **Pick the right visual tool** for the message\n3. **Use a clean layout**: no clutter\n4. **Optimise the reader experience**: what does this reader need?\n5. **Fit the delivery channel**: phone, paper, screen\n\nGood reports start from master data that is accurate and defined the same way everywhere.",
+          "body_fr_md": "1. **Optimiser les données** : fiables, normes communes\n2. **Choisir le bon outil visuel** pour le message\n3. **Mise en page épurée** : pas de surcharge\n4. **Optimiser l'expérience du lecteur** : de quoi a-t-il besoin ?\n5. **Adapter le canal de diffusion** : mobile, papier, écran\n\nUn bon rapport part de données de référence exactes et définies de la même façon partout.",
+          "key_terms": [
+            {
+              "en": "master data",
+              "fr": "données de référence"
+            },
+            {
+              "en": "clutter",
+              "fr": "surcharge visuelle"
+            }
+          ],
+          "analogy_fr": "Un panneau routier : une information, lisible en une seconde."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A report is mainly read on phones. Which principle does this affect?",
+          "question_fr": "Un rapport est surtout lu sur téléphone. Quel principe est concerné ?",
+          "options": [
+            "Fit the delivery channel",
+            "Optimise the data",
+            "Pick the right visual tool",
+            "Master data standards"
+          ],
+          "options_fr": [
+            "Adapter le canal de diffusion",
+            "Optimiser les données",
+            "Choisir le bon outil visuel",
+            "Normes des données de référence"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Format and size must suit the device.",
+          "explanation_fr": "Format et taille doivent convenir à l'appareil."
+        },
+        {
+          "type": "concept",
+          "title": "Which visual for which message?",
+          "title_fr": "Quel visuel pour quel message ?",
+          "body_md": "- **Waterfall**: variances from budget to actual\n- **Dashboard**: 4-5 key drivers at a glance\n- **Line chart**: trends over time\n- **Map**: results by region\n- **Bar or pie**: components or comparisons (pie only for few parts that sum to a whole)\n\nMatch the chart to the question the reader is asking.",
+          "body_fr_md": "- **Cascade** : écarts du budget au réel\n- **Tableau de bord** : 4-5 indicateurs clés d'un coup d'oeil\n- **Courbe** : évolution dans le temps\n- **Carte** : résultats par région\n- **Barres ou camembert** : composition ou comparaison (camembert seulement pour peu de parts formant un tout)\n\nAdapter le graphique à la question du lecteur.",
+          "key_terms": [
+            {
+              "en": "dashboard",
+              "fr": "tableau de bord"
+            },
+            {
+              "en": "waterfall chart",
+              "fr": "graphique en cascade"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO visuals match their purpose?",
+          "question_fr": "Quels DEUX visuels correspondent à leur usage ?",
+          "options": [
+            "Line chart for a sales trend",
+            "Pie chart for a 12-month trend",
+            "Map for results by region",
+            "Waterfall for market share by country"
+          ],
+          "options_fr": [
+            "Courbe pour une tendance de ventes",
+            "Camembert pour une tendance sur 12 mois",
+            "Carte pour des résultats par région",
+            "Cascade pour des parts de marché par pays"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation_en": "Trend = line. Geography = map. Pie and waterfall do not fit the other two.",
+          "explanation_fr": "Tendance = courbe. Géographie = carte. Les deux autres choix ne conviennent pas."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at a retail group. The CEO asks for one page showing sales, margin, stock days, customer satisfaction and staff turnover for her phone.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion dans un groupe de distribution. La directrice générale veut une page sur son téléphone avec ventes, marge, jours de stock, satisfaction client et rotation du personnel.",
+          "qtype": "mcq",
+          "question": "Which format is the best answer?",
+          "question_fr": "Quel format est le meilleur ?",
+          "options": [
+            "A mobile dashboard with the five key drivers",
+            "A 40-page Excel print-out",
+            "A waterfall of all invoices",
+            "A map of store addresses"
+          ],
+          "options_fr": [
+            "Un tableau de bord mobile avec les cinq indicateurs clés",
+            "Un classeur Excel de 40 pages imprimé",
+            "Une cascade de toutes les factures",
+            "Une carte des adresses de magasins"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Few key drivers, one page, suited to the channel.",
+          "explanation_fr": "Peu d'indicateurs, une page, adaptée au canal."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Five principles: data, tool, layout, reader, channel.",
+            "Waterfall for variances, dashboard for 4-5 drivers, line for trends, map for regions.",
+            "Reliable master data and common standards come first.",
+            "Choose the visual from the reader's question."
+          ],
+          "bullets_fr": [
+            "Cinq principes : données, outil, mise en page, lecteur, canal.",
+            "Cascade pour écarts, tableau de bord pour 4-5 indicateurs, courbe pour tendances, carte pour régions.",
+            "Des données de référence fiables et des normes communes d'abord.",
+            "Choisir le visuel selon la question du lecteur."
+          ],
+          "trap_fr": "Ne pas confondre le canal (où on lit) avec l'outil visuel (quel graphique)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which chart best shows revenue by region?",
+              "question_fr": "Quel graphique montre le mieux le CA par région ?",
+              "options": [
+                "Map",
+                "Waterfall",
+                "Line chart",
+                "Dashboard of costs"
+              ],
+              "options_fr": [
+                "Carte",
+                "Cascade",
+                "Courbe",
+                "Tableau de bord des coûts"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Geographic data suits a map.",
+              "explanation_fr": "Des données géographiques appellent une carte."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Master data must be defined the same way in every report for reliable comparisons.",
+              "question_fr": "Les données de référence doivent être définies de la même façon dans chaque rapport.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Common standards avoid conflicting numbers.",
+              "explanation_fr": "Des normes communes évitent des chiffres contradictoires."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A dashboard should usually show:",
+              "question_fr": "Un tableau de bord doit généralement montrer :",
+              "options": [
+                "4-5 key drivers",
+                "Every ledger account",
+                "Only one number",
+                "Raw transactions"
+              ],
+              "options_fr": [
+                "4-5 indicateurs clés",
+                "Tous les comptes du grand livre",
+                "Un seul chiffre",
+                "Des transactions brutes"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Few vital measures keep the reader's attention.",
+              "explanation_fr": "Quelques mesures vitales retiennent l'attention."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

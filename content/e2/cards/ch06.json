@@ -1,0 +1,683 @@
+[
+  {
+    "id": "e2-ch06-001",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Types of control",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A ten-person workshop is run by its owner, who makes every decision and personally supervises the work each day.\nWhich type of organisational control is this?",
+    "options": [
+      "Bureaucratic control",
+      "Personal centralised control",
+      "Output control",
+      "Clan control"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Personal centralised control is typical of small owner-managed organisations. As the firm grows, control usually shifts toward bureaucratic or output control.",
+    "explanation_fr": "Le contrôle personnel centralisé est typique des petites organisations dirigées par leur propriétaire. En grandissant, on passe vers le contrôle bureaucratique ou par les résultats.",
+    "question_fr": "Un atelier de dix personnes est dirigé par son propriétaire, qui prend toutes les décisions et supervise personnellement le travail chaque jour.\nDe quel type de contrôle organisationnel s'agit-il ?",
+    "options_fr": [
+      "Contrôle bureaucratique",
+      "Contrôle personnel centralisé",
+      "Contrôle par les résultats (output control)",
+      "Contrôle par le clan (clan control)"
+    ]
+  },
+  {
+    "id": "e2-ch06-002",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Types of control",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A firm of consultants relies on careful selection, professional identification and shared values. Staff decide how to do their work with few formal controls.\nWhich type of control is this?",
+    "options": [
+      "Clan or cultural control",
+      "Personal centralised control",
+      "Bureaucratic control",
+      "Output control"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Clan or cultural control depends on strong identification with management goals and shared beliefs, giving semi-autonomous working. It requires careful selection, socialisation and development of staff.",
+    "explanation_fr": "Le contrôle clanique ou culturel repose sur une forte identification aux objectifs et des croyances partagées, d'où un travail semi-autonome. Il exige sélection, socialisation et développement attentifs.",
+    "question_fr": "Un cabinet de conseil s'appuie sur une sélection rigoureuse, l'identification professionnelle et des valeurs partagées. Le personnel décide de sa façon de travailler avec peu de contrôles formels.\nDe quel type de contrôle s'agit-il ?",
+    "options_fr": [
+      "Contrôle clanique ou culturel",
+      "Contrôle personnel centralisé",
+      "Contrôle bureaucratique",
+      "Contrôle par les résultats"
+    ]
+  },
+  {
+    "id": "e2-ch06-003",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Types of control",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A call centre agrees measurable targets for each agent (calls handled, resolution rate) and then lets agents organise their own work to achieve them.\nWhich type of control is mainly used?",
+    "options": [
+      "Bureaucratic control",
+      "Personal centralised control",
+      "Clan control",
+      "Output control"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Output control specifies standards and targets and measures results. Once outputs are agreed, employees can work semi-autonomously, so delegation needs no bureaucratic rules.",
+    "explanation_fr": "Le contrôle par les résultats fixe des normes et mesure les résultats. Une fois les objectifs convenus, les salariés travaillent de façon semi-autonome sans règles bureaucratiques.",
+    "question_fr": "Un centre d'appels fixe à chaque conseiller des objectifs mesurables (appels traités, taux de résolution) puis le laisse organiser son travail pour les atteindre.\nQuel type de contrôle est principalement utilisé ?",
+    "options_fr": [
+      "Contrôle bureaucratique",
+      "Contrôle personnel centralisé",
+      "Contrôle clanique",
+      "Contrôle par les résultats (output control)"
+    ]
+  },
+  {
+    "id": "e2-ch06-004",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Types of control",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which feature is characteristic of bureaucratic control?",
+    "options": [
+      "Shared professional values replacing formal rules",
+      "Direct supervision by the owner in all decisions",
+      "Formal rules, standard procedures, job descriptions and hierarchy",
+      "Rewards based only on individual output"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Bureaucratic control uses formalised rules, procedures, standardisation and hierarchy, with job descriptions and standard methods, reinforced by rewards and punishments.",
+    "explanation_fr": "Le contrôle bureaucratique repose sur des règles, procédures, standardisation et hiérarchie formelles, avec descriptions de poste et méthodes standard, renforcées par récompenses et sanctions.",
+    "question_fr": "Quelle caractéristique est typique du contrôle bureaucratique ?",
+    "options_fr": [
+      "Des valeurs professionnelles partagées remplaçant les règles formelles",
+      "Une supervision directe du propriétaire pour toutes les décisions",
+      "Règles formelles, procédures standard, descriptions de poste et hiérarchie",
+      "Des récompenses fondées uniquement sur la production individuelle"
+    ]
+  },
+  {
+    "id": "e2-ch06-005",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Trust and control",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Where management has a high level of trust in employees, it may reduce the level of formal control.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Management must find the right balance between trust and control. Trust allows initiative, motivation and productivity, but regular reviews must still highlight any risk of missing objectives.",
+    "explanation_fr": "La direction doit trouver le bon équilibre entre confiance et contrôle. La confiance favorise initiative et motivation, mais des revues régulières doivent signaler tout risque d'échec.",
+    "question_fr": "Lorsque la direction a une grande confiance dans ses salariés, elle peut réduire le niveau de contrôle formel.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch06-006",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Trust and control",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE conditions should be in place for control based on trust to work?",
+    "options": [
+      "The manager is confident the employee has the knowledge and skills",
+      "The objective is clear and agreed by both parties",
+      "The employee is motivated to use initiative to achieve the objective",
+      "All reviews and reporting are abolished",
+      "Every task is closely supervised in person"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Trust-based control needs competence, clear agreed objectives and motivation. Regular reviews should remain so that any risk of missing the objective is flagged early.",
+    "explanation_fr": "Le contrôle fondé sur la confiance suppose compétence, objectifs clairs et convenus, et motivation. Des revues régulières demeurent pour détecter tôt les risques.",
+    "question_fr": "Quelles TROIS conditions doivent être réunies pour qu'un contrôle fondé sur la confiance fonctionne ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Le manager est sûr que le salarié a les connaissances et compétences",
+      "L'objectif est clair et convenu entre les deux parties",
+      "Le salarié est motivé pour faire preuve d'initiative afin d'atteindre l'objectif",
+      "Toutes les revues et tous les comptes rendus sont supprimés",
+      "Chaque tâche est étroitement supervisée en personne"
+    ]
+  },
+  {
+    "id": "e2-ch06-007",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Management by exception",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company compares actual results with budget each month and managers focus only on the large variances.\nWhich control concept does this illustrate?",
+    "options": [
+      "Self-control",
+      "Clan control",
+      "Direct supervision",
+      "Management by exception"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Control systems that compare actuals with budget allow managers to identify and focus on areas where performance is not as expected, which is management by exception.",
+    "explanation_fr": "Les systèmes comparant réel et budget permettent de repérer et de traiter les zones qui s'écartent de l'attendu : c'est le management par exception.",
+    "question_fr": "Une entreprise compare chaque mois les résultats réels au budget et les managers ne se concentrent que sur les écarts importants.\nQuel concept de contrôle cela illustre-t-il ?",
+    "options_fr": [
+      "Auto-contrôle",
+      "Contrôle clanique",
+      "Supervision directe",
+      "Management par exception"
+    ]
+  },
+  {
+    "id": "e2-ch06-008",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Performance appraisal",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In the TARA appraisal process (Targets, Actual results, Review, Action plan), at which stage do manager and employee agree the targets for the coming period?",
+    "options": [
+      "Targets",
+      "Actual results monitored",
+      "Action plan",
+      "Review"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "The action plan stage follows the review interview: manager and employee agree new targets for the coming period. Targets must be understood and agreed by the employee for buy-in.",
+    "explanation_fr": "Le plan d'action suit l'entretien de revue : manager et salarié conviennent de nouveaux objectifs. Les objectifs doivent être compris et acceptés par le salarié.",
+    "trap": "Targets : c'est l'étape initiale de définition, pas l'accord sur la période suivante après revue.",
+    "question_fr": "Dans le processus d'évaluation TARA (Targets, Actual results, Review, Action plan), à quelle étape manager et salarié conviennent-ils des objectifs de la période suivante ?",
+    "options_fr": [
+      "Objectifs (targets)",
+      "Suivi des résultats réels",
+      "Plan d'action (action plan)",
+      "Revue (review)"
+    ]
+  },
+  {
+    "id": "e2-ch06-009",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Performance appraisal",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under which appraisal approach are staff given confidential, anonymous opportunities to assess their manager and colleagues as well as being assessed by their manager?",
+    "options": [
+      "Ranking system",
+      "360 approach",
+      "Unstructured format",
+      "Self-rating"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The 360 approach allows more participation: the individual also appraises the manager and sometimes colleagues, giving senior management a fuller picture and encouraging teamwork.",
+    "explanation_fr": "L'approche à 360 degrés accroît la participation : le salarié évalue aussi le manager et parfois ses collègues, ce qui donne une vision plus complète.",
+    "question_fr": "Dans quelle approche d'évaluation le personnel peut-il évaluer, de façon confidentielle et anonyme, son manager et ses collègues, en plus d'être évalué par son manager ?",
+    "options_fr": [
+      "Système de notation par classement (ranking system)",
+      "Approche à 360 degrés",
+      "Format non structuré",
+      "Auto-évaluation (self-rating)"
+    ]
+  },
+  {
+    "id": "e2-ch06-010",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Performance appraisal",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which appraisal approach uses an essay or short-answer narrative to capture all aspects of performance rather than only pre-agreed targets?",
+    "options": [
+      "Unstructured format",
+      "Ranking system",
+      "360 approach",
+      "Self-rating"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The unstructured format is open-ended and all-encompassing. The ranking system compares performance with agreed targets, usually on a scale such as 1 to 5.",
+    "explanation_fr": "Le format non structuré est ouvert et exhaustif. Le système par classement compare la performance aux objectifs convenus, souvent sur une échelle de 1 à 5.",
+    "question_fr": "Quelle approche d'évaluation utilise un récit rédigé (rédaction ou réponses courtes) pour saisir tous les aspects de la performance plutôt que les seuls objectifs préalablement convenus ?",
+    "options_fr": [
+      "Format non structuré",
+      "Système de notation par classement",
+      "Approche à 360 degrés",
+      "Auto-évaluation"
+    ]
+  },
+  {
+    "id": "e2-ch06-011",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Performance appraisal",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE are benefits of a performance appraisal system to the ORGANISATION?",
+    "options": [
+      "A fair process for reward decisions",
+      "Help in identifying training needs",
+      "A basis for HR planning",
+      "A guarantee that every employee will be promoted",
+      "Removing the need for regular feedback during the year"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Appraisal helps assess competence, informs training needs, supports fair rewards, improves communication, links targets to corporate objectives and provides a basis for HR planning. It guarantees no promotion and does not replace ongoing feedback.",
+    "explanation_fr": "L'évaluation aide à mesurer la compétence, cerner les besoins de formation, fonder des récompenses équitables et planifier les RH. Elle ne garantit pas de promotion et ne remplace pas le feedback continu.",
+    "question_fr": "Lesquels sont des avantages d'un système d'évaluation de la performance pour l'ORGANISATION ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Un processus équitable pour les décisions de récompense",
+      "Une aide à l'identification des besoins de formation",
+      "Une base pour la planification des ressources humaines",
+      "La garantie que chaque salarié sera promu",
+      "La suppression du besoin de retours réguliers pendant l'année"
+    ]
+  },
+  {
+    "id": "e2-ch06-012",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Performance appraisal",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company holds appraisal interviews only once a year. They are often confrontational, treated as a paper exercise, and out of date by the time they are held.\nWhich remedy fits the barriers to effective appraisal described?",
+    "options": [
+      "Abolish appraisal altogether",
+      "Make the interview longer but keep it annual",
+      "Add follow-up and feedback, recorded agreement on training, and alternative methods such as self-rating or 360",
+      "Let managers decide ratings without discussion"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Barriers can be overcome by commitment from all parties, a system of follow-up and feedback, recorded agreements on training and alternative methods like self-rating or 360.",
+    "explanation_fr": "On surmonte les obstacles par l'engagement de tous, un système de suivi et de retour, des accords consignés sur la formation et des méthodes alternatives.",
+    "question_fr": "Une entreprise ne tient d'entretiens d'évaluation qu'une fois par an. Ils sont souvent conflictuels, traités comme une formalité papier et dépassés lorsqu'ils ont lieu.\nQuel remède correspond aux obstacles décrits à une évaluation efficace ?",
+    "options_fr": [
+      "Supprimer complètement l'évaluation",
+      "Allonger l'entretien tout en le gardant annuel",
+      "Ajouter un suivi et un retour d'information, consigner l'accord sur la formation et recourir à d'autres méthodes comme l'auto-évaluation ou le 360",
+      "Laisser les managers fixer les notes sans discussion"
+    ]
+  },
+  {
+    "id": "e2-ch06-013",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Rewards",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A graphic designer says her best reward is the satisfaction of completing a challenging project and being trusted with higher-level decisions.\nHow is this type of reward classified and to which Herzberg group does it link?",
+    "options": [
+      "Extrinsic, linked to hygiene factors",
+      "Intrinsic, linked to motivators",
+      "Extrinsic, linked to motivators",
+      "Intrinsic, linked to hygiene factors"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Intrinsic rewards arise from the job itself (satisfaction, responsibility) and tie into Herzberg's motivators. Extrinsic rewards (pay, benefits, conditions) are decided by others and link to hygiene factors.",
+    "explanation_fr": "Les récompenses intrinsèques viennent du travail lui-même et correspondent aux motivateurs de Herzberg. Les extrinsèques (salaire, avantages, conditions) dépendent d'autrui et correspondent à l'hygiène.",
+    "question_fr": "Une graphiste dit que sa meilleure récompense est la satisfaction d'achever un projet exigeant et de se voir confier des décisions de plus haut niveau.\nComment classer ce type de récompense et à quel groupe de Herzberg est-elle liée ?",
+    "options_fr": [
+      "Extrinsèque, liée aux facteurs d'hygiène",
+      "Intrinsèque, liée aux motivateurs",
+      "Extrinsèque, liée aux motivateurs",
+      "Intrinsèque, liée aux facteurs d'hygiène"
+    ]
+  },
+  {
+    "id": "e2-ch06-014",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Rewards",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Sales staff on a fixed salary also receive a payment equal to 3% of the total sales they make.\nWhich incentive scheme is this?",
+    "options": [
+      "Commission",
+      "Piecework",
+      "Profit sharing",
+      "Performance related pay"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Commission is paid on individual performance, typically to salaried sales staff, as a proportion of sales. Piecework relates to pace of work, profit sharing to company profitability.",
+    "explanation_fr": "La commission est versée selon la performance individuelle, typiquement aux commerciaux salariés, en proportion des ventes.",
+    "trap": "PRP : proche, mais la PRP lie une partie de la paie à la performance globale de l'entreprise.",
+    "question_fr": "Des commerciaux salariés perçoivent en plus de leur fixe une somme égale à 3 % du total des ventes qu'ils réalisent.\nDe quel dispositif d'incitation s'agit-il ?",
+    "options_fr": [
+      "Commission",
+      "Travail aux pièces (piecework)",
+      "Participation aux bénéfices (profit sharing)",
+      "Rémunération liée à la performance (PRP)"
+    ]
+  },
+  {
+    "id": "e2-ch06-015",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Rewards",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "What is a possible drawback of a group bonus scheme?",
+    "options": [
+      "It discourages teamwork entirely",
+      "It can never be linked to targets",
+      "It is always a permanent, continual payment",
+      "It may cause conflict if some members are seen to be doing less work than others"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Group bonuses can help the team pull together, but conflict may arise if some members are seen to contribute less. Bonuses are usually one-off, unlike performance related pay.",
+    "explanation_fr": "Les primes collectives peuvent souder l'équipe, mais des conflits surgissent si certains semblent moins contribuer. Les primes sont ponctuelles, contrairement à la PRP.",
+    "question_fr": "Quel inconvénient possible présente un système de prime collective ?",
+    "options_fr": [
+      "Il décourage totalement le travail d'équipe",
+      "Il ne peut jamais être lié à des objectifs",
+      "Il s'agit toujours d'un paiement permanent et continu",
+      "Il peut créer des conflits si certains membres semblent travailler moins que les autres"
+    ]
+  },
+  {
+    "id": "e2-ch06-016",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Target setting",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "To be acceptable to the people measured, which TWO of the following must a target be seen as?",
+    "options": [
+      "Controllable by the person measured",
+      "Achievable",
+      "Based only on financial measures",
+      "Set without consulting the employee"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "A target should be fair, measurable, achievable and controllable by those being measured. Jobs have many dimensions (volume, quality, knowledge, skills), so targets are not only financial.",
+    "explanation_fr": "Une cible doit être équitable, mesurable, réalisable et contrôlable par les personnes évaluées. Les postes ont plusieurs dimensions : les cibles ne sont pas seulement financières.",
+    "question_fr": "Pour être acceptable par les personnes évaluées, lesquels des critères suivants une cible doit-elle remplir ? Sélectionnez les DEUX bonnes réponses.",
+    "options_fr": [
+      "Contrôlable par la personne évaluée",
+      "Réalisable",
+      "Fondée uniquement sur des mesures financières",
+      "Fixée sans consulter le salarié"
+    ]
+  },
+  {
+    "id": "e2-ch06-017",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Management by Objectives",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which description best fits Drucker's Management by Objectives (MBO)?",
+    "options": [
+      "A system of direct supervision of every task",
+      "A control strategy focusing on outputs, with measurable objectives, individual goals integrated with the corporate plan, and regular review",
+      "A reward scheme linking pay to profit",
+      "A method of dividing the organisation into cost centres"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "MBO states objectives in measurable terms so deviations show early, integrates individual goals with the corporate plan, and involves ongoing goal setting and review at all levels.",
+    "explanation_fr": "Le MBO exprime les objectifs en termes mesurables pour repérer tôt les écarts, intègre objectifs individuels et plan d'entreprise, avec fixation et revue continues.",
+    "question_fr": "Quelle description correspond le mieux au management par objectifs (MBO) de Drucker ?",
+    "options_fr": [
+      "Un système de supervision directe de chaque tâche",
+      "Une stratégie de contrôle centrée sur les résultats, avec des objectifs mesurables, des objectifs individuels intégrés au plan de l'entreprise et une revue régulière",
+      "Un système de récompense liant la paie au profit",
+      "Une méthode de découpage de l'organisation en centres de coûts"
+    ]
+  },
+  {
+    "id": "e2-ch06-018",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Management by Objectives",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following are among Drucker's eight key objectives?",
+    "options": [
+      "Profitability",
+      "Productivity",
+      "Public responsibility",
+      "Brand loyalty",
+      "Customer satisfaction"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Drucker's eight: profitability, innovation, market standing, productivity, financial and physical resources, managerial performance and development, worker performance and attitude, public responsibility.",
+    "explanation_fr": "Les huit objectifs : rentabilité, innovation, position de marché, productivité, ressources financières et physiques, performance des managers, performance et attitude des salariés, responsabilité publique.",
+    "trap": "Satisfaction des clients : intuitive, mais absente de la liste de Drucker.",
+    "question_fr": "Lesquels des éléments suivants figurent parmi les huit objectifs clés de Drucker ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Rentabilité",
+      "Productivité",
+      "Responsabilité publique",
+      "Fidélité à la marque",
+      "Satisfaction des clients"
+    ]
+  },
+  {
+    "id": "e2-ch06-019",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Balanced scorecard",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following lists gives the four perspectives of Kaplan and Norton's balanced scorecard?",
+    "options": [
+      "Financial, product, people, planning",
+      "Customer, employee, supplier, shareholder",
+      "Profit, quality, time, cost",
+      "Financial, customer, internal business process, learning and growth"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The four perspectives are financial, customer, internal business process and learning and growth. Measures should link to strategic objectives and can be cascaded to departments and individuals.",
+    "explanation_fr": "Les quatre perspectives : financière, client, processus internes, apprentissage et croissance. Les mesures doivent être liées à la stratégie et déclinables par service et individu.",
+    "question_fr": "Laquelle des listes suivantes donne les quatre perspectives du tableau de bord prospectif (balanced scorecard) de Kaplan et Norton ?",
+    "options_fr": [
+      "Financière, produit, personnel, planification",
+      "Client, salarié, fournisseur, actionnaire",
+      "Profit, qualité, délai, coût",
+      "Financière, client, processus internes, apprentissage et croissance"
+    ]
+  },
+  {
+    "id": "e2-ch06-020",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Balanced scorecard",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company tracks the number of training hours per employee and the rate at which staff suggestions are adopted.\nUnder which balanced scorecard perspective do these measures belong?",
+    "options": [
+      "Financial",
+      "Customer",
+      "Learning and growth",
+      "Internal business process"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Learning and growth asks how the organisation sustains its ability to change and improve: skills, training, innovation and culture.",
+    "explanation_fr": "Apprentissage et croissance : comment l'organisation maintient sa capacité à changer et à s'améliorer (compétences, formation, innovation, culture).",
+    "question_fr": "Une entreprise suit le nombre d'heures de formation par salarié et le taux d'adoption des suggestions du personnel.\nÀ quelle perspective du tableau de bord prospectif ces mesures appartiennent-elles ?",
+    "options_fr": [
+      "Financière",
+      "Client",
+      "Apprentissage et croissance",
+      "Processus internes"
+    ]
+  },
+  {
+    "id": "e2-ch06-021",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Balanced scorecard",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Which of the following is a recognised drawback of the balanced scorecard?",
+    "options": [
+      "It relies exclusively on short-term financial measures",
+      "Measures may give conflicting signals and it provides no single overall measure like ROCE",
+      "It cannot include non-financial measures",
+      "It cannot be cascaded to departments"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Drawbacks: no single overall view of performance, no clear link to shareholder analysis, possibly conflicting signals and a substantial cultural shift to implement. Avoiding short-termism is a benefit, not a drawback.",
+    "explanation_fr": "Inconvénients : pas de vue d'ensemble unique, pas de lien clair avec l'analyse actionnariale, signaux possiblement contradictoires, changement culturel important.",
+    "trap": "Le recours exclusif aux mesures financières de court terme : c'est ce que le tableau de bord corrige.",
+    "question_fr": "Lequel des éléments suivants est un inconvénient reconnu du tableau de bord prospectif ?",
+    "options_fr": [
+      "Il repose exclusivement sur des mesures financières de court terme",
+      "Les mesures peuvent donner des signaux contradictoires et il n'offre pas de mesure globale unique comme le ROCE",
+      "Il ne peut pas inclure de mesures non financières",
+      "Il ne peut pas être décliné par service"
+    ]
+  },
+  {
+    "id": "e2-ch06-022",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Coaching and mentoring",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "How does coaching differ from mentoring?",
+    "options": [
+      "Coaching focuses on specific objectives within a defined time, to improve someone already competent; mentoring is a broader supportive relationship, usually with someone who is not the line manager",
+      "Coaching is always done by an external consultant; mentoring is always done by the line manager",
+      "Coaching deals only with career goals; mentoring deals only with technical skills",
+      "There is no difference"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Coaching: one-to-one, in the working situation, usually by a senior person or manager, aimed at specific objectives. Mentoring: a mentor is typically an impartial role model with no direct reporting responsibility.",
+    "explanation_fr": "Coaching : en tête-à-tête, en situation de travail, souvent par un supérieur, sur des objectifs précis. Mentorat : le mentor est un modèle impartial, sans lien hiérarchique direct.",
+    "question_fr": "En quoi le coaching diffère-t-il du mentorat (mentoring) ?",
+    "options_fr": [
+      "Le coaching vise des objectifs précis dans un temps défini, pour améliorer une personne déjà compétente ; le mentorat est une relation de soutien plus large, généralement avec quelqu'un qui n'est pas le supérieur hiérarchique",
+      "Le coaching est toujours assuré par un consultant externe ; le mentorat par le supérieur hiérarchique",
+      "Le coaching ne traite que des objectifs de carrière ; le mentorat que des compétences techniques",
+      "Il n'y a aucune différence"
+    ]
+  },
+  {
+    "id": "e2-ch06-023",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Coaching and mentoring",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A mentor is normally the mentee's direct line manager.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A mentor is typically from the same function but unusual as a direct line manager, which allows an impartial, trust-based relationship rather than one based on authority.",
+    "explanation_fr": "Le mentor vient souvent de la même fonction mais est rarement le supérieur direct, ce qui permet une relation impartiale fondée sur la confiance plutôt que sur l'autorité.",
+    "question_fr": "Un mentor est normalement le supérieur hiérarchique direct du mentoré.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch06-024",
+    "subject": "E2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Coaching and mentoring",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which is a benefit of coaching to the ORGANISATION?",
+    "options": [
+      "It replaces the need for performance targets",
+      "It removes the need to recruit externally",
+      "It increases employee engagement, which improves organisational performance",
+      "It makes extrinsic rewards unnecessary"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Coaching empowers individuals, improves performance, raises engagement, helps identify potential and shows commitment to development, aiding recruitment and retention.",
+    "explanation_fr": "Le coaching responsabilise, améliore la performance, accroît l'engagement, révèle le potentiel et montre l'engagement de l'entreprise pour le développement, ce qui aide recrutement et rétention.",
+    "question_fr": "Quel est un avantage du coaching pour l'ORGANISATION ?",
+    "options_fr": [
+      "Il remplace le besoin d'objectifs de performance",
+      "Il supprime le besoin de recruter à l'extérieur",
+      "Il accroît l'engagement des salariés, ce qui améliore la performance de l'organisation",
+      "Il rend inutiles les récompenses extrinsèques"
+    ]
+  }
+]

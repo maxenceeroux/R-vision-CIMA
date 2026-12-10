@@ -1,0 +1,1385 @@
+{
+ "subject": "P2",
+ "chapter": 5,
+ "section": "B",
+ "title": "The investment decision-making process",
+ "title_fr": "Le processus de décision d'investissement",
+ "lessons": [
+  {
+   "id": "p2-ch05-l1",
+   "title": "NPV in 5 minutes",
+   "title_fr": "La VAN en 5 minutes",
+   "objective_fr": "Calculer et interpréter une VAN, situer l'étape dans le processus d'investissement.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "Would you rather receive $1,000 today or $1,000 in one year, if both are certain?",
+     "question_fr": "Préférez-vous recevoir 1 000 $ aujourd'hui ou 1 000 $ dans un an, si les deux sont certains ?",
+     "options": [
+      "Today",
+      "In one year",
+      "No difference",
+      "Impossible to say"
+     ],
+     "options_fr": [
+      "Aujourd'hui",
+      "Dans un an",
+      "Aucune différence",
+      "Impossible à dire"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "Money today can be invested, and inflation and risk erode future money. This is the time value of money.",
+     "explanation_fr": "L'argent d'aujourd'hui peut être placé, et l'inflation et le risque érodent l'argent futur : c'est la valeur temps de l'argent."
+    },
+    {
+     "type": "concept",
+     "title": "Time value of money",
+     "title_fr": "La valeur temps de l'argent",
+     "body_md": "$1 today is worth more than $1 later: interest, inflation and risk. To compare cash flows we **discount** them to today's value:\n\n**PV = cash flow x (1 + r)^-n**, or cash flow x discount factor from tables.\n\nConventions: cash flows occur at **year end**; **T0** = now.",
+     "body_fr_md": "1 $ aujourd'hui vaut plus que 1 $ plus tard : intérêt, inflation, risque. Pour comparer, on actualise : VA = flux x (1 + r)^-n, ou flux x facteur d'actualisation lu dans les tables. Conventions : flux en fin d'année ; T0 = maintenant.",
+     "key_terms": [
+      {
+       "en": "Discount factor",
+       "fr": "facteur d'actualisation"
+      },
+      {
+       "en": "Time value of money",
+       "fr": "valeur temps de l'argent"
+      }
+     ],
+     "analogy_fr": "Une baguette de pain aujourd'hui vaut mieux qu'une promesse de baguette dans un an."
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "What is the present value of $5,000 received in 2 years, discounted at 10% (DF year 2 = 0.826)?",
+     "question_fr": "Quelle est la valeur actuelle de 5 000 $ reçus dans 2 ans, actualisés à 10 % (FA année 2 = 0,826) ?",
+     "answer": [
+      4130
+     ],
+     "tolerance": 0,
+     "explanation_en": "5,000 x 0.826 = $4,130.",
+     "explanation_fr": "5 000 x 0,826 = 4 130 $.",
+     "unit": "$"
+    },
+    {
+     "type": "concept",
+     "title": "The NPV rule",
+     "title_fr": "La règle de la VAN",
+     "body_md": "**NPV = sum of discounted relevant cash flows (including the outlay at T0).**\n\n- NPV > 0: accept; it adds wealth to shareholders.\n- NPV < 0: reject.\n\nNPV is the **best** method: it uses all cash flows, the time value of money, and gives an absolute increase in wealth. Use the cost of capital as the discount rate.",
+     "body_fr_md": "VAN = somme des flux pertinents actualisés (y compris la dépense initiale en T0). VAN > 0 : accepter, la richesse des actionnaires augmente. VAN < 0 : rejeter. C'est la meilleure méthode : elle utilise tous les flux, tient compte du temps, et mesure un gain absolu. Taux d'actualisation = coût du capital.",
+     "key_terms": [
+      {
+       "en": "Net present value (NPV)",
+       "fr": "valeur actuelle nette (VAN)"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "truefalse",
+     "question": "A project with a negative NPV at the cost of capital should be accepted if its payback is short.",
+     "question_fr": "Un projet à VAN négative au coût du capital doit être accepté si son délai de récupération est court.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "options_fr": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "NPV is the decision rule: a negative NPV destroys wealth.",
+     "explanation_fr": "La VAN est la règle de décision : une VAN négative détruit de la richesse."
+    },
+    {
+     "type": "worked",
+     "title": "Computing an NPV",
+     "title_fr": "Calculer une VAN",
+     "context_md": "Outlay $30,000 at T0. Inflows: T1 $10,000; T2 $12,000; T3 $14,000; T4 $8,000. Cost of capital 8%. Discount factors: 0.926, 0.857, 0.794, 0.735.",
+     "context_fr_md": "Dépense 30 000 $ en T0. Flux : T1 10 000 ; T2 12 000 ; T3 14 000 ; T4 8 000 $. Coût du capital 8 %. Facteurs : 0,926 ; 0,857 ; 0,794 ; 0,735.",
+     "rows": [
+      {
+       "label": "PV of T1",
+       "label_fr": "VA de T1",
+       "formula": "10,000 x 0.926",
+       "value": 9260,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PV of T2",
+       "label_fr": "VA de T2",
+       "formula": "12,000 x 0.857",
+       "value": 10284,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PV of T3",
+       "label_fr": "VA de T3",
+       "formula": "14,000 x 0.794",
+       "value": 11116,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PV of T4",
+       "label_fr": "VA de T4",
+       "formula": "8,000 x 0.735",
+       "value": 5880,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "NPV",
+       "label_fr": "VAN",
+       "formula": "36,540 - 30,000",
+       "value": 6540,
+       "unit": "$",
+       "explain_fr": "Somme des VA moins la dépense : positive, accepter.",
+       "blank": false,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: a smaller project",
+     "title_fr": "À vous : un projet plus petit",
+     "context_md": "Outlay $20,000. Inflows: T1 $7,000; T2 $9,000; T3 $9,000. Cost of capital 10%. Factors: 0.909, 0.826, 0.751.",
+     "context_fr_md": "Dépense 20 000 $. Flux : T1 7 000 ; T2 9 000 ; T3 9 000 $. Coût du capital 10 %. Facteurs : 0,909 ; 0,826 ; 0,751.",
+     "rows": [
+      {
+       "label": "PV of T1",
+       "label_fr": "VA de T1",
+       "formula": "7,000 x 0.909",
+       "value": 6363,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PV of T2",
+       "label_fr": "VA de T2",
+       "formula": "9,000 x 0.826",
+       "value": 7434,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "PV of T3",
+       "label_fr": "VA de T3",
+       "formula": "9,000 x 0.751",
+       "value": 6759,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "NPV",
+       "label_fr": "VAN",
+       "formula": "20,556 - 20,000",
+       "value": 556,
+       "unit": "$",
+       "explain_fr": "Légèrement positive.",
+       "blank": true,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "concept",
+     "title": "The investment process",
+     "title_fr": "Le processus d'investissement",
+     "body_md": "Objectives → search for opportunities → data on future environments → evaluate alternatives → approval (capital expenditure committee) → implementation → **post-completion audit**.\n\nAppraisal (NPV) is only one step: strategy and monitoring matter too.",
+     "body_fr_md": "Objectifs → recherche d'opportunités → données sur l'environnement futur → évaluation des options → approbation (comité des investissements) → mise en œuvre → audit post-réalisation. L'évaluation par la VAN n'est qu'une étape : la stratégie et le suivi comptent aussi."
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Fennel Dairy. A new packing line needs $30,000 now and gives inflows of $10,000, $12,000, $14,000 and $8,000 over 4 years. The cost of capital is 8% and the NPV is $6,540. The finance director says: 'Payback is 2.6 years, too slow.'",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Fennel Dairy. Une nouvelle ligne de conditionnement coûte 30 000 $ maintenant et rapporte 10 000, 12 000, 14 000 et 8 000 $ sur 4 ans. Coût du capital 8 % ; VAN 6 540 $. Le directeur financier dit : « Récupération en 2,6 ans, c'est trop lent. »",
+     "qtype": "mcq",
+     "question": "What is the best response?",
+     "question_fr": "Quelle est la meilleure réponse ?",
+     "options": [
+      "Reject: payback is too long",
+      "Accept: positive NPV adds wealth; payback ignores later cash flows",
+      "Reject: NPV ignores risk",
+      "Accept only if IRR is 8%"
+     ],
+     "options_fr": [
+      "Rejeter : récupération trop longue",
+      "Accepter : VAN positive crée de la richesse ; le délai ignore les flux ultérieurs",
+      "Rejeter : la VAN ignore le risque",
+      "Accepter seulement si le TRI vaut 8 %"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "NPV is the preferred rule. Payback ignores the time value and flows after payback.",
+     "explanation_fr": "La VAN est la règle de référence. Le délai ignore la valeur temps et les flux après récupération."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "PV = cash flow x discount factor; T0 = now, flows at year end.",
+      "NPV = sum of PVs - outlay; accept if positive.",
+      "NPV is the best method: all cash flows, time value, absolute wealth.",
+      "Post-completion audit closes the investment process."
+     ],
+     "bullets_fr": [
+      "VA = flux x facteur ; T0 = maintenant, flux en fin d'année.",
+      "VAN = somme des VA - dépense ; accepter si positive.",
+      "La VAN est la meilleure méthode : tous les flux, valeur temps, richesse absolue.",
+      "L'audit post-réalisation clôt le processus."
+     ],
+     "trap_fr": "Piège : n'oubliez pas d'inclure la dépense en T0, non actualisée."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Outlay $10,000; one inflow of $12,000 at T1; cost of capital 10% (DF 0.909). NPV?",
+       "question_fr": "Dépense 10 000 $ ; un flux de 12 000 $ en T1 ; coût du capital 10 % (FA 0,909). VAN ?",
+       "answer": [
+        908
+       ],
+       "tolerance": 0,
+       "explanation_en": "12,000 x 0.909 = 10,908; minus 10,000 = $908.",
+       "explanation_fr": "12 000 x 0,909 = 10 908 ; moins 10 000 = 908 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "mcq",
+       "question": "When NPV equals zero, the project...",
+       "question_fr": "Quand la VAN est nulle, le projet...",
+       "options": [
+        "earns exactly the cost of capital",
+        "loses money",
+        "has infinite return",
+        "has no cash flows"
+       ],
+       "options_fr": [
+        "rapporte exactement le coût du capital",
+        "perd de l'argent",
+        "a un rendement infini",
+        "n'a pas de flux"
+       ],
+       "answer": [
+        0
+       ],
+       "explanation_en": "NPV = 0 means return equals the cost of capital (IRR = cost of capital).",
+       "explanation_fr": "VAN = 0 : rendement égal au coût du capital (TRI = coût du capital)."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "Cash flows are normally assumed to occur at the start of each year.",
+       "question_fr": "Les flux sont normalement supposés survenir en début d'année.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Year end, except the outlay at T0.",
+       "explanation_fr": "En fin d'année, sauf la dépense en T0."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch05-l2",
+   "title": "Annuities and perpetuities",
+   "title_fr": "Annuités et perpétuités",
+   "objective_fr": "Actualiser des flux constants, y compris ceux qui commencent plus tard.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "An asset pays $5,000 a year forever, first payment in one year, at 10%. Roughly what is it worth today?",
+     "question_fr": "Un actif verse 5 000 $ par an à perpétuité, premier versement dans un an, à 10 %. Quelle est approximativement sa valeur aujourd'hui ?",
+     "options": [
+      "$5,000",
+      "$50,000",
+      "$500,000",
+      "$55,000"
+     ],
+     "options_fr": [
+      "5 000 $",
+      "50 000 $",
+      "500 000 $",
+      "55 000 $"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Perpetuity = flow / r = 5,000 / 0.10 = $50,000.",
+     "explanation_fr": "Perpétuité = flux / r = 5 000 / 0,10 = 50 000 $."
+    },
+    {
+     "type": "concept",
+     "title": "Annuities",
+     "title_fr": "Annuités",
+     "body_md": "An **annuity** is a constant flow each year. Use the **annuity factor (AF)** = sum of the discount factors:\n\n**PV = annual flow x AF**\n\nAF at 10%, years 1-4 = 0.909 + 0.826 + 0.751 + 0.683 = 3.169.\n\nAnnuity from year a to b: **AF(1 to b) - AF(1 to a-1)**.",
+     "body_fr_md": "Annuité = flux constant chaque année. On utilise le facteur d'annuité (FA) = somme des facteurs d'actualisation : VA = flux annuel x FA. FA à 10 %, années 1-4 = 3,169. Annuité des années a à b : FA(1 à b) - FA(1 à a-1).",
+     "key_terms": [
+      {
+       "en": "Annuity factor",
+       "fr": "facteur d'annuité"
+      },
+      {
+       "en": "Annuity",
+       "fr": "annuité"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "AF (years 1-6) at 10% is 4.355 and AF (years 1-2) is 1.736. What is the AF for years 3 to 6?",
+     "question_fr": "FA (années 1-6) à 10 % = 4,355 et FA (années 1-2) = 1,736. Quel FA pour les années 3 à 6 ?",
+     "answer": [
+      2.619
+     ],
+     "tolerance": 0.001,
+     "explanation_en": "4.355 - 1.736 = 2.619.",
+     "explanation_fr": "4,355 - 1,736 = 2,619."
+    },
+    {
+     "type": "concept",
+     "title": "Perpetuities and delayed flows",
+     "title_fr": "Perpétuités et flux différés",
+     "body_md": "**Perpetuity from year 1: PV = flow / r.**\n\nIf the first flow is in year t, the formula gives the value at year **t-1**. Then discount that value back to T0 with the factor of year t-1.\n\nExample: $15,000 a year from year 4 at 10%: value at T3 = 150,000; PV = 150,000 x 0.751 = $112,650.",
+     "body_fr_md": "Perpétuité dès l'année 1 : VA = flux / r. Si le premier flux tombe l'année t, la formule donne la valeur à l'année t-1, qu'on actualise ensuite à T0 avec le facteur de l'année t-1. Exemple : 15 000 $ par an dès l'année 4 à 10 % : valeur en T3 = 150 000 ; VA = 150 000 x 0,751 = 112 650 $."
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "A perpetuity of $4,000 starts in year 5. At what date does 'flow / r' give its value?",
+     "question_fr": "Une perpétuité de 4 000 $ débute en année 5. À quelle date « flux / r » donne-t-il sa valeur ?",
+     "options": [
+      "T0",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "options_fr": [
+      "T0",
+      "T4",
+      "T5",
+      "T6"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "One year before the first flow: T4.",
+     "explanation_fr": "Un an avant le premier flux : T4."
+    },
+    {
+     "type": "worked",
+     "title": "Annuity NPV",
+     "title_fr": "VAN d'une annuité",
+     "context_md": "Outlay $28,000. Inflows $8,000 a year for years 1-5. Cost of capital 10%; AF(1-5) = 3.791.",
+     "context_fr_md": "Dépense 28 000 $. Flux de 8 000 $ par an pendant les années 1-5. Coût du capital 10 % ; FA(1-5) = 3,791.",
+     "rows": [
+      {
+       "label": "PV of the annuity",
+       "label_fr": "VA de l'annuité",
+       "formula": "8,000 x 3.791",
+       "value": 30328,
+       "unit": "$",
+       "explain_fr": "Flux annuel x FA.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "NPV",
+       "label_fr": "VAN",
+       "formula": "30,328 - 28,000",
+       "value": 2328,
+       "unit": "$",
+       "explain_fr": "Positive : accepter.",
+       "blank": false,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: a delayed perpetuity",
+     "title_fr": "À vous : une perpétuité différée",
+     "context_md": "Outlay $36,000. Inflows of $6,000 a year forever, starting in year 3. Cost of capital 12%; DF year 2 = 0.797.",
+     "context_fr_md": "Dépense 36 000 $. Flux de 6 000 $ par an à perpétuité, à partir de l'année 3. Coût du capital 12 % ; FA année 2 = 0,797.",
+     "rows": [
+      {
+       "label": "Value at T2",
+       "label_fr": "Valeur en T2",
+       "formula": "6,000 / 0.12",
+       "value": 50000,
+       "unit": "$",
+       "explain_fr": "Un an avant le premier flux.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PV at T0",
+       "label_fr": "VA en T0",
+       "formula": "50,000 x 0.797",
+       "value": 39850,
+       "unit": "$",
+       "explain_fr": "Actualisation sur 2 ans.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "NPV",
+       "label_fr": "VAN",
+       "formula": "39,850 - 36,000",
+       "value": 3850,
+       "unit": "$",
+       "explain_fr": "VA moins dépense.",
+       "blank": true,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Alder Hotels. A refurbishment costs $90,000 and brings $20,000 a year in extra profit from year 1 to year 6. The cost of capital is 10%; AF(1-6) is 4.355.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Alder Hotels. Une rénovation coûte 90 000 $ et rapporte 20 000 $ de profit supplémentaire par an des années 1 à 6. Coût du capital 10 % ; FA(1-6) = 4,355.",
+     "qtype": "numeric",
+     "question": "What is the NPV?",
+     "question_fr": "Quelle est la VAN ?",
+     "answer": [
+      -2900
+     ],
+     "tolerance": 0,
+     "explanation_en": "20,000 x 4.355 = 87,100; minus 90,000 = -$2,900. Reject.",
+     "explanation_fr": "20 000 x 4,355 = 87 100 ; moins 90 000 = -2 900 $. Rejeter.",
+     "unit": "$"
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Annuity PV = annual flow x AF.",
+      "Annuity from year a to b = AF(1 to b) - AF(1 to a-1).",
+      "Perpetuity PV = flow / r, valued one year before the first flow.",
+      "Then discount that value back to T0."
+     ],
+     "bullets_fr": [
+      "VA d'une annuité = flux x FA.",
+      "Années a à b : FA(1 à b) - FA(1 à a-1).",
+      "Perpétuité = flux / r, valeur un an avant le premier flux.",
+      "Puis actualiser cette valeur à T0."
+     ],
+     "trap_fr": "Piège : actualiser depuis un an AVANT le premier flux, pas depuis le premier."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Inflow $5,000 a year for years 1-4 at 10% (AF 3.169). PV?",
+       "question_fr": "Flux de 5 000 $ par an, années 1-4, à 10 % (FA 3,169). VA ?",
+       "answer": [
+        15845
+       ],
+       "tolerance": 0,
+       "explanation_en": "5,000 x 3.169 = $15,845.",
+       "explanation_fr": "5 000 x 3,169 = 15 845 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "numeric",
+       "question": "Perpetuity of $2,000 a year from year 1 at 8%. PV?",
+       "question_fr": "Perpétuité de 2 000 $ par an dès l'année 1 à 8 %. VA ?",
+       "answer": [
+        25000
+       ],
+       "tolerance": 0,
+       "explanation_en": "2,000 / 0.08 = $25,000.",
+       "explanation_fr": "2 000 / 0,08 = 25 000 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "mcq",
+       "question": "To value an annuity running from year 3 to year 7 you compute...",
+       "question_fr": "Pour une annuité des années 3 à 7 on calcule...",
+       "options": [
+        "AF(1-7) - AF(1-2)",
+        "AF(1-7) - AF(1-3)",
+        "AF(1-3)",
+        "AF(3-7) from year 3 tables"
+       ],
+       "options_fr": [
+        "FA(1-7) - FA(1-2)",
+        "FA(1-7) - FA(1-3)",
+        "FA(1-3)",
+        "FA(3-7) lu directement"
+       ],
+       "answer": [
+        0
+       ],
+       "explanation_en": "Subtract the years before the start: 1 to 2.",
+       "explanation_fr": "On retranche les années avant le début : 1 à 2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch05-l3",
+   "title": "IRR and MIRR",
+   "title_fr": "Le TRI et le TRI modifié",
+   "objective_fr": "Interpoler un TRI, calculer un TRI modifié et connaître leurs limites.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "A project has NPV +$4,000 at 10% and NPV -$200 at 15%. Where is the IRR likely to lie?",
+     "question_fr": "Un projet a une VAN de +4 000 $ à 10 % et de -200 $ à 15 %. Où se situe probablement le TRI ?",
+     "options": [
+      "Below 10%",
+      "Between 10% and 15%, close to 15%",
+      "Above 20%",
+      "Exactly 12.5%"
+     ],
+     "options_fr": [
+      "Sous 10 %",
+      "Entre 10 % et 15 %, près de 15 %",
+      "Au-dessus de 20 %",
+      "Exactement 12,5 %"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "IRR is where NPV = 0: between the rates, and NPV at 15% is nearly zero.",
+     "explanation_fr": "Le TRI est le taux où VAN = 0 : entre les deux, et la VAN à 15 % est presque nulle."
+    },
+    {
+     "type": "concept",
+     "title": "IRR",
+     "title_fr": "Le TRI",
+     "body_md": "**IRR** = the discount rate at which NPV = 0. Accept if **IRR > cost of capital**.\n\nInterpolation: **IRR ≈ L + [NL / (NL - NH)] x (H - L)**, with NL and NH the NPVs at the low and high rates. Add the **absolute** values in the denominator.\n\nLimits: several IRRs if the cash flows change sign more than once; ignores project size; assumes reinvestment at the IRR. If NPV and IRR conflict, follow NPV.",
+     "body_fr_md": "TRI = taux d'actualisation qui annule la VAN. Accepter si TRI > coût du capital. Interpolation : TRI ≈ L + [NL / (NL - NH)] x (H - L), NL et NH étant les VAN aux taux bas et haut ; on additionne les valeurs absolues au dénominateur. Limites : plusieurs TRI si les flux changent plusieurs fois de signe ; ignore la taille ; suppose un réinvestissement au TRI. En cas de conflit, on suit la VAN.",
+     "key_terms": [
+      {
+       "en": "Internal rate of return (IRR)",
+       "fr": "taux de rendement interne (TRI)"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "If NPV and IRR give conflicting rankings of mutually exclusive projects, which should you follow?",
+     "question_fr": "Si VAN et TRI donnent des classements contradictoires pour des projets exclusifs, lequel suivre ?",
+     "options": [
+      "IRR",
+      "NPV",
+      "Payback",
+      "The larger outlay"
+     ],
+     "options_fr": [
+      "Le TRI",
+      "La VAN",
+      "Le délai de récupération",
+      "La dépense la plus grande"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "NPV measures absolute wealth creation.",
+     "explanation_fr": "La VAN mesure la création de richesse absolue."
+    },
+    {
+     "type": "worked",
+     "title": "Interpolating an IRR",
+     "title_fr": "Interpoler un TRI",
+     "context_md": "Outlay $50,000; inflows T1 $20,000, T2 $22,000, T3 $24,000. At 10% NPV = +$4,376; at 15% NPV = -$176.",
+     "context_fr_md": "Dépense 50 000 $ ; flux T1 20 000, T2 22 000, T3 24 000 $. À 10 % VAN = +4 376 $ ; à 15 % VAN = -176 $.",
+     "rows": [
+      {
+       "label": "Gap between NPVs",
+       "label_fr": "Écart des VAN",
+       "formula": "4,376 - (-176)",
+       "value": 4552,
+       "unit": "$",
+       "explain_fr": "On additionne les valeurs absolues.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Fraction of the rate gap",
+       "label_fr": "Fraction de l'écart de taux",
+       "formula": "4,376 / 4,552",
+       "value": 0.9613,
+       "unit": "",
+       "explain_fr": "Position du zéro entre 10 % et 15 %.",
+       "blank": false,
+       "tolerance": 0.0005
+      },
+      {
+       "label": "IRR",
+       "label_fr": "TRI",
+       "formula": "10 + 0.9613 x 5",
+       "value": 14.8,
+       "unit": "%",
+       "explain_fr": "Environ 14,8 % : supérieur à un coût du capital de 10 %.",
+       "blank": false,
+       "tolerance": 0.1
+      }
+     ]
+    },
+    {
+     "type": "concept",
+     "title": "MIRR",
+     "title_fr": "Le TRI modifié",
+     "body_md": "**MIRR** fixes IRR's reinvestment problem: it assumes inflows are reinvested at the **cost of capital**.\n\n**MIRR = (terminal value of inflows / PV of outflows)^(1/n) - 1**\n\nTerminal value: compound each inflow forward to year n at the cost of capital. MIRR is always unique and shows the maximum cost of finance the project can bear. It does not replace NPV.",
+     "body_fr_md": "Le TRI modifié corrige le problème de réinvestissement : les flux sont réinvestis au coût du capital. TRIM = (valeur terminale des flux / VA des sorties)^(1/n) - 1. Valeur terminale : capitaliser chaque flux jusqu'à l'année n au coût du capital. Le TRIM est unique et donne le coût de financement maximal supportable. Il ne remplace pas la VAN.",
+     "key_terms": [
+      {
+       "en": "Modified IRR",
+       "fr": "TRI modifié"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "For an annuity project, outlay $24,000 and annual inflow $10,000 for 3 years. What annuity factor is looked up in the tables to find the IRR?",
+     "question_fr": "Projet à annuité : dépense 24 000 $, flux annuel 10 000 $ pendant 3 ans. Quel facteur d'annuité cherche-t-on dans les tables pour le TRI ?",
+     "answer": [
+      2.4
+     ],
+     "tolerance": 0.01,
+     "explanation_en": "AF = outlay / annual flow = 24,000 / 10,000 = 2.4. In the 3-year row, 2.4 is about 12%.",
+     "explanation_fr": "FA = dépense / flux annuel = 24 000 / 10 000 = 2,4. Sur la ligne 3 ans, 2,4 correspond à environ 12 %."
+    },
+    {
+     "type": "worked",
+     "title": "Computing a MIRR",
+     "title_fr": "Calculer un TRIM",
+     "context_md": "Outlay $16,000 at T0. Inflows: T1 $6,000; T2 $7,000; T3 $9,000. Cost of capital 8%.",
+     "context_fr_md": "Dépense 16 000 $ en T0. Flux : T1 6 000 ; T2 7 000 ; T3 9 000 $. Coût du capital 8 %.",
+     "rows": [
+      {
+       "label": "T1 flow compounded 2 years",
+       "label_fr": "Flux T1 capitalisé 2 ans",
+       "formula": "6,000 x 1.08^2",
+       "value": 6998.4,
+       "unit": "$",
+       "explain_fr": "Capitalisé jusqu'en T3.",
+       "blank": false,
+       "tolerance": 0.1
+      },
+      {
+       "label": "T2 flow compounded 1 year",
+       "label_fr": "Flux T2 capitalisé 1 an",
+       "formula": "7,000 x 1.08",
+       "value": 7560,
+       "unit": "$",
+       "explain_fr": "Capitalisé jusqu'en T3.",
+       "blank": true,
+       "tolerance": 0.1
+      },
+      {
+       "label": "Terminal value",
+       "label_fr": "Valeur terminale",
+       "formula": "6,998.4 + 7,560 + 9,000",
+       "value": 23558.4,
+       "unit": "$",
+       "explain_fr": "Somme au T3.",
+       "blank": true,
+       "tolerance": 0.1
+      },
+      {
+       "label": "MIRR",
+       "label_fr": "TRIM",
+       "formula": "(23,558.4 / 16,000)^(1/3) - 1",
+       "value": 13.8,
+       "unit": "%",
+       "explain_fr": "Racine cubique du ratio, moins 1.",
+       "blank": true,
+       "tolerance": 0.1
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Pinegrove Mining. Project X has NPV $5,000 and IRR 18%. Project Y has NPV $9,000 and IRR 14%. Cost of capital 10%. They are mutually exclusive.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Pinegrove Mining. Le projet X a une VAN de 5 000 $ et un TRI de 18 %. Y : VAN de 9 000 $ et TRI de 14 %. Coût du capital 10 %. Ils sont exclusifs.",
+     "qtype": "mcq",
+     "question": "Which should be chosen?",
+     "question_fr": "Lequel choisir ?",
+     "options": [
+      "X: higher IRR",
+      "Y: higher NPV",
+      "Neither",
+      "Both"
+     ],
+     "options_fr": [
+      "X : TRI plus élevé",
+      "Y : VAN plus élevée",
+      "Aucun",
+      "Les deux"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "For mutually exclusive projects, follow NPV: it measures the absolute wealth created.",
+     "explanation_fr": "Pour des projets exclusifs, on suit la VAN : richesse absolue créée."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "IRR = rate where NPV = 0; accept if above the cost of capital.",
+      "Interpolation: add the absolute NPVs in the denominator.",
+      "MIRR assumes reinvestment at the cost of capital and is unique.",
+      "In conflicts, follow NPV."
+     ],
+     "bullets_fr": [
+      "TRI = taux où VAN = 0 ; accepter s'il dépasse le coût du capital.",
+      "Interpolation : additionner les VAN en valeur absolue au dénominateur.",
+      "Le TRIM suppose un réinvestissement au coût du capital et est unique.",
+      "En cas de conflit, suivre la VAN."
+     ],
+     "trap_fr": "Piège : dénominateur = NL + |NH|, pas NL - |NH|."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "NPV at 8% is +$2,000 and at 12% is -$500. Estimate the IRR (%).",
+       "question_fr": "VAN à 8 % : +2 000 $ ; à 12 % : -500 $. Estimer le TRI (%).",
+       "answer": [
+        11.2
+       ],
+       "tolerance": 0.05,
+       "explanation_en": "8 + 2,000 / (2,000 + 500) x 4 = 8 + 3.2 = 11.2%.",
+       "explanation_fr": "8 + 2 000 / (2 000 + 500) x 4 = 8 + 3,2 = 11,2 %.",
+       "unit": "%"
+      },
+      {
+       "qtype": "mcq",
+       "question": "Which is a weakness of IRR?",
+       "question_fr": "Quelle est une faiblesse du TRI ?",
+       "options": [
+        "Considers time value",
+        "May give several answers if cash flows change sign more than once",
+        "Uses all cash flows",
+        "Is expressed in absolute dollars"
+       ],
+       "options_fr": [
+        "Tient compte du temps",
+        "Peut donner plusieurs réponses si les flux changent plusieurs fois de signe",
+        "Utilise tous les flux",
+        "S'exprime en dollars absolus"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Multiple sign changes can give multiple IRRs.",
+       "explanation_fr": "Plusieurs changements de signe peuvent donner plusieurs TRI."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "MIRR assumes reinvestment at the IRR.",
+       "question_fr": "Le TRIM suppose un réinvestissement au TRI.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "It assumes reinvestment at the cost of capital.",
+       "explanation_fr": "Il suppose un réinvestissement au coût du capital."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch05-l4",
+   "title": "Changing rates and non-annual periods",
+   "title_fr": "Taux variables et périodes non annuelles",
+   "objective_fr": "Construire des facteurs avec des taux variables et convertir des taux.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "The cost of capital is 8% in year 1, 10% in year 2 and 12% in year 3. Can you read the year 3 discount factor from the 12% column of the tables?",
+     "question_fr": "Le coût du capital est de 8 % en année 1, 10 % en année 2 et 12 % en année 3. Peut-on lire le facteur de l'année 3 dans la colonne 12 % des tables ?",
+     "options": [
+      "Yes",
+      "No, the factor must be built year by year",
+      "Yes, using the average rate",
+      "Only for the last year"
+     ],
+     "options_fr": [
+      "Oui",
+      "Non, il faut le construire année par année",
+      "Oui, avec le taux moyen",
+      "Seulement pour la dernière année"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "The tables assume one constant rate. With changing rates, chain the factors.",
+     "explanation_fr": "Les tables supposent un taux constant. Avec des taux variables, on enchaîne les facteurs."
+    },
+    {
+     "type": "concept",
+     "title": "Building the factors",
+     "title_fr": "Construire les facteurs",
+     "body_md": "**DF(n) = DF(n-1) / (1 + r of year n)**, with DF(0) = 1.\n\nWith 8%, 10%, 12%:\n- DF1 = 1 / 1.08 = 0.9259\n- DF2 = 0.9259 / 1.10 = 0.8417\n- DF3 = 0.8417 / 1.12 = 0.7515\n\nNever use the average of the rates.",
+     "body_fr_md": "FA(n) = FA(n-1) / (1 + taux de l'année n), avec FA(0) = 1. Avec 8 %, 10 %, 12 % : FA1 = 0,9259 ; FA2 = 0,8417 ; FA3 = 0,7515. Ne jamais utiliser la moyenne des taux."
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "The rate is 5% in year 1 and 7% in year 2. What is DF2? (4 decimals)",
+     "question_fr": "Le taux est 5 % en année 1 et 7 % en année 2. Quel est FA2 ? (4 décimales)",
+     "answer": [
+      0.8901
+     ],
+     "tolerance": 0.0005,
+     "explanation_en": "DF1 = 1/1.05 = 0.95238; DF2 = 0.95238 / 1.07 = 0.8901.",
+     "explanation_fr": "FA1 = 1/1,05 = 0,95238 ; FA2 = 0,95238 / 1,07 = 0,8901."
+    },
+    {
+     "type": "worked",
+     "title": "NPV with changing rates",
+     "title_fr": "VAN avec taux variables",
+     "context_md": "Outlay $28,000. Inflows $12,000 in each of years 1-3. Cost of capital: 8%, 10% and 12% in years 1, 2, 3.",
+     "context_fr_md": "Dépense 28 000 $. Flux de 12 000 $ chaque année 1-3. Coût du capital : 8 %, 10 %, 12 % en années 1, 2, 3.",
+     "rows": [
+      {
+       "label": "DF year 1",
+       "label_fr": "FA année 1",
+       "formula": "1 / 1.08",
+       "value": 0.9259,
+       "unit": "",
+       "explain_fr": "Premier facteur.",
+       "blank": false,
+       "tolerance": 0.0005
+      },
+      {
+       "label": "DF year 2",
+       "label_fr": "FA année 2",
+       "formula": "0.9259 / 1.10",
+       "value": 0.8418,
+       "unit": "",
+       "explain_fr": "On enchaîne.",
+       "blank": false,
+       "tolerance": 0.0005
+      },
+      {
+       "label": "DF year 3",
+       "label_fr": "FA année 3",
+       "formula": "0.8417 / 1.12",
+       "value": 0.7516,
+       "unit": "",
+       "explain_fr": "On enchaîne.",
+       "blank": false,
+       "tolerance": 0.0005
+      },
+      {
+       "label": "NPV",
+       "label_fr": "VAN",
+       "formula": "12,000 x 2.5192 - 28,000",
+       "value": 2231,
+       "unit": "$",
+       "explain_fr": "Somme des facteurs 2,5192 x 12 000 = 30 231.",
+       "blank": false,
+       "tolerance": 1
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: rates 5%, 7%, 9%",
+     "title_fr": "À vous : taux 5 %, 7 %, 9 %",
+     "context_md": "Outlay $30,000. Inflows $11,000 in each of years 1-3. Rates 5%, 7%, 9% in years 1, 2, 3.",
+     "context_fr_md": "Dépense 30 000 $. Flux de 11 000 $ chaque année 1-3. Taux 5 %, 7 %, 9 % en années 1, 2, 3.",
+     "rows": [
+      {
+       "label": "DF year 1",
+       "label_fr": "FA année 1",
+       "formula": "1 / 1.05",
+       "value": 0.9524,
+       "unit": "",
+       "explain_fr": "Premier facteur.",
+       "blank": true,
+       "tolerance": 0.0005
+      },
+      {
+       "label": "DF year 2",
+       "label_fr": "FA année 2",
+       "formula": "DF1 / 1.07",
+       "value": 0.8901,
+       "unit": "",
+       "explain_fr": "Enchaîner.",
+       "blank": true,
+       "tolerance": 0.0005
+      },
+      {
+       "label": "DF year 3",
+       "label_fr": "FA année 3",
+       "formula": "DF2 / 1.09",
+       "value": 0.8166,
+       "unit": "",
+       "explain_fr": "Enchaîner.",
+       "blank": true,
+       "tolerance": 0.0005
+      },
+      {
+       "label": "NPV",
+       "label_fr": "VAN",
+       "formula": "11,000 x (0.9524 + 0.8901 + 0.8166) - 30,000",
+       "value": -751,
+       "unit": "$",
+       "explain_fr": "Somme des facteurs 2,6591.",
+       "blank": true,
+       "tolerance": 2
+      }
+     ]
+    },
+    {
+     "type": "concept",
+     "title": "Non-annual periods",
+     "title_fr": "Périodes non annuelles",
+     "body_md": "Do **not** divide an annual rate by 12. Use compounding:\n- Monthly rate = (1 + annual)^(1/12) - 1. For 12%: 0.949%, not 1%.\n- Annual rate from quarterly = (1 + quarterly)^4 - 1. For 3% a quarter: 12.55%.\n\nThen discount with the number of **periods**, not years.",
+     "body_fr_md": "Ne divisez pas un taux annuel par 12. Utilisez la capitalisation : taux mensuel = (1 + annuel)^(1/12) - 1 (pour 12 % : 0,949 %, pas 1 %). Taux annuel à partir du trimestriel = (1 + trimestriel)^4 - 1 (3 % par trimestre : 12,55 %). Puis actualiser avec le nombre de périodes."
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "What annual rate is equivalent to 2% per quarter? (%, 2 decimals)",
+     "question_fr": "Quel taux annuel équivaut à 2 % par trimestre ? (%, 2 décimales)",
+     "answer": [
+      8.24
+     ],
+     "tolerance": 0.01,
+     "explanation_en": "1.02^4 - 1 = 0.0824 = 8.24%.",
+     "explanation_fr": "1,02^4 - 1 = 0,0824 = 8,24 %.",
+     "unit": "%"
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Sable Telecom. A project has monthly cash flows. The finance team uses 12% / 12 = 1% a month.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Sable Telecom. Un projet génère des flux mensuels. L'équipe finance utilise 12 % / 12 = 1 % par mois.",
+     "qtype": "mcq",
+     "question": "What is wrong?",
+     "question_fr": "Qu'est-ce qui ne va pas ?",
+     "options": [
+      "Nothing",
+      "The monthly rate should be 1.12^(1/12) - 1 = 0.949%",
+      "The monthly rate should be 12%",
+      "The rate should be 1.2%"
+     ],
+     "options_fr": [
+      "Rien",
+      "Le taux mensuel doit être 1,12^(1/12) - 1 = 0,949 %",
+      "Le taux mensuel doit être 12 %",
+      "Le taux doit être 1,2 %"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Equivalent rates are based on compounding.",
+     "explanation_fr": "Les taux équivalents reposent sur la capitalisation."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Changing rates: DF(n) = DF(n-1) / (1 + r of year n).",
+      "Never average the rates or read one table column.",
+      "Monthly rate = (1 + annual)^(1/12) - 1.",
+      "Annual from quarterly = (1 + q)^4 - 1."
+     ],
+     "bullets_fr": [
+      "Taux variables : FA(n) = FA(n-1) / (1 + taux de l'année n).",
+      "Ni moyenne des taux, ni une seule colonne.",
+      "Taux mensuel = (1 + annuel)^(1/12) - 1.",
+      "Annuel depuis trimestriel = (1 + t)^4 - 1."
+     ],
+     "trap_fr": "Piège : 12 % / 12 = 1 % est faux."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Rates 10% in year 1 and 20% in year 2. DF2? (3 decimals)",
+       "question_fr": "Taux 10 % en année 1 et 20 % en année 2. FA2 ? (3 décimales)",
+       "answer": [
+        0.758
+       ],
+       "tolerance": 0.001,
+       "explanation_en": "1/1.10 = 0.909; 0.909 / 1.20 = 0.758.",
+       "explanation_fr": "1/1,10 = 0,909 ; 0,909 / 1,20 = 0,758."
+      },
+      {
+       "qtype": "mcq",
+       "question": "A monthly rate of 1% corresponds to an annual rate of...",
+       "question_fr": "Un taux mensuel de 1 % correspond à un taux annuel de...",
+       "options": [
+        "12%",
+        "More than 12%",
+        "Less than 12%",
+        "1%"
+       ],
+       "options_fr": [
+        "12 %",
+        "Plus de 12 %",
+        "Moins de 12 %",
+        "1 %"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "1.01^12 - 1 = 12.68%.",
+       "explanation_fr": "1,01^12 - 1 = 12,68 %."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "With changing discount rates the tables can be used with the average rate.",
+       "question_fr": "Avec des taux variables, on peut utiliser les tables avec le taux moyen.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Build the factors year by year.",
+       "explanation_fr": "On construit les facteurs année par année."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch05-l5",
+   "title": "Capital rationing, real options and audits",
+   "title_fr": "Rationnement du capital, options réelles et audits",
+   "objective_fr": "Classer des projets sous contrainte, reconnaître les options réelles.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "A company has only $100,000 to invest although several projects have positive NPV. This situation is called...",
+     "question_fr": "Une entreprise ne dispose que de 100 000 $ alors que plusieurs projets ont une VAN positive. Cette situation s'appelle...",
+     "options": [
+      "capital rationing",
+      "gearing",
+      "hedging",
+      "depreciation"
+     ],
+     "options_fr": [
+      "rationnement du capital",
+      "effet de levier",
+      "couverture",
+      "amortissement"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "Funds are limited: choose the combination that maximises total NPV.",
+     "explanation_fr": "Les fonds sont limités : on choisit la combinaison qui maximise la VAN totale."
+    },
+    {
+     "type": "concept",
+     "title": "Capital rationing",
+     "title_fr": "Le rationnement du capital",
+     "body_md": "**Soft** rationing = limit set internally. **Hard** = set by outside lenders.\n\n**Divisible** projects (can do part): rank by **profitability index PI = NPV / initial outlay**, then fund in order, the last one partly.\n\n**Indivisible** projects (all or nothing): test **combinations**; PI ranking can leave money idle.",
+     "body_fr_md": "Rationnement souple = limite interne ; dur = imposé par des prêteurs externes. Projets divisibles : classer par indice de profitabilité PI = VAN / dépense initiale, financer dans l'ordre, le dernier partiellement. Projets indivisibles (tout ou rien) : tester les combinaisons ; le classement par PI peut laisser des fonds inutilisés.",
+     "key_terms": [
+      {
+       "en": "Profitability index",
+       "fr": "indice de profitabilité"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "A project has NPV $9,000 and outlay $60,000. What is its profitability index?",
+     "question_fr": "Un projet a une VAN de 9 000 $ et une dépense de 60 000 $. Quel est son PI ?",
+     "answer": [
+      0.15
+     ],
+     "tolerance": 0.001,
+     "explanation_en": "9,000 / 60,000 = 0.15.",
+     "explanation_fr": "9 000 / 60 000 = 0,15."
+    },
+    {
+     "type": "worked",
+     "title": "Divisible projects: rank by PI",
+     "title_fr": "Projets divisibles : classer par PI",
+     "context_md": "Budget $100,000. A: outlay $40,000, NPV $10,000. B: $60,000, NPV $12,000. C: $25,000, NPV $7,500. All divisible.",
+     "context_fr_md": "Budget 100 000 $. A : dépense 40 000 $, VAN 10 000 $. B : 60 000 $, VAN 12 000 $. C : 25 000 $, VAN 7 500 $. Tous divisibles.",
+     "rows": [
+      {
+       "label": "PI of A",
+       "label_fr": "PI de A",
+       "formula": "10,000 / 40,000",
+       "value": 0.25,
+       "unit": "",
+       "explain_fr": "VAN / dépense.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PI of B",
+       "label_fr": "PI de B",
+       "formula": "12,000 / 60,000",
+       "value": 0.2,
+       "unit": "",
+       "explain_fr": "VAN / dépense.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PI of C",
+       "label_fr": "PI de C",
+       "formula": "7,500 / 25,000",
+       "value": 0.3,
+       "unit": "",
+       "explain_fr": "Meilleur PI : classé 1er.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Total NPV: C, A, then 35/60 of B",
+       "label_fr": "VAN totale : C, A puis 35/60 de B",
+       "formula": "7,500 + 10,000 + 7,000",
+       "value": 24500,
+       "unit": "$",
+       "explain_fr": "Il reste 35 000 $ pour B : 35/60 x 12 000 = 7 000.",
+       "blank": false,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: indivisible projects",
+     "title_fr": "À vous : projets indivisibles",
+     "context_md": "Same budget $100,000, same projects, but each must be done in full or not at all.",
+     "context_fr_md": "Même budget 100 000 $, mêmes projets, mais chacun est fait entièrement ou pas du tout.",
+     "rows": [
+      {
+       "label": "NPV of A + C",
+       "label_fr": "VAN de A + C",
+       "formula": "10,000 + 7,500",
+       "value": 17500,
+       "unit": "$",
+       "explain_fr": "Coût 65 000 $ : 35 000 $ inutilisés.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "NPV of B + C",
+       "label_fr": "VAN de B + C",
+       "formula": "12,000 + 7,500",
+       "value": 19500,
+       "unit": "$",
+       "explain_fr": "Coût 85 000 $.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "NPV of A + B",
+       "label_fr": "VAN de A + B",
+       "formula": "10,000 + 12,000",
+       "value": 22000,
+       "unit": "$",
+       "explain_fr": "Coût exact 100 000 $ : meilleure combinaison.",
+       "blank": true,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "concept",
+     "title": "Real options and the audit",
+     "title_fr": "Options réelles et audit",
+     "body_md": "**Real options** give value through flexibility: **delay**, **expand/contract**, **abandon**, **switch/redeploy**. The more uncertainty, the higher the option value, while conventional NPV falls.\n\n**Post-completion audit**: review after the project, mainly to learn. Benefits: realistic forecasts, corrective action, better estimating, motivation. Problems: cost and time, effects hard to isolate, managers become risk averse if punished.",
+     "body_fr_md": "Options réelles : valeur issue de la flexibilité (différer, étendre/réduire, abandonner, redéployer). Plus l'incertitude est forte, plus l'option vaut, alors que la VAN classique baisse. Audit post-réalisation : bilan après le projet, surtout pour apprendre. Avantages : prévisions réalistes, actions correctives, meilleure estimation, motivation. Inconvénients : coût et temps, effets difficiles à isoler, aversion au risque si on sanctionne.",
+     "key_terms": [
+      {
+       "en": "Real option",
+       "fr": "option réelle"
+      },
+      {
+       "en": "Post-completion audit",
+       "fr": "audit post-réalisation"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "A company can stop a project after year 1 if sales disappoint. This is a(n)...",
+     "question_fr": "Une entreprise peut arrêter un projet après un an si les ventes déçoivent. C'est une option...",
+     "options": [
+      "abandonment option",
+      "expansion option",
+      "deferral option",
+      "switching option"
+     ],
+     "options_fr": [
+      "d'abandon",
+      "d'extension",
+      "de report",
+      "de redéploiement"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "Right to stop = abandonment.",
+     "explanation_fr": "Droit d'arrêter = abandon."
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Corvus Biotech. A drug trial has negative NPV today, but success would allow expansion into 5 markets at a later date.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Corvus Biotech. Un essai de médicament a une VAN négative aujourd'hui, mais un succès permettrait de s'étendre à 5 marchés plus tard.",
+     "qtype": "mcq",
+     "question": "What does the real options view suggest?",
+     "question_fr": "Que suggère la vue des options réelles ?",
+     "options": [
+      "Reject: NPV is negative",
+      "The expansion option adds value that the NPV may omit; consider it",
+      "Ignore flexibility",
+      "Only IRR matters"
+     ],
+     "options_fr": [
+      "Rejeter : VAN négative",
+      "L'option d'extension ajoute une valeur que la VAN peut omettre ; il faut l'intégrer",
+      "Ignorer la flexibilité",
+      "Seul le TRI compte"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "The option to expand can make the true value positive.",
+     "explanation_fr": "L'option d'extension peut rendre la valeur réelle positive."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Soft rationing is internal; hard is external.",
+      "Divisible: rank by PI = NPV / outlay. Indivisible: test combinations.",
+      "Real options: delay, expand, abandon, switch; value rises with uncertainty.",
+      "Post-completion audit is for learning."
+     ],
+     "bullets_fr": [
+      "Souple = interne ; dur = externe.",
+      "Divisible : classer par PI = VAN / dépense. Indivisible : tester les combinaisons.",
+      "Options réelles : différer, étendre, abandonner, redéployer ; la valeur croît avec l'incertitude.",
+      "L'audit post-réalisation sert à apprendre."
+     ],
+     "trap_fr": "Piège : PI = VAN / dépense, pas valeur actuelle des flux / dépense."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Project outlay $50,000, NPV $10,000. PI?",
+       "question_fr": "Dépense 50 000 $, VAN 10 000 $. PI ?",
+       "answer": [
+        0.2
+       ],
+       "tolerance": 0.001,
+       "explanation_en": "10,000 / 50,000 = 0.2.",
+       "explanation_fr": "10 000 / 50 000 = 0,2."
+      },
+      {
+       "qtype": "mcq",
+       "question": "For indivisible projects under a budget limit you should...",
+       "question_fr": "Pour des projets indivisibles sous contrainte budgétaire...",
+       "options": [
+        "always rank by PI",
+        "test combinations of projects",
+        "pick the largest NPV",
+        "pick the smallest outlay"
+       ],
+       "options_fr": [
+        "toujours classer par PI",
+        "tester des combinaisons de projets",
+        "prendre la plus grande VAN",
+        "prendre la plus petite dépense"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "PI ranking can leave funds idle.",
+       "explanation_fr": "Le classement par PI peut laisser des fonds inutilisés."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "A higher uncertainty usually increases the value of a real option.",
+       "question_fr": "Une plus forte incertitude augmente en général la valeur d'une option réelle.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        0
+       ],
+       "explanation_en": "Flexibility is worth more when the future is unclear.",
+       "explanation_fr": "La flexibilité vaut plus quand l'avenir est incertain."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,603 @@
+[
+  {
+    "id": "f2-ch11-001",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Goodwill",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 January 20X6 Pavo Co acquired 80% of the equity of Sable Co for $900,000 in cash. At that date Sable's equity was: share capital $200,000 and retained earnings $400,000. Sable's land had a fair value $100,000 above its carrying amount. Pavo measures non-controlling interest (NCI) at its proportionate share of net assets.\n\nWhat is the goodwill arising on acquisition (in $)?",
+    "answer": [
+      340000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Net assets at fair value = 200,000 + 400,000 + 100,000 = 700,000. NCI (20%) = 140,000. Goodwill = 900,000 + 140,000 - 700,000 = 340,000.",
+    "explanation_fr": "Actif net à la juste valeur = 700 000. NCI (20 %) = 140 000. Goodwill = 900 000 + 140 000 - 700 000 = 340 000.",
+    "question_fr": "Le 1er janvier 20X6, Pavo Co a acquis 80 % du capital de Sable Co pour 900 000 $ en numéraire. À cette date, les capitaux propres de Sable étaient : capital 200 000 $ et résultats non distribués 400 000 $. Le terrain de Sable avait une juste valeur supérieure de 100 000 $ à sa valeur comptable. Pavo évalue les participations ne donnant pas le contrôle (NCI, intérêts minoritaires) à leur quote-part de l'actif net.\n\nQuel est le goodwill (écart d'acquisition) constaté (en $) ?",
+    "trap": "Oublier l'ajustement de juste valeur du terrain (goodwill de 440 000) ou la part des NCI."
+  },
+  {
+    "id": "f2-ch11-002",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Goodwill",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Using the Pavo Co / Sable Co data (80% acquired for $900,000; net assets at fair value $700,000), assume now that Pavo measures NCI at fair value, which at the acquisition date is $190,000.\n\nWhat is the goodwill arising on acquisition (in $)?",
+    "answer": [
+      390000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Goodwill = consideration 900,000 + NCI at fair value 190,000 - net assets 700,000 = 390,000. This 'full goodwill' includes goodwill attributable to the NCI.",
+    "explanation_fr": "Goodwill = 900 000 + 190 000 - 700 000 = 390 000 : goodwill « complet » incluant la part des NCI.",
+    "question_fr": "En reprenant les données Pavo Co / Sable Co (80 % acquis pour 900 000 $ ; actif net à la juste valeur 700 000 $), supposons que Pavo évalue les NCI à la juste valeur, soit 190 000 $ à la date d'acquisition.\n\nQuel est le goodwill constaté (en $) ?",
+    "trap": "Réutiliser la quote-part de 140 000 alors que l'énoncé donne la juste valeur des NCI."
+  },
+  {
+    "id": "f2-ch11-003",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Consideration",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Ridge Co acquires 75% of the 120,000 shares of Stone Co. The terms are: 2 new Ridge shares for every 3 Stone shares acquired, plus $1.20 cash per Stone share acquired. Ridge's shares are worth $4.50 each at the acquisition date. Legal and advisory fees paid were $15,000. The fair value of Stone's identifiable net assets is $400,000 and NCI is measured at its proportionate share.\n\nWhat goodwill arises (in $)?",
+    "answer": [
+      78000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Shares acquired = 90,000. Share exchange: 90,000 x 2/3 = 60,000 shares x 4.50 = 270,000. Cash = 90,000 x 1.20 = 108,000. Consideration 378,000. NCI = 25% x 400,000 = 100,000. Goodwill = 378,000 + 100,000 - 400,000 = 78,000. The 15,000 fees are expensed.",
+    "explanation_fr": "Actions acquises = 90 000. Échange : 60 000 actions x 4,50 = 270 000 ; numéraire 108 000 ; contrepartie 378 000. NCI = 100 000. Goodwill = 78 000. Les honoraires (15 000) sont en charges.",
+    "question_fr": "Ridge Co acquiert 75 % des 120 000 actions de Stone Co. Conditions : 2 nouvelles actions Ridge pour 3 actions Stone acquises, plus 1,20 $ en numéraire par action Stone acquise. L'action Ridge vaut 4,50 $ à la date d'acquisition. Honoraires juridiques et de conseil payés : 15 000 $. La juste valeur des actifs nets identifiables de Stone est de 400 000 $ ; les NCI sont évalués à leur quote-part de l'actif net.\n\nQuel goodwill est constaté (en $) ?",
+    "trap": "Inclure les honoraires dans la contrepartie (IFRS 3 : en charges)."
+  },
+  {
+    "id": "f2-ch11-004",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Consideration",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Tenor Co acquires a subsidiary by paying $500,000 on the acquisition date and a further $300,000 in two years' time. Tenor's cost of capital is 10%.\n\nWhat is the total consideration used in the goodwill calculation (in $, to the nearest $)?",
+    "answer": [
+      747934
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Deferred consideration is measured at fair value, i.e. discounted: 300,000 / 1.10^2 = 247,934. Total = 500,000 + 247,934 = 747,934. The unwinding of the discount (finance cost) is charged afterwards.",
+    "explanation_fr": "La contrepartie différée est évaluée à la juste valeur, donc actualisée : 300 000 / 1,21 = 247 934. Total = 747 934. La désactualisation est ensuite passée en charge financière.",
+    "question_fr": "Tenor Co acquiert une filiale en payant 500 000 $ à la date d'acquisition et 300 000 $ supplémentaires dans deux ans. Le coût du capital de Tenor est de 10 %.\n\nQuelle est la contrepartie totale retenue pour le calcul du goodwill (en $, arrondi au dollar) ?",
+    "trap": "Utiliser 800 000 sans actualiser."
+  },
+  {
+    "id": "f2-ch11-005",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Non-controlling interest",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Jasper Co owns 70% of Onyx Co, acquired at the start of the current year. At the year end Onyx's share capital is $100,000 and retained earnings are $350,000. At acquisition a plant had a fair value $60,000 above carrying amount, with a remaining life of 5 years, and Onyx's books were not adjusted. Two years have passed since acquisition. NCI is measured at the proportionate share of net assets.\n\nWhat is the NCI in the consolidated statement of financial position (in $)?",
+    "answer": [
+      145800
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Net assets at the year end at fair value = 100,000 + 350,000 + 60,000 uplift - 24,000 extra depreciation (60,000 / 5 x 2) = 486,000. NCI = 30% x 486,000 = 145,800.",
+    "explanation_fr": "Actif net de clôture à la juste valeur = 100 000 + 350 000 + 60 000 - 24 000 = 486 000. NCI = 30 % x 486 000 = 145 800.",
+    "question_fr": "Jasper Co détient 70 % d'Onyx Co, acquise en début d'exercice. À la clôture, le capital d'Onyx est de 100 000 $ et les résultats non distribués de 350 000 $. À l'acquisition, une installation avait une juste valeur supérieure de 60 000 $ à sa valeur comptable, pour une durée résiduelle de 5 ans, et les comptes d'Onyx n'ont pas été ajustés. Deux ans se sont écoulés depuis l'acquisition. Les NCI sont évalués à la quote-part de l'actif net.\n\nQuel est le montant des NCI à l'état consolidé de la situation financière (en $) ?",
+    "trap": "Ne pas retrancher l'amortissement supplémentaire de la plus-value (NCI de 153 000)."
+  },
+  {
+    "id": "f2-ch11-006",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Unrealised profit",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Kappa Co sold goods to its 80% subsidiary Lamda Co for $80,000. Kappa's profit margin is 25% of selling price. At the year end Lamda still holds 40% of these goods.\n\nWhat unrealised profit must be eliminated in the consolidated accounts (in $)?",
+    "answer": [
+      8000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Goods still held at selling price = 80,000 x 40% = 32,000. Profit in them = 32,000 x 25% = 8,000. Dr Retained earnings (parent made the sale), Cr Inventory.",
+    "explanation_fr": "Marchandises restantes au prix de vente = 32 000. Profit inclus = 8 000. Dr Réserves (la mère est vendeuse), Cr Stocks.",
+    "question_fr": "Kappa Co a vendu des marchandises à sa filiale à 80 % Lamda Co pour 80 000 $. La marge de Kappa est de 25 % du prix de vente. À la clôture, Lamda détient encore 40 % de ces marchandises.\n\nQuel profit non réalisé (unrealised profit, PUP) doit être éliminé dans les comptes consolidés (en $) ?",
+    "trap": "Appliquer la marge à 100 % des ventes (20 000) ou la prendre sur le coût."
+  },
+  {
+    "id": "f2-ch11-007",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Unrealised profit",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Mira Co owns 75% of Nox Co. During the year Nox sold goods to Mira for $144,000, at a mark-up of 20% on cost. One third of the goods remain in Mira's inventory at the year end.\n\nBy how much is the non-controlling interest reduced by the elimination of the unrealised profit (in $)?",
+    "answer": [
+      2000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Profit in the sale = 144,000 x 20/120 = 24,000. Unrealised = 24,000 x 1/3 = 8,000. The subsidiary made the sale, so the NCI bears its share: 25% x 8,000 = 2,000.",
+    "explanation_fr": "Profit de la vente = 144 000 x 20/120 = 24 000. Non réalisé = 8 000. La filiale est vendeuse : les NCI supportent 25 % x 8 000 = 2 000.",
+    "question_fr": "Mira Co détient 75 % de Nox Co. Dans l'exercice, Nox a vendu des marchandises à Mira pour 144 000 $, avec une marge de 20 % sur le coût. Un tiers des marchandises reste en stock chez Mira à la clôture.\n\nDe combien les NCI sont-ils réduits par l'élimination du profit non réalisé (en $) ?",
+    "trap": "Imputer 100 % du PUP à la mère : quand la filiale vend, les NCI en supportent leur part."
+  },
+  {
+    "id": "f2-ch11-008",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Consolidated reserves",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Extract at the reporting date: Parent retained earnings $820,000; Subsidiary retained earnings $450,000 (at acquisition $250,000). Parent owns 60%. Adjustments: unrealised profit of $10,000 on goods the parent sold to the subsidiary; cumulative extra depreciation on the subsidiary's fair value uplift $15,000; cumulative goodwill impairment $20,000 (NCI measured at proportionate share of net assets).\n\nWhat are consolidated retained earnings (in $)?",
+    "answer": [
+      901000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Parent 820,000 - PUP 10,000 (parent sold) + 60% x (450,000 - 250,000 - 15,000) = 111,000 - impairment 20,000 (all to the parent under the proportionate method) = 901,000.",
+    "explanation_fr": "Mère 820 000 - PUP 10 000 + 60 % x (450 000 - 250 000 - 15 000) = 111 000 - dépréciation 20 000 (entièrement pour la mère en méthode proportionnelle) = 901 000.",
+    "question_fr": "Extrait à la clôture : résultats non distribués de la mère 820 000 $ ; de la filiale 450 000 $ (250 000 $ à l'acquisition). La mère détient 60 %. Ajustements : profit non réalisé de 10 000 $ sur des marchandises vendues par la mère à la filiale ; amortissement supplémentaire cumulé sur la plus-value de juste valeur de la filiale 15 000 $ ; dépréciation cumulée du goodwill 20 000 $ (NCI à la quote-part de l'actif net).\n\nQuel est le montant des réserves consolidées (résultats non distribués) (en $) ?",
+    "trap": "Répartir la dépréciation avec les NCI en méthode proportionnelle, ou imputer le PUP à la filiale."
+  },
+  {
+    "id": "f2-ch11-009",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Intra-group balances",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Cash balances: Parent $90,000, Subsidiary $60,000. The Subsidiary sent a $7,000 cheque to the Parent just before the year end; the Parent has not yet recorded it. The Parent's receivable from the Subsidiary is $45,000 and the Subsidiary's payable to the Parent is $38,000.\n\nWhat is consolidated cash (in $)?",
+    "answer": [
+      157000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Cash in transit is recorded in the group as cash: Parent 90,000 + 7,000 (Dr Cash, Cr Receivable) + Subsidiary 60,000 = 157,000. The intra-group balances then agree at 38,000 and cancel.",
+    "explanation_fr": "La trésorerie en transit est comptabilisée dans le groupe : 90 000 + 7 000 (Dr Trésorerie, Cr Créance) + 60 000 = 157 000. Les soldes réciproques concordent alors (38 000) et s'éliminent.",
+    "question_fr": "Soldes de trésorerie : mère 90 000 $, filiale 60 000 $. La filiale a envoyé un chèque de 7 000 $ à la mère juste avant la clôture ; la mère ne l'a pas encore comptabilisé. Créance de la mère sur la filiale : 45 000 $ ; dette de la filiale envers la mère : 38 000 $.\n\nQuelle est la trésorerie consolidée (en $) ?",
+    "trap": "Ignorer le chèque en transit : le solde de 7 000 est alors incohérent."
+  },
+  {
+    "id": "f2-ch11-010",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Goodwill impairment",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Goodwill of $390,000 arose on the acquisition of an 80% subsidiary, with NCI measured at fair value. An impairment review at the year end shows that goodwill is impaired by $60,000.\n\nWhat part of the impairment is allocated to the non-controlling interest (in $)?",
+    "answer": [
+      12000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "With NCI at fair value, goodwill includes the NCI's share and the impairment is shared by ownership: 20% x 60,000 = 12,000 (Dr NCI), parent 48,000.",
+    "explanation_fr": "Avec les NCI à la juste valeur, le goodwill inclut la part des NCI et la dépréciation est partagée : 20 % x 60 000 = 12 000 (Dr NCI), mère 48 000.",
+    "question_fr": "Un goodwill de 390 000 $ est né de l'acquisition d'une filiale à 80 %, les NCI étant évalués à la juste valeur. Un test de dépréciation à la clôture montre que le goodwill est déprécié de 60 000 $.\n\nQuelle part de la dépréciation est imputée aux NCI (en $) ?",
+    "trap": "Imputer 100 % à la mère (comme en méthode proportionnelle)."
+  },
+  {
+    "id": "f2-ch11-011",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Non-current asset transfers",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "At the start of the year the parent sold equipment to its subsidiary for $150,000. The equipment's carrying amount in the parent's books was $100,000. The subsidiary depreciates the equipment straight line over 5 years.\n\nBy how much is consolidated property, plant and equipment reduced at the year end by the elimination of the intra-group profit net of excess depreciation (in $)?",
+    "answer": [
+      40000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Unrealised profit = 150,000 - 100,000 = 50,000. Excess depreciation = 50,000 / 5 = 10,000 (depreciation on the profit element). Net reduction = 40,000.",
+    "explanation_fr": "Profit non réalisé = 50 000. Amortissement excédentaire = 50 000 / 5 = 10 000. Réduction nette = 40 000.",
+    "question_fr": "En début d'exercice, la mère a vendu un équipement à sa filiale pour 150 000 $. Sa valeur comptable chez la mère était de 100 000 $. La filiale l'amortit linéairement sur 5 ans.\n\nDe combien les immobilisations corporelles consolidées sont-elles réduites à la clôture par l'élimination du profit interne net de l'amortissement excédentaire (en $) ?",
+    "trap": "Oublier de retraiter l'amortissement excédentaire (réduction de 50 000)."
+  },
+  {
+    "id": "f2-ch11-012",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Control",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Under IFRS 10, which combination of elements indicates that an investor controls an investee?",
+    "options": [
+      "Ownership of more than 20% of the shares and board representation",
+      "Ownership of more than 50% of the share capital in all cases",
+      "Power over the investee, exposure to variable returns, and the ability to use power to affect those returns",
+      "Significant influence and a share of the investee's net assets"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Plus de 20 % des actions et un siège au conseil",
+      "Plus de 50 % du capital dans tous les cas",
+      "Le pouvoir sur l'entité, l'exposition à des rendements variables et la capacité d'utiliser ce pouvoir pour influer sur ces rendements",
+      "Une influence notable et une quote-part de l'actif net"
+    ],
+    "explanation_en": "Control rests on power, variable returns and the link between the two. More than 50% of the votes usually gives power but is not the only route (and 20% is the associate threshold).",
+    "explanation_fr": "Le contrôle repose sur le pouvoir, les rendements variables et le lien entre les deux. Plus de 50 % des droits de vote donne généralement le pouvoir mais n'est pas la seule voie.",
+    "question_fr": "Selon IFRS 10, quelle combinaison d'éléments indique qu'un investisseur contrôle une entité détenue ?"
+  },
+  {
+    "id": "f2-ch11-013",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Acquisition costs",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "How are acquisition-related costs, such as legal and due diligence fees, accounted for under IFRS 3?",
+    "options": [
+      "Added to the cost of the investment and hence to goodwill",
+      "Expensed in profit or loss as incurred",
+      "Deducted from the share premium account",
+      "Capitalised and amortised over 5 years"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Ajoutés au coût de l'investissement et donc au goodwill",
+      "En charges au résultat lorsqu'ils sont encourus",
+      "Déduits de la prime d'émission",
+      "Immobilisés et amortis sur 5 ans"
+    ],
+    "explanation_en": "Acquisition costs are expensed. Only the costs of issuing equity shares are deducted from equity (share premium), and debt issue costs go against the liability.",
+    "explanation_fr": "Les frais d'acquisition sont en charges. Seuls les frais d'émission d'actions sont déduits des capitaux propres (prime), ceux de la dette viennent en déduction du passif.",
+    "question_fr": "Comment les frais liés à l'acquisition (honoraires juridiques, due diligence) sont-ils comptabilisés selon IFRS 3 ?",
+    "trap": "Les ajouter au goodwill (ancienne règle d'IFRS 3 avant révision)."
+  },
+  {
+    "id": "f2-ch11-014",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Contingent consideration",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Fenwick Co acquires a subsidiary. It agrees to pay an additional $200,000 in two years if the subsidiary meets a profit target. At acquisition the fair value of this contingent consideration is estimated at $120,000. How is it treated?",
+    "options": [
+      "Included in consideration at $120,000 and recognised as a liability",
+      "Ignored until the target is met",
+      "Included in consideration at $200,000",
+      "Expensed as it is performance-related"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Incluse dans la contrepartie pour 120 000 $ et comptabilisée en passif",
+      "Ignorée tant que l'objectif n'est pas atteint",
+      "Incluse dans la contrepartie pour 200 000 $",
+      "Comptabilisée en charges car liée à la performance"
+    ],
+    "explanation_en": "Contingent consideration is measured at acquisition-date fair value and added to the consideration. Later changes in a liability's fair value go to profit or loss (not to goodwill).",
+    "explanation_fr": "Le complément de prix est évalué à la juste valeur à la date d'acquisition et ajouté à la contrepartie. Les variations ultérieures de juste valeur vont en résultat.",
+    "question_fr": "Fenwick Co acquiert une filiale. Elle s'engage à verser 200 000 $ supplémentaires dans deux ans si la filiale atteint un objectif de résultat. À l'acquisition, la juste valeur de ce complément de prix est estimée à 120 000 $. Quel est son traitement ?"
+  },
+  {
+    "id": "f2-ch11-015",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Fair value adjustments",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "At the acquisition date a subsidiary's plant has a fair value of $50,000 above its carrying amount. Which statement is correct for the consolidated accounts?",
+    "options": [
+      "The uplift is ignored because the plant is in the subsidiary's own books at cost",
+      "The uplift is credited directly to consolidated retained earnings",
+      "The uplift increases goodwill",
+      "The uplift reduces goodwill, and extra depreciation on it is charged post-acquisition"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "La plus-value est ignorée car l'installation figure au coût chez la filiale",
+      "La plus-value est créditée directement aux réserves consolidées",
+      "La plus-value augmente le goodwill",
+      "La plus-value réduit le goodwill et un amortissement supplémentaire est comptabilisé après l'acquisition"
+    ],
+    "explanation_en": "Net assets are measured at fair value at acquisition, which reduces goodwill. The uplift is depreciated over the remaining life, reducing post-acquisition profits.",
+    "explanation_fr": "L'actif net est évalué à la juste valeur à l'acquisition, ce qui réduit le goodwill. La plus-value est amortie ensuite, réduisant les résultats post-acquisition.",
+    "question_fr": "À la date d'acquisition, l'installation d'une filiale a une juste valeur supérieure de 50 000 $ à sa valeur comptable. Quelle affirmation est correcte pour les comptes consolidés ?",
+    "trap": "Augmenter le goodwill avec la plus-value : l'actif net plus élevé diminue le goodwill."
+  },
+  {
+    "id": "f2-ch11-016",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Non-controlling interest",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under IFRS 3, what are the permitted measurement bases for the non-controlling interest at the acquisition date?",
+    "options": [
+      "Nominal value of the shares held by the NCI only",
+      "Cost to the parent of its own shareholding",
+      "Fair value, or proportionate share of the subsidiary's identifiable net assets",
+      "Book value of the subsidiary's equity, with no fair value adjustments"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "La valeur nominale des actions détenues par les NCI uniquement",
+      "Le coût de la participation de la mère",
+      "La juste valeur, ou la quote-part de l'actif net identifiable de la filiale",
+      "La valeur comptable des capitaux propres de la filiale, sans ajustement"
+    ],
+    "explanation_en": "The choice can be made acquisition by acquisition. Fair value gives full goodwill; the proportionate method gives only the parent's goodwill.",
+    "explanation_fr": "Le choix peut se faire acquisition par acquisition. La juste valeur donne le goodwill complet ; la méthode proportionnelle ne donne que celui de la mère.",
+    "question_fr": "Selon IFRS 3, quelles sont les bases d'évaluation admises pour les participations ne donnant pas le contrôle à la date d'acquisition ?"
+  },
+  {
+    "id": "f2-ch11-017",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Consolidation steps",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In the consolidated statement of financial position, what happens to the parent's 'investment in subsidiary' asset?",
+    "options": [
+      "It is carried at fair value each year",
+      "It is eliminated against the subsidiary's equity at acquisition, with the difference as goodwill",
+      "It is added to the subsidiary's non-current assets",
+      "It is retained and equity-accounted"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Il est évalué à la juste valeur chaque année",
+      "Il est éliminé contre les capitaux propres de la filiale à l'acquisition, la différence étant le goodwill",
+      "Il est ajouté aux actifs non courants de la filiale",
+      "Il est conservé et mis en équivalence"
+    ],
+    "explanation_en": "Consolidation replaces the investment by the subsidiary's individual assets and liabilities (100%), with goodwill as the balancing figure and NCI shown within equity.",
+    "explanation_fr": "La consolidation remplace les titres par les actifs et passifs de la filiale (100 %), le goodwill étant la différence et les NCI figurant dans les capitaux propres.",
+    "question_fr": "Dans l'état consolidé de la situation financière, que devient l'actif « titres de participation » de la mère ?"
+  },
+  {
+    "id": "f2-ch11-018",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Impairment of goodwill",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Where NCI is measured at its proportionate share of net assets, how is a goodwill impairment loss treated in the consolidated accounts?",
+    "options": [
+      "Charged entirely to the parent's share of consolidated retained earnings",
+      "Shared between the parent and NCI by ownership percentage",
+      "Charged entirely to the NCI",
+      "Not recognised until the subsidiary is sold"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Imputée entièrement à la part de la mère dans les réserves consolidées",
+      "Partagée entre la mère et les NCI selon les pourcentages",
+      "Imputée entièrement aux NCI",
+      "Non comptabilisée avant la cession de la filiale"
+    ],
+    "explanation_en": "The goodwill recognised excludes the NCI's share, so the impairment relates only to the parent's goodwill. (Under the fair value method it is shared.)",
+    "explanation_fr": "Le goodwill comptabilisé exclut la part des NCI : la dépréciation ne concerne que la mère. (En méthode juste valeur, elle est partagée.)",
+    "question_fr": "Lorsque les NCI sont évalués à leur quote-part de l'actif net, comment une dépréciation du goodwill est-elle traitée dans les comptes consolidés ?"
+  },
+  {
+    "id": "f2-ch11-019",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Bargain purchase",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "The consideration plus NCI is lower than the fair value of the subsidiary's net assets. After reassessing the measurement of assets and liabilities, how is the excess treated?",
+    "options": [
+      "As negative goodwill amortised over 5 years",
+      "As a credit to the share premium account",
+      "As a liability in the consolidated statement of financial position",
+      "As a gain in profit or loss at the acquisition date"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Comme un goodwill négatif amorti sur 5 ans",
+      "Comme un crédit à la prime d'émission",
+      "Comme un passif à l'état consolidé de la situation financière",
+      "Comme un profit en résultat à la date d'acquisition"
+    ],
+    "explanation_en": "A bargain purchase gain is recognised immediately in profit or loss after the reassessment required by IFRS 3.",
+    "explanation_fr": "Le profit d'acquisition à des conditions avantageuses est immédiatement comptabilisé en résultat après le réexamen imposé par IFRS 3.",
+    "question_fr": "La contrepartie plus les NCI est inférieure à la juste valeur de l'actif net de la filiale. Après réexamen de l'évaluation des actifs et passifs, comment l'excédent est-il traité ?"
+  },
+  {
+    "id": "f2-ch11-020",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Share issue costs",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The parent issued shares to acquire a subsidiary and incurred $20,000 of costs of issuing those shares. Where is this cost recognised?",
+    "options": [
+      "Added to goodwill",
+      "Expensed in profit or loss",
+      "Deducted from equity (share premium)",
+      "Added to the investment at cost"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Ajouté au goodwill",
+      "En charges au résultat",
+      "Déduit des capitaux propres (prime d'émission)",
+      "Ajouté au coût de la participation"
+    ],
+    "explanation_en": "Share issue costs reduce the proceeds of the equity issue (IAS 32). They are not part of consideration and are not expensed.",
+    "explanation_fr": "Les frais d'émission d'actions réduisent le produit de l'émission (IAS 32) ; ils ne font pas partie de la contrepartie et ne sont pas en charges.",
+    "question_fr": "La mère a émis des actions pour acquérir une filiale et a supporté 20 000 $ de frais d'émission de ces actions. Où ce coût est-il comptabilisé ?"
+  },
+  {
+    "id": "f2-ch11-021",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Consolidation adjustments",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are eliminated or adjusted on preparing the consolidated statement of financial position? Select ALL that apply.",
+    "options": [
+      "Intra-group receivables and payables",
+      "Unrealised profit in closing inventory",
+      "The parent's investment in the subsidiary",
+      "The subsidiary's trade receivables from external customers"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Créances et dettes intragroupe",
+      "Le profit non réalisé dans les stocks de clôture",
+      "Les titres de participation de la mère dans la filiale",
+      "Les créances clients de la filiale sur des tiers"
+    ],
+    "explanation_en": "Only transactions and balances within the group are eliminated. Balances with outsiders are added line by line.",
+    "explanation_fr": "Seuls les soldes et opérations internes au groupe sont éliminés. Les soldes avec des tiers sont additionnés ligne à ligne.",
+    "question_fr": "Lesquels des éléments suivants sont éliminés ou ajustés lors de l'établissement de l'état consolidé de la situation financière ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch11-022",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Control",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following might give a parent control of an entity even though it holds 50% or less of the voting rights? Select ALL that apply.",
+    "options": [
+      "A contractual arrangement with other vote holders giving it majority voting power",
+      "The right to appoint the majority of the board",
+      "Holding 30% of the votes with all other holders widely dispersed and passive",
+      "Holding 15% of the shares with no other rights"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Un accord contractuel avec d'autres porteurs de voix lui conférant la majorité des droits de vote",
+      "Le droit de nommer la majorité du conseil",
+      "Détenir 30 % des voix, les autres porteurs étant très dispersés et passifs",
+      "Détenir 15 % des actions sans autre droit"
+    ],
+    "explanation_en": "IFRS 10 looks at substance: contractual rights, board appointment rights and de facto control can each give power. A bare 15% holding gives none.",
+    "explanation_fr": "IFRS 10 examine la substance : accords, droits de nomination et contrôle de fait peuvent donner le pouvoir. Une simple participation de 15 % n'en donne aucun.",
+    "question_fr": "Lesquels des éléments suivants peuvent donner à une mère le contrôle d'une entité même si elle détient 50 % ou moins des droits de vote ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch11-023",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Goodwill",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "Which of the following statements about goodwill under IFRS 3 are correct? Select ALL that apply.",
+    "options": [
+      "Goodwill is not amortised",
+      "Goodwill is tested for impairment at least annually",
+      "An impairment loss on goodwill can later be reversed",
+      "Goodwill is calculated at the acquisition date and fixed except for impairment"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "Le goodwill n'est pas amorti",
+      "Le goodwill est testé au moins annuellement",
+      "Une perte de valeur sur goodwill peut être reprise ultérieurement",
+      "Le goodwill est calculé à la date d'acquisition et figé, sauf dépréciation"
+    ],
+    "explanation_en": "Goodwill is tested annually and never amortised. IAS 36 prohibits reversing a goodwill impairment loss.",
+    "explanation_fr": "Goodwill testé annuellement, jamais amorti. IAS 36 interdit la reprise d'une dépréciation de goodwill.",
+    "question_fr": "Lesquelles des affirmations suivantes sur le goodwill selon IFRS 3 sont correctes ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch11-024",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Exemption from consolidation",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A subsidiary whose business activities are very different from the rest of the group may be excluded from the consolidated financial statements.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "IFRS 10 requires all subsidiaries to be consolidated, whatever their activities. Dissimilar activities are not an exemption.",
+    "explanation_fr": "IFRS 10 impose de consolider toutes les filiales, quelles que soient leurs activités.",
+    "question_fr": "Une filiale dont les activités sont très différentes de celles du reste du groupe peut être exclue des états financiers consolidés."
+  },
+  {
+    "id": "f2-ch11-025",
+    "subject": "F2",
+    "chapter": 11,
+    "section": "C",
+    "topic": "Unrealised profit",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Where the parent sells goods to a non-wholly-owned subsidiary, the unrealised profit in the subsidiary's closing inventory is shared between the parent and the NCI.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "When the parent sells, the profit was made by the parent, so the whole adjustment reduces the parent's retained earnings. NCI is affected only when the subsidiary is the seller.",
+    "explanation_fr": "Quand la mère vend, le profit est celui de la mère : tout l'ajustement réduit ses réserves. Les NCI ne sont touchés que si la filiale est vendeuse.",
+    "question_fr": "Lorsque la mère vend des marchandises à une filiale non détenue à 100 %, le profit non réalisé dans les stocks de clôture de la filiale est partagé entre la mère et les NCI."
+  }
+]

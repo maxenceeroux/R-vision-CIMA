@@ -1,0 +1,624 @@
+[
+  {
+    "id": "e2-ch05-001",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Management control",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What is the purpose of management control in relation to individuals and teams?",
+    "options": [
+      "To replace the need for objectives by supervising every task",
+      "To influence behaviour so that people do the right things in the right way, within organisational and statutory rules",
+      "To measure only financial results at the end of each year",
+      "To reduce the number of employees in the organisation"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Management control covers the methods managers use to influence subordinates' behaviour, ensuring organisational objectives are met within the organisation's rules and statutory requirements.",
+    "explanation_fr": "Le contrôle de gestion regroupe les méthodes par lesquelles les managers influencent le comportement afin d'atteindre les objectifs dans le respect des règles internes et légales.",
+    "question_fr": "Quel est l'objectif du contrôle de gestion (management control) à l'égard des individus et des équipes ?",
+    "options_fr": [
+      "Remplacer le besoin d'objectifs par la supervision de chaque tâche",
+      "Influencer les comportements pour que chacun fasse ce qu'il faut de la bonne manière, dans le respect des règles internes et légales",
+      "Mesurer uniquement les résultats financiers à la fin de chaque année",
+      "Réduire le nombre de salariés de l'organisation"
+    ]
+  },
+  {
+    "id": "e2-ch05-002",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Health and safety",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under the UK Health and Safety at Work Act 1974 as described in the study text, which employers must prepare and regularly revise a written health and safety policy statement?",
+    "options": [
+      "Every organisation employing five or more persons",
+      "Only manufacturing companies",
+      "Only organisations with more than 250 employees",
+      "Only organisations handling dangerous substances"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The Act requires every organisation with five or more employees to prepare and review a policy statement covering the policy, the organisation to enforce it and the arrangements to implement it, and to bring it to employees' attention.",
+    "explanation_fr": "La loi impose à toute organisation de cinq salariés ou plus de rédiger et réviser une déclaration couvrant la politique, l'organisation pour la faire respecter et les modalités de mise en œuvre.",
+    "trap": "Croire que la sécurité ne concerne que l'industrie : les services aussi sont concernés.",
+    "question_fr": "Selon la loi britannique de 1974 sur la santé et la sécurité au travail (Health and Safety at Work Act) telle que décrite dans le cours, quels employeurs doivent rédiger et réviser régulièrement une déclaration écrite de politique de santé et sécurité ?",
+    "options_fr": [
+      "Toute organisation employant cinq personnes ou plus",
+      "Uniquement les entreprises industrielles",
+      "Uniquement les organisations de plus de 250 salariés",
+      "Uniquement les organisations manipulant des substances dangereuses"
+    ]
+  },
+  {
+    "id": "e2-ch05-003",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Health and safety",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "What is the main function of the Health and Safety Executive (HSE)?",
+    "options": [
+      "To write each organisation's internal safety policy",
+      "To compensate employees injured at work",
+      "To represent staff in disputes about pay",
+      "To act as an independent regulator, inspecting workplaces and enforcing the law, and advising employers and unions"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The HSE is an independent regulator responsible for enforcement of the Act, mainly through workplace inspections, and it provides advice to employers and unions.",
+    "explanation_fr": "Le HSE est un régulateur indépendant chargé de faire appliquer la loi, surtout par des inspections, et il conseille employeurs et syndicats.",
+    "question_fr": "Quelle est la fonction principale de l'organisme britannique Health and Safety Executive (HSE) ?",
+    "options_fr": [
+      "Rédiger la politique de sécurité interne de chaque organisation",
+      "Indemniser les salariés blessés au travail",
+      "Représenter le personnel dans les litiges salariaux",
+      "Agir comme régulateur indépendant : inspecter les lieux de travail, faire appliquer la loi et conseiller employeurs et syndicats"
+    ]
+  },
+  {
+    "id": "e2-ch05-004",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Health and safety",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Because health and safety training has only a short-term effect on behaviour, regular refresher courses should be organised.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Training should be planned, delivered and evaluated, then refreshed regularly. Top management support is a key ingredient, and all new starters need safety induction.",
+    "explanation_fr": "La formation doit être planifiée, dispensée et évaluée, puis renouvelée. Le soutien de la direction est essentiel et tout nouvel arrivant doit recevoir une formation d'accueil à la sécurité.",
+    "question_fr": "Comme la formation à la santé et à la sécurité n'a qu'un effet de court terme sur les comportements, il faut organiser régulièrement des remises à niveau.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch05-005",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Disciplinary procedures",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following lists the stages of a disciplinary process in the correct order?",
+    "options": [
+      "Written warning, oral warning, informal talk, suspension, dismissal",
+      "Informal talk, oral warning, written warning, suspension, demotion, dismissal",
+      "Oral warning, informal talk, demotion, written warning, dismissal",
+      "Informal talk, written warning, oral warning, dismissal, suspension"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The stages escalate: informal talk, oral warning, written (official) warning, suspension, demotion, dismissal, with a right of appeal throughout. Gross misconduct is the exception to dismissal after a first breach.",
+    "explanation_fr": "Les étapes sont graduées : entretien informel, avertissement oral, avertissement écrit, suspension, rétrogradation, licenciement, avec droit d'appel.",
+    "question_fr": "Laquelle des listes suivantes présente les étapes d'une procédure disciplinaire dans le bon ordre ?",
+    "options_fr": [
+      "Avertissement écrit, avertissement oral, entretien informel, suspension, licenciement",
+      "Entretien informel, avertissement oral, avertissement écrit, suspension, rétrogradation, licenciement",
+      "Avertissement oral, entretien informel, rétrogradation, avertissement écrit, licenciement",
+      "Entretien informel, avertissement écrit, avertissement oral, licenciement, suspension"
+    ]
+  },
+  {
+    "id": "e2-ch05-006",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Disciplinary procedures",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE steps make up the minimum statutory procedure before dismissal or certain penalties such as suspension without pay or demotion?",
+    "options": [
+      "A written statement of what the employee is alleged to have done",
+      "A meeting to discuss the situation",
+      "The right of appeal",
+      "An inspection by the Health and Safety Executive",
+      "A binding arbitration award"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "The statutory minimum is a written statement of the allegation, a meeting and a right of appeal. Without it, tribunals will automatically find the dismissal unfair.",
+    "explanation_fr": "Le minimum légal : exposé écrit des griefs, réunion, droit d'appel. À défaut, le tribunal juge automatiquement le licenciement abusif.",
+    "question_fr": "Quelles TROIS étapes composent la procédure légale minimale avant un licenciement ou certaines sanctions comme la suspension sans solde ou la rétrogradation ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Un exposé écrit de ce que l'on reproche au salarié",
+      "Une réunion pour discuter de la situation",
+      "Le droit de faire appel",
+      "Une inspection du Health and Safety Executive",
+      "Une sentence arbitrale contraignante"
+    ]
+  },
+  {
+    "id": "e2-ch05-007",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Disciplinary procedures",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A manager notices a serious breach of a rule but waits six months to raise it with the employee, then punishes the employee more harshly than others who did the same thing.\nWhich elements of McGregor's 'hot stove rule' were broken?",
+    "options": [
+      "Warning and impersonality",
+      "Impersonality and warning only",
+      "None; the rule only covers dismissal",
+      "Immediacy and consistency"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The hot stove burns immediately, consistently, impersonally and with warning. Waiting six months breaks immediacy, and different treatment for the same act breaks consistency.",
+    "explanation_fr": "Le poêle brûle immédiatement, de façon cohérente, impersonnelle et avec avertissement. Attendre six mois viole l'immédiateté ; traiter différemment la même faute viole la cohérence.",
+    "question_fr": "Un responsable constate une grave infraction à une règle mais attend six mois pour en parler au salarié, puis le sanctionne plus sévèrement que d'autres ayant commis la même faute.\nQuels éléments de la « règle du poêle brûlant » de McGregor ont été violés ?",
+    "options_fr": [
+      "L'avertissement et l'impersonnalité",
+      "L'impersonnalité et l'avertissement seulement",
+      "Aucun ; la règle ne concerne que le licenciement",
+      "L'immédiateté et la cohérence"
+    ]
+  },
+  {
+    "id": "e2-ch05-008",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Disciplinary procedures",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "According to the ACAS-style code of practice described, when should an employee normally NOT be dismissed?",
+    "options": [
+      "For repeated breaches after written warnings",
+      "For theft or violence",
+      "For a first breach of discipline, unless it is gross misconduct",
+      "When an appeal has been heard and rejected"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Except for gross misconduct, no employee should be dismissed for a first breach of discipline. The code also requires investigation first, a chance to reply, the right to be accompanied, an explanation of any penalty and a right of appeal.",
+    "explanation_fr": "Sauf faute grave, nul ne doit être licencié pour une première infraction. Le code exige aussi une enquête préalable, un droit de réponse, le droit d'être accompagné, une explication de la sanction et un droit d'appel.",
+    "question_fr": "Selon le code de bonnes pratiques de type ACAS décrit dans le cours, dans quel cas un salarié ne doit-il normalement PAS être licencié ?",
+    "options_fr": [
+      "Pour des infractions répétées malgré des avertissements écrits",
+      "Pour vol ou violence",
+      "Pour une première infraction disciplinaire, sauf faute grave",
+      "Quand un appel a été entendu et rejeté"
+    ]
+  },
+  {
+    "id": "e2-ch05-009",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Grievance procedures",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "An employee believes her last performance appraisal was unfair and that she has been overlooked for promotion because of her gender.\nWhich procedure should she use?",
+    "options": [
+      "The disciplinary procedure",
+      "The grievance procedure",
+      "The redundancy consultation process",
+      "The health and safety committee"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A grievance arises when an employee feels superiors or colleagues are treating them wrongly (unfair appraisal, discrimination, blocked advancement). Discipline is the employer's action against employee misconduct.",
+    "explanation_fr": "Une réclamation naît quand un salarié s'estime mal traité par ses supérieurs ou collègues. La discipline est l'action de l'employeur contre un manquement du salarié.",
+    "trap": "Confondre grievance et discipline : le premier vient du salarié, le second de l'employeur.",
+    "question_fr": "Une salariée estime que sa dernière évaluation était injuste et qu'on lui a refusé une promotion à cause de son sexe.\nQuelle procédure doit-elle utiliser ?",
+    "options_fr": [
+      "La procédure disciplinaire",
+      "La procédure de réclamation (grievance)",
+      "La consultation sur les licenciements économiques",
+      "Le comité de santé et sécurité"
+    ]
+  },
+  {
+    "id": "e2-ch05-010",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Resolving disputes",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which technique has an independent person hear a case and deliver a legally binding decision in favour of one party, in a private and informal hearing without cross-examination?",
+    "options": [
+      "Arbitration",
+      "Mediation",
+      "Conciliation",
+      "Appeal"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Arbitration gives a binding decision. Mediation and conciliation facilitate discussion and agreement but do not impose a decision.",
+    "explanation_fr": "L'arbitrage donne une décision contraignante. Médiation et conciliation facilitent la discussion et l'accord sans imposer de décision.",
+    "trap": "Médiation : l'allure est proche, mais le médiateur ne tranche pas.",
+    "question_fr": "Quelle technique fait entendre une affaire par un tiers indépendant qui rend une décision juridiquement contraignante en faveur d'une partie, lors d'une audience privée et informelle sans contre-interrogatoire ?",
+    "options_fr": [
+      "Arbitrage (arbitration)",
+      "Médiation (mediation)",
+      "Conciliation",
+      "Appel"
+    ]
+  },
+  {
+    "id": "e2-ch05-011",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Resolving disputes",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An impartial third party helps two parties talk directly and reach a mutually satisfactory outcome, avoiding the stress of a formal hearing. The third party does not impose a decision.\nWhat is this technique?",
+    "options": [
+      "Arbitration",
+      "Tribunal hearing",
+      "Constructive dismissal",
+      "Mediation"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Mediation: an impartial party facilitates discussion and encourages a mutually satisfactory conclusion. Benefits include speed, avoiding a formal hearing and direct expression of views.",
+    "explanation_fr": "Médiation : un tiers impartial facilite la discussion et favorise une issue satisfaisante pour tous. Avantages : rapidité, absence d'audience formelle, expression directe des points de vue.",
+    "question_fr": "Un tiers impartial aide deux parties à dialoguer directement et à parvenir à une issue satisfaisante pour toutes, en évitant le stress d'une audience formelle. Il n'impose aucune décision.\nDe quelle technique s'agit-il ?",
+    "options_fr": [
+      "Arbitrage",
+      "Audience devant le tribunal",
+      "Licenciement implicite",
+      "Médiation"
+    ]
+  },
+  {
+    "id": "e2-ch05-012",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Dismissal",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following are normally accepted as fair reasons for dismissal?",
+    "options": [
+      "A reason related to the employee's conduct",
+      "A reason related to the employee's capability or qualifications",
+      "The role has become redundant",
+      "The employee is known as a troublemaker",
+      "The employee has joined a trade union"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Fair reasons are conduct, capability or qualifications, statutory restriction, redundancy and some other substantial reason. Reputation and union membership are not valid reasons.",
+    "explanation_fr": "Motifs équitables : conduite, capacité ou qualifications, interdiction légale, suppression de poste ou autre motif substantiel. Une réputation ou une adhésion syndicale n'en sont pas.",
+    "question_fr": "Lesquels des motifs suivants sont normalement admis comme motifs équitables de licenciement ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Un motif lié à la conduite du salarié",
+      "Un motif lié à la capacité ou aux qualifications du salarié",
+      "Le poste est devenu superflu (redundant)",
+      "Le salarié a la réputation de fauteur de troubles",
+      "Le salarié a adhéré à un syndicat"
+    ]
+  },
+  {
+    "id": "e2-ch05-013",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Dismissal",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An employer repeatedly cuts an employee's pay without agreement and publicly humiliates her. She resigns and claims her employer's conduct ended the contract.\nWhat is this called?",
+    "options": [
+      "Redundancy",
+      "Constructive dismissal",
+      "Fair dismissal for capability",
+      "Summary dismissal for gross misconduct"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Constructive dismissal is resignation by the employee because the employer's conduct was sufficient to be deemed to have terminated the contract. Wrongful dismissal is dismissal without notice, in breach of contract.",
+    "explanation_fr": "Le licenciement implicite est la démission du salarié provoquée par un comportement de l'employeur équivalant à une rupture du contrat. Le licenciement abusif est un licenciement sans préavis, en violation du contrat.",
+    "question_fr": "Un employeur réduit à plusieurs reprises le salaire d'une salariée sans accord et l'humilie publiquement. Elle démissionne et soutient que la conduite de l'employeur a mis fin au contrat.\nComment l'appelle-t-on ?",
+    "options_fr": [
+      "Licenciement économique (redundancy)",
+      "Licenciement implicite (constructive dismissal)",
+      "Licenciement équitable pour insuffisance",
+      "Licenciement immédiat pour faute grave"
+    ]
+  },
+  {
+    "id": "e2-ch05-014",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Redundancy",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under which of the following circumstances is redundancy normally justified?",
+    "options": [
+      "The type of work the employee was employed to do has ceased",
+      "The employee is often late for work",
+      "The employee has refused a legitimate instruction",
+      "The employee has asked for flexible working"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Redundancy grounds are cessation of the business, cessation in the place of work, or cessation of the type of work. Lateness and refusal of instructions are conduct matters. The duty to consult applies when 20 or more redundancies are proposed within 90 days.",
+    "explanation_fr": "Les motifs de redundancy : cessation de l'entreprise, du site ou du type de travail. Retards et refus relèvent de la conduite. L'obligation de consulter s'applique à partir de 20 suppressions sur 90 jours.",
+    "question_fr": "Dans lequel des cas suivants un licenciement économique (redundancy) est-il normalement justifié ?",
+    "options_fr": [
+      "Le type de travail pour lequel le salarié était employé a cessé",
+      "Le salarié est souvent en retard",
+      "Le salarié a refusé une instruction légitime",
+      "Le salarié a demandé un horaire flexible"
+    ]
+  },
+  {
+    "id": "e2-ch05-015",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Equity and equality",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which statement correctly distinguishes equity from equality in the workplace?",
+    "options": [
+      "Equity treats everyone identically; equality adjusts treatment to circumstances",
+      "Equity and equality are the same",
+      "Equality is about pay only; equity is about discipline only",
+      "Equality treats people the same regardless of protected characteristics; equity adjusts treatment fairly to achieve the same outcome"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Equality is equal treatment irrespective of protected characteristics. Equity takes unique circumstances into account, so that the outcome is equal even if treatment differs.",
+    "explanation_fr": "L'égalité est un traitement identique indépendamment des caractéristiques protégées. L'équité tient compte des circonstances pour obtenir un résultat égal, même avec des traitements différents.",
+    "trap": "Inverser les deux termes.",
+    "question_fr": "Quelle affirmation distingue correctement l'équité (equity) de l'égalité (equality) au travail ?",
+    "options_fr": [
+      "L'équité traite tout le monde à l'identique ; l'égalité adapte le traitement aux circonstances",
+      "L'équité et l'égalité sont la même chose",
+      "L'égalité ne concerne que la rémunération ; l'équité que la discipline",
+      "L'égalité traite les gens pareillement quelles que soient leurs caractéristiques protégées ; l'équité adapte équitablement le traitement pour atteindre le même résultat"
+    ]
+  },
+  {
+    "id": "e2-ch05-016",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Psychological contract",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An employee works voluntarily in return for an identifiable set of rewards. If the rewards were increased, her commitment would probably rise too.\nWhich type of psychological contract (Rousseau and Greller) is this?",
+    "options": [
+      "Coercive",
+      "Cooperative",
+      "Calculative",
+      "Collaborative"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Calculative: voluntary effort in exchange for identifiable rewards. Coercive: employees feel forced and rewards inadequate. Cooperative: employees contribute more than expected and commitment is linked to achievement.",
+    "explanation_fr": "Calculé : effort volontaire en échange de récompenses identifiables. Coercitif : sentiment de contrainte. Coopératif : on contribue au-delà de l'attendu.",
+    "question_fr": "Une salariée travaille volontairement en échange d'un ensemble identifiable de récompenses. Si ces récompenses augmentaient, son engagement augmenterait probablement aussi.\nQuel type de contrat psychologique (Rousseau et Greller) est-ce ?",
+    "options_fr": [
+      "Coercitif",
+      "Coopératif",
+      "Calculé (calculative)",
+      "Collaboratif"
+    ]
+  },
+  {
+    "id": "e2-ch05-017",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Equality Act 2010",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is NOT one of the protected characteristics listed under the Equality Act 2010 as described?",
+    "options": [
+      "Pregnancy and maternity",
+      "Level of formal education",
+      "Religion or belief",
+      "Gender reassignment"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The protected characteristics are age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex and sexual orientation. Education level is not one.",
+    "explanation_fr": "Les caractéristiques protégées : âge, handicap, réassignation de genre, mariage et partenariat civil, grossesse et maternité, race, religion ou conviction, sexe, orientation sexuelle. Le niveau d'études n'en fait pas partie.",
+    "question_fr": "Laquelle des caractéristiques suivantes N'EST PAS une caractéristique protégée par l'Equality Act 2010 telle que décrite ?",
+    "options_fr": [
+      "Grossesse et maternité",
+      "Niveau d'études formelles",
+      "Religion ou conviction",
+      "Réassignation de genre"
+    ]
+  },
+  {
+    "id": "e2-ch05-018",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Diversity and equal opportunities",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which statement distinguishes diversity management from an equal opportunities approach?",
+    "options": [
+      "Diversity aims to maximise potential, is relevant to all employees and is a managerial role",
+      "Diversity is mainly about removing discrimination for disadvantaged groups",
+      "Diversity relies on proactive action by the HR department only",
+      "Diversity and equal opportunities have identical aims"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Equal opportunities: removing discrimination, aimed at disadvantaged groups, an HR role relying on proactive action. Diversity: maximising potential, relevant to all, a managerial role.",
+    "explanation_fr": "Égalité des chances : supprimer la discrimination, groupes défavorisés, rôle RH, action proactive. Diversité : maximiser le potentiel, tous les salariés, rôle managérial.",
+    "question_fr": "Quelle affirmation distingue la gestion de la diversité d'une approche d'égalité des chances ?",
+    "options_fr": [
+      "La diversité vise à maximiser le potentiel, concerne tous les salariés et relève d'un rôle managérial",
+      "La diversité vise surtout à supprimer la discrimination envers des groupes défavorisés",
+      "La diversité repose uniquement sur l'action proactive du service RH",
+      "La diversité et l'égalité des chances ont des objectifs identiques"
+    ]
+  },
+  {
+    "id": "e2-ch05-019",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Organisational culture",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Schein described three levels of culture. At which level do dress codes, logos and office layout sit?",
+    "options": [
+      "Basic assumptions",
+      "Espoused values",
+      "The hidden part of the iceberg",
+      "Artefacts"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Artefacts are the visible, audible things: dress codes, patterns of behaviour, symbols, layout. Espoused values come through language and justifications; basic assumptions are deeply embedded and unconscious. Level one is the easiest to change.",
+    "explanation_fr": "Les artefacts sont ce qui se voit et s'entend : tenues, comportements, symboles, locaux. Les valeurs affichées passent par le langage et les justifications ; les hypothèses fondamentales sont inconscientes. Le niveau un est le plus facile à changer.",
+    "trap": "Valeurs affichées : proches, mais elles s'expriment par les discours, pas par les objets visibles.",
+    "question_fr": "Schein décrit trois niveaux de culture. À quel niveau se situent les codes vestimentaires, les logos et l'aménagement des bureaux ?",
+    "options_fr": [
+      "Hypothèses fondamentales (basic assumptions)",
+      "Valeurs affichées (espoused values)",
+      "La partie cachée de l'iceberg",
+      "Artefacts"
+    ]
+  },
+  {
+    "id": "e2-ch05-020",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Organisational culture",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In the organisational iceberg model of culture, which of the following lie BELOW the water line (the hidden behavioural aspects)?",
+    "options": [
+      "Goals and structure",
+      "Technology and procedures",
+      "Attitudes, values and beliefs",
+      "Skills and goals"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Above the surface: goals, technology, procedures, structure and skills. Below: attitudes, style, communication patterns, values, feelings and beliefs, the larger and harder-to-see part.",
+    "explanation_fr": "Au-dessus : objectifs, technologie, procédures, structure, compétences. En dessous : attitudes, style, communication, valeurs, sentiments, croyances, la part la plus grande et la plus difficile à voir.",
+    "question_fr": "Dans le modèle de l'iceberg organisationnel, lesquels des éléments suivants se trouvent SOUS la ligne de flottaison (les aspects comportementaux cachés) ?",
+    "options_fr": [
+      "Objectifs et structure",
+      "Technologie et procédures",
+      "Attitudes, valeurs et croyances",
+      "Compétences et objectifs"
+    ]
+  },
+  {
+    "id": "e2-ch05-021",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Organisational culture",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following are disadvantages of a strong organisational culture?",
+    "options": [
+      "It is difficult to change because beliefs are deep rooted",
+      "It may give a blinkered view that limits willingness to learn",
+      "It facilitates good communication and co-ordination",
+      "It regulates behaviour and norms among members"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "Disadvantages include difficulty of change, a blinkered view, inappropriate values, conflict when two strong cultures meet in a merger, and poor fit with the environment. The last two options are advantages.",
+    "explanation_fr": "Inconvénients : difficulté à changer, vision étroite, valeurs inadaptées, conflits en cas de fusion, mauvais ajustement à l'environnement. Les deux dernières options sont des avantages.",
+    "question_fr": "Lesquels des éléments suivants sont des inconvénients d'une culture d'entreprise forte ? Sélectionnez les DEUX bonnes réponses.",
+    "options_fr": [
+      "Elle est difficile à changer car les croyances sont profondément ancrées",
+      "Elle peut engendrer une vision étroite qui limite la volonté d'apprendre",
+      "Elle facilite la communication et la coordination",
+      "Elle régule les comportements et les normes des membres"
+    ]
+  },
+  {
+    "id": "e2-ch05-022",
+    "subject": "E2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Organisational culture",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A strong culture always improves organisational performance, whatever its values.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A strong culture with positive attributes can enhance performance, but a strong culture that is negative, or poorly attuned to the environment or to change, can be a hindrance.",
+    "explanation_fr": "Une culture forte aux valeurs positives peut améliorer la performance, mais une culture forte négative ou mal adaptée à l'environnement ou au changement est un frein.",
+    "question_fr": "Une culture forte améliore toujours la performance de l'organisation, quelles que soient ses valeurs.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  }
+]

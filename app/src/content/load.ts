@@ -1,8 +1,9 @@
 import type { Card, CardType, Fiche, Section } from './types'
+import { chapterTitle } from '../lib/subjects'
 import fixtureCards from '../dev-fixtures/cards.json'
 
 const TYPES: CardType[] = ['mcq', 'multi', 'numeric', 'truefalse']
-const SECTION_SET = new Set(['A', 'B', 'C', 'D'])
+const SECTION_SET = new Set(['A', 'B', 'C', 'D', 'E'])
 
 // Contenu produit dans /content (hors de app/), embarqué au build.
 const cardModules = import.meta.glob<unknown>('../../../content/*/cards/*.json', {
@@ -36,13 +37,15 @@ function collectCards(mods: Record<string, unknown>): Card[] {
   const seen = new Set<string>()
   for (const path of Object.keys(mods).sort()) {
     const arr = mods[path]
+    // matière déduite du dossier (content/<matière>/cards) si la carte ne la précise pas
+    const dirSubject = /content\/([^/]+)\/cards/.exec(path)?.[1]
     if (!Array.isArray(arr)) continue
     for (const raw of arr) {
       if (!isValidCard(raw) || seen.has(raw.id)) continue
       seen.add(raw.id)
       out.push({
         ...raw,
-        subject: (raw.subject || 'P2').toUpperCase(),
+        subject: (raw.subject || dirSubject || 'P2').toUpperCase(),
         section: raw.section as Section,
         explanation_en: raw.explanation_en ?? '',
         explanation_fr: raw.explanation_fr ?? '',
@@ -78,7 +81,7 @@ function collectFiches(mods: Record<string, string>): Fiche[] {
         body,
       }
     })
-    .sort((a, b) => a.chapter - b.chapter)
+    .sort((a, b) => a.subject.localeCompare(b.subject) || a.chapter - b.chapter)
 }
 
 const realCards = collectCards(cardModules)
@@ -88,6 +91,21 @@ export const usingFixtures = realCards.length === 0
 export const CARDS: Card[] = usingFixtures ? collectCards({ fixtures: fixtureCards }) : realCards
 export const FICHES: Fiche[] = realFiches.length ? realFiches : collectFiches(fixtureFiches)
 export const CARD_BY_ID = new Map(CARDS.map((c) => [c.id, c]))
+
+export function cardsOf(subject: string): Card[] {
+  const id = subject.toUpperCase()
+  return CARDS.filter((c) => c.subject === id)
+}
+
+export function fichesOf(subject: string): Fiche[] {
+  const id = subject.toUpperCase()
+  return FICHES.filter((f) => f.subject === id)
+}
+
+/** Nombre de cartes et de fiches par matière. */
+export function contentCounts(subject: string): { cards: number; fiches: number } {
+  return { cards: cardsOf(subject).length, fiches: fichesOf(subject).length }
+}
 
 export function chaptersOf(subject = 'P2'): number[] {
   const set = new Set<number>()
@@ -100,5 +118,5 @@ export function chapterTopic(chapter: number, subject = 'P2'): string {
   const f = FICHES.find((x) => x.subject === subject && x.chapter === chapter)
   if (f) return f.title
   const c = CARDS.find((x) => x.subject === subject && x.chapter === chapter)
-  return c?.topic ?? `Chapitre ${chapter}`
+  return chapterTitle(subject, chapter) ?? c?.topic ?? `Chapitre ${chapter}`
 }

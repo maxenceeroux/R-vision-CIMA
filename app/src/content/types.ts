@@ -1,6 +1,11 @@
 export type CardType = 'mcq' | 'multi' | 'numeric' | 'truefalse'
-export type Section = 'A' | 'B' | 'C' | 'D'
-export const SECTIONS: Section[] = ['A', 'B', 'C', 'D']
+/** Sections du syllabus. P2 et E2 vont de A à D (E2 : A à C), F2 va jusqu'à E. */
+export type Section = 'A' | 'B' | 'C' | 'D' | 'E'
+/** Sections P2 (historique : utilisé par le dashboard et les insights P2). */
+export type P2Section = 'A' | 'B' | 'C' | 'D'
+export const SECTIONS: P2Section[] = ['A', 'B', 'C', 'D']
+/** Toutes les sections possibles, toutes matières confondues. */
+export const ALL_SECTIONS: Section[] = ['A', 'B', 'C', 'D', 'E']
 
 export interface Card {
   id: string
@@ -38,6 +43,7 @@ export const P2_SECTION_LABELS: Record<Section, string> = {
   B: 'Capital investment decision-making',
   C: 'Managing and controlling the performance of organisational units',
   D: 'Risk and control',
+  E: '',
 }
 
 export type QuestionLang = 'en' | 'fr'

@@ -1,4 +1,6 @@
+import { useEffect } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
+import { isSubjectId, setSubject } from '../lib/subjects'
 import { CARDS, FICHES } from '../content/load'
 import { Markdown } from '../components/Markdown'
 import { PageHeader } from '../components/ui'
@@ -7,6 +9,11 @@ import { Icon } from '../components/Icon'
 export default function FicheView() {
   const { subject = 'p2', chapter = '' } = useParams()
   const ch = Number(chapter)
+  // le retour vers /fiches garde la matière de la fiche consultée
+  useEffect(() => {
+    const id = subject.toUpperCase()
+    if (isSubjectId(id)) setSubject(id)
+  }, [subject])
   const fiche = FICHES.find((f) => f.subject === subject.toUpperCase() && f.chapter === ch)
   if (!fiche) return <Navigate to="/fiches" replace />
   const count = CARDS.filter((c) => c.subject === fiche.subject && c.chapter === ch).length
@@ -20,7 +27,7 @@ export default function FicheView() {
       </div>
       {count > 0 && (
         <Link
-          to={`/deck?ch=${ch}`}
+          to={`/deck?subject=${fiche.subject}&ch=${ch}`}
           className="sticky bottom-20 mt-6 flex min-h-14 items-center justify-center gap-2 rounded-2xl bg-accent font-semibold text-accent-fg shadow-card md:bottom-6"
         >
           <Icon name="cards" /> Réviser ce chapitre ({count} carte{count > 1 ? 's' : ''})

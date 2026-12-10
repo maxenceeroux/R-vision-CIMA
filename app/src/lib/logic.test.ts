@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { Card, Section } from '../content/types'
+import type { Card, P2Section } from '../content/types'
 import { checkAnswer, isNumericCorrect, parseNumeric } from './scoring'
 import { Rating, ratingFor, reviewCard } from './srs'
 import { allocate, drawExam, estimateScaled, P2_WEIGHTS } from './exam'
@@ -78,8 +78,8 @@ describe('mapping FSRS', () => {
 
 describe("tirage d'examen", () => {
   const pool: Card[] = []
-  const counts: Record<Section, number> = { A: 76, B: 102, C: 76, D: 61 }
-  for (const s of Object.keys(counts) as Section[])
+  const counts: Record<P2Section, number> = { A: 76, B: 102, C: 76, D: 61 }
+  for (const s of Object.keys(counts) as P2Section[])
     for (let i = 0; i < counts[s]; i++) pool.push({ ...base, id: `${s}${i}`, section: s, type: 'mcq', options: ['a', 'b'], answer: [0] })
 
   it('quotas blueprint 12/21/18/9', () => {

@@ -69,47 +69,52 @@ Les emails de connexion locaux sont visibles sur http://localhost:54324.
 
 ---
 
-## 3. Configurer la connexion par email (magic link)
+## 3. Configurer la connexion (email + mot de passe)
 
-### 3.1 Fournisseur email
+Depuis la v2, l'app utilise **email + mot de passe**, sans aucun email envoyé (pas de confirmation, pas de magic link). Ces réglages sont dans `supabase/config.toml` et sont appliqués par `supabase config push` (étape 8). Pour vérifier à la main dans le dashboard :
 
-1. Allez dans **Authentication** puis **Sign In / Providers** (ou **Providers**).
-2. Vérifiez que **Email** est activé.
-3. Laissez **Confirm email** activé. Le magic link sert alors à la fois de confirmation et de connexion.
+1. **Authentication**, puis **Sign In / Providers**, puis **Email** : activé, **Confirm email** désactivé, longueur minimale du mot de passe **8**.
+2. **Authentication**, puis **URL Configuration** :
+   - **Site URL** : `https://maxenceeroux.github.io/Revision-CIMA/`
+   - **Redirect URLs** : `https://maxenceeroux.github.io/Revision-CIMA/**` et `http://localhost:5173/**` uniquement.
 
-### 3.2 URLs de redirection
+### 3.1 Code de classe (obligatoire à l'inscription)
 
-1. Allez dans **Authentication** puis **URL Configuration**.
-2. **Site URL** : `https://maxenceeroux.github.io/Revision-CIMA/`
-3. **Redirect URLs** : cliquez sur **Add URL** et ajoutez exactement ces deux URL :
-   - `https://maxenceeroux.github.io/Revision-CIMA/**`
-   - `http://localhost:5173/**` (pour le développement local)
-4. Cliquez sur **Save**.
+Une inscription n'est acceptée que si le code de classe saisi existe dans `public.class_codes` et est actif (comparaison insensible à la casse). Le code n'est **jamais** écrit dans le dépôt : créez-le dans **SQL Editor** :
 
-N'ajoutez aucune autre URL, en particulier pas de joker large comme `https://*.github.io/**`.
-
-### 3.3 Modèle d'email en français
-
-1. Allez dans **Authentication** puis **Emails** (ou **Email Templates**), onglet **Magic Link**.
-2. **Subject** : `Votre lien de connexion – Révision CIMA`
-3. **Body** : remplacez le contenu par :
-
-```html
-<h2>Connexion à Révision CIMA</h2>
-<p>Bonjour,</p>
-<p>Cliquez sur le lien ci-dessous pour vous connecter. Il est valable une heure et ne sert qu'une fois.</p>
-<p><a href="{{ .ConfirmationURL }}">Me connecter</a></p>
-<p>Si vous n'avez pas demandé ce lien, ignorez simplement cet email.</p>
+```sql
+insert into public.class_codes (code, label) values ('<VOTRE_CODE>', '<libellé, ex. Promo 2026>');
+-- désactiver un code (les comptes existants restent) :
+update public.class_codes set active = false where code = '<VOTRE_CODE>';
 ```
 
-4. Faites de même pour l'onglet **Confirm signup** (premier envoi à un nouvel utilisateur), avec le sujet `Bienvenue sur Révision CIMA – confirmez votre email`.
-5. Cliquez sur **Save**.
+Le `class_code` d'un profil n'est plus modifiable depuis l'app. Pour changer un élève de classe : **Table Editor**, `profiles`, colonne `class_code`.
 
-À savoir : le service d'email intégré de Supabase est limité à quelques emails par heure. Il suffit pour un petit groupe. Pour une classe entière qui se connecte le même jour, configurez un SMTP (par exemple Resend ou Brevo, offre gratuite) dans **Authentication**, puis **Emails**, puis **SMTP Settings**.
+### 3.2 Réinitialiser un mot de passe (aucun email n'est envoyé)
 
-### 3.4 Code de classe (classement)
+L'élève vous demande un nouveau mot de passe ; vous le fixez vous-même puis le lui transmettez de vive voix ou par message privé.
 
-Le classement n'affiche que les membres qui ont le même `class_code`. L'app peut transmettre ce code à l'inscription. Pour le corriger à la main : **Table Editor**, puis `profiles`, puis modifiez la colonne `class_code` de la ligne voulue.
+1. **Authentication**, puis **Users** : cherchez l'email et copiez l'**UID** de l'utilisateur.
+2. Dans un terminal (la clé `service_role` reste dans une variable d'environnement le temps de la commande, jamais dans un fichier) :
+
+```bash
+read -s SERVICE_KEY            # collez la clé service_role / secret (Project Settings > API Keys)
+curl -X PUT "https://<REF_DU_PROJET>.supabase.co/auth/v1/admin/users/<UID>" \
+  -H "apikey: $SERVICE_KEY" -H "Authorization: Bearer $SERVICE_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"password":"<NOUVEAU_MOT_DE_PASSE_8_CARACTERES_MIN>"}'
+unset SERVICE_KEY
+```
+
+Alternative sans terminal, dans **SQL Editor** :
+
+```sql
+update auth.users
+set encrypted_password = extensions.crypt('<NOUVEAU_MOT_DE_PASSE>', extensions.gen_salt('bf'))
+where email = '<email de l''élève>';
+```
+
+N'utilisez pas le bouton **Send password recovery** : il enverrait un email, ce que l'app n'utilise pas. Demandez ensuite à l'élève de changer ce mot de passe depuis son profil.
 
 ---
 
@@ -168,18 +173,21 @@ Le workflow `.github/workflows/deploy.yml` fait tout automatiquement à chaque p
 
 - RLS est activée sur **toutes** les tables. Chaque utilisateur ne lit et ne modifie que ses propres lignes (progression, tentatives, examens, profil).
 - Un utilisateur ne peut pas modifier le profil d'un autre, donc pas son `class_code`.
-- Le classement (`leaderboard_weekly`) ne montre que les membres du même `class_code`. Il n'expose ni email ni détail des réponses : seulement le pseudo, l'XP de la semaine et la série.
-- `get_streak` renvoie 0 pour un utilisateur qui n'est pas de votre classe.
+- Le classement (`leaderboard_weekly`), le défi de classe (`class_challenge`) et les badges ne montrent que les membres du même `class_code`. Ils n'exposent ni email ni détail des réponses.
+- `get_streak` renvoie 0 pour un utilisateur qui n'est pas de votre classe. Depuis la v2, la fonction publique est en `security invoker` et la logique privilégiée vit dans le schéma `private` (non exposé), ce qui supprime l'avertissement du Security Advisor.
+- `class_code` est immuable côté client, et l'inscription exige un code actif.
+- Avatars : chacun n'écrit que dans `avatars/<son_id>/avatar.<ext>` (2 Mo max, jpeg/png/webp).
+- Les clés VAPID privée et `CRON_SECRET` ne sont que dans les secrets Supabase (et le Vault pour le secret du job) ; seule la clé VAPID **publique** va dans l'app.
 - Les visiteurs non connectés (rôle `anon`) n'ont accès à aucune donnée.
 - La clé anon est publique par conception : elle se retrouve dans le JavaScript de l'app. C'est la RLS qui protège les données. Après toute modification du schéma, vérifiez dans **Advisors**, puis **Security Advisor**, qu'aucune table n'est signalée « RLS disabled ».
 
-### Limiter l'envoi d'emails (anti-abus)
+### Limiter les abus
 
-Allez dans **Authentication**, puis **Rate Limits**. Gardez des valeurs basses, par exemple quelques emails par heure et un délai minimal de 60 s entre deux demandes pour une même adresse. Cela empêche quelqu'un d'utiliser votre formulaire pour envoyer des emails en masse. Si vous n'attendez que votre classe, vous pouvez aussi désactiver les nouvelles inscriptions après coup : **Authentication**, puis **Sign In / Providers**, puis **Allow new users to sign up**.
+L'app n'envoie aucun email. Le code de classe bloque les inscriptions extérieures ; `config.toml` limite aussi les connexions/inscriptions par IP (`sign_in_sign_ups`). Si le code de classe a fuité, désactivez-le (étape 3.1) et créez-en un nouveau. Vous pouvez aussi fermer les inscriptions une fois la classe inscrite : **Authentication**, puis **Sign In / Providers**, puis **Allow new users to sign up**.
 
 ### Restreindre les Redirect URLs
 
-N'autorisez que les deux URL de l'étape 3.2. Une URL de redirection trop large permettrait de détourner un lien de connexion vers un site tiers.
+N'autorisez que les deux URL de l'étape 3. Une URL de redirection trop large permettrait de détourner un lien de connexion vers un site tiers.
 
 ### Si une clé fuite
 
@@ -189,3 +197,74 @@ N'autorisez que les deux URL de l'étape 3.2. Une URL de redirection trop large 
   2. Supprimez le fichier du dépôt. Attention : la clé reste dans l'historique git. Une clé exposée doit toujours être considérée comme compromise, même après nettoyage de l'historique.
   3. Vérifiez les logs (**Logs**, puis **API** / **Auth**) pour repérer un accès inhabituel.
 - Si **gitleaks** bloque le workflow : lisez le rapport dans l'onglet **Actions**, retirez le secret du code, régénérez-le s'il a été poussé, puis poussez à nouveau. En cas de faux positif, ajoutez une règle d'exclusion dans un fichier `.gitleaks.toml`.
+
+---
+
+## 8. Mise à jour v2 (social, avatars, badges, rappels push)
+
+Contrat : `docs/DATA_V2.md`. Migration : `supabase/migrations/20261211000000_v2_social.sql` (idempotente). Edge Function : `supabase/functions/send-reminders`. À lancer depuis la racine du dépôt, CLI liée au projet (`supabase link`).
+
+### 8.1 Base de données et auth
+
+```bash
+cd ~/Desktop/CIMA
+supabase db push --dry-run     # doit lister 20261210010000 (si absente) et 20261211000000
+supabase db push
+supabase config push           # auth email + mot de passe, sans confirmation, 8 caractères min.
+```
+
+Puis créez le code de classe (étape 3.1).
+
+### 8.2 Clés VAPID et secrets de la fonction
+
+```bash
+npx web-push generate-vapid-keys          # affiche Public Key et Private Key
+CRON_SECRET=$(openssl rand -hex 32)       # secret partagé cron -> fonction
+supabase secrets set \
+  VAPID_PUBLIC_KEY='<Public Key>' \
+  VAPID_PRIVATE_KEY='<Private Key>' \
+  VAPID_SUBJECT='mailto:<votre email>' \
+  CRON_SECRET="$CRON_SECRET"
+echo "$CRON_SECRET"                      # à copier une seule fois dans le Vault (8.4)
+```
+
+`SUPABASE_URL` et `SUPABASE_SERVICE_ROLE_KEY` sont injectés automatiquement dans la fonction : ne les définissez pas.
+
+La clé **publique** VAPID va dans l'app : secret GitHub `VITE_VAPID_PUBLIC_KEY` (Settings, Secrets and variables, Actions) et `app/.env.local` en local. La clé **privée** ne va nulle part ailleurs que dans `supabase secrets`.
+
+### 8.3 Déployer la fonction
+
+```bash
+supabase functions deploy send-reminders
+```
+
+`verify_jwt = false` est lu dans `supabase/config.toml` : la fonction est appelée par le cron avec l'en-tête `x-cron-secret`, et refuse (401) toute requête sans ce secret.
+
+### 8.4 Brancher le cron horaire (Vault)
+
+La migration active `pg_cron` et `pg_net` et planifie le job `send-reminders-hourly` (`0 * * * *`). Le job lit l'URL et le secret dans le Vault ; tant qu'ils sont absents, il ne fait rien. Dans **SQL Editor** :
+
+```sql
+select vault.create_secret('https://<REF_DU_PROJET>.supabase.co/functions/v1/send-reminders', 'send_reminders_url');
+select vault.create_secret('<valeur de CRON_SECRET>', 'send_reminders_secret');
+```
+
+Pour changer une valeur plus tard : `select vault.update_secret((select id from vault.secrets where name = 'send_reminders_secret'), '<nouvelle valeur>');` (et `supabase secrets set CRON_SECRET=...` avec la même valeur).
+
+### 8.5 Vérifier
+
+```bash
+curl -i -X POST "https://<REF_DU_PROJET>.supabase.co/functions/v1/send-reminders" \
+  -H "x-cron-secret: $CRON_SECRET"
+# attendu : 200 {"targets":…,"sent":…,"removed":…,"failed":…} ; sans l'en-tête : 401
+```
+
+```sql
+select jobname, schedule, active from cron.job;                         -- send-reminders-hourly
+select status, start_time from cron.job_run_details order by start_time desc limit 5;
+select status_code, created from net._http_response order by created desc limit 5;
+```
+
+Puis **Advisors**, **Security Advisor** : aucun avertissement attendu sur `get_streak`, ni table sans RLS.
+
+Le rappel part à l'heure `reminder_hour` (heure de Paris) choisie par l'élève, seulement s'il n'a encore rien révisé ce jour-là. Les abonnements expirés (réponse 404/410 du service push) sont supprimés automatiquement.

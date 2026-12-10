@@ -6,6 +6,7 @@ import { useSyncStatus } from '../state/store'
 
 const NAV: { to: string; label: string; icon: IconName }[] = [
   { to: '/', label: 'Accueil', icon: 'home' },
+  { to: '/apprendre', label: 'Apprendre', icon: 'bolt' },
   { to: '/reviser', label: 'Réviser', icon: 'cards' },
   { to: '/fiches', label: 'Fiches', icon: 'book' },
   { to: '/examen', label: 'Examen', icon: 'timer' },
@@ -46,6 +47,17 @@ export function Shell() {
               </NavLink>
             </li>
           ))}
+          <li>
+            <NavLink
+              to="/profil"
+              className={({ isActive }) =>
+                `flex items-center gap-3 rounded-xl px-3 py-2.5 font-medium transition ${isActive ? 'bg-accent-soft text-accent' : 'text-muted hover:bg-surface-2 hover:text-fg'}`
+              }
+            >
+              <Icon name="user" />
+              Profil
+            </NavLink>
+          </li>
           {session && (
             <li>
               <NavLink
@@ -83,7 +95,7 @@ export function Shell() {
                 to={n.to}
                 end={n.to === '/'}
                 className={({ isActive }) =>
-                  `flex min-h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${isActive ? 'text-accent' : 'text-muted'}`
+                  `flex min-h-14 flex-col items-center justify-center gap-0.5 text-[10px] font-medium ${isActive ? 'text-accent' : 'text-muted'}`
                 }
               >
                 <Icon name={n.icon} />

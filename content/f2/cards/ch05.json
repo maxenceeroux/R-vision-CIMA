@@ -1,0 +1,417 @@
+[
+  {
+    "id": "f2-ch05-001",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Lease classification (lessor)",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following situations would normally indicate that a lessor has a finance lease?",
+    "options": [
+      "Ownership of the asset transfers to the lessee at the end of the lease",
+      "The lease term covers about one third of the asset's useful life",
+      "The present value of the lease payments is substantially all of the asset's fair value",
+      "The lessor can freely cancel the lease at any time"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation_en": "A finance lease transfers substantially all risks and rewards: transfer of ownership, a lease term covering the major part of the life, or PV of payments close to fair value. A short term relative to life points to an operating lease.",
+    "explanation_fr": "Un contrat de location-financement transfère l'essentiel des risques et avantages : transfert de propriété, durée couvrant l'essentiel de la vie de l'actif, ou valeur actuelle des loyers proche de la juste valeur. Une durée courte par rapport à la vie de l'actif indique une location simple.",
+    "question_fr": "Lesquelles des situations suivantes indiquent normalement qu'un bailleur est en présence d'un contrat de location-financement (finance lease) (deux réponses) ?",
+    "options_fr": [
+      "La propriété de l'actif est transférée au preneur à la fin du contrat",
+      "La durée du contrat couvre environ un tiers de la durée d'utilité de l'actif",
+      "La valeur actuelle des loyers représente la quasi-totalité de la juste valeur de l'actif",
+      "Le bailleur peut résilier librement le contrat à tout moment"
+    ],
+    "trap": "Retenir une durée de 1/3 de la vie utile : insuffisante pour une location-financement."
+  },
+  {
+    "id": "f2-ch05-002",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Lease classification (lessor)",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A lessor leases a machine for 4 years. The machine has a useful life of 8 years and a fair value of $600,000. The present value of the lease payments is $330,000 and there is no purchase option or transfer of ownership. How should the lessor classify the lease?",
+    "options": [
+      "Finance lease, because the lease is longer than 3 years",
+      "Operating lease, because risks and rewards of ownership remain with the lessor",
+      "Finance lease, because the lessor receives regular payments",
+      "Operating lease, because the PV of payments exceeds 50% of fair value"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The term is half the useful life and PV of payments is only 55% of fair value, so substantially all risks and rewards have not passed to the lessee. It is an operating lease.",
+    "explanation_fr": "La durée est la moitié de la vie utile et la valeur actuelle des loyers ne représente que 55 % de la juste valeur : les risques et avantages n'ont pas été transférés pour l'essentiel. C'est une location simple.",
+    "question_fr": "Un bailleur loue une machine pour 4 ans. La machine a une durée d'utilité de 8 ans et une juste valeur de 600 000 $. La valeur actuelle des loyers est de 330 000 $ et il n'y a ni option d'achat ni transfert de propriété. Comment le bailleur classe-t-il le contrat ?",
+    "options_fr": [
+      "Location-financement, car le contrat dépasse 3 ans",
+      "Location simple (operating lease), car les risques et avantages restent chez le bailleur",
+      "Location-financement, car le bailleur reçoit des loyers réguliers",
+      "Location simple, car la valeur actuelle des loyers dépasse 50 % de la juste valeur"
+    ],
+    "trap": "Déduire le classement de la régularité des loyers ou d'une durée supérieure à 3 ans."
+  },
+  {
+    "id": "f2-ch05-003",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Operating lease income",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 January 20X1 Marl Co leases out equipment on a 5-year operating lease. There is no rent in year 1. In each of years 2 to 5 the lessee pays $18,000 on 31 December.\n\nWhat lease income (in $) does Marl Co recognise in profit or loss for the year ended 31 December 20X1?",
+    "answer": [
+      14400
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Total receipts = 4 x 18,000 = 72,000, recognised straight-line over 5 years = 14,400 a year. In year 1: Dr Accrued income 14,400 / Cr Lease income 14,400.",
+    "explanation_fr": "Total des loyers = 4 x 18 000 = 72 000, comptabilisé linéairement sur 5 ans = 14 400 par an. Année 1 : Dr Produits à recevoir 14 400 / Cr Produit de location 14 400.",
+    "question_fr": "Le 1er janvier 20X1, Marl Co loue un équipement dans le cadre d'une location simple de 5 ans. Aucun loyer n'est dû l'année 1. Chacune des années 2 à 5, le preneur paie 18 000 $ le 31 décembre.\n\nQuel produit de location (en $) Marl Co comptabilise-t-elle en résultat pour l'exercice clos le 31 décembre 20X1 ?",
+    "trap": "Comptabiliser 0 car aucune trésorerie n'est reçue la première année."
+  },
+  {
+    "id": "f2-ch05-004",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Operating lease income",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Quay Ltd leases out office equipment on a 3-year operating lease starting 1 May 20X2. It receives a deposit of $900 on 1 May 20X2 that is treated as an advance rental, and annual rentals of $600 on 30 April 20X3, 20X4 and 20X5. Quay's year end is 30 April.\n\nWhat income (in $) should be recognised for the year ended 30 April 20X3?",
+    "answer": [
+      900
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Total receipts = 900 + 3 x 600 = 2,700. Straight-line over 3 years = $900 a year. Cash received in year 1 was 1,500, so $600 is deferred income.",
+    "explanation_fr": "Total des encaissements = 900 + 3 x 600 = 2 700. Linéaire sur 3 ans = 900 $ par an. L'encaissement de l'année 1 était de 1 500, donc 600 $ sont des produits constatés d'avance.",
+    "question_fr": "Quay Ltd loue du matériel de bureau dans le cadre d'une location simple de 3 ans débutant le 1er mai 20X2. Elle reçoit un dépôt de 900 $ le 1er mai 20X2, traité comme un loyer d'avance, et des loyers annuels de 600 $ les 30 avril 20X3, 20X4 et 20X5. La clôture de Quay est au 30 avril.\n\nQuel produit (en $) doit être comptabilisé pour l'exercice clos le 30 avril 20X3 ?",
+    "trap": "Comptabiliser les 1 500 $ encaissés dans l'année."
+  },
+  {
+    "id": "f2-ch05-005",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Net investment in a finance lease",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 January 20X1 Drax Co leases equipment under a 4-year finance lease. Annual rentals of $12,000 are received in arrears. There is no residual value. The rate implicit in the lease is 10% and the cumulative 4-year annuity factor at 10% is 3.170.\n\nWhat is the lessor's net investment in the lease at 1 January 20X1 (in $)?",
+    "answer": [
+      38040
+    ],
+    "tolerance": 10,
+    "unit": "$",
+    "explanation_en": "Net investment = PV of rentals not yet received = 12,000 x 3.170 = $38,040. Dr Lease receivable 38,040 / Cr Asset (carrying amount), with any difference to profit or loss.",
+    "explanation_fr": "Investissement net = valeur actuelle des loyers à recevoir = 12 000 x 3,170 = 38 040 $. Dr Créance de location 38 040 / Cr Actif (valeur comptable), l'écart allant en résultat.",
+    "question_fr": "Le 1er janvier 20X1, Drax Co loue un équipement dans le cadre d'un contrat de location-financement de 4 ans. Des loyers annuels de 12 000 $ sont perçus à terme échu. Il n'y a pas de valeur résiduelle. Le taux implicite du contrat est de 10 % et le facteur d'annuité cumulé sur 4 ans à 10 % est de 3,170.\n\nQuel est l'investissement net du bailleur dans le contrat au 1er janvier 20X1 (en $) ?",
+    "trap": "Retenir le total non actualisé des loyers (48 000 $)."
+  },
+  {
+    "id": "f2-ch05-006",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Net investment in a finance lease",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A lessor grants a 3-year finance lease with rentals of $15,000 a year in arrears. The lessee guarantees that the asset will be worth $3,000 at the end of the lease. The implicit rate is 8%. At 8%: cumulative 3-year annuity factor 2.577, year-3 discount factor 0.794.\n\nWhat is the net investment in the lease (in $)?",
+    "answer": [
+      41037
+    ],
+    "tolerance": 10,
+    "unit": "$",
+    "explanation_en": "PV of rentals = 15,000 x 2.577 = 38,655. PV of guaranteed residual = 3,000 x 0.794 = 2,382. Net investment = $41,037.",
+    "explanation_fr": "VA des loyers = 15 000 x 2,577 = 38 655. VA de la valeur résiduelle garantie = 3 000 x 0,794 = 2 382. Investissement net = 41 037 $.",
+    "question_fr": "Un bailleur consent un contrat de location-financement de 3 ans avec des loyers de 15 000 $ par an à terme échu. Le preneur garantit que l'actif vaudra 3 000 $ à la fin du contrat. Le taux implicite est de 8 %. À 8 % : facteur d'annuité cumulé sur 3 ans 2,577, facteur d'actualisation année 3 0,794.\n\nQuel est l'investissement net dans le contrat (en $) ?",
+    "trap": "Ignorer la valeur résiduelle garantie (38 655 $)."
+  },
+  {
+    "id": "f2-ch05-007",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Finance lease: subsequent accounting",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A lessor's net investment in a finance lease was $38,040 at 1 January 20X1. The rate implicit in the lease is 10% and a rental of $12,000 is received on 31 December 20X1.\n\nWhat is the lease receivable at 31 December 20X1 (in $)?",
+    "answer": [
+      29844
+    ],
+    "tolerance": 2,
+    "unit": "$",
+    "explanation_en": "Finance income = 38,040 x 10% = 3,804. Receivable = 38,040 + 3,804 - 12,000 = $29,844.",
+    "explanation_fr": "Produit financier = 38 040 x 10 % = 3 804. Créance = 38 040 + 3 804 - 12 000 = 29 844 $.",
+    "question_fr": "L'investissement net d'un bailleur dans un contrat de location-financement était de 38 040 $ au 1er janvier 20X1. Le taux implicite est de 10 % et un loyer de 12 000 $ est perçu le 31 décembre 20X1.\n\nQuelle est la créance de location au 31 décembre 20X1 (en $) ?",
+    "trap": "Déduire le loyer sans ajouter le produit financier (26 040 $)."
+  },
+  {
+    "id": "f2-ch05-008",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Finance lease: subsequent accounting",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Using the same lease (net investment $38,040 at 1 January 20X1, implicit rate 10%), what finance income (in $) does the lessor recognise in profit or loss for the year ended 31 December 20X1?",
+    "answer": [
+      3804
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Finance income = opening net investment x implicit rate = 38,040 x 10% = $3,804. Rentals are not income: they repay the receivable and pay the interest.",
+    "explanation_fr": "Produit financier = investissement net d'ouverture x taux implicite = 38 040 x 10 % = 3 804 $. Les loyers ne sont pas des produits : ils remboursent la créance et paient l'intérêt.",
+    "question_fr": "Avec le même contrat (investissement net de 38 040 $ au 1er janvier 20X1, taux implicite de 10 %), quel produit financier (en $) le bailleur comptabilise-t-il en résultat pour l'exercice clos le 31 décembre 20X1 ?",
+    "trap": "Comptabiliser les 12 000 $ de loyers en produits."
+  },
+  {
+    "id": "f2-ch05-009",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Finance lease: derecognition",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A lessor leases an asset under a finance lease. The asset's carrying amount is $36,000 and the net investment in the lease is $38,040.\n\nWhat gain (in $) is recognised on inception of the lease?",
+    "answer": [
+      2040
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "The asset is derecognised (Cr 36,000) and a receivable recognised (Dr 38,040). The difference, 38,040 - 36,000 = $2,040, is a gain in profit or loss.",
+    "explanation_fr": "L'actif est décomptabilisé (Cr 36 000) et une créance comptabilisée (Dr 38 040). L'écart, 38 040 - 36 000 = 2 040 $, est un gain en résultat.",
+    "question_fr": "Un bailleur loue un actif dans le cadre d'un contrat de location-financement. La valeur comptable de l'actif est de 36 000 $ et l'investissement net dans le contrat est de 38 040 $.\n\nQuel gain (en $) est comptabilisé à la mise en place du contrat ?",
+    "trap": "Conclure qu'il n'y a aucun gain parce que l'actif est « seulement transféré »."
+  },
+  {
+    "id": "f2-ch05-010",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Finance lease: rentals in advance",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A lessor starts a 4-year finance lease on 1 January 20X1. Rentals of $5,000 are received annually in advance, the first on 1 January 20X1. The implicit rate is 12%. The 3-year cumulative annuity factor at 12% is 2.402.\n\nWhat finance income (in $, to the nearest dollar) is recognised in the year ended 31 December 20X1?",
+    "answer": [
+      1441
+    ],
+    "tolerance": 2,
+    "unit": "$",
+    "explanation_en": "The first rental received at inception is not part of the net investment. Net investment = 3 remaining rentals = 5,000 x 2.402 = 12,010. Finance income = 12,010 x 12% = $1,441.",
+    "explanation_fr": "Le premier loyer encaissé à l'origine ne fait pas partie de l'investissement net. Investissement net = 3 loyers restants = 5 000 x 2,402 = 12 010. Produit financier = 12 010 x 12 % = 1 441 $.",
+    "question_fr": "Un bailleur débute le 1er janvier 20X1 un contrat de location-financement de 4 ans. Des loyers de 5 000 $ sont perçus annuellement d'avance, le premier le 1er janvier 20X1. Le taux implicite est de 12 %. Le facteur d'annuité cumulé sur 3 ans à 12 % est de 2,402.\n\nQuel produit financier (en $, au dollar près) est comptabilisé pour l'exercice clos le 31 décembre 20X1 ?",
+    "trap": "Inclure le premier loyer dans la base (17 010 x 12 % = 2 041 $)."
+  },
+  {
+    "id": "f2-ch05-011",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Net investment content",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is NOT included in a lessor's net investment in a finance lease?",
+    "options": [
+      "Fixed rentals still to be received",
+      "Residual value guaranteed by the lessee",
+      "Rentals or deposits already received at the start of the lease",
+      "Termination penalties expected to be received"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "The net investment is the present value of amounts not yet received. Deposits and advance rentals already received are excluded.",
+    "explanation_fr": "L'investissement net est la valeur actuelle des montants non encore perçus. Les dépôts et loyers d'avance déjà perçus en sont exclus.",
+    "question_fr": "Lequel des éléments suivants n'est PAS inclus dans l'investissement net d'un bailleur dans un contrat de location-financement ?",
+    "options_fr": [
+      "Les loyers fixes restant à percevoir",
+      "La valeur résiduelle garantie par le preneur",
+      "Les loyers ou dépôts déjà perçus au début du contrat",
+      "Les pénalités de résiliation attendues"
+    ],
+    "trap": "Inclure les loyers déjà encaissés."
+  },
+  {
+    "id": "f2-ch05-012",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Lessor accounting",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement about a lessor's accounting for an operating lease is correct?",
+    "options": [
+      "The asset is derecognised and a receivable is recorded",
+      "The asset stays in the lessor's statement of financial position and is depreciated",
+      "Lease income is recognised only when cash is received",
+      "A right-of-use asset is recognised by the lessor"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Under an operating lease the lessor keeps the asset, depreciates it, and recognises rental income on a straight-line basis. The receivable and derecognition apply to finance leases.",
+    "explanation_fr": "En location simple, le bailleur conserve l'actif, l'amortit et comptabilise les loyers de façon linéaire. La créance et la décomptabilisation concernent les locations-financements.",
+    "question_fr": "Quelle affirmation sur la comptabilisation d'un contrat de location simple par le bailleur est exacte ?",
+    "options_fr": [
+      "L'actif est décomptabilisé et une créance est enregistrée",
+      "L'actif reste au bilan du bailleur et est amorti",
+      "Le produit de location n'est comptabilisé qu'à l'encaissement",
+      "Le bailleur comptabilise un droit d'utilisation"
+    ],
+    "trap": "Appliquer le traitement de la location-financement."
+  },
+  {
+    "id": "f2-ch05-013",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Operating leases",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A lessor under an operating lease recognises lease income on a straight-line basis over the lease term, even if the cash receipts are uneven.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Income is spread evenly unless another systematic basis is more appropriate. Differences from cash received create accrued or deferred income.",
+    "explanation_fr": "Le produit est étalé linéairement sauf si une autre base systématique est plus appropriée. Les écarts avec les encaissements créent des produits à recevoir ou constatés d'avance.",
+    "question_fr": "Un bailleur en location simple comptabilise le produit de location de façon linéaire sur la durée du contrat, même si les encaissements sont inégaux.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "trap": "Comptabiliser selon l'échéancier des encaissements."
+  },
+  {
+    "id": "f2-ch05-014",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Finance leases",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A lessor under a finance lease continues to recognise the leased asset in property, plant and equipment and charges depreciation on it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The lessor derecognises the asset and recognises a lease receivable equal to the net investment. The lessor earns finance income, not depreciation.",
+    "explanation_fr": "Le bailleur décomptabilise l'actif et comptabilise une créance égale à l'investissement net. Il perçoit des produits financiers et n'amortit pas l'actif.",
+    "question_fr": "Un bailleur en location-financement continue de comptabiliser l'actif loué en immobilisations corporelles et l'amortit.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "trap": "Confondre avec la location simple."
+  },
+  {
+    "id": "f2-ch05-015",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Lessee accounting (F1 assumed)",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 January 20X1 a lessee enters a 4-year lease of equipment with annual payments of $10,000 in arrears. The lessee's incremental borrowing rate is 8% (cumulative 4-year annuity factor 3.312). It also pays initial direct costs of $1,500.\n\nWhat is the right-of-use asset at initial recognition (in $)?",
+    "answer": [
+      34620
+    ],
+    "tolerance": 5,
+    "unit": "$",
+    "explanation_en": "Lease liability = 10,000 x 3.312 = 33,120. Right-of-use asset = liability + initial direct costs = 33,120 + 1,500 = $34,620.",
+    "explanation_fr": "Dette locative = 10 000 x 3,312 = 33 120. Droit d'utilisation = dette + coûts directs initiaux = 33 120 + 1 500 = 34 620 $.",
+    "question_fr": "Le 1er janvier 20X1, un preneur conclut un contrat de location d'équipement de 4 ans avec des paiements annuels de 10 000 $ à terme échu. Le taux d'emprunt marginal du preneur est de 8 % (facteur d'annuité cumulé sur 4 ans 3,312). Il paie aussi 1 500 $ de coûts directs initiaux.\n\nQuel est le droit d'utilisation (right-of-use asset) à la comptabilisation initiale (en $) ?",
+    "trap": "Oublier les coûts directs initiaux (33 120 $)."
+  },
+  {
+    "id": "f2-ch05-016",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Lessee accounting (F1 assumed)",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A lessee has a lease liability of $33,120 at 1 January 20X1 (annual payment $10,000 in arrears, incremental borrowing rate 8%).\n\nWhat is the lease liability at 31 December 20X1, after the first payment (in $)?",
+    "answer": [
+      25770
+    ],
+    "tolerance": 5,
+    "unit": "$",
+    "explanation_en": "Interest = 33,120 x 8% = 2,650 (rounded). Liability = 33,120 + 2,650 - 10,000 = $25,770.",
+    "explanation_fr": "Intérêts = 33 120 x 8 % = 2 650 (arrondi). Dette = 33 120 + 2 650 - 10 000 = 25 770 $.",
+    "question_fr": "Un preneur a une dette locative de 33 120 $ au 1er janvier 20X1 (paiement annuel de 10 000 $ à terme échu, taux d'emprunt marginal de 8 %).\n\nQuelle est la dette locative au 31 décembre 20X1, après le premier paiement (en $) ?",
+    "trap": "Déduire le paiement sans ajouter les intérêts (23 120 $)."
+  },
+  {
+    "id": "f2-ch05-017",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Lessee accounting (F1 assumed)",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under IFRS 16, how does a lessee normally account for a lease of equipment for 4 years that is not short-term or low-value?",
+    "options": [
+      "Expense the rentals on a straight-line basis",
+      "Recognise a right-of-use asset and a lease liability, with depreciation and interest in profit or loss",
+      "Recognise a lease receivable and interest income",
+      "Disclose the commitment in a note only"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "IFRS 16 uses one lessee model: right-of-use asset and lease liability. Short-term and low-value leases may be expensed straight-line as an exemption.",
+    "explanation_fr": "IFRS 16 prévoit un modèle unique pour le preneur : droit d'utilisation et dette locative. Les contrats de courte durée ou de faible valeur peuvent être comptabilisés en charges linéaires par exemption.",
+    "question_fr": "Selon IFRS 16, comment un preneur comptabilise-t-il normalement la location d'un équipement pour 4 ans, ni de courte durée ni de faible valeur ?",
+    "options_fr": [
+      "Comptabiliser les loyers en charges de façon linéaire",
+      "Comptabiliser un droit d'utilisation et une dette locative, avec amortissement et intérêts en résultat",
+      "Comptabiliser une créance de location et des produits d'intérêts",
+      "Mentionner l'engagement en annexe uniquement"
+    ],
+    "trap": "Appliquer l'ancien traitement des locations simples chez le preneur."
+  },
+  {
+    "id": "f2-ch05-018",
+    "subject": "F2",
+    "chapter": 5,
+    "section": "B",
+    "topic": "Net investment",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Lessor Rain leases a machine for 3 years at $10,000 a year in arrears. The lessee guarantees a residual value of $2,000. The implicit rate is 10%. Which statement is correct?",
+    "options": [
+      "The residual value guarantee is ignored until it is received",
+      "Net investment includes the PV of the 3 rentals and the PV of the guaranteed residual value",
+      "Net investment equals the undiscounted total of $32,000",
+      "Only the rentals are discounted; the residual value is included at $2,000"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Net investment is the present value of rentals plus guaranteed residual, discounted at the implicit rate: 10,000 x 2.487 + 2,000 x 0.751 = 26,372.",
+    "explanation_fr": "L'investissement net est la valeur actuelle des loyers et de la valeur résiduelle garantie, actualisée au taux implicite : 10 000 x 2,487 + 2 000 x 0,751 = 26 372.",
+    "question_fr": "Le bailleur Rain loue une machine pour 3 ans moyennant 10 000 $ par an à terme échu. Le preneur garantit une valeur résiduelle de 2 000 $. Le taux implicite est de 10 %. Quelle affirmation est exacte ?",
+    "options_fr": [
+      "La garantie de valeur résiduelle est ignorée jusqu'à son encaissement",
+      "L'investissement net inclut la VA des 3 loyers et la VA de la valeur résiduelle garantie",
+      "L'investissement net est égal au total non actualisé de 32 000 $",
+      "Seuls les loyers sont actualisés ; la valeur résiduelle est retenue à 2 000 $"
+    ],
+    "trap": "Ne pas actualiser la valeur résiduelle."
+  }
+]

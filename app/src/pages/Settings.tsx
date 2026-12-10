@@ -3,19 +3,20 @@ import { Link } from 'react-router-dom'
 import { setExamDate, updateSettings, useSettings } from '../state/store'
 import { useAuth } from '../state/auth'
 import { Button, Chip, PageHeader, Panel } from '../components/ui'
+import { ReminderSettings } from '../components/ReminderSettings'
 import { Icon } from '../components/Icon'
 import { DEFAULT_EXAM_DATE } from '../config'
 
 export default function Settings() {
   const settings = useSettings()
-  const { session, guest, enabled, displayName, classCode, signOut } = useAuth()
+  const { session } = useAuth()
   const dateId = useId()
   const examDate = settings.examDate ?? DEFAULT_EXAM_DATE
   const fmtDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
 
   return (
     <div className="space-y-5">
-      <PageHeader title="Réglages" subtitle="Examen, révision et compte." back="/" />
+      <PageHeader title="Réglages" subtitle="Examen, révision et rappels." back="/" />
 
       <Panel>
         <h2 className="font-semibold">Date d’examen P2</h2>
@@ -75,15 +76,21 @@ export default function Settings() {
         </p>
       </Panel>
 
+      <ReminderSettings />
+
       <Panel>
         <h2 className="font-semibold">Compte</h2>
-        <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
-          <dt className="text-muted">Pseudo</dt>
-          <dd className="font-medium">{displayName}</dd>
-          <dt className="text-muted">Code de classe</dt>
-          <dd className="font-medium">{session ? classCode || 'Aucun' : 'Mode invité'}</dd>
-        </dl>
+        <p className="mt-1 text-sm text-muted">
+          {session ? 'Photo, prénom, pseudo, objectif quotidien et déconnexion sont dans ton profil.' : 'Mode invité : progression gardée sur cet appareil.'}
+        </p>
         <div className="mt-4 flex flex-wrap gap-2">
+          <Link
+            to="/profil"
+            className="inline-flex min-h-12 items-center gap-2 rounded-2xl border border-line bg-surface px-5 font-semibold hover:bg-surface-2"
+          >
+            <Icon name="user" size={18} />
+            Mon profil
+          </Link>
           <Link
             to="/bienvenue"
             className="inline-flex min-h-12 items-center gap-2 rounded-2xl border border-line bg-surface px-5 font-semibold hover:bg-surface-2"
@@ -91,12 +98,6 @@ export default function Settings() {
             <Icon name="book" size={18} />
             Revoir la présentation
           </Link>
-          {(session || (guest && enabled)) && (
-            <Button variant="secondary" onClick={() => void signOut()}>
-              <Icon name="user" size={18} />
-              {session ? 'Déconnexion' : 'Se connecter'}
-            </Button>
-          )}
         </div>
       </Panel>
     </div>

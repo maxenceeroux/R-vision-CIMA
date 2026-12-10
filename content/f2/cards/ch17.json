@@ -1,0 +1,558 @@
+[
+  {
+    "id": "f2-ch17-001",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Definition of related party",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Under IAS 24, which of the following is a related party of Orion Co?",
+    "options": [
+      "Its main bank, which provides a large overdraft",
+      "An entity over which Orion has significant influence",
+      "A trade union representing its employees",
+      "A customer taking 40% of Orion's sales"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "An associate of the reporting entity is related (significant influence). Banks, unions and a major customer are not related merely through their normal dealings.",
+    "explanation_fr": "Une entreprise associée est liée (influence notable). Une banque, un syndicat ou un gros client ne le sont pas du seul fait de leurs relations normales.",
+    "trap": "Confondre dépendance économique et lien de contrôle ou d'influence.",
+    "question_fr": "Selon IAS 24, lequel des éléments suivants est une partie liée d'Orion Co ?",
+    "options_fr": [
+      "Sa banque principale, qui lui accorde un gros découvert",
+      "Une entité sur laquelle Orion exerce une influence notable",
+      "Un syndicat représentant ses salariés",
+      "Un client représentant 40 % de ses ventes"
+    ]
+  },
+  {
+    "id": "f2-ch17-002",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Key management personnel",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "IAS 24 defines key management personnel as:",
+    "options": [
+      "Shareholders holding more than 10% of shares",
+      "Persons with authority and responsibility for planning, directing and controlling the entity's activities, including any director",
+      "Only executive directors",
+      "All employees on a management grade"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Persons having authority and responsibility for planning, directing and controlling the activities of the entity, directly or indirectly, including any director.",
+    "explanation_fr": "Les personnes ayant l'autorité et la responsabilité de planifier, diriger et contrôler les activités de l'entité, directement ou indirectement, y compris tout administrateur.",
+    "question_fr": "IAS 24 définit les principaux dirigeants (key management personnel) comme :",
+    "options_fr": [
+      "Les actionnaires détenant plus de 10 %",
+      "Les personnes ayant autorité et responsabilité pour planifier, diriger et contrôler les activités de l'entité, y compris tout administrateur",
+      "Les seuls administrateurs exécutifs",
+      "Tous les salariés de grade cadre"
+    ]
+  },
+  {
+    "id": "f2-ch17-003",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Close family",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a related party of Plume Co because of a family link to its finance director?",
+    "options": [
+      "A supplier whose manager plays golf with the finance director",
+      "A customer that is the director's former employer",
+      "An unrelated company that shares a director with a competitor",
+      "A company controlled by the finance director's spouse that supplies Plume"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "An entity controlled by a close member of the family of key management personnel is related to the reporting entity.",
+    "explanation_fr": "Une entité contrôlée par un proche parent d'un dirigeant clé est liée à l'entité présentant les comptes.",
+    "question_fr": "Lequel est une partie liée de Plume Co du fait d'un lien familial avec son directeur financier ?",
+    "options_fr": [
+      "Un fournisseur dont le directeur joue au golf avec le directeur financier",
+      "Un client qui est l'ancien employeur du directeur",
+      "Une société sans lien partageant un administrateur avec un concurrent",
+      "Une société contrôlée par le conjoint du directeur financier et fournisseur de Plume"
+    ]
+  },
+  {
+    "id": "f2-ch17-004",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Transaction vs relationship",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: related party relationships must be disclosed only when there have been transactions with the related party during the period.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. Parent-subsidiary relationships must be disclosed whether or not transactions occurred.",
+    "explanation_fr": "Faux. Les relations mère-filiale doivent être mentionnées qu'il y ait eu ou non des transactions.",
+    "question_fr": "Vrai ou faux : les relations avec des parties liées ne doivent être mentionnées que s'il y a eu des transactions avec elles pendant la période.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch17-005",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Minimum disclosures",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE items must be disclosed for transactions with a related party?",
+    "options": [
+      "The amount of the transactions",
+      "Outstanding balances and their terms",
+      "Provisions for doubtful debts on balances",
+      "A statement that terms were at arm's length, in all cases"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "IAS 24 requires the amount of the transaction, the outstanding balances (terms, security, guarantees) and provisions for doubtful debts. Market-price comparisons only if substantiated.",
+    "explanation_fr": "IAS 24 exige le montant de la transaction, les soldes (conditions, sûretés, garanties) et les provisions pour créances douteuses. La comparaison au prix de marché seulement si elle est justifiée.",
+    "trap": "Déclarer des conditions de marché sans pouvoir le justifier.",
+    "question_fr": "Quels éléments (TROIS réponses) doivent être mentionnés pour les transactions avec une partie liée ?",
+    "options_fr": [
+      "Le montant des transactions",
+      "Les soldes en cours et leurs conditions",
+      "Les provisions pour créances douteuses",
+      "Une déclaration que les conditions étaient de marché, dans tous les cas"
+    ]
+  },
+  {
+    "id": "f2-ch17-006",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Arm's length",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An entity wishes to state in its financial statements that related party transactions took place on arm's length terms. This is permitted:",
+    "options": [
+      "Always, without evidence",
+      "Only if the terms can be substantiated",
+      "Never",
+      "Only for transactions with directors"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Only if the terms can be substantiated.",
+    "explanation_fr": "Uniquement si ces conditions peuvent être justifiées.",
+    "question_fr": "Une entité souhaite indiquer dans ses états financiers que les transactions avec des parties liées ont été réalisées à des conditions de marché. C'est permis :",
+    "options_fr": [
+      "Toujours, sans preuve",
+      "Uniquement si les conditions peuvent être justifiées",
+      "Jamais",
+      "Uniquement pour les transactions avec les administrateurs"
+    ]
+  },
+  {
+    "id": "f2-ch17-007",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Related party transaction",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following is a related party transaction under IAS 24?",
+    "options": [
+      "Purchase of goods from an unrelated supplier on credit",
+      "Rent-free use of premises owned by a company controlled by a director",
+      "Payment of tax to the tax authority",
+      "Payment of salaries to ordinary staff"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A transfer of resources, services or obligations between related parties qualifies, whether or not a price is charged: a rent-free office from a director's brother's company is included.",
+    "explanation_fr": "Un transfert de ressources, services ou obligations entre parties liées en est une, avec ou sans prix : un bureau prêté gratuitement par la société du frère d'un administrateur en fait partie.",
+    "trap": "Penser qu'une transaction sans prix n'est pas une transaction.",
+    "question_fr": "Laquelle des opérations suivantes est une transaction avec une partie liée selon IAS 24 ?",
+    "options_fr": [
+      "Achat de marchandises à crédit à un fournisseur indépendant",
+      "Utilisation gratuite de locaux appartenant à une société contrôlée par un administrateur",
+      "Paiement de l'impôt à l'administration fiscale",
+      "Paiement des salaires du personnel ordinaire"
+    ]
+  },
+  {
+    "id": "f2-ch17-008",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "KMP compensation",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO categories of key management personnel compensation must be disclosed in total under IAS 24?",
+    "options": [
+      "Short-term employee benefits",
+      "Share-based payment",
+      "Dividends received on shares they own",
+      "Personal loans from third-party banks"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "IAS 24 requires short-term benefits, post-employment, other long-term, termination and share-based payments to be disclosed in total.",
+    "explanation_fr": "IAS 24 exige les avantages à court terme, postérieurs à l'emploi, autres à long terme, indemnités de fin de contrat et paiements en actions, en total.",
+    "question_fr": "Quelles catégories (DEUX réponses) de rémunération des principaux dirigeants doivent être indiquées au total selon IAS 24 ?",
+    "options_fr": [
+      "Avantages à court terme du personnel",
+      "Paiements fondés sur des actions",
+      "Dividendes perçus sur leurs actions",
+      "Prêts personnels de banques tierces"
+    ]
+  },
+  {
+    "id": "f2-ch17-009",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Joint ventures",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Two entities are joint venturers in the same joint venture. Are they related parties of each other?",
+    "options": [
+      "Not merely because they share joint control",
+      "Yes, if profits are shared equally",
+      "Yes, always",
+      "Only if they trade with each other"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "IAS 24 says two venturers are not necessarily related simply because they share joint control.",
+    "explanation_fr": "IAS 24 précise que deux coentrepreneurs ne sont pas nécessairement liés du seul fait du contrôle conjoint.",
+    "question_fr": "Deux entités sont coentrepreneurs d'une même coentreprise. Sont-elles des parties liées l'une de l'autre ?",
+    "options_fr": [
+      "Pas du seul fait du contrôle conjoint",
+      "Oui, si les profits sont partagés à parts égales",
+      "Oui, toujours",
+      "Uniquement s'ils commercent entre eux"
+    ]
+  },
+  {
+    "id": "f2-ch17-010",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Common director",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: two entities are related parties simply because they have a director in common.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. A common director alone does not make them related (although the facts must be assessed, e.g. control or significant influence).",
+    "explanation_fr": "Faux. Un administrateur commun ne suffit pas (il faut analyser le contrôle ou l'influence notable).",
+    "question_fr": "Vrai ou faux : deux entités sont des parties liées du seul fait qu'elles ont un administrateur en commun.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch17-011",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Purpose of IAS 24",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The main reason for related party disclosures is that:",
+    "options": [
+      "They are needed to compute earnings per share",
+      "They reduce the audit fee",
+      "They always involve fraud",
+      "Transactions may not be at arm's length and can distort the financial statements"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Related party dealings may not be on arm's length terms and the relationship may affect profit and financial position, so users need to know.",
+    "explanation_fr": "Les opérations entre parties liées peuvent ne pas être de marché et affecter résultat et situation financière : les utilisateurs doivent le savoir.",
+    "question_fr": "La principale raison des informations sur les parties liées est que :",
+    "options_fr": [
+      "Elles servent à calculer le résultat par action",
+      "Elles réduisent les honoraires d'audit",
+      "Elles impliquent toujours une fraude",
+      "Les transactions peuvent ne pas être de marché et fausser les états financiers"
+    ]
+  },
+  {
+    "id": "f2-ch17-012",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Parent disclosure",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which relationship information is always disclosed regardless of whether transactions took place?",
+    "options": [
+      "Names of all employees",
+      "Names of all customers",
+      "Bank account numbers",
+      "The parent and the ultimate controlling party"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The name of the parent and, if different, the ultimate controlling party.",
+    "explanation_fr": "Le nom de la mère et, s'il est différent, celui de la partie qui exerce le contrôle ultime.",
+    "question_fr": "Quelle information sur les relations doit toujours être donnée, qu'il y ait eu ou non des transactions ?",
+    "options_fr": [
+      "Noms de tous les salariés",
+      "Noms de tous les clients",
+      "Numéros de comptes bancaires",
+      "La mère et la partie exerçant le contrôle ultime"
+    ]
+  },
+  {
+    "id": "f2-ch17-013",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Disclosure by the subsidiary",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A subsidiary's own separate financial statements must disclose transactions with its parent because:",
+    "options": [
+      "Auditors require it",
+      "The subsidiary is listed",
+      "The parent has asked for it",
+      "Intra-group transactions are not eliminated in separate statements"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "IAS 24 applies to each entity; intra-group balances are eliminated only in the consolidated statements, not in the separate statements.",
+    "explanation_fr": "IAS 24 s'applique à chaque entité ; les soldes intragroupes ne sont éliminés que dans les comptes consolidés.",
+    "question_fr": "Les états financiers individuels d'une filiale doivent mentionner ses transactions avec sa mère car :",
+    "options_fr": [
+      "Les commissaires aux comptes l'exigent",
+      "La filiale est cotée",
+      "La mère le demande",
+      "Les transactions intragroupes ne sont pas éliminées dans les comptes individuels"
+    ]
+  },
+  {
+    "id": "f2-ch17-014",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Unrelated party examples",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO are NOT necessarily related parties by virtue of their normal dealings with the entity?",
+    "options": [
+      "A bank providing a loan",
+      "A government tax department",
+      "A subsidiary of the entity",
+      "An entity controlled by the managing director"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "Providers of finance and government departments, simply through their normal dealings, are not necessarily related parties. A subsidiary is.",
+    "explanation_fr": "Les fournisseurs de financement et les administrations publiques, par leurs relations normales, ne sont pas nécessairement liés. Une filiale l'est.",
+    "question_fr": "Lesquels (DEUX réponses) ne sont PAS nécessairement des parties liées du fait de leurs relations normales avec l'entité ?",
+    "options_fr": [
+      "Une banque accordant un prêt",
+      "L'administration fiscale",
+      "Une filiale de l'entité",
+      "Une entité contrôlée par le directeur général"
+    ]
+  },
+  {
+    "id": "f2-ch17-015",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Outstanding balance disclosure",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A related party owes the entity $50,000 and the entity has provided $10,000 for doubtful debts on it. Which extra item must be disclosed?",
+    "options": [
+      "The party's tax number",
+      "The expense recognised in the period for bad or doubtful debts due from the related party",
+      "The market price of the debt",
+      "Nothing further"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Outstanding balances, their terms (secured or not, settlement), any guarantees, provisions for doubtful debts and the related expense must be disclosed.",
+    "explanation_fr": "Les soldes, leurs conditions (garanties, règlement), les provisions et la charge correspondante doivent être mentionnés.",
+    "question_fr": "Une partie liée doit 50 000 $ à l'entité, qui a constitué une provision de 10 000 $ pour créances douteuses. Quel autre élément doit être mentionné ?",
+    "options_fr": [
+      "Le numéro fiscal de la partie",
+      "La charge de la période pour créances douteuses sur la partie liée",
+      "Le prix de marché de la créance",
+      "Rien d'autre"
+    ]
+  },
+  {
+    "id": "f2-ch17-016",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Post-employment plans",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A post-employment benefit plan for the employees of the reporting entity is:",
+    "options": [
+      "Not related",
+      "Related only if employees are directors",
+      "Related only if it has a deficit",
+      "A related party of the entity"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "It is included in the related party definition.",
+    "explanation_fr": "Il entre dans la définition des parties liées.",
+    "question_fr": "Un régime d'avantages postérieurs à l'emploi pour les salariés de l'entité est :",
+    "options_fr": [
+      "Non lié",
+      "Lié seulement si les salariés sont administrateurs",
+      "Liée seulement s'il est déficitaire",
+      "Une partie liée de l'entité"
+    ]
+  },
+  {
+    "id": "f2-ch17-017",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Control relationship",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: an entity that controls the reporting entity (its parent) is a related party.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True: control is the strongest form of related party relationship.",
+    "explanation_fr": "Vrai : le contrôle est la forme la plus forte de lien.",
+    "question_fr": "Vrai ou faux : une entité qui contrôle l'entité présentant les comptes (sa mère) est une partie liée.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch17-018",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Associates",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Entity A holds 30% of B and has significant influence. In A's consolidated statements, B is:",
+    "options": [
+      "A subsidiary",
+      "A related party, requiring disclosure of transactions",
+      "Not related",
+      "Related only if B is listed"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "An associate is a related party, so transactions and balances with B are disclosed.",
+    "explanation_fr": "Une associée est une partie liée : les transactions et soldes avec B sont mentionnés.",
+    "question_fr": "L'entité A détient 30 % de B et exerce une influence notable. Dans les comptes consolidés de A, B est :",
+    "options_fr": [
+      "Une filiale",
+      "Une partie liée, avec information sur les transactions",
+      "Non liée",
+      "Liée seulement si B est cotée"
+    ]
+  },
+  {
+    "id": "f2-ch17-019",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Disclosure items",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which item would NOT be required in a related party note for a loan to a director?",
+    "options": [
+      "The loan amount and outstanding balance",
+      "The nature of the relationship",
+      "The director's personal share portfolio",
+      "The terms and security"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Nature of relationship, amount, balance and terms are required; the director's private investment portfolio is not.",
+    "explanation_fr": "La nature du lien, le montant, le solde et les conditions sont exigés ; le portefeuille personnel du dirigeant ne l'est pas.",
+    "question_fr": "Quel élément ne serait PAS exigé dans l'annexe sur les parties liées pour un prêt à un administrateur ?",
+    "options_fr": [
+      "Le montant et le solde du prêt",
+      "La nature du lien",
+      "Le portefeuille personnel d'actions du dirigeant",
+      "Les conditions et sûretés"
+    ]
+  },
+  {
+    "id": "f2-ch17-020",
+    "subject": "F2",
+    "chapter": 17,
+    "section": "C",
+    "topic": "Sales at discount",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Dune Co sold goods with a normal selling price of $80,000 to a company owned by a director for $50,000. Which treatment is correct?",
+    "options": [
+      "Record nothing until the cash is received",
+      "Record $50,000 and disclose the related party transaction",
+      "Record revenue of $80,000",
+      "Record $50,000 without disclosure since it is a normal sale"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Revenue is recorded at the price charged ($50,000). The transaction must be disclosed as a related party transaction, with the nature of the relationship and the amount.",
+    "explanation_fr": "Le produit est comptabilisé au prix facturé (50 000 $). La transaction doit être mentionnée avec la nature du lien et le montant.",
+    "trap": "Penser que l'obligation d'information remplace le prix de transaction.",
+    "question_fr": "Dune Co a vendu à une société détenue par un administrateur des marchandises dont le prix normal est de 80 000 $, pour 50 000 $. Quel traitement est correct ?",
+    "options_fr": [
+      "Ne rien comptabiliser avant l'encaissement",
+      "Comptabiliser 50 000 $ et mentionner la transaction avec partie liée",
+      "Comptabiliser 80 000 $",
+      "Comptabiliser 50 000 $ sans information car vente normale"
+    ]
+  }
+]

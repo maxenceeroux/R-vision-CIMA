@@ -1,0 +1,383 @@
+[
+ {
+  "id": "mcs-ch06-001",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Which verb sits at level 5 of the CIMA hierarchy?",
+  "options": [
+   "Evaluate",
+   "Define",
+   "Calculate",
+   "List"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Evaluate, assess, advise, recommend and review are level 5.",
+  "explanation_fr": "Évaluer, apprécier, conseiller, recommander, réviser : niveau 5.",
+  "question_fr": "Quel verbe est de niveau 5 dans la hiérarchie CIMA ?",
+  "options_fr": [
+   "Évaluer",
+   "Définir",
+   "Calculer",
+   "Lister"
+  ]
+ },
+ {
+  "id": "mcs-ch06-002",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "Which verb is level 3 (application)?",
+  "options": [
+   "Prepare",
+   "Recommend",
+   "Discuss",
+   "Define"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Apply, calculate, conduct, demonstrate, prepare, reconcile are level 3.",
+  "explanation_fr": "Appliquer, calculer, mener, démontrer, préparer, réconcilier : niveau 3.",
+  "question_fr": "Quel verbe est de niveau 3 (application) ?",
+  "options_fr": [
+   "Préparer",
+   "Recommander",
+   "Discuter",
+   "Définir"
+  ]
+ },
+ {
+  "id": "mcs-ch06-003",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "'Compare and contrast' requires:",
+  "options": [
+   "Similarities and differences, then a conclusion",
+   "Only similarities",
+   "Only differences",
+   "A definition of each"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Both aspects must be covered.",
+  "explanation_fr": "Les deux aspects doivent être couverts.",
+  "question_fr": "« Compare and contrast » exige :",
+  "options_fr": [
+   "Ressemblances et différences, puis conclusion",
+   "Seulement les ressemblances",
+   "Seulement les différences",
+   "Une définition de chacun"
+  ]
+ },
+ {
+  "id": "mcs-ch06-004",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "'Prioritise' means rank items and justify the order.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Provide criteria and reasons for the ranking.",
+  "explanation_fr": "Donner critères et raisons du classement.",
+  "question_fr": "« Prioritise » signifie classer et justifier l'ordre.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch06-005",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "The task says 'Evaluate the proposal'. Which answer is best?",
+  "options": [
+   "Criteria, evidence, judgement on value",
+   "Only a description",
+   "Only pros",
+   "Only cons"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Evaluation judges worth using criteria and evidence.",
+  "explanation_fr": "Évaluer = juger la valeur avec critères et preuves.",
+  "question_fr": "La consigne : « Evaluate the proposal ». Quelle réponse est la meilleure ?",
+  "options_fr": [
+   "Critères, preuves, jugement sur la valeur",
+   "Seulement une description",
+   "Seulement les avantages",
+   "Seulement les inconvénients"
+  ]
+ },
+ {
+  "id": "mcs-ch06-006",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "multi",
+  "difficulty": 2,
+  "question": "Which verbs demand a decision at the end?",
+  "options": [
+   "Recommend",
+   "Advise",
+   "Describe",
+   "Identify"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation_en": "Recommend and advise are action-oriented level 5.",
+  "explanation_fr": "Recommander et conseiller sont des verbes d'action de niveau 5.",
+  "question_fr": "Quels verbes exigent une décision finale ?",
+  "options_fr": [
+   "Recommander",
+   "Conseiller",
+   "Décrire",
+   "Identifier"
+  ]
+ },
+ {
+  "id": "mcs-ch06-007",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "'Analyse the variance' most closely means:",
+  "options": [
+   "Examine causes and implications",
+   "State the figure",
+   "Define variance",
+   "Ignore causes"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Analysis breaks down causes and effects.",
+  "explanation_fr": "Analyser = décomposer causes et effets.",
+  "question_fr": "« Analyse the variance » signifie surtout :",
+  "options_fr": [
+   "Examiner causes et conséquences",
+   "Énoncer le chiffre",
+   "Définir l'écart",
+   "Ignorer les causes"
+  ]
+ },
+ {
+  "id": "mcs-ch06-008",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "'Explain' is a higher level than 'evaluate'.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation_en": "Explain is level 2; evaluate is level 5.",
+  "explanation_fr": "Explain est niveau 2 ; evaluate niveau 5.",
+  "question_fr": "« Explain » est d'un niveau plus élevé que « evaluate ».",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch06-009",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "'Prepare a briefing note' primarily tests:",
+  "options": [
+   "Producing a document in the requested form (level 3)",
+   "Defining terms",
+   "Listing",
+   "Recall"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Prepare = make ready for use, so format and completeness matter.",
+  "explanation_fr": "Prepare = rendre utilisable : format et complétude comptent.",
+  "question_fr": "« Prepare a briefing note » teste surtout :",
+  "options_fr": [
+   "La production d'un document au format demandé (niveau 3)",
+   "La définition de termes",
+   "Le listing",
+   "La mémoire"
+  ]
+ },
+ {
+  "id": "mcs-ch06-010",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Task: 'Discuss and recommend'. A complete answer:",
+  "options": [
+   "Weighs options then recommends",
+   "Only recommends",
+   "Only discusses",
+   "Defines both words"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Two verbs, two deliverables.",
+  "explanation_fr": "Deux verbes, deux livrables.",
+  "question_fr": "Tâche : « Discuss and recommend ». Une réponse complète :",
+  "options_fr": [
+   "Pèse les options puis recommande",
+   "Recommande seulement",
+   "Discute seulement",
+   "Définit les deux mots"
+  ]
+ },
+ {
+  "id": "mcs-ch06-011",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "A level-1 verb such as 'list' is the main target of the case study.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation_en": "The case study focuses on levels 3 to 5.",
+  "explanation_fr": "Le cas se concentre sur les niveaux 3 à 5.",
+  "question_fr": "Un verbe de niveau 1 comme « list » est la cible principale du cas.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch06-012",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "Which verb requires interpreting information into familiar terms?",
+  "options": [
+   "Interpret",
+   "List",
+   "State",
+   "Outline"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Interpret = translate into intelligible terms.",
+  "explanation_fr": "Interpréter = traduire en termes intelligibles.",
+  "question_fr": "Quel verbe demande de traduire l'information en termes familiers ?",
+  "options_fr": [
+   "Interpréter",
+   "Lister",
+   "Énoncer",
+   "Esquisser"
+  ]
+ },
+ {
+  "id": "mcs-ch06-013",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Most common error with 'assess'?",
+  "options": [
+   "Describing without judging",
+   "Using numbers",
+   "Giving a conclusion",
+   "Using criteria"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Assess needs a judgement on quality or extent.",
+  "explanation_fr": "Assess exige un jugement sur la qualité ou l'ampleur.",
+  "question_fr": "Erreur la plus fréquente avec « assess » ?",
+  "options_fr": [
+   "Décrire sans juger",
+   "Utiliser des chiffres",
+   "Donner une conclusion",
+   "Utiliser des critères"
+  ]
+ },
+ {
+  "id": "mcs-ch06-014",
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "topic": "Exam verbs",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "'Review' at level 5 implies:",
+  "options": [
+   "Assess and propose changes if needed",
+   "Just read again",
+   "Summarise only",
+   "Copy"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Review = assess and change if necessary.",
+  "explanation_fr": "Review = évaluer et changer si besoin.",
+  "question_fr": "« Review » au niveau 5 implique :",
+  "options_fr": [
+   "Évaluer et proposer des changements si nécessaire",
+   "Relire",
+   "Résumer",
+   "Copier"
+  ]
+ }
+]

@@ -1,0 +1,973 @@
+{
+  "subject": "P2",
+  "chapter": 10,
+  "section": "C",
+  "title": "Transfer pricing",
+  "title_fr": "Les prix de cession internes",
+  "lessons": [
+    {
+      "id": "p2-ch10-l1",
+      "title": "What a transfer price does",
+      "title_fr": "À quoi sert un prix de cession",
+      "objective_fr": "Comprendre le rôle du prix de cession et la règle du minimum (coût marginal + coût d'opportunité).",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Division A sells goods to Division B of the same group at a higher transfer price. What happens to GROUP profit (ignoring tax and decisions)?",
+          "question_fr": "La division A vend à la division B du même groupe à un prix de cession plus élevé. Que devient le profit du GROUPE (hors impôt et décisions) ?",
+          "options": [
+            "It is unchanged",
+            "It rises",
+            "It falls",
+            "It doubles"
+          ],
+          "options_fr": [
+            "Il est inchangé",
+            "Il augmente",
+            "Il baisse",
+            "Il double"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The transfer price is income for A and cost for B: it moves profit, not creates it.",
+          "explanation_fr": "Le prix de cession est un produit pour A et une charge pour B : il déplace le profit, il ne le crée pas."
+        },
+        {
+          "type": "concept",
+          "title": "Purpose of a transfer price",
+          "title_fr": "Rôle d'un prix de cession",
+          "body_md": "A **transfer price (TP)** is income for the seller and a cost for the buyer. Objectives:\n\n- **goal congruence**: divisions act for the group\n- fair **performance measurement**\n- **divisional autonomy**\n- a record of internal trade\n- group **tax** minimisation, within the law\n\nA bad TP can trigger decisions that reduce group profit.",
+          "body_fr_md": "Un **prix de cession (TP)** est un produit pour le vendeur et une charge pour l'acheteur. Objectifs :\n\n- **convergence des objectifs** : les divisions agissent pour le groupe\n- **mesure de performance** équitable\n- **autonomie** des divisions\n- trace des échanges internes\n- minimisation de l'**impôt** du groupe, dans la loi\n\nUn mauvais TP peut provoquer des décisions qui réduisent le profit du groupe.",
+          "key_terms": [
+            {
+              "en": "transfer price",
+              "fr": "prix de cession interne"
+            },
+            {
+              "en": "goal congruence",
+              "fr": "convergence des objectifs"
+            }
+          ],
+          "analogy_fr": "Deux poches du même pantalon : passer une pièce de l'une à l'autre ne vous enrichit pas."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "A transfer price changes the total profit of the group even if no decision changes.",
+          "question_fr": "Un prix de cession modifie le profit total du groupe même si aucune décision ne change.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It only redistributes profit between divisions (tax and decision effects aside).",
+          "explanation_fr": "Il ne fait que redistribuer le profit entre divisions (hors impôt et décisions)."
+        },
+        {
+          "type": "concept",
+          "title": "The general rule for the minimum",
+          "title_fr": "La règle générale du minimum",
+          "body_md": "**Minimum TP = marginal cost of the seller + opportunity cost** (lost contribution).\n\nThree cases:\n- **Perfect external market**: market price less savings on internal sales (packaging, delivery)\n- **Spare capacity**: variable (marginal) cost only\n- **Scarce resource**: variable cost + shadow price of the resource used",
+          "body_fr_md": "**TP minimum = coût marginal du vendeur + coût d'opportunité** (contribution perdue).\n\nTrois cas :\n- **Marché externe parfait** : prix du marché moins économies sur ventes internes (emballage, livraison)\n- **Capacité libre** : coût variable (marginal) seulement\n- **Ressource rare** : coût variable + prix fictif de la ressource utilisée",
+          "key_terms": [
+            {
+              "en": "shadow price",
+              "fr": "prix fictif"
+            },
+            {
+              "en": "spare capacity",
+              "fr": "capacité libre"
+            }
+          ],
+          "analogy_fr": "Vendre sa voiture à un ami : le minimum, c'est ce que vous en auriez eu sur le marché, moins les frais évités."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Division S has spare capacity. Variable cost is $30 per unit and absorbed fixed overhead is $12. What is the minimum transfer price?",
+          "question_fr": "La division S a de la capacité libre. Le coût variable est de 30 $ par unité et les charges fixes imputées de 12 $. Quel est le prix de cession minimum ?",
+          "answer": [
+            30
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "With spare capacity there is no lost contribution: minimum = variable cost = $30. Fixed overhead is ignored.",
+          "explanation_fr": "Avec capacité libre, aucune contribution perdue : minimum = coût variable = 30 $. Les charges fixes sont ignorées."
+        },
+        {
+          "type": "worked",
+          "title": "Two other cases: watch",
+          "title_fr": "Deux autres cas : observez",
+          "context_md": "Perfect market: the market price is $60 and internal sales save $4 per unit of delivery. Scarce resource: variable cost $14, each unit uses 3 labour hours, each hour has a shadow price of $5.",
+          "context_fr_md": "Marché parfait : prix du marché 60 $, les ventes internes économisent 4 $ de livraison par unité. Ressource rare : coût variable 14 $, 3 heures de travail par unité, prix fictif de 5 $ par heure.",
+          "rows": [
+            {
+              "label": "Minimum TP, perfect market",
+              "label_fr": "TP minimum, marché parfait",
+              "formula": "60 - 4",
+              "value": 56,
+              "unit": "$",
+              "explain_fr": "Prix du marché moins coûts évités.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Shadow cost per unit",
+              "label_fr": "Coût fictif par unité",
+              "formula": "3 x 5",
+              "value": 15,
+              "unit": "$",
+              "explain_fr": "Heures x prix fictif.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Minimum TP, scarce resource",
+              "label_fr": "TP minimum, ressource rare",
+              "formula": "14 + 15",
+              "value": 29,
+              "unit": "$",
+              "explain_fr": "Variable + prix fictif.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Harbor Group. Division S can make 10,000 units but is selling only 6,000 externally. Division B asks for 2,000 units. The variable cost is $20.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Harbor Group. La division S peut produire 10 000 unités mais n'en vend que 6 000 à l'extérieur. La division B demande 2 000 unités. Le coût variable est de 20 $.",
+          "qtype": "numeric",
+          "question": "What is the minimum transfer price per unit?",
+          "question_fr": "Quel est le prix de cession minimum par unité ?",
+          "answer": [
+            20
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "4,000 units are spare, so the 2,000 requested use spare capacity only: minimum = variable cost = $20.",
+          "explanation_fr": "4 000 unités sont libres : les 2 000 demandées n'utilisent que la capacité libre. Minimum = coût variable = 20 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "A TP moves profit between divisions; it does not create group profit.",
+            "Minimum TP = marginal cost + opportunity cost.",
+            "Perfect market: market price minus savings. Spare capacity: variable cost. Scarce resource: variable cost + shadow price.",
+            "Never add absorbed fixed overhead when capacity is spare."
+          ],
+          "bullets_fr": [
+            "Un TP déplace le profit entre divisions ; il ne crée pas de profit pour le groupe.",
+            "TP minimum = coût marginal + coût d'opportunité.",
+            "Marché parfait : prix moins économies. Capacité libre : coût variable. Ressource rare : variable + prix fictif.",
+            "Ne jamais ajouter les charges fixes imputées en cas de capacité libre."
+          ],
+          "trap_fr": "Oublier les coûts évités (livraison, emballage) en marché parfait."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is the minimum TP when there is spare capacity?",
+              "question_fr": "Quel est le TP minimum en capacité libre ?",
+              "options": [
+                "Variable cost",
+                "Full cost",
+                "Market price",
+                "Full cost plus mark-up"
+              ],
+              "options_fr": [
+                "Coût variable",
+                "Coût complet",
+                "Prix du marché",
+                "Coût complet majoré"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "No contribution is lost.",
+              "explanation_fr": "Aucune contribution n'est perdue."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Market price is $80. Internal sales avoid $6 of selling costs. What is the minimum TP in a perfect market?",
+              "question_fr": "Prix du marché 80 $. Les ventes internes évitent 6 $ de frais de vente. Quel est le TP minimum sur un marché parfait ?",
+              "answer": [
+                74
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "80 - 6 = 74.",
+              "explanation_fr": "80 - 6 = 74."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A shadow price represents:",
+              "question_fr": "Un prix fictif représente :",
+              "options": [
+                "The opportunity cost of a scarce resource",
+                "A tax",
+                "The external selling price",
+                "Fixed overhead"
+              ],
+              "options_fr": [
+                "Le coût d'opportunité d'une ressource rare",
+                "Un impôt",
+                "Le prix de vente externe",
+                "Les charges fixes"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It measures the contribution lost per unit of the scarce resource.",
+              "explanation_fr": "Il mesure la contribution perdue par unité de ressource rare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch10-l2",
+      "title": "Minimum and maximum transfer price",
+      "title_fr": "Prix de cession minimum et maximum",
+      "objective_fr": "Calculer le minimum d'une commande partiellement en capacité libre et le maximum de l'acheteur.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "The buyer can buy externally at $45 and its net marginal revenue is $38. What is the maximum transfer price?",
+          "question_fr": "L'acheteur peut acheter à l'extérieur à 45 $ et son revenu marginal net est de 38 $. Quel est le prix de cession maximum ?",
+          "options": [
+            "$38",
+            "$45",
+            "$83",
+            "$41.50"
+          ],
+          "options_fr": [
+            "38 $",
+            "45 $",
+            "83 $",
+            "41,50 $"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Maximum = lower of external price and net marginal revenue. Above $38 the buyer loses on each unit.",
+          "explanation_fr": "Maximum = le plus bas du prix externe et du revenu marginal net. Au-delà de 38 $, l'acheteur perd sur chaque unité."
+        },
+        {
+          "type": "concept",
+          "title": "The buyer's ceiling",
+          "title_fr": "Le plafond de l'acheteur",
+          "body_md": "**Maximum TP** = the lower of:\n\n- the **external purchase price** (no point paying more internally)\n- the **net marginal revenue**: final selling price less the buyer's further variable costs\n\nA deal is possible only when minimum ≤ maximum. Inside that range the group gains.",
+          "body_fr_md": "**TP maximum** = le plus bas de :\n\n- le **prix d'achat externe** (inutile de payer plus en interne)\n- le **revenu marginal net** : prix de vente final moins les coûts variables supplémentaires de l'acheteur\n\nUn accord n'est possible que si minimum ≤ maximum. Dans cette fourchette, le groupe gagne.",
+          "key_terms": [
+            {
+              "en": "net marginal revenue",
+              "fr": "revenu marginal net"
+            },
+            {
+              "en": "acceptable range",
+              "fr": "fourchette acceptable"
+            }
+          ],
+          "analogy_fr": "Négocier une voiture d'occasion : le vendeur a un plancher, l'acheteur un plafond ; l'accord se trouve entre les deux."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Final price is $50 and the buyer's further variable costs are $18. The external purchase price is $36. What is the maximum TP?",
+          "question_fr": "Prix final 50 $, coûts variables supplémentaires de l'acheteur 18 $. Prix d'achat externe 36 $. Quel est le TP maximum ?",
+          "answer": [
+            32
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Net marginal revenue = 50 - 18 = 32. Lower than 36, so the maximum is $32.",
+          "explanation_fr": "Revenu marginal net = 50 - 18 = 32, inférieur à 36 : maximum 32 $."
+        },
+        {
+          "type": "worked",
+          "title": "Order with mixed capacity: watch",
+          "title_fr": "Commande en capacité mixte : observez",
+          "context_md": "Division S has capacity of 12,000 units and external demand of 9,000 units at $60. Variable cost is $35. Division B requests 6,000 units in one order.",
+          "context_fr_md": "La division S a une capacité de 12 000 unités et une demande externe de 9 000 unités à 60 $. Coût variable 35 $. La division B demande 6 000 unités en une commande.",
+          "rows": [
+            {
+              "label": "Spare units",
+              "label_fr": "Unités libres",
+              "formula": "12,000 - 9,000",
+              "value": 3000,
+              "unit": "units",
+              "explain_fr": "Capacité moins ventes externes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of spare units",
+              "label_fr": "Coût des unités libres",
+              "formula": "3,000 x 35",
+              "value": 105000,
+              "unit": "$",
+              "explain_fr": "Coût variable seulement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Units displacing external sales",
+              "label_fr": "Unités déplaçant des ventes externes",
+              "formula": "6,000 - 3,000",
+              "value": 3000,
+              "unit": "units",
+              "explain_fr": "Le reste prend la place de clients externes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of displaced units",
+              "label_fr": "Coût des unités déplacées",
+              "formula": "3,000 x (35 + 25)",
+              "value": 180000,
+              "unit": "$",
+              "explain_fr": "Variable + contribution perdue (60 - 35 = 25).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Minimum price per unit",
+              "label_fr": "Prix minimum par unité",
+              "formula": "(105,000 + 180,000) / 6,000",
+              "value": 47.5,
+              "unit": "$",
+              "explain_fr": "285 000 / 6 000.",
+              "blank": false,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Order with mixed capacity: your turn",
+          "title_fr": "Commande en capacité mixte : à vous",
+          "context_md": "Division S has capacity of 8,000 units and external demand of 6,500 units at $40. Variable cost is $22. Division B requests 3,000 units. B's final price is $50 with further variable costs of $18, and it can buy externally at $36.",
+          "context_fr_md": "La division S a une capacité de 8 000 unités et une demande externe de 6 500 unités à 40 $. Coût variable 22 $. La division B demande 3 000 unités. Prix final de B : 50 $, coûts variables supplémentaires 18 $ ; elle peut acheter à l'extérieur à 36 $.",
+          "rows": [
+            {
+              "label": "Spare units",
+              "label_fr": "Unités libres",
+              "formula": "8,000 - 6,500",
+              "value": 1500,
+              "unit": "units",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total cost of spare units",
+              "label_fr": "Coût total des unités libres",
+              "formula": "1,500 x 22",
+              "value": 33000,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Total cost of displaced units",
+              "label_fr": "Coût total des unités déplacées",
+              "formula": "1,500 x (22 + 18)",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "Contribution perdue = 40 - 22 = 18.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Minimum price per unit",
+              "label_fr": "Prix minimum par unité",
+              "formula": "(33,000 + 60,000) / 3,000",
+              "value": 31,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0.01
+            },
+            {
+              "label": "Maximum price per unit",
+              "label_fr": "Prix maximum par unité",
+              "formula": "min(36 ; 50 - 18)",
+              "value": 32,
+              "unit": "$",
+              "explain_fr": "Le plus bas de 36 et 32.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "If the minimum TP is above the maximum TP, the internal transfer should still go ahead.",
+          "question_fr": "Si le TP minimum dépasse le TP maximum, le transfert interne doit quand même avoir lieu.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "No acceptable price exists; the group is better off buying externally.",
+          "explanation_fr": "Aucun prix acceptable n'existe ; le groupe gagne à acheter à l'extérieur."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Pinnacle Group. Using the figures above: minimum $31, maximum $32 for Division B's order of 3,000 units.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Pinnacle Group. Avec les chiffres ci-dessus : minimum 31 $, maximum 32 $ pour la commande de 3 000 unités de B.",
+          "qtype": "mcq",
+          "question": "What is the sensible conclusion?",
+          "question_fr": "Quelle est la conclusion raisonnable ?",
+          "options": [
+            "The transfer should go ahead at a price between $31 and $32",
+            "B should buy externally at $36",
+            "S should sell at full cost",
+            "No decision is possible"
+          ],
+          "options_fr": [
+            "Le transfert doit avoir lieu à un prix entre 31 $ et 32 $",
+            "B doit acheter à l'extérieur à 36 $",
+            "S doit vendre au coût complet",
+            "Aucune décision possible"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The range is positive, so internal supply benefits the group.",
+          "explanation_fr": "La fourchette est positive : l'approvisionnement interne profite au groupe."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Minimum = variable cost + contribution lost on displaced external sales.",
+            "Maximum = lower of external price and net marginal revenue.",
+            "Transfer only if minimum ≤ maximum.",
+            "Spread the total minimum over all units to get a unit price."
+          ],
+          "bullets_fr": [
+            "Minimum = coût variable + contribution perdue sur les ventes externes déplacées.",
+            "Maximum = le plus bas du prix externe et du revenu marginal net.",
+            "Transfert seulement si minimum ≤ maximum.",
+            "Répartir le minimum total sur toutes les unités."
+          ],
+          "trap_fr": "Le plafond est parfois le revenu marginal net, pas le prix externe."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "S has spare capacity for 400 units; an order needs 1,000. Variable cost is $10 and external price $18. What is the minimum total price for the order?",
+              "question_fr": "S a de la capacité libre pour 400 unités ; la commande en demande 1 000. Coût variable 10 $, prix externe 18 $. Quel est le prix total minimum de la commande ?",
+              "answer": [
+                14800
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "400 x 10 = 4,000. The other 600 units displace external sales: 600 x (10 + 8) = 10,800. Total = 14,800.",
+              "explanation_fr": "400 x 10 = 4 000. 600 x (10 + 8) = 10 800. Total 14 800."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Net marginal revenue equals:",
+              "question_fr": "Le revenu marginal net est égal :",
+              "options": [
+                "Final price less further variable costs",
+                "External price less variable cost",
+                "Full cost plus margin",
+                "Fixed overhead per unit"
+              ],
+              "options_fr": [
+                "Au prix final moins les coûts variables supplémentaires",
+                "Au prix externe moins le coût variable",
+                "Au coût complet plus la marge",
+                "Aux charges fixes unitaires"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It is what the buyer nets from each unit after its own processing costs.",
+              "explanation_fr": "C'est ce que l'acheteur retire de chaque unité après ses propres coûts."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The buyer's maximum TP can never exceed the external purchase price.",
+              "question_fr": "Le TP maximum de l'acheteur ne peut jamais dépasser le prix d'achat externe.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The buyer would simply buy outside above that price.",
+              "explanation_fr": "Au-dessus de ce prix, l'acheteur achèterait à l'extérieur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch10-l3",
+      "title": "Transfer pricing methods and behaviour",
+      "title_fr": "Méthodes de prix de cession et comportements",
+      "objective_fr": "Comparer les méthodes et repérer les décisions dysfonctionnelles.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which method charges the buyer a unit price equal to marginal cost plus a fixed periodic fee?",
+          "question_fr": "Quelle méthode facture à l'acheteur un prix unitaire égal au coût marginal plus une redevance fixe par période ?",
+          "options": [
+            "Two-part tariff",
+            "Dual pricing",
+            "Market based",
+            "Negotiated"
+          ],
+          "options_fr": [
+            "Tarif binôme",
+            "Prix double",
+            "Fondé sur le marché",
+            "Négocié"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Two-part tariff = marginal cost per unit plus a fixed fee.",
+          "explanation_fr": "Tarif binôme = coût marginal par unité + redevance fixe."
+        },
+        {
+          "type": "concept",
+          "title": "Main methods",
+          "title_fr": "Principales méthodes",
+          "body_md": "- **Market based**: ideal when the market is perfect\n- **Cost based**: marginal, full or cost-plus; use **standard** cost, not actual\n- **Negotiated**: agreed between divisions\n- **Dual pricing**: seller credited at one price, buyer charged another; the difference is adjusted at group level\n- **Two-part tariff**: unit price at marginal cost plus a fixed fee per period",
+          "body_fr_md": "- **Fondé sur le marché** : idéal si le marché est parfait\n- **Fondé sur les coûts** : marginal, complet ou majoré ; utiliser le coût **standard**, pas le réel\n- **Négocié** : convenu entre divisions\n- **Prix double** : vendeur crédité à un prix, acheteur débité à un autre ; l'écart est ajusté au niveau du groupe\n- **Tarif binôme** : prix unitaire au coût marginal plus redevance fixe par période",
+          "key_terms": [
+            {
+              "en": "dual pricing",
+              "fr": "prix de cession double"
+            },
+            {
+              "en": "two-part tariff",
+              "fr": "tarif binôme"
+            }
+          ],
+          "analogy_fr": "Un abonnement de salle de sport : droit d'entrée fixe plus petit prix par séance."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Why is STANDARD cost preferred to actual cost in cost-based TPs?",
+          "question_fr": "Pourquoi préfère-t-on le coût STANDARD au coût réel ?",
+          "options": [
+            "Actual cost passes the seller's inefficiency to the buyer",
+            "Standard cost is always higher",
+            "Actual cost is illegal",
+            "Standard cost includes tax"
+          ],
+          "options_fr": [
+            "Le coût réel transmet les inefficiences du vendeur à l'acheteur",
+            "Le coût standard est toujours plus élevé",
+            "Le coût réel est illégal",
+            "Le coût standard inclut l'impôt"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "With actual cost the seller has no incentive to control costs.",
+          "explanation_fr": "Avec le coût réel, le vendeur n'a pas d'incitation à maîtriser ses coûts."
+        },
+        {
+          "type": "concept",
+          "title": "Dysfunctional decisions",
+          "title_fr": "Décisions dysfonctionnelles",
+          "body_md": "A TP at **full cost plus mark-up** can make the buyer refuse an order that would add contribution for the group, especially when the seller has spare capacity.\n\nTest: compare the group's marginal revenue and marginal cost. If the group gains, the TP should not block the deal.",
+          "body_fr_md": "Un TP au **coût complet majoré** peut conduire l'acheteur à refuser une commande qui augmenterait la contribution du groupe, surtout si le vendeur a de la capacité libre.\n\nTest : comparer la recette marginale et le coût marginal du groupe. Si le groupe gagne, le TP ne doit pas bloquer l'opération.",
+          "key_terms": [
+            {
+              "en": "dysfunctional decision",
+              "fr": "décision dysfonctionnelle"
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Vale Group. Division S (spare capacity, variable cost $24) transfers at full cost plus mark-up: $40. Division B sells the final product for $35 and incurs $5 of further variable cost, so its net marginal revenue is $30. B refuses a 2,000-unit order.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Vale Group. La division S (capacité libre, coût variable 24 $) cède au coût complet majoré : 40 $. La division B vend le produit final 35 $ et supporte 5 $ de coûts variables supplémentaires : son revenu marginal net est de 30 $. B refuse une commande de 2 000 unités.",
+          "qtype": "numeric",
+          "question": "How much group contribution is lost by the refusal? ($)",
+          "question_fr": "Quelle contribution du groupe est perdue par le refus ? ($)",
+          "answer": [
+            12000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Group gain per unit = 30 - 24 = 6. 6 x 2,000 = 12,000.",
+          "explanation_fr": "Gain unitaire du groupe = 30 - 24 = 6. 6 x 2 000 = 12 000."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Dual pricing means the buyer and seller use the same price recorded twice.",
+          "question_fr": "Le prix double signifie que l'acheteur et le vendeur utilisent le même prix enregistré deux fois.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Two different prices are used, with a group-level adjustment.",
+          "explanation_fr": "Deux prix différents sont utilisés, avec un ajustement au niveau du groupe."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Methods: market, cost, negotiated, dual pricing, two-part tariff.",
+            "Use standard cost so inefficiency is not passed on.",
+            "Full cost plus can block deals that help the group.",
+            "Dual price = two prices; two-part tariff = one unit price + fee."
+          ],
+          "bullets_fr": [
+            "Méthodes : marché, coûts, négocié, prix double, tarif binôme.",
+            "Utiliser le coût standard pour ne pas transmettre l'inefficience.",
+            "Le coût complet majoré peut bloquer des opérations utiles au groupe.",
+            "Prix double = deux prix ; tarif binôme = un prix unitaire + redevance."
+          ],
+          "trap_fr": "Confondre prix double et tarif binôme."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A TP at full cost plus 25% mark-up when the seller has spare capacity may cause:",
+              "question_fr": "Un TP au coût complet + 25 % avec capacité libre chez le vendeur peut provoquer :",
+              "options": [
+                "Rejection of orders that benefit the group",
+                "Higher group profit always",
+                "No effect",
+                "Tax evasion"
+              ],
+              "options_fr": [
+                "Le rejet de commandes utiles au groupe",
+                "Toujours plus de profit pour le groupe",
+                "Aucun effet",
+                "De l'évasion fiscale"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The buyer sees a cost above the group's true marginal cost.",
+              "explanation_fr": "L'acheteur voit un coût supérieur au vrai coût marginal du groupe."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A mark-up on actual cost rewards inefficiency.",
+              "question_fr": "Une marge sur coût réel récompense l'inefficience.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The more the seller wastes, the more it earns.",
+              "explanation_fr": "Plus le vendeur gaspille, plus il gagne."
+            },
+            {
+              "qtype": "mcq",
+              "question": "In a two-part tariff the fixed fee covers:",
+              "question_fr": "Dans un tarif binôme, la redevance fixe couvre :",
+              "options": [
+                "The seller's fixed costs and some profit",
+                "The buyer's variable costs",
+                "Import duty",
+                "Nothing"
+              ],
+              "options_fr": [
+                "Les coûts fixes du vendeur et une part de profit",
+                "Les coûts variables de l'acheteur",
+                "Les droits d'importation",
+                "Rien"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The unit price is at marginal cost, so the fee recovers fixed costs and profit.",
+              "explanation_fr": "Le prix unitaire est au coût marginal : la redevance récupère coûts fixes et profit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch10-l4",
+      "title": "International transfer pricing and tax",
+      "title_fr": "Prix de cession internationaux et impôt",
+      "objective_fr": "Calculer l'économie d'impôt d'un transfert de profit et connaître les limites légales.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A group wants to move profit from a 35%-tax country to a 15%-tax country. In which direction should it move the TP?",
+          "question_fr": "Un groupe veut déplacer du profit d'un pays à 35 % d'impôt vers un pays à 15 %. Dans quel sens doit-il fixer le TP ?",
+          "options": [
+            "Make the TP high into the high-tax country's cost",
+            "Make the TP low into the high-tax country",
+            "Ignore tax",
+            "Pay in cash"
+          ],
+          "options_fr": [
+            "TP élevé : charge pour le pays à fort impôt",
+            "TP bas vers le pays à fort impôt",
+            "Ignorer l'impôt",
+            "Payer en espèces"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A high price charged to the high-tax buyer raises its costs and cuts taxable profit there; the seller in the low-tax country books the profit.",
+          "explanation_fr": "Un prix élevé facturé à l'acheteur du pays fortement taxé augmente ses charges et réduit son bénéfice imposable ; le vendeur du pays peu taxé encaisse le profit."
+        },
+        {
+          "type": "concept",
+          "title": "International motives",
+          "title_fr": "Motivations internationales",
+          "body_md": "TPs across borders can:\n\n- shift profit to **low-tax** countries\n- cut **import duties** (lower TP, lower duty base)\n- get cash out when **dividends are blocked** (high TP)\n\nGovernments respond with **arm's length** rules: price as if the parties were independent. Tax **avoidance** is legal; **evasion** is not. Avoidance can still be unethical.",
+          "body_fr_md": "Les TP internationaux peuvent :\n\n- déplacer du profit vers les pays **peu taxés**\n- réduire les **droits de douane** (TP bas, base de droits plus faible)\n- sortir de la trésorerie quand les **dividendes sont bloqués** (TP élevé)\n\nLes États imposent la **pleine concurrence** : prix comme entre parties indépendantes. L'**optimisation** est légale ; la **fraude** ne l'est pas. L'optimisation peut rester contraire à l'éthique.",
+          "key_terms": [
+            {
+              "en": "arm's length price",
+              "fr": "prix de pleine concurrence"
+            },
+            {
+              "en": "tax avoidance / evasion",
+              "fr": "optimisation / fraude fiscale"
+            }
+          ],
+          "analogy_fr": "Déclarer son revenu dans la commune la moins chère : discutable. Cacher son revenu : illégal."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is illegal?",
+          "question_fr": "Laquelle est illégale ?",
+          "options": [
+            "Tax evasion",
+            "Tax avoidance",
+            "Arm's length pricing",
+            "Using standard cost"
+          ],
+          "options_fr": [
+            "La fraude fiscale",
+            "L'optimisation fiscale",
+            "Le prix de pleine concurrence",
+            "L'usage du coût standard"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Evasion breaks the law; avoidance uses it.",
+          "explanation_fr": "La fraude viole la loi ; l'optimisation l'utilise."
+        },
+        {
+          "type": "worked",
+          "title": "Tax saving: watch",
+          "title_fr": "Économie d'impôt : observez",
+          "context_md": "A group moves $250,000 of profit from Country A (35% tax) to Country B (15% tax) through its transfer price.",
+          "context_fr_md": "Un groupe déplace 250 000 $ de profit du pays A (impôt 35 %) vers le pays B (15 %) via son prix de cession.",
+          "rows": [
+            {
+              "label": "Tax rate difference",
+              "label_fr": "Écart de taux",
+              "formula": "35% - 15%",
+              "value": 20,
+              "unit": "%",
+              "explain_fr": "On utilise l'écart, pas le taux élevé.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Tax saving",
+              "label_fr": "Économie d'impôt",
+              "formula": "250,000 x 20%",
+              "value": 50000,
+              "unit": "$",
+              "explain_fr": "Profit déplacé x écart.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Tax saving: your turn",
+          "title_fr": "Économie d'impôt : à vous",
+          "context_md": "A group moves $180,000 of profit from Country X (30% tax) to Country Y (18% tax).",
+          "context_fr_md": "Un groupe déplace 180 000 $ de profit du pays X (30 %) vers Y (18 %).",
+          "rows": [
+            {
+              "label": "Tax rate difference",
+              "label_fr": "Écart de taux",
+              "formula": "30% - 18%",
+              "value": 12,
+              "unit": "%",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Tax saving",
+              "label_fr": "Économie d'impôt",
+              "formula": "180,000 x 12%",
+              "value": 21600,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Profit moved is $90,000. Rates are 28% and 20%. What is the tax saving?",
+          "question_fr": "Profit déplacé 90 000 $. Taux 28 % et 20 %. Quelle est l'économie d'impôt ?",
+          "answer": [
+            7200
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "90,000 x (28% - 20%) = 7,200.",
+          "explanation_fr": "90 000 x (28 % - 20 %) = 7 200."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Marlow Imports. 5,000 units are shipped to a country with 10% import duty on the declared transfer price. The TP is cut from $90 to $70 per unit.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Marlow Imports. 5 000 unités sont expédiées vers un pays qui applique 10 % de droits sur le prix de cession déclaré. Le TP passe de 90 $ à 70 $ par unité.",
+          "qtype": "numeric",
+          "question": "How much import duty is saved? ($)",
+          "question_fr": "Quelle économie de droits de douane ? ($)",
+          "answer": [
+            10000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "5,000 x (90 - 70) x 10% = 10,000. Authorities may still challenge it under arm's length rules.",
+          "explanation_fr": "5 000 x (90 - 70) x 10 % = 10 000. Les autorités peuvent contester au nom de la pleine concurrence."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Tax saving = profit moved x difference in tax rates.",
+            "Low TP cuts import duty; high TP extracts cash from blocked-dividend countries.",
+            "Arm's length rules limit abuse.",
+            "Avoidance is legal, evasion is not."
+          ],
+          "bullets_fr": [
+            "Économie d'impôt = profit déplacé x écart de taux.",
+            "TP bas = moins de droits ; TP haut = sortie de trésorerie en cas de dividendes bloqués.",
+            "La pleine concurrence limite les abus.",
+            "Optimisation légale, fraude illégale."
+          ],
+          "trap_fr": "Multiplier par l'écart de taux, pas par le taux le plus élevé."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Profit moved: $400,000. Rates 25% and 20%. Tax saving?",
+              "question_fr": "Profit déplacé : 400 000 $. Taux 25 % et 20 %. Économie d'impôt ?",
+              "answer": [
+                20000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "400,000 x 5% = 20,000.",
+              "explanation_fr": "400 000 x 5 % = 20 000."
+            },
+            {
+              "qtype": "mcq",
+              "question": "An arm's length price is:",
+              "question_fr": "Un prix de pleine concurrence est :",
+              "options": [
+                "The price independent parties would agree",
+                "The lowest possible price",
+                "The seller's full cost",
+                "A price set by head office"
+              ],
+              "options_fr": [
+                "Le prix que conviendraient des parties indépendantes",
+                "Le prix le plus bas possible",
+                "Le coût complet du vendeur",
+                "Un prix fixé par le siège"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Tax authorities compare with market prices.",
+              "explanation_fr": "Les autorités fiscales comparent aux prix de marché."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Tax avoidance is always illegal.",
+              "question_fr": "L'optimisation fiscale est toujours illégale.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Avoidance is lawful, though possibly unethical. Evasion is illegal.",
+              "explanation_fr": "L'optimisation est légale, bien que parfois non éthique. La fraude est illégale."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

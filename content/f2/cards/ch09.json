@@ -1,0 +1,556 @@
+[
+  {
+    "id": "f2-ch09-001",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Deferred tax",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Vexa Co owns plant with a carrying amount of $480,000 and a tax written-down value (tax base) of $330,000 at the reporting date. The tax rate is 25%. There are no other temporary differences.\n\nWhat deferred tax balance should be recognised in respect of the plant (in $)?",
+    "answer": [
+      37500
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Taxable temporary difference = 480,000 - 330,000 = 150,000. Deferred tax liability = 150,000 x 25% = 37,500.",
+    "explanation_fr": "Différence temporelle imposable = 480 000 - 330 000 = 150 000. Passif d'impôt différé = 150 000 x 25 % = 37 500.",
+    "question_fr": "Vexa Co possède une installation dont la valeur comptable est de 480 000 $ et la valeur fiscale résiduelle (base fiscale, tax base) de 330 000 $ à la clôture. Le taux d'impôt est de 25 %. Il n'existe pas d'autre différence temporelle.\n\nQuel solde d'impôt différé doit être comptabilisé au titre de l'installation (en $) ?",
+    "trap": "Appliquer le taux à la valeur comptable (120 000) ou inverser le sens (actif)."
+  },
+  {
+    "id": "f2-ch09-002",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Deferred tax",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "At the start of the year Qora Co had a deferred tax liability of $37,500. At the year end its plant has a carrying amount of $420,000 and a tax base of $250,000. The tax rate is 25% throughout.\n\nWhat is the deferred tax charge in profit or loss for the year (in $)?",
+    "answer": [
+      5000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Closing liability = (420,000 - 250,000) x 25% = 42,500. Increase = 42,500 - 37,500 = 5,000, charged to profit or loss (Dr Tax expense, Cr Deferred tax liability).",
+    "explanation_fr": "Passif de clôture = (420 000 - 250 000) x 25 % = 42 500. Augmentation = 5 000, charge en résultat (Dr Charge d'impôt, Cr Passif d'impôt différé).",
+    "question_fr": "En début d'exercice, Qora Co avait un passif d'impôt différé de 37 500 $. À la clôture, son installation a une valeur comptable de 420 000 $ et une base fiscale de 250 000 $. Le taux d'impôt est de 25 % sur toute la période.\n\nQuelle est la charge d'impôt différé en résultat de l'exercice (en $) ?",
+    "trap": "Comptabiliser le solde de clôture entier (42 500) en charge au lieu de la variation."
+  },
+  {
+    "id": "f2-ch09-003",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Tax expense",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "For the year ended 30 June 20X7, Tarn Co estimates its current tax liability at $64,000. The previous year's tax charge was under-provided by $3,000. The deferred tax liability increased by $9,000.\n\nWhat is the total income tax expense in profit or loss (in $)?",
+    "answer": [
+      76000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Tax expense = current tax 64,000 + under-provision 3,000 + increase in deferred tax liability 9,000 = 76,000.",
+    "explanation_fr": "Charge = impôt exigible 64 000 + sous-provision 3 000 + augmentation de l'impôt différé 9 000 = 76 000.",
+    "question_fr": "Pour l'exercice clos le 30 juin 20X7, Tarn Co estime son impôt exigible à 64 000 $. L'impôt de l'exercice précédent était sous-provisionné de 3 000 $. Le passif d'impôt différé a augmenté de 9 000 $.\n\nQuelle est la charge d'impôt totale en résultat (en $) ?",
+    "trap": "Déduire la sous-provision au lieu de l'ajouter (sous-provision = charge supplémentaire)."
+  },
+  {
+    "id": "f2-ch09-004",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Revaluation",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Pollo Co revalued land from its cost of $500,000 to $680,000. In this jurisdiction a gain on disposal of the land would be taxed at 30%, and the land's tax base remains $500,000.\n\nWhat deferred tax is recognised in other comprehensive income as a result of the revaluation (in $)?",
+    "answer": [
+      54000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Temporary difference = 680,000 - 500,000 = 180,000. Deferred tax liability = 180,000 x 30% = 54,000, charged to OCI because the revaluation gain itself is in OCI (Dr Revaluation surplus, Cr DTL).",
+    "explanation_fr": "Différence temporelle = 180 000. Passif d'impôt différé = 54 000, imputé en OCI car le gain de réévaluation est en OCI (Dr Écart de réévaluation, Cr PID).",
+    "question_fr": "Pollo Co a réévalué un terrain de son coût de 500 000 $ à 680 000 $. Dans cette juridiction, une plus-value de cession serait imposée à 30 % et la base fiscale du terrain reste de 500 000 $.\n\nQuel impôt différé est comptabilisé en autres éléments du résultat global à la suite de la réévaluation (en $) ?",
+    "trap": "Passer la charge d'impôt différé en résultat : elle suit le traitement de l'élément sous-jacent (OCI)."
+  },
+  {
+    "id": "f2-ch09-005",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Deferred tax assets",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Marl Co has a warranty provision of $90,000 at the year end. Warranty costs are deductible for tax only when paid. The tax rate is 20% and Marl expects sufficient future taxable profits.\n\nWhat deferred tax asset is recognised (in $)?",
+    "answer": [
+      18000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Tax base of the provision = 90,000 - 90,000 deductible in future = 0. Deductible temporary difference = 90,000. DTA = 90,000 x 20% = 18,000.",
+    "explanation_fr": "Base fiscale de la provision = 90 000 - 90 000 déductibles ultérieurement = 0. Différence déductible = 90 000. AID = 90 000 x 20 % = 18 000.",
+    "question_fr": "Marl Co a une provision pour garanties de 90 000 $ à la clôture. Les coûts de garantie ne sont déductibles fiscalement qu'au paiement. Le taux d'impôt est de 20 % et Marl prévoit des bénéfices imposables futurs suffisants.\n\nQuel actif d'impôt différé est comptabilisé (en $) ?",
+    "trap": "Ne pas comptabiliser d'actif parce que la provision est déjà en charges : la déduction fiscale est différée."
+  },
+  {
+    "id": "f2-ch09-006",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Current tax",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Brix Co has an accounting profit before tax of $600,000. This is after charging depreciation of $80,000 and entertainment expenses of $15,000 that are not tax deductible. Tax capital allowances are $120,000. The tax rate is 25%.\n\nWhat is the current tax charge for the year (in $)?",
+    "answer": [
+      143750
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Taxable profit = 600,000 + 80,000 depreciation - 120,000 allowances + 15,000 disallowable = 575,000. Current tax = 575,000 x 25% = 143,750.",
+    "explanation_fr": "Bénéfice imposable = 600 000 + 80 000 - 120 000 + 15 000 = 575 000. Impôt exigible = 143 750.",
+    "question_fr": "Brix Co a un résultat comptable avant impôt de 600 000 $, après dotations aux amortissements de 80 000 $ et frais de réception de 15 000 $ non déductibles fiscalement. Les amortissements fiscaux (capital allowances) sont de 120 000 $. Le taux d'impôt est de 25 %.\n\nQuel est l'impôt exigible de l'exercice (en $) ?",
+    "trap": "Oublier de réintégrer l'amortissement comptable ou les frais non déductibles."
+  },
+  {
+    "id": "f2-ch09-007",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Tax expense",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Using the Brix Co data (current tax $143,750; depreciation $80,000 versus capital allowances $120,000; entertainment $15,000 not deductible; tax rate 25%), what is the total income tax expense for the year in profit or loss (in $)? Assume no opening deferred tax movement other than that arising this year.",
+    "answer": [
+      153750
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Temporary difference arising = 120,000 - 80,000 = 40,000 (tax depreciation ahead of accounting), so DTL increase = 40,000 x 25% = 10,000. The entertainment is a permanent difference: no deferred tax. Total = 143,750 + 10,000 = 153,750.",
+    "explanation_fr": "Différence temporelle née = 120 000 - 80 000 = 40 000, donc PID +10 000. Les frais de réception sont une différence permanente : pas d'impôt différé. Total = 153 750.",
+    "question_fr": "En reprenant les données de Brix Co (impôt exigible 143 750 $ ; amortissement 80 000 $ contre amortissements fiscaux 120 000 $ ; frais de réception 15 000 $ non déductibles ; taux 25 %), quelle est la charge d'impôt totale de l'exercice en résultat (en $) ? On suppose que seule la différence née cette année affecte l'impôt différé.",
+    "trap": "Calculer un impôt différé sur la différence permanente (15 000)."
+  },
+  {
+    "id": "f2-ch09-008",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Deferred tax",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which method does IAS 12 require for deferred tax?",
+    "options": [
+      "The income statement method based on timing differences",
+      "The partial provision method",
+      "The statement of financial position (liability) method based on temporary differences",
+      "The flow-through method, with no deferred tax"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "La méthode du compte de résultat fondée sur les décalages",
+      "La méthode de la provision partielle",
+      "La méthode bilantielle fondée sur les différences temporelles",
+      "La méthode du report variable sans impôt différé"
+    ],
+    "explanation_en": "IAS 12 compares the carrying amount of each asset and liability with its tax base and provides in full on temporary differences. Partial provision was the old UK approach.",
+    "explanation_fr": "IAS 12 compare la valeur comptable de chaque actif/passif à sa base fiscale et provisionne intégralement les différences temporelles.",
+    "question_fr": "Quelle méthode IAS 12 impose-t-elle pour l'impôt différé ?",
+    "trap": "Confondre avec la provision partielle de l'ancien référentiel britannique."
+  },
+  {
+    "id": "f2-ch09-009",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Deferred tax",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following gives rise to a deferred tax liability?",
+    "options": [
+      "Fines that are not tax deductible",
+      "Capital allowances running ahead of accounting depreciation",
+      "A provision deductible only when paid",
+      "Unused tax losses carried forward"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Des amendes non déductibles fiscalement",
+      "Des amortissements fiscaux supérieurs à l'amortissement comptable",
+      "Une provision déductible seulement au paiement",
+      "Des pertes fiscales reportables inutilisées"
+    ],
+    "explanation_en": "Faster tax depreciation lowers the tax base below the carrying amount: taxable temporary difference, so a DTL. The other items are permanent differences or deductible differences (DTAs).",
+    "explanation_fr": "Un amortissement fiscal accéléré fait passer la base fiscale sous la valeur comptable : différence imposable, donc PID. Les autres sont des différences permanentes ou déductibles (AID).",
+    "question_fr": "Lequel des éléments suivants donne lieu à un passif d'impôt différé ?"
+  },
+  {
+    "id": "f2-ch09-010",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Permanent differences",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a permanent difference for which no deferred tax is recognised?",
+    "options": [
+      "A fine for breach of regulations that is never tax deductible",
+      "Interest income taxed when received rather than when accrued",
+      "A revaluation surplus on a building",
+      "Development costs capitalised but deducted for tax when paid"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Une amende pour infraction à la réglementation jamais déductible",
+      "Des produits d'intérêts imposés à l'encaissement plutôt qu'à la comptabilisation",
+      "Un écart de réévaluation sur un immeuble",
+      "Des frais de développement immobilisés mais déduits fiscalement au paiement"
+    ],
+    "explanation_en": "A permanent difference never reverses. Disallowable fines or entertainment affect current tax only. The others reverse over time (temporary differences).",
+    "explanation_fr": "Une différence permanente ne se renverse jamais. Les amendes non déductibles n'affectent que l'impôt exigible. Les autres sont temporaires.",
+    "question_fr": "Lequel des éléments suivants est une différence permanente pour laquelle aucun impôt différé n'est comptabilisé ?"
+  },
+  {
+    "id": "f2-ch09-011",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Measurement",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which tax rate is used to measure deferred tax balances under IAS 12?",
+    "options": [
+      "The current year's average rate regardless of future changes",
+      "The rate expected after future budget announcements",
+      "The rate in force when the asset was acquired",
+      "The rate enacted or substantively enacted at the reporting date that is expected to apply when the difference reverses"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Le taux moyen de l'exercice indépendamment des changements futurs",
+      "Le taux attendu après les annonces budgétaires futures",
+      "Le taux en vigueur à l'acquisition de l'actif",
+      "Le taux adopté ou quasi adopté à la clôture, censé s'appliquer au renversement de la différence"
+    ],
+    "explanation_en": "Use enacted (or substantively enacted) rates at the reporting date for the period of reversal. Merely announced intentions are not used.",
+    "explanation_fr": "On utilise les taux adoptés ou quasi adoptés à la clôture pour la période de renversement. Les simples intentions annoncées ne comptent pas.",
+    "question_fr": "Quel taux d'impôt est utilisé pour évaluer les soldes d'impôt différé selon IAS 12 ?"
+  },
+  {
+    "id": "f2-ch09-012",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Measurement",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "May deferred tax assets and liabilities be discounted to present value under IAS 12?",
+    "options": [
+      "Yes, always, at the pre-tax cost of debt",
+      "Yes, if the reversal is more than 5 years away",
+      "No, discounting is prohibited",
+      "Yes, but only for liabilities, not assets"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Oui, toujours, au coût de la dette avant impôt",
+      "Oui, si le renversement est à plus de 5 ans",
+      "Non, l'actualisation est interdite",
+      "Oui, mais seulement pour les passifs"
+    ],
+    "explanation_en": "The reliable scheduling of reversals is rarely practicable, so IAS 12 prohibits discounting of deferred tax.",
+    "explanation_fr": "Le calendrier fiable des renversements est rarement possible : IAS 12 interdit l'actualisation.",
+    "question_fr": "Les actifs et passifs d'impôt différé peuvent-ils être actualisés selon IAS 12 ?"
+  },
+  {
+    "id": "f2-ch09-013",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Presentation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under IAS 12, where is deferred tax on a revaluation surplus recognised?",
+    "options": [
+      "In profit or loss as part of the tax expense",
+      "In other comprehensive income, against the revaluation surplus",
+      "Directly in retained earnings",
+      "Not recognised until the asset is sold"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "En résultat dans la charge d'impôt",
+      "En autres éléments du résultat global, en contrepartie de l'écart de réévaluation",
+      "Directement dans les réserves",
+      "Non comptabilisé avant la cession de l'actif"
+    ],
+    "explanation_en": "Tax follows the item it relates to: the gain is in OCI, so the related deferred tax is recognised in OCI too.",
+    "explanation_fr": "L'impôt suit l'élément auquel il se rattache : gain en OCI, impôt différé en OCI.",
+    "question_fr": "Selon IAS 12, où est comptabilisé l'impôt différé sur un écart de réévaluation ?"
+  },
+  {
+    "id": "f2-ch09-014",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Prior year adjustments",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company over-provided for last year's current tax by $5,000. How is the over-provision accounted for?",
+    "options": [
+      "Credited to the current year's tax expense",
+      "Restated through opening retained earnings",
+      "Credited to other comprehensive income",
+      "Carried forward as a deferred tax asset"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Créditée à la charge d'impôt de l'exercice en cours",
+      "Retraitée via les réserves d'ouverture",
+      "Créditée en OCI",
+      "Reportée en actif d'impôt différé"
+    ],
+    "explanation_en": "Differences between estimated and final tax are changes in estimate. They go through the current year's tax charge (a credit for an over-provision).",
+    "explanation_fr": "Les écarts entre impôt estimé et définitif sont des changements d'estimation : ils passent par la charge de l'exercice courant (crédit pour sur-provision).",
+    "question_fr": "Une société a sur-provisionné l'impôt exigible de l'an dernier de 5 000 $. Comment est traitée la sur-provision ?",
+    "trap": "Retraiter l'exercice précédent : cela vaut pour une erreur, pas pour une estimation."
+  },
+  {
+    "id": "f2-ch09-015",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Tax base",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Zeno Co received $50,000 in advance from a customer for services to be delivered next year. The cash is taxed when received. The income is recognised as a contract liability of $50,000 in the statement of financial position. The tax rate is 30%. What is the deferred tax position?",
+    "options": [
+      "Deferred tax liability of $15,000",
+      "No deferred tax, as it is a permanent difference",
+      "Deferred tax asset of $50,000",
+      "Deferred tax asset of $15,000"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Passif d'impôt différé de 15 000 $",
+      "Pas d'impôt différé : différence permanente",
+      "Actif d'impôt différé de 50 000 $",
+      "Actif d'impôt différé de 15 000 $"
+    ],
+    "explanation_en": "Tax base of the liability = 50,000 - amount not taxable in future (50,000) = 0. Carrying amount 50,000 > tax base 0: deductible temporary difference 50,000. DTA = 50,000 x 30% = 15,000. The tax is paid now, the income is recognised later.",
+    "explanation_fr": "Base fiscale du passif = 50 000 - 50 000 non imposables ultérieurement = 0. Différence déductible 50 000 ; AID = 15 000. L'impôt est payé maintenant, le produit reconnu plus tard.",
+    "question_fr": "Zeno Co a reçu 50 000 $ d'avance d'un client pour des services livrés l'an prochain. L'encaissement est imposé à la réception. Le produit est comptabilisé en passif sur contrat de 50 000 $. Le taux est de 30 %. Quelle est la situation d'impôt différé ?",
+    "trap": "Conclure à un passif parce qu'il y a un produit constaté d'avance."
+  },
+  {
+    "id": "f2-ch09-016",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Tax base",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Dalen Co has accrued interest receivable of $10,000 in its statement of financial position. The interest is taxed only when received. The tax rate is 30%. What deferred tax arises?",
+    "options": [
+      "Deferred tax asset of $3,000",
+      "Current tax liability of $3,000",
+      "Deferred tax liability of $3,000",
+      "No deferred tax"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Actif d'impôt différé de 3 000 $",
+      "Impôt exigible de 3 000 $",
+      "Passif d'impôt différé de 3 000 $",
+      "Aucun impôt différé"
+    ],
+    "explanation_en": "Tax base of the receivable is nil (taxed when received). Carrying amount 10,000 exceeds the tax base: taxable temporary difference 10,000, DTL = 3,000.",
+    "explanation_fr": "Base fiscale de la créance = 0. Valeur comptable 10 000 > base : différence imposable, PID = 3 000.",
+    "question_fr": "Dalen Co a des intérêts courus à recevoir de 10 000 $ à l'actif. Les intérêts ne sont imposés qu'à l'encaissement. Le taux est de 30 %. Quel impôt différé en résulte ?"
+  },
+  {
+    "id": "f2-ch09-017",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Offsetting",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When may an entity offset deferred tax assets against deferred tax liabilities in the statement of financial position?",
+    "options": [
+      "Always, as deferred tax is a single balance",
+      "When it has a legally enforceable right to offset current tax and both relate to the same tax authority",
+      "Never, they must be shown gross",
+      "Only when the amounts are equal"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Toujours, l'impôt différé étant un solde unique",
+      "Lorsqu'elle a un droit juridiquement exécutoire de compenser l'impôt exigible et que les deux relèvent de la même autorité fiscale",
+      "Jamais, ils doivent être présentés bruts",
+      "Seulement lorsque les montants sont égaux"
+    ],
+    "explanation_en": "Offset requires a legal right to set off current tax balances and that the balances relate to the same taxation authority.",
+    "explanation_fr": "La compensation exige un droit légal de compenser l'impôt exigible et une même autorité fiscale.",
+    "question_fr": "Quand une entité peut-elle compenser actifs et passifs d'impôt différé à l'état de la situation financière ?"
+  },
+  {
+    "id": "f2-ch09-018",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Deferred tax assets",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following give rise to deductible temporary differences (potential deferred tax assets)? Select ALL that apply.",
+    "options": [
+      "A provision deductible for tax only when paid",
+      "Unused tax losses expected to be recovered",
+      "An upward revaluation of a building",
+      "Income received in advance, taxed on receipt"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "Une provision déductible seulement au paiement",
+      "Des pertes fiscales inutilisées dont la récupération est attendue",
+      "Une réévaluation à la hausse d'un immeuble",
+      "Des produits constatés d'avance, imposés à la réception"
+    ],
+    "explanation_en": "Provisions, tax losses and income taxed before recognition create deductible differences. An upward revaluation creates a taxable difference (a DTL).",
+    "explanation_fr": "Provisions, pertes fiscales et produits imposés avant leur comptabilisation créent des différences déductibles. Une réévaluation à la hausse crée une différence imposable (PID).",
+    "question_fr": "Lesquels des éléments suivants génèrent des différences temporelles déductibles (actifs d'impôt différé potentiels) ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch09-019",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Recognition",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following statements about the recognition of deferred tax assets are correct? Select ALL that apply.",
+    "options": [
+      "They are recognised only to the extent future taxable profit will be available",
+      "The carrying amount is reviewed at each reporting date",
+      "They are recognised in full whatever the profit outlook",
+      "A history of recent tax losses is evidence against recognition"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "Ils ne sont comptabilisés que dans la mesure où un bénéfice imposable futur sera disponible",
+      "La valeur comptable est revue à chaque clôture",
+      "Ils sont comptabilisés en totalité quelles que soient les perspectives de bénéfices",
+      "Un historique de pertes fiscales récentes est un élément contre la comptabilisation"
+    ],
+    "explanation_en": "DTAs need probable future taxable profit. The amount is reviewed every year and reduced if recovery is no longer probable. Recent losses weigh against recognition.",
+    "explanation_fr": "Les AID exigent un bénéfice imposable futur probable. Ils sont revus chaque année. Des pertes récentes pèsent contre la comptabilisation.",
+    "question_fr": "Lesquelles des affirmations suivantes sur la comptabilisation des actifs d'impôt différé sont correctes ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch09-020",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Current and deferred tax",
+    "type": "multi",
+    "difficulty": 1,
+    "question": "Which of the following are consequences of a taxable temporary difference? Select ALL that apply.",
+    "options": [
+      "A deferred tax liability is recognised",
+      "Future taxable profit will be higher than future accounting profit, all else equal",
+      "The carrying amount of an asset exceeds its tax base",
+      "The difference never reverses"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Un passif d'impôt différé est comptabilisé",
+      "Le bénéfice imposable futur sera supérieur au bénéfice comptable futur, toutes choses égales",
+      "La valeur comptable d'un actif dépasse sa base fiscale",
+      "La différence ne se renverse jamais"
+    ],
+    "explanation_en": "Taxable differences reverse by increasing future taxable profit above accounting profit, creating a liability now. Permanent differences are the ones that never reverse.",
+    "explanation_fr": "Les différences imposables se renversent en augmentant le bénéfice imposable futur : d'où un passif aujourd'hui. Seules les différences permanentes ne se renversent pas.",
+    "question_fr": "Lesquelles des conséquences suivantes découlent d'une différence temporelle imposable ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch09-021",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Presentation",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Deferred tax liabilities are always classified as non-current in the statement of financial position.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "IAS 1 requires deferred tax assets and liabilities to be presented as non-current, irrespective of when they reverse.",
+    "explanation_fr": "IAS 1 impose de présenter les actifs et passifs d'impôt différé en non courant, quelle que soit la date de renversement.",
+    "question_fr": "Les passifs d'impôt différé sont toujours classés en non courant à l'état de la situation financière."
+  },
+  {
+    "id": "f2-ch09-022",
+    "subject": "F2",
+    "chapter": 9,
+    "section": "B",
+    "topic": "Deferred tax assets",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "A deferred tax asset is recognised for deductible temporary differences even if the entity does not expect to make taxable profits in the foreseeable future.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "A DTA is recognised only to the extent it is probable that future taxable profit will be available against which the difference can be used.",
+    "explanation_fr": "Un AID n'est comptabilisé que s'il est probable qu'un bénéfice imposable futur permette de l'utiliser.",
+    "question_fr": "Un actif d'impôt différé est comptabilisé pour des différences temporelles déductibles même si l'entité n'attend aucun bénéfice imposable dans un avenir prévisible."
+  }
+]

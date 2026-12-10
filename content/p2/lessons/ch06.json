@@ -1,0 +1,1344 @@
+{
+ "subject": "P2",
+ "chapter": 6,
+ "section": "B",
+ "title": "Investment appraisal – further aspects",
+ "title_fr": "Évaluation des investissements : aspects complémentaires",
+ "lessons": [
+  {
+   "id": "p2-ch06-l1",
+   "title": "Payback, discounted payback and ARR",
+   "title_fr": "Délai de récupération, délai actualisé et TRC",
+   "objective_fr": "Calculer payback, payback actualisé et ARR, et en connaître les limites.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "A project costs $60,000 and returns $20,000, $25,000 and $30,000 in years 1 to 3. When is the outlay recovered?",
+     "question_fr": "Un projet coûte 60 000 $ et rapporte 20 000, 25 000 et 30 000 $ aux années 1 à 3. Quand la dépense est-elle récupérée ?",
+     "options": [
+      "End of year 2",
+      "During year 3",
+      "End of year 3",
+      "Never"
+     ],
+     "options_fr": [
+      "Fin de l'année 2",
+      "Pendant l'année 3",
+      "Fin de l'année 3",
+      "Jamais"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "After 2 years $45,000 is back; $15,000 more comes during year 3 (half of its $30,000): 2.5 years.",
+     "explanation_fr": "Après 2 ans, 45 000 $ sont récupérés ; il reste 15 000 $ en année 3 (la moitié de 30 000 $) : 2,5 ans."
+    },
+    {
+     "type": "concept",
+     "title": "Payback",
+     "title_fr": "Le délai de récupération",
+     "body_md": "**Payback** = time to recover the outlay from cash inflows. Add the inflows year by year; if it falls inside a year, assume even flows during that year.\n\nEven flows: **outlay / annual inflow**.\n\nPro: simple; focuses on liquidity and risk. Con: ignores the time value and all flows after payback.\n\n**Discounted payback** does the same with present values.",
+     "body_fr_md": "Délai de récupération = temps pour récupérer la dépense avec les flux entrants. On cumule année par année ; si cela tombe en cours d'année, on suppose des flux réguliers. Flux constants : dépense / flux annuel. Avantages : simple, liquidité, risque. Inconvénients : ignore la valeur temps et les flux après récupération. Le délai actualisé fait pareil avec des valeurs actuelles.",
+     "key_terms": [
+      {
+       "en": "Payback period",
+       "fr": "délai de récupération"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "Outlay $90,000; even inflow $18,000 a year. Payback in years?",
+     "question_fr": "Dépense 90 000 $ ; flux constant de 18 000 $ par an. Délai en années ?",
+     "answer": [
+      5
+     ],
+     "tolerance": 0,
+     "explanation_en": "90,000 / 18,000 = 5 years.",
+     "explanation_fr": "90 000 / 18 000 = 5 ans.",
+     "unit": "years"
+    },
+    {
+     "type": "concept",
+     "title": "ARR",
+     "title_fr": "Le taux de rendement comptable (ARR)",
+     "body_md": "**ARR = average annual profit / investment.**\n\nProfit is **after depreciation**, not cash: average profit = (total inflows - total depreciation) / years.\n\nInvestment = initial, or **average = (initial + residual) / 2**. State the basis used. ARR links to ROCE but ignores timing and uses profit, not cash.",
+     "body_fr_md": "ARR = profit annuel moyen / investissement. Le profit est après amortissement (pas un flux de trésorerie) : profit moyen = (total des flux - total amortissement) / années. Investissement : initial, ou moyen = (initial + résiduel) / 2. Précisez la base. L'ARR se rapproche du ROCE mais ignore le calendrier et utilise des profits.",
+     "key_terms": [
+      {
+       "en": "Accounting rate of return",
+       "fr": "taux de rendement comptable"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "In ARR, the profit used is...",
+     "question_fr": "Dans l'ARR, le profit utilisé est...",
+     "options": [
+      "cash inflow",
+      "profit after depreciation",
+      "profit before depreciation",
+      "revenue"
+     ],
+     "options_fr": [
+      "le flux de trésorerie",
+      "le profit après amortissement",
+      "le profit avant amortissement",
+      "le chiffre d'affaires"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "ARR is an accounting measure: depreciation is deducted.",
+     "explanation_fr": "L'ARR est comptable : l'amortissement est déduit."
+    },
+    {
+     "type": "worked",
+     "title": "Payback and discounted payback",
+     "title_fr": "Délai et délai actualisé",
+     "context_md": "Outlay $60,000. Inflows: T1 $20,000; T2 $25,000; T3 $30,000; T4 $15,000. Cost of capital 10% (DFs 0.909, 0.826, 0.751, 0.683).",
+     "context_fr_md": "Dépense 60 000 $. Flux : T1 20 000 ; T2 25 000 ; T3 30 000 ; T4 15 000 $. Coût du capital 10 % (FA 0,909 ; 0,826 ; 0,751 ; 0,683).",
+     "rows": [
+      {
+       "label": "Cumulative after 2 years",
+       "label_fr": "Cumul après 2 ans",
+       "formula": "20,000 + 25,000",
+       "value": 45000,
+       "unit": "$",
+       "explain_fr": "Il manque 15 000 $.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Payback",
+       "label_fr": "Délai de récupération",
+       "formula": "2 + 15,000 / 30,000",
+       "value": 2.5,
+       "unit": "years",
+       "explain_fr": "La moitié de l'année 3.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Discounted cumulative after 2 years",
+       "label_fr": "Cumul actualisé après 2 ans",
+       "formula": "18,180 + 20,650",
+       "value": 38830,
+       "unit": "$",
+       "explain_fr": "Valeurs actuelles des 2 premiers flux.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Discounted payback",
+       "label_fr": "Délai actualisé",
+       "formula": "2 + (60,000 - 38,830) / 22,530",
+       "value": 2.94,
+       "unit": "years",
+       "explain_fr": "Plus long que 2,5 ans.",
+       "blank": false,
+       "tolerance": 0.01
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: ARR",
+     "title_fr": "À vous : ARR",
+     "context_md": "Asset cost $80,000, residual value $10,000 after 4 years. Total cash inflows over the 4 years: $130,000.",
+     "context_fr_md": "Actif de 80 000 $, valeur résiduelle 10 000 $ après 4 ans. Total des flux de trésorerie sur 4 ans : 130 000 $.",
+     "rows": [
+      {
+       "label": "Total depreciation",
+       "label_fr": "Amortissement total",
+       "formula": "80,000 - 10,000",
+       "value": 70000,
+       "unit": "$",
+       "explain_fr": "Coût moins résiduel.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "Average annual profit",
+       "label_fr": "Profit annuel moyen",
+       "formula": "(130,000 - 70,000) / 4",
+       "value": 15000,
+       "unit": "$",
+       "explain_fr": "Profit après amortissement.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "Average investment",
+       "label_fr": "Investissement moyen",
+       "formula": "(80,000 + 10,000) / 2",
+       "value": 45000,
+       "unit": "$",
+       "explain_fr": "Moyenne initial et résiduel.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "ARR on average investment",
+       "label_fr": "ARR sur investissement moyen",
+       "formula": "15,000 / 45,000 x 100",
+       "value": 33.3,
+       "unit": "%",
+       "explain_fr": "Un tiers.",
+       "blank": true,
+       "tolerance": 0.1
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Harlan Print. A manager wants payback of 3 years or less. Project P has payback 2 years but few cash flows after that; project Q has payback 4 years but strong cash flows for 10 years.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Harlan Print. Un manager exige un délai de 3 ans maximum. Le projet P se récupère en 2 ans mais rapporte peu ensuite ; Q se récupère en 4 ans mais rapporte beaucoup pendant 10 ans.",
+     "qtype": "mcq",
+     "question": "What is the main weakness of the payback rule here?",
+     "question_fr": "Quelle est la principale faiblesse du délai de récupération ici ?",
+     "options": [
+      "It ignores cash flows after the payback date",
+      "It uses discounted values",
+      "It is too complex",
+      "It ignores liquidity"
+     ],
+     "options_fr": [
+      "Il ignore les flux après la date de récupération",
+      "Il utilise des valeurs actualisées",
+      "Il est trop complexe",
+      "Il ignore la liquidité"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "Payback would reject Q despite its long-term returns.",
+     "explanation_fr": "Le délai rejetterait Q malgré ses rendements de long terme."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Payback = time to recover the outlay; ignores time value and later flows.",
+      "Discounted payback uses PVs.",
+      "ARR = average profit (after depreciation) / investment.",
+      "Average investment = (initial + residual) / 2."
+     ],
+     "bullets_fr": [
+      "Délai = temps pour récupérer la dépense ; ignore la valeur temps et les flux ultérieurs.",
+      "Le délai actualisé utilise les VA.",
+      "ARR = profit moyen (après amortissement) / investissement.",
+      "Investissement moyen = (initial + résiduel) / 2."
+     ],
+     "trap_fr": "Piège : l'ARR n'utilise pas les flux de trésorerie mais les profits ; n'oubliez pas le résiduel."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Inflows cumulate to $35,000 after 3 years; the outlay is $40,000 and year 4 brings $10,000. Payback (years)?",
+       "question_fr": "Les flux cumulent 35 000 $ après 3 ans ; dépense 40 000 $ ; l'année 4 apporte 10 000 $. Délai (années) ?",
+       "answer": [
+        3.5
+       ],
+       "tolerance": 0,
+       "explanation_en": "3 + 5,000 / 10,000 = 3.5 years.",
+       "explanation_fr": "3 + 5 000 / 10 000 = 3,5 ans.",
+       "unit": "years"
+      },
+      {
+       "qtype": "numeric",
+       "question": "Total inflows $50,000, depreciation $20,000, 5 years, initial investment $40,000. ARR on initial investment (%)?",
+       "question_fr": "Total des flux 50 000 $, amortissement 20 000 $, 5 ans, investissement initial 40 000 $. ARR sur investissement initial (%) ?",
+       "answer": [
+        15
+       ],
+       "tolerance": 0,
+       "explanation_en": "Average profit (50,000 - 20,000) / 5 = 6,000; 6,000 / 40,000 = 15%.",
+       "explanation_fr": "Profit moyen (50 000 - 20 000) / 5 = 6 000 ; 6 000 / 40 000 = 15 %.",
+       "unit": "%"
+      },
+      {
+       "qtype": "truefalse",
+       "question": "Payback takes into account the time value of money.",
+       "question_fr": "Le délai de récupération tient compte de la valeur temps de l'argent.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Only discounted payback does.",
+       "explanation_fr": "Seul le délai actualisé le fait."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch06-l2",
+   "title": "Tax and tax depreciation",
+   "title_fr": "L'impôt et l'amortissement fiscal",
+   "objective_fr": "Calculer les économies d'impôt et leur décalage de trésorerie.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "Tax is paid 50% in the year profits arise and 50% in the following year. A project's last profit arises in year 3. In which years do its tax flows occur?",
+     "question_fr": "L'impôt est payé à 50 % l'année du profit et 50 % l'année suivante. Le dernier profit du projet arrive en année 3. Quand les flux d'impôt ont-ils lieu ?",
+     "options": [
+      "Year 3 only",
+      "Years 3 and 4",
+      "Years 2 and 3",
+      "Year 4 only"
+     ],
+     "options_fr": [
+      "Année 3 seulement",
+      "Années 3 et 4",
+      "Années 2 et 3",
+      "Année 4 seulement"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Half in year 3 and half in year 4: tax flows run one year past the project.",
+     "explanation_fr": "Moitié en année 3 et moitié en année 4 : les flux d'impôt dépassent le projet d'un an."
+    },
+    {
+     "type": "concept",
+     "title": "Tax on profits",
+     "title_fr": "Impôt sur les profits",
+     "body_md": "CIMA default (always read the question): tax is paid **50% in the year profits arise, 50% in the next year**.\n\nOperating cash flows are taxable (assume the company has other profits). A tax loss gives a tax **saving**, an inflow.\n\nSo tax flows extend **one year beyond** the last year of the project.",
+     "body_fr_md": "Par défaut CIMA (lisez toujours l'énoncé) : l'impôt est payé à 50 % l'année du profit, 50 % l'année suivante. Les flux d'exploitation sont imposables (l'entreprise a d'autres profits). Une perte fiscale crée une économie d'impôt, donc une entrée. Les flux d'impôt dépassent d'un an la fin du projet.",
+     "key_terms": [
+      {
+       "en": "Tax depreciation",
+       "fr": "amortissement fiscal"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "Taxable profit in year 2 is $10,000, tax rate 30%. How much tax is paid in year 3?",
+     "question_fr": "Profit imposable en année 2 : 10 000 $, taux 30 %. Combien d'impôt est payé en année 3 ?",
+     "answer": [
+      1500
+     ],
+     "tolerance": 0,
+     "explanation_en": "Tax = $3,000; half (1,500) is paid in year 3.",
+     "explanation_fr": "Impôt = 3 000 $ ; la moitié (1 500) est payée en année 3.",
+     "unit": "$"
+    },
+    {
+     "type": "concept",
+     "title": "Tax depreciation",
+     "title_fr": "L'amortissement fiscal",
+     "body_md": "Capital allowance: usually **25% reducing balance**, first claim in year 1.\n\nIt is **not a cash flow**: the cash flow is the **tax saved** = rate x allowance, with the same 50/50 timing.\n\nIn the disposal year: no 25% claim; **balancing allowance** (proceeds < WDV) or **balancing charge** (proceeds > WDV). Total allowances = cost - proceeds.",
+     "body_fr_md": "Amortissement fiscal : en général 25 % dégressif, première déduction en année 1. Ce n'est pas un flux de trésorerie : le flux est l'économie d'impôt = taux x déduction, avec le même décalage 50/50. L'année de la cession : pas de 25 % ; déduction complémentaire (produit < valeur nette) ou réintégration (produit > valeur nette). Total des déductions = coût - produit de cession.",
+     "key_terms": [
+      {
+       "en": "Written-down value",
+       "fr": "valeur nette fiscale"
+      },
+      {
+       "en": "Balancing allowance",
+       "fr": "déduction complémentaire"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "An asset costing $40,000 gets 25% reducing balance. What is the allowance in year 2?",
+     "question_fr": "Un actif de 40 000 $ reçoit 25 % dégressif. Quelle est la déduction de l'année 2 ?",
+     "answer": [
+      7500
+     ],
+     "tolerance": 0,
+     "explanation_en": "Year 1: 10,000; WDV 30,000. Year 2: 25% x 30,000 = $7,500.",
+     "explanation_fr": "Année 1 : 10 000 ; valeur nette 30 000. Année 2 : 25 % x 30 000 = 7 500 $.",
+     "unit": "$"
+    },
+    {
+     "type": "worked",
+     "title": "Allowances and tax saved",
+     "title_fr": "Déductions et économies d'impôt",
+     "context_md": "Asset $80,000 at T0, used 3 years, sold for $20,000 at T3. Tax depreciation 25% reducing balance; tax rate 30%.",
+     "context_fr_md": "Actif de 80 000 $ en T0, utilisé 3 ans, vendu 20 000 $ en T3. Amortissement fiscal 25 % dégressif ; taux d'impôt 30 %.",
+     "rows": [
+      {
+       "label": "Allowance year 1",
+       "label_fr": "Déduction année 1",
+       "formula": "25% x 80,000",
+       "value": 20000,
+       "unit": "$",
+       "explain_fr": "25 % de la valeur nette de départ.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Allowance year 2",
+       "label_fr": "Déduction année 2",
+       "formula": "25% x 60,000",
+       "value": 15000,
+       "unit": "$",
+       "explain_fr": "Valeur nette 60 000 après l'année 1.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Balancing allowance year 3",
+       "label_fr": "Déduction complémentaire année 3",
+       "formula": "45,000 - 20,000",
+       "value": 25000,
+       "unit": "$",
+       "explain_fr": "Valeur nette 45 000 moins produit 20 000.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Total allowances",
+       "label_fr": "Total des déductions",
+       "formula": "20,000 + 15,000 + 25,000",
+       "value": 60000,
+       "unit": "$",
+       "explain_fr": "Égal à coût - produit : 80 000 - 20 000.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Tax saved, year 1 allowance",
+       "label_fr": "Économie d'impôt, déduction année 1",
+       "formula": "20,000 x 30%",
+       "value": 6000,
+       "unit": "$",
+       "explain_fr": "Elle se paie 50 % en T1, 50 % en T2.",
+       "blank": false,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: net tax flows",
+     "title_fr": "À vous : flux d'impôt nets",
+     "context_md": "Same project. Operating profit $40,000 in each of years 1-3 (tax 30%). Tax savings from allowances: $6,000, $4,500, $7,500 for years 1-3. Both are 50% in the year, 50% the next.",
+     "context_fr_md": "Même projet. Profit d'exploitation 40 000 $ par an (années 1-3), impôt 30 %. Économies d'impôt : 6 000, 4 500, 7 500 $ (années 1-3). Les deux sont décalés 50 % / 50 %.",
+     "rows": [
+      {
+       "label": "Tax on profit per year",
+       "label_fr": "Impôt sur profit par an",
+       "formula": "40,000 x 30%",
+       "value": 12000,
+       "unit": "$",
+       "explain_fr": "Même chaque année.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Net tax flow T1",
+       "label_fr": "Flux d'impôt net T1",
+       "formula": "-6,000 + 3,000",
+       "value": -3000,
+       "unit": "$",
+       "explain_fr": "Moitié de l'impôt et moitié de l'économie de l'année 1.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "Net tax flow T2",
+       "label_fr": "Flux d'impôt net T2",
+       "formula": "-12,000 + 5,250",
+       "value": -6750,
+       "unit": "$",
+       "explain_fr": "Impôt : 6 000 + 6 000 ; économies : 3 000 + 2 250.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "Net tax flow T3",
+       "label_fr": "Flux d'impôt net T3",
+       "formula": "-12,000 + 6,000",
+       "value": -6000,
+       "unit": "$",
+       "explain_fr": "Impôt 6 000 + 6 000 ; économies 2 250 + 3 750.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "Net tax flow T4",
+       "label_fr": "Flux d'impôt net T4",
+       "formula": "-6,000 + 3,750",
+       "value": -2250,
+       "unit": "$",
+       "explain_fr": "Dernière année : seules les moitiés différées.",
+       "blank": true,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Westmere Foods. A $100,000 oven is expected to be sold for $30,000 in year 4. A colleague says: 'The depreciation is $70,000, so I deduct $70,000 from the cash flows.'",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Westmere Foods. Un four de 100 000 $ sera vendu 30 000 $ en année 4. Un collègue dit : « L'amortissement est de 70 000 $, donc je déduis 70 000 $ des flux. »",
+     "qtype": "mcq",
+     "question": "What is wrong with that statement?",
+     "question_fr": "Qu'est-ce qui est faux ?",
+     "options": [
+      "Nothing",
+      "Depreciation is not a cash flow: only the tax it saves (rate x allowance) enters the NPV",
+      "The depreciation is $30,000",
+      "Depreciation should be added to the cash flows"
+     ],
+     "options_fr": [
+      "Rien",
+      "L'amortissement n'est pas un flux : seule l'économie d'impôt (taux x déduction) compte",
+      "L'amortissement est de 30 000 $",
+      "L'amortissement s'ajoute aux flux"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "The cash flow is the tax saved by the allowance.",
+     "explanation_fr": "Le flux est l'économie d'impôt générée par la déduction."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Tax 50% in the year, 50% the next: one extra year of tax flows.",
+      "Allowance 25% reducing balance from year 1; not a cash flow.",
+      "Cash flow = tax rate x allowance, same timing.",
+      "Disposal year: balancing allowance or charge; total = cost - proceeds."
+     ],
+     "bullets_fr": [
+      "Impôt 50 % l'année, 50 % l'année suivante : une année de flux en plus.",
+      "Déduction 25 % dégressif dès l'année 1 ; pas un flux.",
+      "Flux = taux x déduction, même décalage.",
+      "Année de cession : déduction complémentaire ou réintégration ; total = coût - produit."
+     ],
+     "trap_fr": "Piège : oublier l'année supplémentaire de flux d'impôt, ou appliquer 25 % l'année de cession."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "WDV at start of year 3 is $27,000. Allowance at 25%?",
+       "question_fr": "Valeur nette au début de l'année 3 : 27 000 $. Déduction à 25 % ?",
+       "answer": [
+        6750
+       ],
+       "tolerance": 0,
+       "explanation_en": "27,000 x 0.25 = $6,750.",
+       "explanation_fr": "27 000 x 0,25 = 6 750 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "numeric",
+       "question": "Cost $50,000, sold for $8,000 at year 4. Total tax allowances over the life?",
+       "question_fr": "Coût 50 000 $, vendu 8 000 $ en année 4. Total des déductions sur la vie ?",
+       "answer": [
+        42000
+       ],
+       "tolerance": 0,
+       "explanation_en": "Cost - proceeds = $42,000.",
+       "explanation_fr": "Coût - produit = 42 000 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "truefalse",
+       "question": "Tax depreciation is itself a cash inflow.",
+       "question_fr": "L'amortissement fiscal est lui-même un flux entrant.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "The cash inflow is the tax saved.",
+       "explanation_fr": "Le flux entrant est l'économie d'impôt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch06-l3",
+   "title": "Inflation and working capital",
+   "title_fr": "Inflation et BFR",
+   "objective_fr": "Appliquer Fisher, choisir flux réels ou nominaux, traiter le BFR.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "Real interest is 4% and general inflation is 5%. What is the money (nominal) rate?",
+     "question_fr": "Le taux réel est 4 % et l'inflation générale 5 %. Quel est le taux nominal ?",
+     "options": [
+      "9%",
+      "9.2%",
+      "1%",
+      "20%"
+     ],
+     "options_fr": [
+      "9 %",
+      "9,2 %",
+      "1 %",
+      "20 %"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Rates compound: 1.04 x 1.05 = 1.092, so 9.2%.",
+     "explanation_fr": "Les taux se composent : 1,04 x 1,05 = 1,092, soit 9,2 %."
+    },
+    {
+     "type": "concept",
+     "title": "Money vs real",
+     "title_fr": "Flux nominaux et réels",
+     "body_md": "**(1 + m) = (1 + r) x (1 + i)**: money rate, real rate, general inflation.\n\n- **Money flows** (inflated) are discounted at the **money rate**.\n- **Real flows** (current prices) are discounted at the **real rate**.\n\nWith one general inflation rate, both give the **same NPV**. Never mix them.\n\n**Specific inflation**: inflate each item at its own rate, then discount at the money rate.",
+     "body_fr_md": "(1 + m) = (1 + r) x (1 + i) : taux nominal, taux réel, inflation générale. Flux nominaux (inflatés) : actualisés au taux nominal. Flux réels (prix courants) : au taux réel. Avec une seule inflation générale, la VAN est identique. Ne jamais mélanger. Inflation spécifique : on inflate chaque poste à son propre taux, puis on actualise au taux nominal.",
+     "key_terms": [
+      {
+       "en": "Money (nominal) rate",
+       "fr": "taux nominal"
+      },
+      {
+       "en": "Real rate",
+       "fr": "taux réel"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "Real rate 6%, inflation 3%. Money rate (%, 2 decimals)?",
+     "question_fr": "Taux réel 6 %, inflation 3 %. Taux nominal (%, 2 décimales) ?",
+     "answer": [
+      9.18
+     ],
+     "tolerance": 0.01,
+     "explanation_en": "1.06 x 1.03 = 1.0918, so 9.18%. Do not add 6 + 3.",
+     "explanation_fr": "1,06 x 1,03 = 1,0918, soit 9,18 %. On n'additionne pas 6 + 3.",
+     "unit": "%"
+    },
+    {
+     "type": "worked",
+     "title": "Same NPV in real or money terms",
+     "title_fr": "Même VAN en termes réels ou nominaux",
+     "context_md": "A cash flow of $10,000 (current prices) arrives in year 2. General inflation 5%, real rate 4%, money rate 9.2%.",
+     "context_fr_md": "Un flux de 10 000 $ (prix courants) arrive en année 2. Inflation générale 5 %, taux réel 4 %, taux nominal 9,2 %.",
+     "rows": [
+      {
+       "label": "PV using real flow and real rate",
+       "label_fr": "VA : flux réel, taux réel",
+       "formula": "10,000 / 1.04^2",
+       "value": 9245.56,
+       "unit": "$",
+       "explain_fr": "Flux réel actualisé à 4 %.",
+       "blank": false,
+       "tolerance": 0.01
+      },
+      {
+       "label": "Money flow in year 2",
+       "label_fr": "Flux nominal année 2",
+       "formula": "10,000 x 1.05^2",
+       "value": 11025,
+       "unit": "$",
+       "explain_fr": "Flux inflaté de 2 ans.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "PV using money flow and money rate",
+       "label_fr": "VA : flux nominal, taux nominal",
+       "formula": "11,025 / 1.092^2",
+       "value": 9245.56,
+       "unit": "$",
+       "explain_fr": "Même résultat : cohérence.",
+       "blank": false,
+       "tolerance": 0.01
+      }
+     ]
+    },
+    {
+     "type": "concept",
+     "title": "Working capital",
+     "title_fr": "Le besoin en fonds de roulement (BFR)",
+     "body_md": "A project needs working capital (inventory, receivables) from the start.\n\n- Outflow at the start; then only the **change** in the level is a cash flow.\n- At the end, the full level is **released** (inflow).\n- No tax effect.\n\nIf WC is 10% of next year's sales: T0 = 10% of year 1 sales, and so on.",
+     "body_fr_md": "Un projet nécessite du BFR (stocks, créances) dès le début. Sortie au départ ; ensuite seule la variation du niveau est un flux. À la fin, tout le BFR est libéré (entrée). Pas d'effet fiscal. Si le BFR vaut 10 % des ventes de l'année suivante : T0 = 10 % des ventes de l'année 1, etc."
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "Working capital rises from $10,000 to $12,000. The cash flow is...",
+     "question_fr": "Le BFR passe de 10 000 $ à 12 000 $. Le flux est...",
+     "options": [
+      "an inflow of $12,000",
+      "an outflow of $2,000",
+      "an outflow of $12,000",
+      "an inflow of $2,000"
+     ],
+     "options_fr": [
+      "une entrée de 12 000 $",
+      "une sortie de 2 000 $",
+      "une sortie de 12 000 $",
+      "une entrée de 2 000 $"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Only the increase is a cash flow: money is tied up.",
+     "explanation_fr": "Seule la hausse est un flux : de l'argent est immobilisé."
+    },
+    {
+     "type": "worked",
+     "title": "Working capital flows",
+     "title_fr": "Flux de BFR",
+     "context_md": "WC equals 10% of the following year's sales. Sales: year 1 $100,000; year 2 $120,000; year 3 $90,000 (last year, project ends after).",
+     "context_fr_md": "BFR = 10 % des ventes de l'année suivante. Ventes : année 1 100 000 $ ; année 2 120 000 $ ; année 3 90 000 $ (dernière année, le projet s'arrête ensuite).",
+     "rows": [
+      {
+       "label": "T0: WC needed for year 1",
+       "label_fr": "T0 : BFR pour l'année 1",
+       "formula": "10% x 100,000",
+       "value": -10000,
+       "unit": "$",
+       "explain_fr": "Sortie initiale.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "T1: change to level for year 2",
+       "label_fr": "T1 : variation pour l'année 2",
+       "formula": "12,000 - 10,000",
+       "value": -2000,
+       "unit": "$",
+       "explain_fr": "Hausse du BFR : sortie.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "T2: change to level for year 3",
+       "label_fr": "T2 : variation pour l'année 3",
+       "formula": "9,000 - 12,000",
+       "value": 3000,
+       "unit": "$",
+       "explain_fr": "Baisse du BFR : entrée.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "T3: release",
+       "label_fr": "T3 : libération",
+       "formula": "+9,000",
+       "value": 9000,
+       "unit": "$",
+       "explain_fr": "Fin du projet : tout le BFR revient.",
+       "blank": true,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Lyra Textiles. The analyst discounts inflated cash flows at the real rate of 4%, because 'it is the true cost of capital'.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Lyra Textiles. L'analyste actualise des flux inflatés au taux réel de 4 %, car « c'est le vrai coût du capital ».",
+     "qtype": "mcq",
+     "question": "What is the consequence?",
+     "question_fr": "Quelle en est la conséquence ?",
+     "options": [
+      "NPV is overstated",
+      "NPV is understated",
+      "No effect",
+      "NPV is correct"
+     ],
+     "options_fr": [
+      "La VAN est surestimée",
+      "La VAN est sous-estimée",
+      "Aucun effet",
+      "La VAN est correcte"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "Inflated flows need the higher money rate; using 4% discounts too little, overstating the NPV.",
+     "explanation_fr": "Des flux inflatés exigent le taux nominal plus élevé ; avec 4 % on actualise trop peu : VAN surestimée."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "(1 + m) = (1 + r) x (1 + i); never add the rates.",
+      "Money flows with money rate; real flows with real rate.",
+      "Specific inflation: inflate each item, discount at the money rate.",
+      "Working capital: only changes are flows; full release at the end."
+     ],
+     "bullets_fr": [
+      "(1 + m) = (1 + r) x (1 + i) ; on n'additionne pas les taux.",
+      "Flux nominaux avec taux nominal ; réels avec taux réel.",
+      "Inflation spécifique : inflater chaque poste, actualiser au taux nominal.",
+      "BFR : seules les variations comptent ; libération totale à la fin."
+     ],
+     "trap_fr": "Piège : prendre le niveau du BFR au lieu de sa variation."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Real 5%, inflation 2%. Money rate (%)?",
+       "question_fr": "Réel 5 %, inflation 2 %. Taux nominal (%) ?",
+       "answer": [
+        7.1
+       ],
+       "tolerance": 0.01,
+       "explanation_en": "1.05 x 1.02 = 1.071: 7.1%.",
+       "explanation_fr": "1,05 x 1,02 = 1,071 : 7,1 %.",
+       "unit": "%"
+      },
+      {
+       "qtype": "numeric",
+       "question": "A current-price flow of $20,000 arises in year 3 with 4% inflation. Money flow?",
+       "question_fr": "Un flux de 20 000 $ (prix courants) en année 3, inflation 4 %. Flux nominal ?",
+       "answer": [
+        22497
+       ],
+       "tolerance": 1,
+       "explanation_en": "20,000 x 1.04^3 = $22,497 (rounded).",
+       "explanation_fr": "20 000 x 1,04^3 = 22 497 $ (arrondi).",
+       "unit": "$"
+      },
+      {
+       "qtype": "truefalse",
+       "question": "At the end of a project, working capital is released as an inflow.",
+       "question_fr": "À la fin d'un projet, le BFR est libéré sous forme d'entrée.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        0
+       ],
+       "explanation_en": "The tied-up funds return.",
+       "explanation_fr": "Les fonds immobilisés reviennent."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch06-l4",
+   "title": "Putting it together: tax and inflation",
+   "title_fr": "Tout combiner : impôt et inflation",
+   "objective_fr": "Construire un tableau de flux nominaux après impôt et calculer la VAN.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "In a question with both inflation and tax, which comes first?",
+     "question_fr": "Dans une question avec inflation et impôt, qu'est-ce qui vient en premier ?",
+     "options": [
+      "Compute tax on current-price flows, then inflate",
+      "Inflate revenues and costs, then compute tax on the money flows",
+      "Inflate the tax depreciation",
+      "Discount first"
+     ],
+     "options_fr": [
+      "Calculer l'impôt sur les prix courants puis inflater",
+      "Inflater produits et charges, puis calculer l'impôt sur les flux nominaux",
+      "Inflater l'amortissement fiscal",
+      "Actualiser d'abord"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Tax is paid on money profits. Tax depreciation is based on historical cost: never inflate it.",
+     "explanation_fr": "L'impôt porte sur les profits nominaux. L'amortissement fiscal repose sur le coût historique : jamais inflaté."
+    },
+    {
+     "type": "concept",
+     "title": "The method",
+     "title_fr": "La méthode",
+     "body_md": "1. **Inflate** revenues and costs at their own rates: money cash flows.\n2. **Tax** those money profits (50/50 timing).\n3. **Tax depreciation** on historical cost, **not inflated**; tax saved with the same timing.\n4. Add disposal proceeds and working capital.\n5. Build net flows T0 to T(n+1).\n6. **Discount at the money rate**.",
+     "body_fr_md": "1. Inflater produits et charges à leur propre taux : flux nominaux. 2. Calculer l'impôt sur ces profits (décalage 50/50). 3. Amortissement fiscal sur le coût historique, non inflaté ; économie d'impôt avec le même décalage. 4. Ajouter produit de cession et BFR. 5. Construire les flux nets de T0 à T(n+1). 6. Actualiser au taux nominal."
+    },
+    {
+     "type": "check",
+     "qtype": "multi",
+     "question": "Which items are NOT inflated? (select all that apply)",
+     "question_fr": "Lesquels ne sont PAS inflatés ? (plusieurs réponses)",
+     "options": [
+      "Sales revenue",
+      "Tax depreciation",
+      "Labour costs",
+      "Initial outlay at T0"
+     ],
+     "options_fr": [
+      "Chiffre d'affaires",
+      "Amortissement fiscal",
+      "Coûts de main-d'œuvre",
+      "Dépense initiale en T0"
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "explanation_en": "Tax depreciation uses historical cost; T0 is today's price already.",
+     "explanation_fr": "L'amortissement fiscal repose sur le coût historique ; T0 est déjà au prix d'aujourd'hui."
+    },
+    {
+     "type": "worked",
+     "title": "A complete money-terms NPV",
+     "title_fr": "Une VAN complète en termes nominaux",
+     "context_md": "Asset $60,000 at T0, sold for $12,000 at T2. Net inflow $25,000 a year in current prices, inflating 4% a year. Tax 30% (50/50). Allowances 25% RB. Money cost of capital 10%.",
+     "context_fr_md": "Actif 60 000 $ en T0, vendu 12 000 $ en T2. Flux net de 25 000 $ par an en prix courants, inflation 4 % par an. Impôt 30 % (50/50). Déduction 25 % dégressif. Coût du capital nominal 10 %.",
+     "rows": [
+      {
+       "label": "Money inflow T1",
+       "label_fr": "Flux nominal T1",
+       "formula": "25,000 x 1.04",
+       "value": 26000,
+       "unit": "$",
+       "explain_fr": "Inflaté d'un an.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Money inflow T2",
+       "label_fr": "Flux nominal T2",
+       "formula": "25,000 x 1.04^2",
+       "value": 27040,
+       "unit": "$",
+       "explain_fr": "Inflaté de deux ans.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Net flow T1",
+       "label_fr": "Flux net T1",
+       "formula": "26,000 - 3,900 + 2,250",
+       "value": 24350,
+       "unit": "$",
+       "explain_fr": "Impôt 30 % x 26 000 = 7 800 (moitié 3 900) ; économie : 15 000 x 30 % = 4 500 (moitié 2 250).",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Net flow T2",
+       "label_fr": "Flux net T2",
+       "formula": "27,040 + 12,000 - 7,956 + 7,200",
+       "value": 38284,
+       "unit": "$",
+       "explain_fr": "Entrée + cession - impôt (3 900 + 4 056) + économies (2 250 + 4 950).",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Net flow T3",
+       "label_fr": "Flux net T3",
+       "formula": "-4,056 + 4,950",
+       "value": 894,
+       "unit": "$",
+       "explain_fr": "Seules les moitiés différées de l'année 2.",
+       "blank": false,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: discount the flows",
+     "title_fr": "À vous : actualiser les flux",
+     "context_md": "Net flows from the previous table: T0 -$60,000; T1 $24,350; T2 $38,284; T3 $894. Money rate 10% (DFs 0.909, 0.826, 0.751).",
+     "context_fr_md": "Flux nets du tableau précédent : T0 -60 000 $ ; T1 24 350 $ ; T2 38 284 $ ; T3 894 $. Taux nominal 10 % (FA 0,909 ; 0,826 ; 0,751).",
+     "rows": [
+      {
+       "label": "PV of T1",
+       "label_fr": "VA de T1",
+       "formula": "24,350 x 0.909",
+       "value": 22134.2,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": true,
+       "tolerance": 1
+      },
+      {
+       "label": "PV of T2",
+       "label_fr": "VA de T2",
+       "formula": "38,284 x 0.826",
+       "value": 31622.6,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": true,
+       "tolerance": 1
+      },
+      {
+       "label": "PV of T3",
+       "label_fr": "VA de T3",
+       "formula": "894 x 0.751",
+       "value": 671.4,
+       "unit": "$",
+       "explain_fr": "Flux x facteur.",
+       "blank": true,
+       "tolerance": 1
+      },
+      {
+       "label": "NPV",
+       "label_fr": "VAN",
+       "formula": "54,428.1 - 60,000",
+       "value": -5572,
+       "unit": "$",
+       "explain_fr": "Négative : rejeter.",
+       "blank": true,
+       "tolerance": 2
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Marren Components. A colleague has finished the NPV above but forgot T3 (the last tax flows). He gets NPV = -$6,244.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Marren Components. Un collègue a terminé la VAN ci-dessus mais a oublié T3 (derniers flux d'impôt). Il obtient une VAN de -6 243 $.",
+     "qtype": "mcq",
+     "question": "What is the effect of including T3 (+$894)?",
+     "question_fr": "Quel est l'effet d'inclure T3 (+894 $) ?",
+     "options": [
+      "NPV rises by about $671",
+      "NPV falls",
+      "No effect",
+      "NPV becomes positive"
+     ],
+     "options_fr": [
+      "La VAN monte d'environ 671 $",
+      "La VAN baisse",
+      "Aucun effet",
+      "La VAN devient positive"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "894 x 0.751 = $671: NPV goes from -6,243 to about -5,572. Still reject.",
+     "explanation_fr": "894 x 0,751 = 671 $ : la VAN passe de -6 243 à environ -5 572. Rejeter toujours."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Inflate revenues and costs first; compute tax on money profits.",
+      "Tax depreciation is never inflated.",
+      "Tax flows run to T(n+1).",
+      "Discount all money flows at the money rate."
+     ],
+     "bullets_fr": [
+      "Inflater d'abord produits et charges ; impôt sur les profits nominaux.",
+      "L'amortissement fiscal n'est jamais inflaté.",
+      "Les flux d'impôt vont jusqu'à T(n+1).",
+      "Actualiser tous les flux nominaux au taux nominal."
+     ],
+     "trap_fr": "Piège : oublier T(n+1), appliquer 25 % l'année de cession, inflater la déduction fiscale."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Current-price inflow $50,000 in year 2, inflation 3%. Money inflow?",
+       "question_fr": "Flux en prix courants 50 000 $ en année 2, inflation 3 %. Flux nominal ?",
+       "answer": [
+        53045
+       ],
+       "tolerance": 1,
+       "explanation_en": "50,000 x 1.03^2 = $53,045.",
+       "explanation_fr": "50 000 x 1,03^2 = 53 045 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "numeric",
+       "question": "Money profit in year 1: $30,000; tax rate 30%. Tax paid in year 2 (50% deferred)?",
+       "question_fr": "Profit nominal année 1 : 30 000 $ ; impôt 30 %. Impôt payé en année 2 (50 % différé) ?",
+       "answer": [
+        4500
+       ],
+       "tolerance": 0,
+       "explanation_en": "Tax 9,000; half = $4,500 in year 2.",
+       "explanation_fr": "Impôt 9 000 ; moitié = 4 500 $ en année 2.",
+       "unit": "$"
+      },
+      {
+       "qtype": "truefalse",
+       "question": "Money flows should be discounted at the real rate.",
+       "question_fr": "Les flux nominaux doivent être actualisés au taux réel.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Money flows use the money rate.",
+       "explanation_fr": "Les flux nominaux utilisent le taux nominal."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch06-l5",
+   "title": "Asset replacement and equivalent annual cost",
+   "title_fr": "Remplacement d'actifs et coût annuel équivalent",
+   "objective_fr": "Comparer des actifs de durées différentes avec le CAE.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "Machine A costs $29,948 in present value over 3 years. Machine B costs $39,373 over 5 years. Which is cheaper?",
+     "question_fr": "La machine A coûte 29 948 $ en valeur actuelle sur 3 ans. La B 39 373 $ sur 5 ans. Laquelle est la moins chère ?",
+     "options": [
+      "A, lower total",
+      "B, longer life",
+      "Impossible to say from totals alone",
+      "They are equal"
+     ],
+     "options_fr": [
+      "A, total plus bas",
+      "B, vie plus longue",
+      "On ne peut pas conclure avec les totaux seuls",
+      "Elles sont égales"
+     ],
+     "answer": [
+      2
+     ],
+     "explanation_en": "Different lives: convert each to an annual figure (EAC) before comparing.",
+     "explanation_fr": "Durées différentes : convertir chacune en coût annuel (CAE) avant de comparer."
+    },
+    {
+     "type": "concept",
+     "title": "Equivalent annual cost",
+     "title_fr": "Le coût annuel équivalent",
+     "body_md": "When you compare assets with **different lives** and cash flows are all costs:\n\n**EAC = PV of costs over one cycle / annuity factor for the cycle length**\n\nChoose the **lowest EAC**. It assumes the asset is replaced in the same way, for ever. Comparing total PVs of cycles of different lengths is wrong.",
+     "body_fr_md": "Quand on compare des actifs de durées différentes avec seulement des coûts : CAE = VA des coûts sur un cycle / facteur d'annuité de la durée du cycle. On choisit le CAE le plus bas. On suppose un remplacement identique à l'infini. Comparer les VA totales de cycles de durées différentes est faux.",
+     "key_terms": [
+      {
+       "en": "Equivalent annual cost",
+       "fr": "coût annuel équivalent"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "PV of costs over a 4-year cycle is $31,690 and AF(4 years, 10%) is 3.169. EAC?",
+     "question_fr": "VA des coûts sur un cycle de 4 ans : 31 690 $ ; FA (4 ans, 10 %) = 3,169. CAE ?",
+     "answer": [
+      10000
+     ],
+     "tolerance": 0,
+     "explanation_en": "31,690 / 3.169 = $10,000 a year.",
+     "explanation_fr": "31 690 / 3,169 = 10 000 $ par an.",
+     "unit": "$"
+    },
+    {
+     "type": "worked",
+     "title": "Comparing machines A and B",
+     "title_fr": "Comparer les machines A et B",
+     "context_md": "Cost of capital 10%. A: cost $20,000, running costs $4,000 a year, life 3 years, AF 2.487. B: cost $28,000, running costs $3,000 a year, life 5 years, AF 3.791. No scrap values.",
+     "context_fr_md": "Coût du capital 10 %. A : coût 20 000 $, charges 4 000 $ par an, durée 3 ans, FA 2,487. B : coût 28 000 $, charges 3 000 $ par an, durée 5 ans, FA 3,791. Pas de valeur de revente.",
+     "rows": [
+      {
+       "label": "PV of costs, A",
+       "label_fr": "VA des coûts, A",
+       "formula": "20,000 + 4,000 x 2.487",
+       "value": 29948,
+       "unit": "$",
+       "explain_fr": "Achat + charges actualisées.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "EAC, A",
+       "label_fr": "CAE, A",
+       "formula": "29,948 / 2.487",
+       "value": 12042,
+       "unit": "$",
+       "explain_fr": "VA / FA 3 ans.",
+       "blank": false,
+       "tolerance": 1
+      },
+      {
+       "label": "PV of costs, B",
+       "label_fr": "VA des coûts, B",
+       "formula": "28,000 + 3,000 x 3.791",
+       "value": 39373,
+       "unit": "$",
+       "explain_fr": "Achat + charges actualisées.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "EAC, B",
+       "label_fr": "CAE, B",
+       "formula": "39,373 / 3.791",
+       "value": 10386,
+       "unit": "$",
+       "explain_fr": "VA / FA 5 ans : B est moins cher par an.",
+       "blank": false,
+       "tolerance": 1
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: machine C",
+     "title_fr": "À vous : machine C",
+     "context_md": "Machine C: cost $15,000, running costs $5,000 a year, life 2 years, AF(2 years, 10%) = 1.736.",
+     "context_fr_md": "Machine C : coût 15 000 $, charges 5 000 $ par an, durée 2 ans, FA (2 ans, 10 %) = 1,736.",
+     "rows": [
+      {
+       "label": "PV of costs, C",
+       "label_fr": "VA des coûts, C",
+       "formula": "15,000 + 5,000 x 1.736",
+       "value": 23680,
+       "unit": "$",
+       "explain_fr": "Achat + charges actualisées.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "EAC, C",
+       "label_fr": "CAE, C",
+       "formula": "23,680 / 1.736",
+       "value": 13641,
+       "unit": "$",
+       "explain_fr": "VA / FA 2 ans : C est plus cher que B.",
+       "blank": true,
+       "tolerance": 1
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Dunmore Cleaning. The finance manager says: 'Machine A has total PV $29,948, B has $39,373. A is cheaper by almost $10,000, buy A.'",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Dunmore Cleaning. Le directeur financier dit : « A a une VA totale de 29 948 $, B de 39 373 $. A est moins chère de presque 10 000 $, achetons A. »",
+     "qtype": "mcq",
+     "question": "What is the flaw?",
+     "question_fr": "Quelle est l'erreur ?",
+     "options": [
+      "None",
+      "Lives differ (3 vs 5 years): compare EACs, which favour B ($10,386 vs $12,042)",
+      "A should be bought only if it lasts longer",
+      "Running costs are irrelevant"
+     ],
+     "options_fr": [
+      "Aucune",
+      "Les durées diffèrent (3 et 5 ans) : on compare les CAE, qui favorisent B (10 386 $ contre 12 042 $)",
+      "A n'est à acheter que si elle dure plus longtemps",
+      "Les charges sont non pertinentes"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "EAC puts both on a per-year basis. B costs less per year.",
+     "explanation_fr": "Le CAE ramène les deux à une base annuelle. B coûte moins par an."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "EAC = PV of costs of one cycle / AF of cycle length.",
+      "Choose the lowest EAC.",
+      "Never compare total PVs of different lives.",
+      "The method assumes identical replacement for ever."
+     ],
+     "bullets_fr": [
+      "CAE = VA des coûts d'un cycle / FA de la durée du cycle.",
+      "Choisir le CAE le plus bas.",
+      "Ne jamais comparer les VA totales de durées différentes.",
+      "La méthode suppose un remplacement identique à l'infini."
+     ],
+     "trap_fr": "Piège : l'actif au plus faible coût total n'est pas forcément le moins cher par an."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "PV of costs $19,000 over 4 years; AF(4) = 3.17. EAC (nearest $)?",
+       "question_fr": "VA des coûts 19 000 $ sur 4 ans ; FA(4) = 3,17. CAE (au dollar près) ?",
+       "answer": [
+        5994
+       ],
+       "tolerance": 1,
+       "explanation_en": "19,000 / 3.17 = $5,994.",
+       "explanation_fr": "19 000 / 3,17 = 5 994 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "mcq",
+       "question": "The lowest EAC identifies...",
+       "question_fr": "Le CAE le plus bas désigne...",
+       "options": [
+        "the cheapest option per year",
+        "the longest-lived asset",
+        "the highest NPV",
+        "the smallest outlay"
+       ],
+       "options_fr": [
+        "l'option la moins chère par an",
+        "l'actif le plus durable",
+        "la VAN la plus haute",
+        "la plus petite dépense"
+       ],
+       "answer": [
+        0
+       ],
+       "explanation_en": "EAC is a per-year cost.",
+       "explanation_fr": "Le CAE est un coût par an."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "EAC is needed only when the assets have the same life.",
+       "question_fr": "Le CAE n'est nécessaire que si les actifs ont la même durée.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "EAC is for different lives.",
+       "explanation_fr": "Le CAE sert pour des durées différentes."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

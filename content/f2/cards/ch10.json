@@ -1,0 +1,536 @@
+[
+  {
+    "id": "f2-ch10-001",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Foreign currency payables",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Alba Co buys goods on credit from a supplier on 1 October for €300,000. The goods remain in inventory at the year end of 31 December. Exchange rates are quoted as euros (€) per $1. The entity's functional and presentation currency is the dollar ($).\n\n| Date | Rate (€ per $1) |\n|---|---|\n| 1 October | 2.00 |\n| 31 December | 1.80 |\n\nWhat is the trade payable in Alba's statement of financial position at 31 December (in $, to the nearest $)?",
+    "answer": [
+      166667
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "The payable is a monetary item, retranslated at the closing rate: 300,000 / 1.80 = 166,667.",
+    "explanation_fr": "La dette est un élément monétaire, reconvertie au cours de clôture : 300 000 / 1,80 = 166 667.",
+    "question_fr": "Alba Co achète des marchandises à crédit le 1er octobre pour 300 000 €. Elles sont toujours en stock à la clôture du 31 décembre. Les cours sont cotés en euros (€) pour 1 $. La monnaie fonctionnelle et de présentation de l'entité est le dollar ($).\n\n| Date | Cours (€ pour 1 $) |\n|---|---|\n| 1er octobre | 2,00 |\n| 31 décembre | 1,80 |\n\nQuel est le montant de la dette fournisseur (trade payable) à l'état de la situation financière au 31 décembre (en $, arrondi au dollar) ?",
+    "trap": "Garder le cours historique (150 000) : seuls les éléments non monétaires restent au cours historique."
+  },
+  {
+    "id": "f2-ch10-002",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Exchange differences",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Using the Alba Co data (purchase of €300,000 on 1 October at 2.00; closing rate 1.80 at 31 December), what exchange loss is recognised in profit or loss for the year ended 31 December (in $, to the nearest $)?",
+    "answer": [
+      16667
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Initial payable 300,000 / 2.00 = 150,000. Closing payable 300,000 / 1.80 = 166,667. The liability rose in $ terms: loss = 16,667 (Dr Exchange loss, Cr Payables).",
+    "explanation_fr": "Dette initiale 150 000 ; dette de clôture 166 667 ; perte de change = 16 667 (Dr Perte de change, Cr Fournisseurs).",
+    "question_fr": "En reprenant les données d'Alba Co (achat de 300 000 € le 1er octobre à 2,00 ; cours de clôture 1,80 au 31 décembre), quelle perte de change est comptabilisée en résultat de l'exercice clos le 31 décembre (en $, arrondi au dollar) ?",
+    "trap": "Comptabiliser un gain : une dette qui augmente en monnaie fonctionnelle est une perte."
+  },
+  {
+    "id": "f2-ch10-003",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Settlement",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Alba Co settles the €300,000 payable on 31 January of the following year when the rate is 1.90 (closing rate at 31 December was 1.80, payable carried at $166,667).\n\nWhat exchange gain or loss is recognised in profit or loss in the following year (state a gain as a positive number, in $ to the nearest $)?",
+    "answer": [
+      8772
+    ],
+    "tolerance": 1,
+    "unit": "$ gain",
+    "explanation_en": "Cash paid = 300,000 / 1.90 = 157,895. Payable carried 166,667. Difference 166,667 - 157,895 = 8,772 gain, in profit or loss of the settlement year.",
+    "explanation_fr": "Décaissement = 300 000 / 1,90 = 157 895. Dette comptabilisée 166 667. Écart = 8 772 de gain, en résultat de l'exercice du règlement.",
+    "question_fr": "Alba Co règle la dette de 300 000 € le 31 janvier suivant, au cours de 1,90 (le cours de clôture au 31 décembre était 1,80 ; dette comptabilisée 166 667 $).\n\nQuel gain ou perte de change est comptabilisé en résultat l'exercice suivant (gain exprimé en nombre positif, en $ arrondi au dollar) ?",
+    "trap": "Recalculer l'écart depuis le coût d'origine (150 000) au lieu de la valeur au dernier arrêté."
+  },
+  {
+    "id": "f2-ch10-004",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Foreign currency receivables",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Brio Co sold goods to a customer for €120,000 when the rate was 1.50. The customer paid in full when the rate was 1.60. Exchange rates are quoted as euros (€) per $1. The entity's functional and presentation currency is the dollar ($).\n\nWhat exchange difference arises on settlement (state a loss as a positive number, in $)?",
+    "answer": [
+      5000
+    ],
+    "tolerance": 0,
+    "unit": "$ loss",
+    "explanation_en": "Receivable at sale: 120,000 / 1.50 = 80,000. Cash received: 120,000 / 1.60 = 75,000. Fewer dollars received: loss of 5,000.",
+    "explanation_fr": "Créance à la vente : 80 000 $. Encaissement : 75 000 $. Moins de dollars reçus : perte de 5 000 $.",
+    "question_fr": "Brio Co a vendu des marchandises à un client pour 120 000 € lorsque le cours était de 1,50. Le client a payé la totalité au cours de 1,60. Les cours sont cotés en euros (€) pour 1 $. La monnaie fonctionnelle et de présentation de l'entité est le dollar ($).\n\nQuel écart de change apparaît au règlement (perte exprimée en nombre positif, en $) ?",
+    "trap": "Conclure à un gain parce que le chiffre du cours augmente : le cours est en € par $, donc l'euro s'est déprécié."
+  },
+  {
+    "id": "f2-ch10-005",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Inventory",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Corin Co bought inventory on 1 November for €240,000 when the rate was 2.00. At the year end of 31 December the net realisable value of the inventory is €200,000 and the rate is 1.80. Exchange rates are quoted as euros (€) per $1. The entity's functional and presentation currency is the dollar ($).\n\nAt what amount is the inventory carried at 31 December (in $, to the nearest $)?",
+    "answer": [
+      111111
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Cost = 240,000 / 2.00 = 120,000 (historical rate). NRV = 200,000 / 1.80 = 111,111 (closing rate). Lower of cost and NRV = 111,111.",
+    "explanation_fr": "Coût = 120 000 $ (cours historique). VNR = 200 000 / 1,80 = 111 111 $ (cours de clôture). Le plus bas : 111 111 $.",
+    "question_fr": "Corin Co a acheté des stocks le 1er novembre pour 240 000 € au cours de 2,00. À la clôture du 31 décembre, la valeur nette de réalisation est de 200 000 € et le cours est de 1,80. Les cours sont cotés en euros (€) pour 1 $. La monnaie fonctionnelle et de présentation de l'entité est le dollar ($).\n\nÀ quel montant les stocks sont-ils évalués au 31 décembre (en $, arrondi au dollar) ?",
+    "trap": "Comparer le coût en € (240 000) à la VNR en € sans reconvertir aux cours pertinents."
+  },
+  {
+    "id": "f2-ch10-006",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Non-monetary items",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Dana Co bought a machine for €600,000 on 1 July when the rate was 2.00. It is depreciated straight line over 10 years with no residual value and is carried at cost. The rate at 31 December is 1.80. Exchange rates are quoted as euros (€) per $1. The entity's functional and presentation currency is the dollar ($).\n\nWhat is the machine's carrying amount at 31 December (in $)?",
+    "answer": [
+      285000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Non-monetary item at cost: stays at the historical rate. Cost = 600,000 / 2.00 = 300,000. Depreciation for 6 months = 300,000 / 10 x 6/12 = 15,000. Carrying amount = 285,000.",
+    "explanation_fr": "Élément non monétaire au coût : cours historique. Coût = 300 000 $. Amortissement 6 mois = 15 000 $. Valeur comptable = 285 000 $.",
+    "question_fr": "Dana Co a acheté une machine pour 600 000 € le 1er juillet au cours de 2,00. Elle est amortie linéairement sur 10 ans sans valeur résiduelle et évaluée au coût. Le cours au 31 décembre est de 1,80. Les cours sont cotés en euros (€) pour 1 $. La monnaie fonctionnelle et de présentation de l'entité est le dollar ($).\n\nQuelle est la valeur comptable de la machine au 31 décembre (en $) ?",
+    "trap": "Retraduire la machine au cours de clôture (600 000 / 1,80 = 333 333)."
+  },
+  {
+    "id": "f2-ch10-007",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Cash and monetary items",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Elm Co holds a euro bank account of €90,000. It was opened when the rate was 1.50. At the year end the rate is 1.20. Exchange rates are quoted as euros (€) per $1. The entity's functional and presentation currency is the dollar ($).\n\nWhat exchange gain is recognised in profit or loss (in $)?",
+    "answer": [
+      15000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Opening: 90,000 / 1.50 = 60,000. Closing: 90,000 / 1.20 = 75,000. Cash is monetary, so the 15,000 increase is a gain in profit or loss.",
+    "explanation_fr": "Initial : 60 000 $. Clôture : 75 000 $. La trésorerie est un élément monétaire : gain de 15 000 $ en résultat.",
+    "question_fr": "Elm Co détient un compte bancaire en euros de 90 000 €, ouvert au cours de 1,50. À la clôture, le cours est de 1,20. Les cours sont cotés en euros (€) pour 1 $. La monnaie fonctionnelle et de présentation de l'entité est le dollar ($).\n\nQuel gain de change est comptabilisé en résultat (en $) ?"
+  },
+  {
+    "id": "f2-ch10-008",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Non-monetary items at fair value",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Fenn Co bought a property for €400,000 when the rate was 2.00 and uses the revaluation model. At the year end the property's fair value is €480,000 and the rate is 1.60. Exchange rates are quoted as euros (€) per $1. The entity's functional and presentation currency is the dollar ($).\n\nWhat total gain is recognised in other comprehensive income for the year (in $)?",
+    "answer": [
+      100000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Opening carrying amount 400,000 / 2.00 = 200,000. Fair value 480,000 / 1.60 = 300,000. For a non-monetary item at fair value, the whole gain (including the exchange element) goes to OCI: 100,000.",
+    "explanation_fr": "Valeur initiale 200 000 $. Juste valeur 300 000 $. Pour un élément non monétaire à la juste valeur, tout le gain (y compris la part de change) va en OCI : 100 000 $.",
+    "question_fr": "Fenn Co a acheté un immeuble pour 400 000 € au cours de 2,00 et applique le modèle de la réévaluation. À la clôture, la juste valeur est de 480 000 € et le cours de 1,60. Les cours sont cotés en euros (€) pour 1 $. La monnaie fonctionnelle et de présentation de l'entité est le dollar ($).\n\nQuel gain total est comptabilisé en autres éléments du résultat global sur l'exercice (en $) ?",
+    "trap": "Isoler une perte de change en résultat : le gain de réévaluation et sa composante de change vont ensemble en OCI."
+  },
+  {
+    "id": "f2-ch10-009",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Exchange differences",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "At the year end Gall Co has a euro receivable of €60,000 and a euro payable of €45,000, both recorded when the rate was 1.50. The closing rate is 1.25. Exchange rates are quoted as euros (€) per $1. The entity's functional and presentation currency is the dollar ($).\n\nWhat is the net exchange gain recognised in profit or loss (in $)?",
+    "answer": [
+      2000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Receivable: 60,000/1.25 - 60,000/1.50 = 48,000 - 40,000 = gain 8,000. Payable: 45,000/1.25 - 45,000/1.50 = 36,000 - 30,000 = loss 6,000. Net gain = 2,000.",
+    "explanation_fr": "Créance : 48 000 - 40 000 = gain de 8 000. Dette : 36 000 - 30 000 = perte de 6 000. Gain net = 2 000.",
+    "question_fr": "À la clôture, Gall Co a une créance de 60 000 € et une dette de 45 000 €, toutes deux enregistrées au cours de 1,50. Le cours de clôture est de 1,25. Les cours sont cotés en euros (€) pour 1 $. La monnaie fonctionnelle et de présentation de l'entité est le dollar ($).\n\nQuel gain de change net est comptabilisé en résultat (en $) ?",
+    "trap": "Traiter les deux écarts comme des gains (14 000) en oubliant que la dette en euros augmente en $."
+  },
+  {
+    "id": "f2-ch10-010",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Functional currency",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "How does IAS 21 define an entity's functional currency?",
+    "options": [
+      "The currency of the primary economic environment in which the entity operates",
+      "The currency in which the financial statements are presented",
+      "The currency of the country where the parent is listed",
+      "The currency of the entity's largest shareholder"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "La monnaie de l'environnement économique principal dans lequel l'entité exerce son activité",
+      "La monnaie dans laquelle sont présentés les états financiers",
+      "La monnaie du pays où la mère est cotée",
+      "La monnaie de l'actionnaire principal"
+    ],
+    "explanation_en": "Functional currency is where the entity mainly generates and spends cash (sales prices, costs, financing). Presentation currency is a free choice.",
+    "explanation_fr": "La monnaie fonctionnelle est celle où l'entité génère et dépense l'essentiel de sa trésorerie. La monnaie de présentation est un libre choix.",
+    "question_fr": "Comment IAS 21 définit-elle la monnaie fonctionnelle d'une entité ?"
+  },
+  {
+    "id": "f2-ch10-011",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Initial recognition",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "At what rate is a foreign currency transaction initially recorded in the functional currency?",
+    "options": [
+      "The closing rate at the previous year end",
+      "The forward rate for the settlement date",
+      "The closing rate at the next reporting date",
+      "The spot rate on the date of the transaction (an average rate if a close approximation)"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Le cours de clôture de l'exercice précédent",
+      "Le cours à terme à la date de règlement",
+      "Le cours de clôture de la prochaine clôture",
+      "Le cours au comptant à la date de la transaction (un cours moyen s'il en est proche)"
+    ],
+    "explanation_en": "IAS 21 requires the spot rate at the transaction date. An average rate may be used for a period when rates do not fluctuate significantly.",
+    "explanation_fr": "IAS 21 impose le cours comptant à la date de transaction ; un cours moyen est admis si les cours fluctuent peu.",
+    "question_fr": "À quel cours une transaction en monnaie étrangère est-elle initialement enregistrée dans la monnaie fonctionnelle ?"
+  },
+  {
+    "id": "f2-ch10-012",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Retranslation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "At the reporting date, how is a non-monetary item carried at historical cost in a foreign currency retranslated?",
+    "options": [
+      "At the closing rate",
+      "At the average rate for the year",
+      "Not retranslated: it stays at the rate on the transaction date",
+      "At the rate on the date the invoice is paid"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Au cours de clôture",
+      "Au cours moyen de l'exercice",
+      "Il n'est pas reconverti : il reste au cours de la date de transaction",
+      "Au cours de la date de paiement de la facture"
+    ],
+    "explanation_en": "Only monetary items are retranslated at the closing rate. Non-monetary items at cost remain at the historical rate.",
+    "explanation_fr": "Seuls les éléments monétaires sont reconvertis au cours de clôture. Les non monétaires au coût restent au cours historique.",
+    "question_fr": "À la clôture, comment un élément non monétaire évalué au coût historique en monnaie étrangère est-il reconverti ?"
+  },
+  {
+    "id": "f2-ch10-013",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Exchange differences",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Where are exchange differences on settling or retranslating monetary items normally recognised?",
+    "options": [
+      "In other comprehensive income",
+      "In profit or loss for the period",
+      "Directly in retained earnings",
+      "Capitalised in the cost of the related asset"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "En autres éléments du résultat global",
+      "En résultat de la période",
+      "Directement en réserves",
+      "Incorporés au coût de l'actif concerné"
+    ],
+    "explanation_en": "Exchange differences on monetary items are recognised in profit or loss in the period they arise. (Net investment in a foreign operation is a consolidation topic.)",
+    "explanation_fr": "Les écarts de change sur éléments monétaires vont en résultat de la période où ils naissent.",
+    "question_fr": "Où sont normalement comptabilisés les écarts de change sur règlement ou reconversion d'éléments monétaires ?",
+    "trap": "Les incorporer au coût de l'actif acheté : l'actif non monétaire reste au cours historique."
+  },
+  {
+    "id": "f2-ch10-014",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Functional currency",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which factor is NOT considered when determining an entity's functional currency?",
+    "options": [
+      "The currency in which the financial statements are presented to the parent's shareholders",
+      "The currency that mainly influences sales prices",
+      "The currency that mainly influences labour and material costs",
+      "The currency in which finance is raised"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "La monnaie dans laquelle les états financiers sont présentés aux actionnaires de la mère",
+      "La monnaie qui influence principalement les prix de vente",
+      "La monnaie qui influence principalement les coûts de main-d'œuvre et de matières",
+      "La monnaie dans laquelle le financement est levé"
+    ],
+    "explanation_en": "Sales prices, costs and financing are primary indicators. The presentation currency is a choice and does not determine the functional currency.",
+    "explanation_fr": "Prix de vente, coûts et financement sont les indicateurs principaux. La monnaie de présentation est un choix et ne détermine pas la monnaie fonctionnelle.",
+    "question_fr": "Quel facteur n'est PAS pris en compte pour déterminer la monnaie fonctionnelle d'une entité ?"
+  },
+  {
+    "id": "f2-ch10-015",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Non-monetary items",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a monetary item under IAS 21?",
+    "options": [
+      "Inventory",
+      "Property, plant and equipment",
+      "Prepayments for goods and services",
+      "A loan payable in a fixed number of euros"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Les stocks",
+      "Les immobilisations corporelles",
+      "Les charges constatées d'avance",
+      "Un emprunt à rembourser en nombre fixe d'euros"
+    ],
+    "explanation_en": "Monetary items are cash and rights or obligations to receive/pay a fixed or determinable number of currency units. Inventory, PPE, goodwill and prepayments are non-monetary.",
+    "explanation_fr": "Les éléments monétaires sont la trésorerie et les droits/obligations de recevoir ou payer un nombre fixe d'unités monétaires. Stocks, immobilisations, goodwill et charges constatées d'avance sont non monétaires.",
+    "question_fr": "Lequel des éléments suivants est un élément monétaire selon IAS 21 ?"
+  },
+  {
+    "id": "f2-ch10-016",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Exchange differences",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "A non-monetary asset is carried at fair value and a gain on revaluation is recognised in OCI. How is the exchange component of that gain treated?",
+    "options": [
+      "In profit or loss",
+      "Deferred on the statement of financial position",
+      "In OCI, together with the revaluation gain",
+      "Eliminated, as only the local-currency gain is recognised"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "En résultat",
+      "Différée au bilan",
+      "En OCI, avec le gain de réévaluation",
+      "Éliminée, seul le gain en monnaie locale étant comptabilisé"
+    ],
+    "explanation_en": "IAS 21 aligns the exchange component with the gain or loss on the item: OCI when the gain is in OCI, profit or loss when the gain is in profit or loss.",
+    "explanation_fr": "IAS 21 aligne la composante de change sur le traitement du gain ou de la perte sur l'élément : OCI si le gain est en OCI.",
+    "question_fr": "Un actif non monétaire est évalué à la juste valeur et le gain de réévaluation est comptabilisé en OCI. Comment est traitée la composante de change de ce gain ?"
+  },
+  {
+    "id": "f2-ch10-017",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Exchange differences",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Hobb Co bought goods for €50,000 on 1 March (rate 1.25) and paid on 1 April (rate 1.40), both in the same financial year. Which statement is correct?",
+    "options": [
+      "A $4,286 exchange loss is recognised in profit or loss",
+      "A $4,286 exchange gain is recognised in profit or loss",
+      "The inventory cost is reduced by $4,286",
+      "No exchange difference arises because the payable was settled"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Une perte de change de 4 286 $ est comptabilisée en résultat",
+      "Un gain de change de 4 286 $ est comptabilisé en résultat",
+      "Le coût des stocks est réduit de 4 286 $",
+      "Aucun écart de change n'apparaît car la dette est réglée"
+    ],
+    "explanation_en": "Payable at 1 March = 50,000/1.25 = 40,000. Paid 50,000/1.40 = 35,714. Gain = 4,286 in profit or loss. The inventory stays at 40,000.",
+    "explanation_fr": "Dette au 1er mars = 40 000 $. Payé 35 714 $. Gain 4 286 $ en résultat. Les stocks restent à 40 000 $.",
+    "question_fr": "Hobb Co a acheté des marchandises pour 50 000 € le 1er mars (cours 1,25) et les a payées le 1er avril (cours 1,40), dans le même exercice. Quelle affirmation est correcte ?",
+    "trap": "Croire que le règlement supprime l'écart : le gain est constaté à la date de règlement."
+  },
+  {
+    "id": "f2-ch10-018",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Monetary items",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are retranslated at the closing rate at the reporting date? Select ALL that apply.",
+    "options": [
+      "Trade payables denominated in euros",
+      "Cash held in a euro bank account",
+      "Plant bought in euros and carried at cost",
+      "A euro loan receivable"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "Dettes fournisseurs libellées en euros",
+      "Trésorerie détenue sur un compte en euros",
+      "Une installation achetée en euros et évaluée au coût",
+      "Un prêt à recevoir en euros"
+    ],
+    "explanation_en": "Payables, cash and loans receivable are monetary items. Plant at cost is non-monetary and kept at the historical rate.",
+    "explanation_fr": "Dettes, trésorerie et prêts à recevoir sont monétaires. L'installation au coût est non monétaire, au cours historique.",
+    "question_fr": "Lesquels des éléments suivants sont reconvertis au cours de clôture à la date de clôture ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch10-019",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "IAS 21 principles",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following statements about IAS 21 are correct? Select ALL that apply.",
+    "options": [
+      "An entity may present its financial statements in any currency",
+      "Each entity determines its own functional currency",
+      "Inventory at NRV is translated at the rate when NRV was determined",
+      "Exchange gains on monetary items are always deferred until realised"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Une entité peut présenter ses états financiers dans n'importe quelle monnaie",
+      "Chaque entité détermine sa propre monnaie fonctionnelle",
+      "Les stocks à la VNR sont convertis au cours de la date de détermination de la VNR",
+      "Les gains de change sur éléments monétaires sont toujours différés jusqu'à leur réalisation"
+    ],
+    "explanation_en": "Presentation currency is free; functional currency is entity-specific; items at fair value or NRV use the rate when that value was measured. Gains on monetary items are recognised immediately, not deferred.",
+    "explanation_fr": "La monnaie de présentation est libre, la fonctionnelle propre à chaque entité ; les éléments à la juste valeur/VNR utilisent le cours de la date de mesure. Les gains sur monétaires sont comptabilisés immédiatement.",
+    "question_fr": "Lesquelles des affirmations suivantes sur IAS 21 sont correctes ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch10-020",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Exchange differences",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "Which of the following would be recognised as exchange differences in profit or loss for the period? Select ALL that apply.",
+    "options": [
+      "Retranslation of a euro trade receivable at the closing rate",
+      "Settlement of a euro payable at a rate different from the booking rate",
+      "Depreciation of a machine bought in euros",
+      "Retranslation of a euro-denominated bank loan"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "Reconversion d'une créance clients en euros au cours de clôture",
+      "Règlement d'une dette en euros à un cours différent du cours d'enregistrement",
+      "Amortissement d'une machine achetée en euros",
+      "Reconversion d'un emprunt bancaire en euros"
+    ],
+    "explanation_en": "Monetary items generate exchange differences in profit or loss. Depreciation is calculated on the historical-rate carrying amount: no exchange difference.",
+    "explanation_fr": "Les éléments monétaires génèrent des écarts de change en résultat. L'amortissement porte sur la valeur au cours historique : aucun écart.",
+    "question_fr": "Lesquels des éléments suivants seraient comptabilisés en écarts de change en résultat de la période ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch10-021",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Presentation currency",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "An entity's presentation currency must always be the same as its functional currency.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "IAS 21 lets an entity present its financial statements in any currency. If different from the functional currency, the results are translated.",
+    "explanation_fr": "IAS 21 permet de présenter dans n'importe quelle monnaie. Si elle diffère de la fonctionnelle, les résultats sont convertis.",
+    "question_fr": "La monnaie de présentation d'une entité doit toujours être la même que sa monnaie fonctionnelle."
+  },
+  {
+    "id": "f2-ch10-022",
+    "subject": "F2",
+    "chapter": 10,
+    "section": "B",
+    "topic": "Non-monetary items",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Exchange differences on a non-monetary asset carried at historical cost are recognised in profit or loss each year as the closing rate changes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "Non-monetary items at cost are not retranslated, so no exchange differences arise on them.",
+    "explanation_fr": "Les éléments non monétaires au coût ne sont pas reconvertis : aucun écart de change.",
+    "question_fr": "Les écarts de change sur un actif non monétaire au coût historique sont comptabilisés en résultat chaque année lorsque le cours de clôture varie."
+  }
+]

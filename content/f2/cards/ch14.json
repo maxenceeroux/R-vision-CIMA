@@ -1,0 +1,479 @@
+[
+  {
+    "id": "f2-ch14-001",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "NCI closing equity",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Harbor owns 70% of Quay. The non-controlling interest (NCI) equity brought forward at 1 January 20X5 was $480,000. Quay's total comprehensive income for 20X5 was $220,000 and Quay paid dividends of $50,000 in the year.\n\nWhat is the closing NCI equity shown in the consolidated statement of changes in equity (in $000)?",
+    "answer": [
+      531
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "NCI c/f = 480 + 30% x 220 - 30% x 50 = 480 + 66 - 15 = 531 ($000).",
+    "explanation_fr": "NCI c/f = 480 + 30 % x 220 - 30 % x 50 = 480 + 66 - 15 = 531 (milliers de $).",
+    "trap": "Oublier le dividende (546) ou prendre 70 % au lieu de 30 %.",
+    "question_fr": "Harbor détient 70 % de Quay. Les capitaux propres des participations ne donnant pas le contrôle (non-controlling interest, NCI) à l'ouverture, au 1er janvier 20X5, s'élevaient à 480 000 $. Le résultat global total (total comprehensive income) de Quay pour 20X5 est de 220 000 $ et Quay a versé 50 000 $ de dividendes dans l'année.\n\nQuel est le montant de clôture des capitaux propres des NCI dans l'état consolidé des variations des capitaux propres (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-002",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Total comprehensive income split",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Tarn owns 70% of Sable. For the year, Tarn's own comprehensive income (including the dividend received from Sable) was $900,000, Sable's comprehensive income was $300,000 and Sable paid dividends of $80,000.\n\nWhat total comprehensive income is attributable to the parent shareholders (in $000)?",
+    "answer": [
+      1054
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Parent share = 900 + 70% x 300 - 70% x 80 (intra-group dividend eliminated) = 900 + 210 - 56 = 1,054.",
+    "explanation_fr": "Part de la mère = 900 + 70 % x 300 - 70 % x 80 (dividende intragroupe éliminé) = 900 + 210 - 56 = 1 054.",
+    "trap": "Oublier d'éliminer le dividende intragroupe (1 110).",
+    "question_fr": "Tarn détient 70 % de Sable. Sur l'exercice, le résultat global de Tarn (y compris le dividende reçu de Sable) est de 900 000 $, celui de Sable de 300 000 $ et Sable a versé 80 000 $ de dividendes.\n\nQuel est le résultat global total attribuable aux actionnaires de la société mère (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-003",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Dividends in CSOCE",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "In a consolidated statement of changes in equity, which dividends are shown?",
+    "options": [
+      "The parent's dividend and the NCI share of the subsidiary's dividend",
+      "The parent's dividend and the parent's share of the subsidiary's dividend",
+      "Only the subsidiary's dividend, split between parent and NCI",
+      "The parent's dividend and 100% of the subsidiary's dividend"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Only dividends paid outside the group appear: the parent's own dividend and the NCI share of the subsidiary's dividend. The parent's share of the subsidiary's dividend is intra-group and eliminated.",
+    "explanation_fr": "Seuls les dividendes versés hors du groupe apparaissent : celui de la mère et la part des NCI dans le dividende de la filiale. La part de la mère est intragroupe, éliminée.",
+    "trap": "Montrer 100 % du dividende de la filiale : la part reçue par la mère est intragroupe.",
+    "question_fr": "Dans un état consolidé des variations des capitaux propres, quels dividendes figurent ?",
+    "options_fr": [
+      "Le dividende de la mère et la part des NCI dans le dividende de la filiale",
+      "Le dividende de la mère et la part de la mère dans le dividende de la filiale",
+      "Uniquement le dividende de la filiale, réparti entre mère et NCI",
+      "Le dividende de la mère et 100 % du dividende de la filiale"
+    ]
+  },
+  {
+    "id": "f2-ch14-004",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Dividend to NCI",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Lorne owns 65% of Ness. Ness paid a total dividend of $120,000 in the year.\n\nWhat dividend is shown in the NCI column of the consolidated statement of changes in equity (in $000)?",
+    "answer": [
+      42
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "NCI share = 35% x 120 = 42.",
+    "explanation_fr": "Part des NCI = 35 % x 120 = 42.",
+    "trap": "Prendre 65 % (78) : c'est la part de la mère, éliminée.",
+    "question_fr": "Lorne détient 65 % de Ness. Ness a versé un dividende total de 120 000 $ dans l'année.\n\nQuel dividende figure dans la colonne NCI de l'état consolidé des variations des capitaux propres (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-005",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Parent equity brought forward",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Mercia acquired 80% of Severn several years ago when Severn's net assets were $320,000 (no fair value adjustments, no goodwill impairment to date). At the start of the current year Mercia's equity (share capital, premium and reserves) was $1,200,000 and Severn's net assets were $500,000.\n\nWhat is the equity attributable to the parent shareholders brought forward (in $000)?",
+    "answer": [
+      1344
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Parent equity + P% x post-acquisition movement = 1,200 + 80% x (500 - 320) = 1,344.",
+    "explanation_fr": "Capitaux propres de la mère + P % x variation post-acquisition = 1 200 + 80 % x (500 - 320) = 1 344.",
+    "trap": "Oublier de déduire l'actif net à l'acquisition (1 200 + 80 % x 500 = 1 600).",
+    "question_fr": "Mercia a acquis 80 % de Severn il y a plusieurs années, quand l'actif net de Severn était de 320 000 $ (pas d'ajustement à la juste valeur, pas de dépréciation du goodwill à ce jour). Au début de l'exercice, les capitaux propres de Mercia (capital, prime et réserves) s'élevaient à 1 200 000 $ et l'actif net de Severn à 500 000 $.\n\nQuel est le montant à l'ouverture des capitaux propres attribuables aux actionnaires de la mère (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-006",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Associate dividends",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An associate pays a dividend to the group during the year. How does this affect the consolidated statement of changes in equity?",
+    "options": [
+      "It is shown as a dividend received in the parent column",
+      "It is shown as a dividend paid in the NCI column",
+      "It is shown as an increase in the parent column",
+      "It does not appear in the statement"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The investment in associate is equity accounted: the dividend reduces the investment and is excluded from group income, so no dividend line appears in the CSOCE.",
+    "explanation_fr": "L'associée est mise en équivalence : le dividende réduit le titre et n'est pas un produit du groupe ; aucune ligne de dividende n'apparaît dans l'état.",
+    "trap": "Confondre dividende de l'associée et dividende de la filiale.",
+    "question_fr": "Une entreprise associée verse un dividende au groupe pendant l'exercice. Quel effet sur l'état consolidé des variations des capitaux propres ?",
+    "options_fr": [
+      "Il figure comme dividende reçu dans la colonne mère",
+      "Il figure comme dividende versé dans la colonne NCI",
+      "Il figure comme augmentation dans la colonne mère",
+      "Il n'apparaît pas dans l'état"
+    ]
+  },
+  {
+    "id": "f2-ch14-007",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Intra-group dividends",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: the parent's share of a subsidiary's dividend is deducted in the parent column of the consolidated statement of changes in equity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. It is received by the parent and paid by the subsidiary: the two cancel on consolidation. Only the NCI share is shown as a deduction.",
+    "explanation_fr": "Faux. Reçu par la mère et versé par la filiale, il s'annule en consolidation. Seule la part des NCI est déduite.",
+    "question_fr": "Vrai ou faux : la part de la mère dans le dividende d'une filiale est déduite dans la colonne mère de l'état consolidé des variations des capitaux propres.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch14-008",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Contents of the CSOCE",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following items appear as separate lines on the face of the consolidated statement of changes in equity?",
+    "options": [
+      "Finance costs",
+      "Total comprehensive income for the year",
+      "Dividends paid to NCI",
+      "Dividend received from an associate"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation_en": "Total comprehensive income for the year and dividends paid to NCI are separate lines. Finance costs are inside profit; the associate's dividend is not shown.",
+    "explanation_fr": "Le résultat global de l'exercice et les dividendes versés aux NCI sont des lignes distinctes. Les charges financières sont dans le résultat ; le dividende de l'associée n'apparaît pas.",
+    "question_fr": "Lesquels des éléments suivants (DEUX réponses) apparaissent sur des lignes distinctes de l'état consolidé des variations des capitaux propres ?",
+    "options_fr": [
+      "Charges financières",
+      "Résultat global de l'exercice",
+      "Dividendes versés aux NCI",
+      "Dividende reçu d'une entreprise associée"
+    ]
+  },
+  {
+    "id": "f2-ch14-009",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "NCI at fair value with impairment",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Delta owns 75% of Echo. At acquisition Echo's net assets were $280,000 and the NCI was valued at fair value of $90,000. At the reporting date Echo's net assets are $400,000. Cumulative impairment of total goodwill since acquisition is $40,000. Group policy is to measure NCI at fair value.\n\nWhat is the NCI equity carried forward (in $000)?",
+    "answer": [
+      110
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "NCI = 90 + 25% x (400 - 280) - 25% x 40 = 90 + 30 - 10 = 110.",
+    "explanation_fr": "NCI = 90 + 25 % x (400 - 280) - 25 % x 40 = 90 + 30 - 10 = 110.",
+    "trap": "Oublier la quote-part de dépréciation des NCI (120) : en méthode de la juste valeur, les NCI supportent leur part.",
+    "question_fr": "Delta détient 75 % d'Echo. À l'acquisition, l'actif net d'Echo était de 280 000 $ et les NCI valorisés à la juste valeur à 90 000 $. À la date de clôture l'actif net d'Echo est de 400 000 $. La dépréciation cumulée du goodwill total depuis l'acquisition est de 40 000 $. Le groupe évalue les NCI à la juste valeur.\n\nQuel est le montant de clôture des capitaux propres des NCI (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-010",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Impairment and NCI",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A group measures NCI at fair value. Goodwill in a subsidiary is impaired by $20,000 in the year. What is the effect on total comprehensive income in the consolidated statement of changes in equity?",
+    "options": [
+      "All charged to the NCI",
+      "All charged to the parent shareholders",
+      "Charged to retained earnings brought forward",
+      "Shared between parent and NCI in proportion to shareholdings"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "With the fair value method goodwill includes the NCI's share, so the impairment is shared between parent and NCI in proportion to their holdings.",
+    "explanation_fr": "Avec la juste valeur, le goodwill inclut la part des NCI : la dépréciation est partagée entre mère et NCI selon leurs participations.",
+    "trap": "Avec la méthode du goodwill partiel (proportionnelle), tout serait pour la mère.",
+    "question_fr": "Un groupe évalue les NCI à la juste valeur. Le goodwill d'une filiale est déprécié de 20 000 $ dans l'année. Quel est l'effet sur le résultat global dans l'état consolidé des variations des capitaux propres ?",
+    "options_fr": [
+      "Entièrement imputée aux NCI",
+      "Entièrement imputée aux actionnaires de la mère",
+      "Imputée aux réserves d'ouverture",
+      "Partagée entre mère et NCI selon les participations"
+    ]
+  },
+  {
+    "id": "f2-ch14-011",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Proportionate method",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A group measures NCI at the proportionate share of net assets. Goodwill impairment arising in the year is allocated:",
+    "options": [
+      "Entirely to the parent shareholders",
+      "Between parent and NCI by shareholding",
+      "Entirely to the NCI",
+      "To neither, as it goes straight to other comprehensive income"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Under the proportionate method only the parent's goodwill is recognised, so the entire impairment is borne by the parent.",
+    "explanation_fr": "Avec la méthode proportionnelle, seul le goodwill de la mère est comptabilisé : toute la dépréciation lui revient.",
+    "trap": "Répartir au prorata comme en juste valeur.",
+    "question_fr": "Un groupe évalue les NCI à la quote-part de l'actif net identifiable. La dépréciation du goodwill de l'exercice est imputée :",
+    "options_fr": [
+      "Entièrement aux actionnaires de la mère",
+      "Entre mère et NCI selon la participation",
+      "Entièrement aux NCI",
+      "À aucun, car elle va directement en autres éléments du résultat global"
+    ]
+  },
+  {
+    "id": "f2-ch14-012",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Unrealised profit in subsidiary",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Parent P owns 80% of S. S sold goods to P during the year and made a profit of $20,000 on items still in P's inventory at year end. S's own profit for the year was $200,000 (including this profit). There are no other adjustments.\n\nWhat profit for the year is attributable to the NCI (in $000)?",
+    "answer": [
+      36
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Profit is made by the subsidiary, so the unrealised profit is eliminated from S's profit before the NCI share: 20% x (200 - 20) = 36.",
+    "explanation_fr": "Le profit étant réalisé par la filiale, le profit non réalisé est déduit du résultat de S avant la quote-part des NCI : 20 % x (200 - 20) = 36.",
+    "trap": "Calculer 20 % x 200 = 40 en ignorant l'ajustement.",
+    "question_fr": "La mère P détient 80 % de S. S a vendu des marchandises à P et dégagé un profit de 20 000 $ sur des articles encore en stock chez P à la clôture. Le résultat de S est de 200 000 $ (profit compris). Pas d'autre ajustement.\n\nQuel résultat de l'exercice est attribuable aux NCI (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-013",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Parent equity carried forward",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Mercia (80% of Severn, bought when Severn's net assets were $320,000) had equity brought forward of $1,200,000. In the year Mercia's comprehensive income was $900,000 and it paid dividends of $150,000. Severn's net assets brought forward were $500,000; its comprehensive income was $300,000 and it paid dividends of $80,000. There are no fair value adjustments or impairments.\n\nWhat is the equity attributable to the parent shareholders carried forward (in $000)?",
+    "answer": [
+      2270
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Check: Mercia c/f = 1,200 + 900 - 150 = 1,950; Severn c/f = 500 + 300 - 80 = 720; group = 1,950 + 80% x (720 - 320) = 2,270. Same as 1,344 + 1,076 - 150.",
+    "explanation_fr": "Contrôle : Mercia c/f = 1 950 ; Severn c/f = 720 ; groupe = 1 950 + 80 % x (720 - 320) = 2 270. Idem 1 344 + 1 076 - 150.",
+    "trap": "Utiliser le résultat global de Severn sans déduire son dividende (2 334).",
+    "question_fr": "Mercia (80 % de Severn, acquise quand l'actif net de Severn était de 320 000 $) avait 1 200 000 $ de capitaux propres à l'ouverture. Sur l'exercice, le résultat global de Mercia est de 900 000 $ et elle a versé 150 000 $ de dividendes. L'actif net d'ouverture de Severn est de 500 000 $ ; son résultat global de 300 000 $ et ses dividendes de 80 000 $. Aucun ajustement de juste valeur ni dépréciation.\n\nQuel est le montant de clôture des capitaux propres attribuables aux actionnaires de la mère (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-014",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "NCI closing balance",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The closing NCI equity in the consolidated statement of changes in equity should agree to:",
+    "options": [
+      "The NCI share of profit for the year",
+      "The NCI share of the subsidiary's share capital",
+      "The NCI figure in the consolidated statement of financial position",
+      "The fair value of the NCI at acquisition"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "The statement explains the movement between two statements of financial position, so the closing NCI equals the NCI line in the consolidated SOFP.",
+    "explanation_fr": "L'état explique la variation entre deux bilans : le NCI de clôture est égal à la ligne NCI du bilan consolidé.",
+    "question_fr": "Le montant de clôture des capitaux propres des NCI dans l'état consolidé des variations des capitaux propres doit correspondre :",
+    "options_fr": [
+      "À la quote-part des NCI dans le résultat de l'exercice",
+      "À la quote-part des NCI dans le capital de la filiale",
+      "Au montant des NCI dans le bilan consolidé",
+      "À la juste valeur des NCI à l'acquisition"
+    ]
+  },
+  {
+    "id": "f2-ch14-015",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Opening balances",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When calculating the parent's equity brought forward, the subsidiary's post-acquisition movement should be measured up to:",
+    "options": [
+      "The date dividends were paid",
+      "The start of the year",
+      "The reporting date",
+      "The date of acquisition"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Brought forward means the position at the start of the year, so net assets at the opening date are compared with those at acquisition.",
+    "explanation_fr": "L'ouverture correspond à la situation au début de l'exercice : on compare l'actif net d'ouverture à celui de l'acquisition.",
+    "trap": "Utiliser les réserves de clôture pour les capitaux propres d'ouverture.",
+    "question_fr": "Pour calculer les capitaux propres d'ouverture de la mère, la variation post-acquisition de la filiale se mesure jusqu'à :",
+    "options_fr": [
+      "La date de paiement des dividendes",
+      "Le début de l'exercice",
+      "La date de clôture",
+      "La date d'acquisition"
+    ]
+  },
+  {
+    "id": "f2-ch14-016",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Share capital in the CSOCE",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: the share capital and share premium in the parent column of the consolidated statement of changes in equity are those of the parent only.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. The subsidiary's share capital is eliminated against the investment; only the parent's capital and premium remain.",
+    "explanation_fr": "Vrai. Le capital de la filiale est éliminé contre les titres ; seuls le capital et la prime de la mère subsistent.",
+    "question_fr": "Vrai ou faux : le capital et la prime d'émission de la colonne mère de l'état consolidé des variations des capitaux propres sont ceux de la mère uniquement.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch14-017",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Acquisition during the year",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "On 1 July Rho acquired 70% of Tau. At that date the NCI was measured at fair value of $60,000. Tau's post-acquisition total comprehensive income attributable to the NCI was $18,000 and the NCI received dividends of $5,000 before the year end.\n\nWhat is the NCI equity carried forward (in $000, NCI b/f is nil)?",
+    "answer": [
+      73
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "NCI arising on acquisition appears as a separate line: 60 + 18 - 5 = 73.",
+    "explanation_fr": "Les NCI nés de l'acquisition forment une ligne distincte : 60 + 18 - 5 = 73.",
+    "trap": "Oublier la juste valeur des NCI à l'acquisition (13).",
+    "question_fr": "Le 1er juillet, Rho a acquis 70 % de Tau. À cette date, les NCI étaient évalués à la juste valeur à 60 000 $. Le résultat global post-acquisition de Tau attribuable aux NCI est de 18 000 $ et les NCI ont reçu 5 000 $ de dividendes avant la clôture.\n\nQuel est le montant de clôture des capitaux propres des NCI (en milliers de $, NCI d'ouverture nul) ?"
+  },
+  {
+    "id": "f2-ch14-018",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Other comprehensive income split",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Parent P owns 75% of S. S's profit for the year was $100,000 and it recognised a revaluation gain of $40,000 in other comprehensive income. There are no consolidation adjustments.\n\nWhat total comprehensive income is attributable to the NCI (in $000)?",
+    "answer": [
+      35
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Total comprehensive income of S = 140; NCI 25% x 140 = 35.",
+    "explanation_fr": "Résultat global de S = 140 ; NCI 25 % x 140 = 35.",
+    "trap": "Se limiter au résultat (25).",
+    "question_fr": "La mère P détient 75 % de S. Le résultat de S est de 100 000 $ et S a comptabilisé un écart de réévaluation de 40 000 $ en autres éléments du résultat global. Pas d'ajustement de consolidation.\n\nQuel résultat global total est attribuable aux NCI (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch14-019",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Reconstructing CSOCE",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A subsidiary's own statement of changes in equity is used when preparing the consolidated one because:",
+    "options": [
+      "Its equity equals its net assets at the opening and closing dates",
+      "It is required to be published with the consolidated statements",
+      "It contains the group's goodwill",
+      "It shows the parent's dividend income"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "For a subsidiary, equity equals net assets, so its opening and closing equity give net assets at those dates for the post-acquisition calculations.",
+    "explanation_fr": "Pour la filiale, capitaux propres = actif net ; ses montants d'ouverture et de clôture donnent l'actif net pour les calculs post-acquisition.",
+    "question_fr": "L'état des variations des capitaux propres propre de la filiale est utilisé pour préparer l'état consolidé car :",
+    "options_fr": [
+      "Ses capitaux propres sont égaux à son actif net à l'ouverture et à la clôture",
+      "Elle doit être publiée avec les comptes consolidés",
+      "Elle contient le goodwill du groupe",
+      "Elle présente les dividendes reçus par la mère"
+    ]
+  },
+  {
+    "id": "f2-ch14-020",
+    "subject": "F2",
+    "chapter": 14,
+    "section": "C",
+    "topic": "Layout",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A consolidated statement of changes in equity has columns for:",
+    "options": [
+      "Share capital, reserves and goodwill",
+      "Ordinary and preference shareholders",
+      "Each subsidiary separately",
+      "Equity attributable to parent shareholders and to NCI"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Equity is split between the parent's shareholders and the non-controlling interests (in practice with a total column).",
+    "explanation_fr": "Les capitaux propres sont répartis entre actionnaires de la mère et NCI (en pratique avec une colonne total).",
+    "question_fr": "Un état consolidé des variations des capitaux propres comporte des colonnes pour :",
+    "options_fr": [
+      "Capital, réserves et goodwill",
+      "Actionnaires ordinaires et préférentiels",
+      "Chaque filiale séparément",
+      "Capitaux propres des actionnaires de la mère et des NCI"
+    ]
+  }
+]

@@ -17,6 +17,9 @@ const ExamResult = lazy(() => import('./pages/ExamResult'))
 const Dashboard = lazy(() => import('./pages/Dashboard'))
 const Leaderboard = lazy(() => import('./pages/Leaderboard'))
 const Onboarding = lazy(() => import('./pages/Onboarding'))
+const LearnRoutes = lazy(() => import('./pages/learn/LearnRoutes'))
+const Profile = lazy(() => import('./pages/Profile'))
+const McsRoutes = lazy(() => import('./pages/mcs/McsRoutes'))
 const Settings = lazy(() => import('./pages/Settings'))
 
 function Splash() {
@@ -42,6 +45,9 @@ function Gate() {
           <Route path="examen" element={<ExamHome />} />
           <Route path="examen/resultat/:id" element={<ExamResult />} />
           <Route path="dashboard" element={<Dashboard />} />
+          <Route path="apprendre/*" element={<LearnRoutes />} />
+          <Route path="profil" element={<Profile />} />
+          <Route path="mcs/*" element={<McsRoutes />} />
           <Route path="reglages" element={<Settings />} />
           <Route path="leaderboard" element={session ? <Leaderboard /> : <Navigate to="/" replace />} />
         </Route>

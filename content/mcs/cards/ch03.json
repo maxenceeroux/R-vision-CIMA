@@ -1,0 +1,413 @@
+[
+ {
+  "id": "mcs-ch03-001",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "multi",
+  "difficulty": 1,
+  "question": "Which are the four competency areas the case study draws on?",
+  "options": [
+   "Technical",
+   "Business",
+   "People",
+   "Athletic",
+   "Leadership"
+  ],
+  "answer": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "explanation_en": "Technical, business, people and leadership. Athletic is not a CIMA competency.",
+  "explanation_fr": "Technique, business, people et leadership. « Athletic » n'existe pas.",
+  "question_fr": "Quels sont les quatre domaines de compétences mobilisés ?",
+  "options_fr": [
+   "Technique",
+   "Business",
+   "Relationnel (people)",
+   "Sportif",
+   "Leadership"
+  ]
+ },
+ {
+  "id": "mcs-ch03-002",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "Which answer best demonstrates 'business' skill?",
+  "options": [
+   "Links a cost decision to strategy, market and risk",
+   "Lists formulas",
+   "Copies the pre-seen",
+   "Uses long sentences"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Business skill means placing the decision within commercial context.",
+  "explanation_fr": "La compétence business place la décision dans son contexte commercial.",
+  "question_fr": "Quelle réponse montre le mieux la compétence « business » ?",
+  "options_fr": [
+   "Relie une décision de coût à la stratégie, au marché et au risque",
+   "Liste des formules",
+   "Recopie le pre-seen",
+   "Écrit de longues phrases"
+  ]
+ },
+ {
+  "id": "mcs-ch03-003",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "A message to a busy CEO should usually be:",
+  "options": [
+   "Short, recommendation first, plain language",
+   "Long, theory first",
+   "Informal and joking",
+   "Only a table of numbers"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "People skills include adapting tone and length to the reader.",
+  "explanation_fr": "Le savoir-être inclut d'adapter ton et longueur au lecteur.",
+  "question_fr": "Un message à un directeur général pressé doit être :",
+  "options_fr": [
+   "Court, recommandation d'abord, langage simple",
+   "Long, théorie d'abord",
+   "Familier et humoristique",
+   "Un simple tableau de chiffres"
+  ]
+ },
+ {
+  "id": "mcs-ch03-004",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "multi",
+  "difficulty": 2,
+  "question": "Which are CIMA fundamental ethical principles?",
+  "options": [
+   "Integrity",
+   "Objectivity",
+   "Maximising bonus",
+   "Confidentiality",
+   "Professional behaviour"
+  ],
+  "answer": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "explanation_en": "The five principles are integrity, objectivity, professional competence and due care, confidentiality, professional behaviour.",
+  "explanation_fr": "Cinq principes : intégrité, objectivité, compétence et diligence, confidentialité, comportement professionnel.",
+  "question_fr": "Lesquels sont des principes éthiques fondamentaux CIMA ?",
+  "options_fr": [
+   "Intégrité",
+   "Objectivité",
+   "Maximiser son bonus",
+   "Confidentialité",
+   "Comportement professionnel"
+  ]
+ },
+ {
+  "id": "mcs-ch03-005",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "The CEO asks you to leave a known supplier risk out of a board paper. Best response?",
+  "options": [
+   "Explain the integrity concern and propose transparent disclosure",
+   "Comply silently",
+   "Resign immediately",
+   "Alter the figures"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Leadership means taking a professional, constructive stance rather than hiding information.",
+  "explanation_fr": "Le leadership consiste à adopter une position professionnelle et constructive, sans dissimuler.",
+  "question_fr": "Le DG demande d'omettre un risque fournisseur connu dans le dossier du conseil. Meilleure réponse ?",
+  "options_fr": [
+   "Exposer le problème d'intégrité et proposer une communication transparente",
+   "Obéir en silence",
+   "Démissionner aussitôt",
+   "Modifier les chiffres"
+  ],
+  "trap": "Students either comply or overreact; the expected route is escalate and propose a transparent alternative."
+ },
+ {
+  "id": "mcs-ch03-006",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "Technical skill is shown by a correct formula alone, interpretation is optional.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation_en": "Markers want the result interpreted for the decision at hand.",
+  "explanation_fr": "Le correcteur attend que le résultat soit interprété pour la décision.",
+  "question_fr": "La compétence technique se voit à la formule exacte seule, l'interprétation est facultative.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch03-007",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Which opening is best for an email to a sceptical sales director about a discount?",
+  "options": [
+   "Shared goal of profitable growth, then evidence",
+   "Blame for past errors",
+   "A long theory review",
+   "A demand to stop"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Influence starts with common ground and respectful tone.",
+  "explanation_fr": "L'influence commence par un terrain commun et un ton respectueux.",
+  "question_fr": "Quelle ouverture convient pour un email à un directeur commercial sceptique sur une remise ?",
+  "options_fr": [
+   "Objectif commun de croissance rentable puis preuves",
+   "Reproches sur les erreurs passées",
+   "Long rappel théorique",
+   "Une injonction d'arrêter"
+  ]
+ },
+ {
+  "id": "mcs-ch03-008",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "numeric",
+  "difficulty": 2,
+  "question": "A discount cuts unit contribution from 20 to 16. By what % must volume rise to keep total contribution? (nearest whole)",
+  "answer": [
+   25
+  ],
+  "tolerance": 0.5,
+  "unit": "%",
+  "explanation_en": "Required volume ratio = 20/16 = 1.25, so +25 %.",
+  "explanation_fr": "Ratio de volume = 20/16 = 1,25 soit +25 %.",
+  "question_fr": "Une remise fait passer la marge sur coûts variables de 20 à 16. De combien % le volume doit-il augmenter pour garder la marge totale ? (entier)"
+ },
+ {
+  "id": "mcs-ch03-009",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "Which shows 'leadership' in a case answer?",
+  "options": [
+   "Taking a clear, justified decision and addressing ethical risk",
+   "Listing every option equally",
+   "Avoiding any recommendation",
+   "Citing definitions"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Leadership is direction, judgement and ethical courage.",
+  "explanation_fr": "Le leadership, c'est la direction, le jugement et le courage éthique.",
+  "question_fr": "Qu'est-ce qui montre du « leadership » dans une réponse ?",
+  "options_fr": [
+   "Prendre une décision claire et justifiée et traiter le risque éthique",
+   "Lister toutes les options sans choisir",
+   "Éviter toute recommandation",
+   "Citer des définitions"
+  ]
+ },
+ {
+  "id": "mcs-ch03-010",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "Competencies are assessed separately in dedicated tasks.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation_en": "They are woven through tasks; one answer can evidence several competencies.",
+  "explanation_fr": "Elles sont entremêlées : une réponse peut en illustrer plusieurs.",
+  "question_fr": "Les compétences sont évaluées séparément dans des tâches dédiées.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch03-011",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Which is the weakest tone for an email to a junior colleague asking for data?",
+  "options": [
+   "Vague and rude",
+   "Clear, polite, with deadline",
+   "Specific format requested",
+   "Brief reason given"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Good people skills mean clear, courteous requests.",
+  "explanation_fr": "Un bon relationnel suppose des demandes claires et courtoises.",
+  "question_fr": "Quel ton est le moins adapté pour demander des données à un collègue junior ?",
+  "options_fr": [
+   "Vague et impoli",
+   "Clair, poli, avec échéance",
+   "Format précis demandé",
+   "Courte justification"
+  ]
+ },
+ {
+  "id": "mcs-ch03-012",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "multi",
+  "difficulty": 2,
+  "question": "Which actions demonstrate professional scepticism?",
+  "options": [
+   "Challenging optimistic forecasts",
+   "Checking sources of data",
+   "Accepting all figures",
+   "Asking what is missing"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation_en": "Scepticism = question, verify, look for gaps.",
+  "explanation_fr": "Esprit critique = questionner, vérifier, chercher les manques.",
+  "question_fr": "Quelles actions montrent l'esprit critique professionnel ?",
+  "options_fr": [
+   "Remettre en cause des prévisions optimistes",
+   "Vérifier les sources",
+   "Accepter tous les chiffres",
+   "Se demander ce qui manque"
+  ]
+ },
+ {
+  "id": "mcs-ch03-013",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "Best way to show business awareness on a digital investment task?",
+  "options": [
+   "Discuss customer value, competitor moves, risks and fit with strategy",
+   "Describe how servers work",
+   "List software brands",
+   "Skip the context"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Business awareness is about commercial relevance, not technology detail.",
+  "explanation_fr": "Le sens business, c'est la pertinence commerciale, pas le détail technique.",
+  "question_fr": "Meilleure façon de montrer le sens business sur un investissement digital ?",
+  "options_fr": [
+   "Discuter valeur client, concurrence, risques et cohérence stratégique",
+   "Décrire les serveurs",
+   "Lister des marques",
+   "Ignorer le contexte"
+  ]
+ },
+ {
+  "id": "mcs-ch03-014",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "truefalse",
+  "difficulty": 2,
+  "question": "Confidentiality means you may never share any information at all.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation_en": "Confidential information can be disclosed with authority or when there is a legal or professional duty.",
+  "explanation_fr": "Une information confidentielle peut être divulguée avec autorisation ou en cas d'obligation légale ou professionnelle.",
+  "question_fr": "La confidentialité signifie qu'on ne partage jamais aucune information.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch03-015",
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "topic": "Competencies: technical, business, people, leadership",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "Which action best reflects 'objectivity'?",
+  "options": [
+   "Presenting balanced evidence even if the boss prefers one option",
+   "Choosing the cheapest option always",
+   "Favouring a friend's supplier",
+   "Hiding downsides"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Objectivity means no bias or undue influence.",
+  "explanation_fr": "L'objectivité exclut biais et influence indue.",
+  "question_fr": "Quelle action reflète le mieux l'« objectivité » ?",
+  "options_fr": [
+   "Présenter des preuves équilibrées même si le chef préfère une option",
+   "Toujours choisir la moins chère",
+   "Favoriser le fournisseur d'un ami",
+   "Cacher les inconvénients"
+  ]
+ }
+]

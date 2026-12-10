@@ -1,0 +1,988 @@
+{
+  "subject": "P2",
+  "chapter": 9,
+  "section": "C",
+  "title": "Alternative measures of performance",
+  "title_fr": "Mesures alternatives de la performance",
+  "lessons": [
+    {
+      "id": "p2-ch09-l1",
+      "title": "Flexed budgets and variances",
+      "title_fr": "Budgets flexés et écarts",
+      "objective_fr": "Séparer coûts fixes et variables avec la méthode high-low puis flexer le budget.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Budgeted output is 10,000 units but only 8,000 are made. Actual costs are below the fixed budget. Is the manager necessarily efficient?",
+          "question_fr": "Production budgétée : 10 000 unités, mais 8 000 seulement sont fabriquées. Les coûts réels sont sous le budget fixe. Le manager est-il forcément efficient ?",
+          "options": [
+            "No: costs should be compared with a budget flexed to 8,000 units",
+            "Yes: lower cost is always good",
+            "Yes: fixed budgets are best for control",
+            "Cannot say: budgets are irrelevant"
+          ],
+          "options_fr": [
+            "Non : il faut comparer à un budget flexé à 8 000 unités",
+            "Oui : un coût plus bas est toujours bon",
+            "Oui : le budget fixe est le meilleur pour le contrôle",
+            "Impossible : les budgets sont sans intérêt"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Lower output naturally lowers variable costs. Only a flexed budget compares like with like.",
+          "explanation_fr": "Une production plus faible réduit mécaniquement les coûts variables. Seul le budget flexé compare des choses comparables."
+        },
+        {
+          "type": "concept",
+          "title": "Fixed vs flexed budget",
+          "title_fr": "Budget fixe et budget flexé",
+          "body_md": "The **fixed budget** is for planning. For **control**, compare actual results with the budget **flexed** to actual output.\n\n- Variable costs are recalculated: rate x actual units\n- Fixed costs stay the same\n- Variance = actual - flexed budget. Actual above flexed cost = **adverse**",
+          "body_fr_md": "Le **budget fixe** sert à planifier. Pour le **contrôle**, on compare le réel au budget **flexé** au volume réel.\n\n- Coûts variables recalculés : taux x unités réelles\n- Coûts fixes inchangés\n- Écart = réel - budget flexé. Réel supérieur au budget flexé = **défavorable**",
+          "key_terms": [
+            {
+              "en": "flexed budget",
+              "fr": "budget flexé"
+            },
+            {
+              "en": "adverse variance",
+              "fr": "écart défavorable"
+            }
+          ],
+          "analogy_fr": "Pour juger un taxi, on compare le prix de la course au kilométrage réel, pas à un trajet imaginaire."
+        },
+        {
+          "type": "concept",
+          "title": "Splitting a semi-variable cost",
+          "title_fr": "Séparer un coût semi-variable",
+          "body_md": "Use the **high-low** method.\n\n**Variable cost per unit** = (cost at high - cost at low) ÷ (units at high - units at low)\n\nThen **fixed cost** = total cost at either level - variable rate x units at that level.\n\nCheck with the other level: the fixed cost must match.",
+          "body_fr_md": "On utilise la méthode **high-low**.\n\n**Coût variable unitaire** = (coût haut - coût bas) ÷ (unités haut - unités bas)\n\nPuis **coût fixe** = coût total à l'un des niveaux - taux variable x unités de ce niveau.\n\nVérifier avec l'autre niveau : le coût fixe doit être identique.",
+          "key_terms": [
+            {
+              "en": "high-low method",
+              "fr": "méthode haut-bas"
+            },
+            {
+              "en": "semi-variable cost",
+              "fr": "coût semi-variable"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Overheads are $10,000 at 1,000 units and $16,000 at 2,000 units. What is the variable cost per unit?",
+          "question_fr": "Les frais généraux sont de 10 000 $ à 1 000 unités et 16 000 $ à 2 000 unités. Quel est le coût variable unitaire ?",
+          "answer": [
+            6
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "(16,000 - 10,000) / (2,000 - 1,000) = 6.",
+          "explanation_fr": "(16 000 - 10 000) / (2 000 - 1 000) = 6."
+        },
+        {
+          "type": "worked",
+          "title": "Flexing a budget: watch",
+          "title_fr": "Flexer un budget : observez",
+          "context_md": "Overheads are $33,000 at 5,000 units and $45,000 at 8,000 units. Actual output is 7,000 units at an actual cost of $42,600.",
+          "context_fr_md": "Frais généraux : 33 000 $ à 5 000 unités et 45 000 $ à 8 000 unités. Production réelle : 7 000 unités pour un coût réel de 42 600 $.",
+          "rows": [
+            {
+              "label": "Variable cost per unit",
+              "label_fr": "Coût variable unitaire",
+              "formula": "(45,000 - 33,000) / (8,000 - 5,000)",
+              "value": 4,
+              "unit": "$",
+              "explain_fr": "12 000 / 3 000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Fixed cost",
+              "label_fr": "Coût fixe",
+              "formula": "45,000 - 4 x 8,000",
+              "value": 13000,
+              "unit": "$",
+              "explain_fr": "Vérification : 33 000 - 4 x 5 000 = 13 000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Flexed budget at 7,000",
+              "label_fr": "Budget flexé à 7 000",
+              "formula": "13,000 + 4 x 7,000",
+              "value": 41000,
+              "unit": "$",
+              "explain_fr": "Fixe + variable.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Variance (adverse if +)",
+              "label_fr": "Écart (défavorable si +)",
+              "formula": "42,600 - 41,000",
+              "value": 1600,
+              "unit": "$",
+              "explain_fr": "Réel supérieur au flexé : défavorable.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Flexing a budget: your turn",
+          "title_fr": "Flexer un budget : à vous",
+          "context_md": "Overheads are $19,500 at 2,000 units and $27,000 at 4,000 units. Actual output is 3,200 units at an actual cost of $24,900.",
+          "context_fr_md": "Frais généraux : 19 500 $ à 2 000 unités et 27 000 $ à 4 000 unités. Production réelle : 3 200 unités pour 24 900 $.",
+          "rows": [
+            {
+              "label": "Variable cost per unit",
+              "label_fr": "Coût variable unitaire",
+              "formula": "(27,000 - 19,500) / 2,000",
+              "value": 3.75,
+              "unit": "$",
+              "explain_fr": "7 500 / 2 000.",
+              "blank": false,
+              "tolerance": 0.001
+            },
+            {
+              "label": "Fixed cost",
+              "label_fr": "Coût fixe",
+              "formula": "27,000 - 3.75 x 4,000",
+              "value": 12000,
+              "unit": "$",
+              "explain_fr": "27 000 - 15 000.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Flexed budget at 3,200",
+              "label_fr": "Budget flexé à 3 200",
+              "formula": "12,000 + 3.75 x 3,200",
+              "value": 24000,
+              "unit": "$",
+              "explain_fr": "12 000 + 12 000.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Variance (adverse if +)",
+              "label_fr": "Écart (défavorable si +)",
+              "formula": "24,900 - 24,000",
+              "value": 900,
+              "unit": "$",
+              "explain_fr": "Défavorable.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Mira Foods. The fixed budget for 4,000 units was $27,000 (same cost behaviour as above). Output was only 3,200 units and actual cost $24,900. The plant manager claims a $2,100 saving.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Mira Foods. Le budget fixe pour 4 000 unités était de 27 000 $ (même comportement des coûts). La production n'a été que de 3 200 unités et le coût réel de 24 900 $. Le chef d'usine revendique 2 100 $ d'économie.",
+          "qtype": "mcq",
+          "question": "What is the correct assessment?",
+          "question_fr": "Quelle est l'analyse correcte ?",
+          "options": [
+            "The saving is false: against the flexed budget it is a $900 adverse variance",
+            "The $2,100 saving is genuine",
+            "The variance is $2,100 adverse",
+            "No comparison is possible"
+          ],
+          "options_fr": [
+            "L'économie est fausse : contre le budget flexé, c'est un écart défavorable de 900 $",
+            "Les 2 100 $ d'économie sont réels",
+            "L'écart est de 2 100 $ défavorable",
+            "Aucune comparaison n'est possible"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Flexed cost at 3,200 units is $24,000, so $24,900 is $900 adverse.",
+          "explanation_fr": "Le coût flexé à 3 200 unités est de 24 000 $ : 24 900 $ est donc 900 $ défavorable."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Control uses a flexed budget, not the fixed one.",
+            "Flex variable costs only; fixed costs stay.",
+            "High-low: variable rate = change in cost / change in units.",
+            "Variance = actual - flexed cost; above = adverse."
+          ],
+          "bullets_fr": [
+            "Le contrôle utilise un budget flexé, pas le fixe.",
+            "On ne flexe que les coûts variables ; les fixes restent.",
+            "High-low : taux variable = variation de coût / variation d'unités.",
+            "Écart = réel - coût flexé ; au-dessus = défavorable."
+          ],
+          "trap_fr": "Comparer au budget fixe quand la production baisse donne de faux écarts favorables."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Fixed cost is $8,000 and the variable rate $2.50 per unit. What is the flexed cost at 1,600 units?",
+              "question_fr": "Coût fixe 8 000 $, taux variable 2,50 $ par unité. Quel est le coût flexé pour 1 600 unités ?",
+              "answer": [
+                12000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "8,000 + 2.5 x 1,600 = 12,000.",
+              "explanation_fr": "8 000 + 2,5 x 1 600 = 12 000."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Actual cost is $5,200 and the flexed budget $5,000. The variance is:",
+              "question_fr": "Coût réel 5 200 $, budget flexé 5 000 $. L'écart est :",
+              "options": [
+                "$200 adverse",
+                "$200 favourable",
+                "$5,000 adverse",
+                "Nil"
+              ],
+              "options_fr": [
+                "200 $ défavorable",
+                "200 $ favorable",
+                "5 000 $ défavorable",
+                "Nul"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Actual above flexed cost is adverse.",
+              "explanation_fr": "Réel supérieur au flexé : défavorable."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "When flexing a budget, fixed costs are recalculated per unit of actual output.",
+              "question_fr": "En flexant un budget, les coûts fixes sont recalculés par unité de production réelle.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Fixed costs stay unchanged in total.",
+              "explanation_fr": "Les coûts fixes restent inchangés au total."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch09-l2",
+      "title": "Financial and non-financial indicators",
+      "title_fr": "Indicateurs financiers et non financiers",
+      "objective_fr": "Expliquer les limites des indicateurs financiers et classer des NFPI.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "truefalse",
+          "question": "Financial performance measures alone give a complete and forward-looking picture of performance.",
+          "question_fr": "Les seuls indicateurs financiers donnent une vue complète et tournée vers l'avenir.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "They look backwards and can be manipulated.",
+          "explanation_fr": "Ils regardent en arrière et peuvent être manipulés."
+        },
+        {
+          "type": "concept",
+          "title": "Why financial measures are not enough",
+          "title_fr": "Pourquoi les indicateurs financiers ne suffisent pas",
+          "body_md": "Financial indicators:\n\n- look **back** and say little about the future\n- can be **manipulated** (cut maintenance to boost profit)\n- encourage **short-termism**\n\nAdd **non-financial performance indicators (NFPIs)**: competitiveness, quality, customer satisfaction, staff experience, innovation. They are timely and forward-looking.",
+          "body_fr_md": "Les indicateurs financiers :\n\n- regardent **en arrière** et disent peu sur l'avenir\n- peuvent être **manipulés** (réduire l'entretien pour gonfler le profit)\n- encouragent le **court-termisme**\n\nOn ajoute des **indicateurs non financiers (NFPI)** : compétitivité, qualité, satisfaction client, expérience du personnel, innovation. Ils sont rapides et tournés vers l'avenir.",
+          "key_terms": [
+            {
+              "en": "short-termism",
+              "fr": "court-termisme"
+            },
+            {
+              "en": "non-financial indicator",
+              "fr": "indicateur non financier"
+            }
+          ],
+          "analogy_fr": "Le tableau de bord d'une voiture : le compteur de vitesse seul ne dit pas que le réservoir est presque vide."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO are weaknesses of purely financial indicators?",
+          "question_fr": "Quelles DEUX sont des faiblesses des seuls indicateurs financiers ?",
+          "options": [
+            "They look backwards",
+            "They can encourage short-termism",
+            "They are always forward-looking",
+            "They cannot be measured in $"
+          ],
+          "options_fr": [
+            "Ils regardent en arrière",
+            "Ils peuvent encourager le court-termisme",
+            "Ils sont toujours tournés vers l'avenir",
+            "Ils ne se mesurent pas en $"
+          ],
+          "answer": [
+            0,
+            1
+          ],
+          "explanation_en": "Financial measures are historical and can reward short-term cuts.",
+          "explanation_fr": "Les mesures financières sont historiques et peuvent récompenser des coupes de court terme."
+        },
+        {
+          "type": "concept",
+          "title": "Useful NFPI formulas",
+          "title_fr": "Formules de NFPI utiles",
+          "body_md": "- **Customer retention** = (opening customers - customers lost) ÷ opening customers. New customers are **not** counted.\n- **Occupancy** = units used ÷ units available.\n\nExample: 400 customers at the start, 36 lost, 50 new. Retention = 364 / 400 = 91%. A hotel with 54 of 80 rooms used has occupancy 67.5%.",
+          "body_fr_md": "- **Rétention client** = (clients d'ouverture - clients perdus) ÷ clients d'ouverture. Les nouveaux clients ne comptent **pas**.\n- **Taux d'occupation** = unités utilisées ÷ unités disponibles.\n\nExemple : 400 clients au départ, 36 perdus, 50 nouveaux. Rétention = 364 / 400 = 91 %. Un hôtel avec 54 chambres occupées sur 80 : 67,5 %.",
+          "key_terms": [
+            {
+              "en": "retention rate",
+              "fr": "taux de rétention"
+            },
+            {
+              "en": "occupancy",
+              "fr": "taux d'occupation"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Retention: watch",
+          "title_fr": "Rétention : observez",
+          "context_md": "A gym began the year with 500 members, lost 60 and recruited 90 new ones.",
+          "context_fr_md": "Une salle de sport commence l'année avec 500 abonnés, en perd 60 et en recrute 90 nouveaux.",
+          "rows": [
+            {
+              "label": "Members kept",
+              "label_fr": "Abonnés conservés",
+              "formula": "500 - 60",
+              "value": 440,
+              "unit": "",
+              "explain_fr": "Les 90 nouveaux ne comptent pas.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Retention rate",
+              "label_fr": "Taux de rétention",
+              "formula": "440 / 500 x 100",
+              "value": 88,
+              "unit": "%",
+              "explain_fr": "440 sur 500.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Occupancy and retention: your turn",
+          "title_fr": "Occupation et rétention : à vous",
+          "context_md": "A cinema has 250 seats and sold 175 tickets for a show. A club began the year with 300 members and lost 27.",
+          "context_fr_md": "Un cinéma a 250 places et a vendu 175 billets pour une séance. Un club a commencé l'année avec 300 membres et en a perdu 27.",
+          "rows": [
+            {
+              "label": "Occupancy",
+              "label_fr": "Occupation",
+              "formula": "175 / 250 x 100",
+              "value": 70,
+              "unit": "%",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Members kept",
+              "label_fr": "Membres conservés",
+              "formula": "300 - 27",
+              "value": 273,
+              "unit": "",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Retention",
+              "label_fr": "Rétention",
+              "formula": "273 / 300 x 100",
+              "value": 91,
+              "unit": "%",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Where would 'on-time delivery' fit in a balanced scorecard-style classification?",
+          "question_fr": "Où classerait-on la « livraison à temps » ?",
+          "options": [
+            "Customer",
+            "Internal process",
+            "Financial",
+            "Learning and growth"
+          ],
+          "options_fr": [
+            "Client",
+            "Processus internes",
+            "Financier",
+            "Apprentissage"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Customers experience on-time delivery directly.",
+          "explanation_fr": "Le client vit directement la livraison à temps."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Brightway Bus Ltd. Profit is up 12%, but the board learns that maintenance spending was cut by 30% and customer complaints doubled.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Brightway Bus Ltd. Le profit augmente de 12 %, mais le conseil apprend que l'entretien a été réduit de 30 % et que les réclamations ont doublé.",
+          "qtype": "mcq",
+          "question": "What does this illustrate?",
+          "question_fr": "Qu'est-ce que cela illustre ?",
+          "options": [
+            "Financial results can be flattered by short-term cuts; NFPIs reveal the damage",
+            "Profit is always a reliable guide",
+            "NFPIs are not useful",
+            "Complaints are a financial measure"
+          ],
+          "options_fr": [
+            "Les résultats financiers peuvent être gonflés par des coupes de court terme ; les NFPI révèlent les dégâts",
+            "Le profit est toujours un guide fiable",
+            "Les NFPI sont inutiles",
+            "Les réclamations sont une mesure financière"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Short-termism: profit rises now, quality and customers suffer later.",
+          "explanation_fr": "Court-termisme : le profit monte aujourd'hui, la qualité et les clients souffrent demain."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Financial indicators are backward-looking, manipulable and short-termist.",
+            "NFPIs add quality, customers, staff and innovation, early and forward-looking.",
+            "Retention counts only customers who were there at the start.",
+            "Occupancy = used / available."
+          ],
+          "bullets_fr": [
+            "Les indicateurs financiers sont rétrospectifs, manipulables et court-termistes.",
+            "Les NFPI ajoutent qualité, clients, personnel, innovation, plus tôt et vers l'avenir.",
+            "La rétention ne compte que les clients présents au départ.",
+            "Occupation = utilisé / disponible."
+          ],
+          "trap_fr": "Dans le taux de rétention, ne pas compter les nouveaux clients."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "A firm had 800 customers at the start of the year and lost 56. What is the retention rate in %?",
+              "question_fr": "Une entreprise avait 800 clients au début de l'année et en a perdu 56. Quel est le taux de rétention en % ?",
+              "answer": [
+                93
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "(800 - 56) / 800 = 93%.",
+              "explanation_fr": "(800 - 56) / 800 = 93 %."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is a non-financial indicator?",
+              "question_fr": "Lequel est un indicateur non financier ?",
+              "options": [
+                "Staff turnover",
+                "Return on investment",
+                "Gross margin",
+                "Net profit"
+              ],
+              "options_fr": [
+                "Rotation du personnel",
+                "Rentabilité de l'investissement",
+                "Marge brute",
+                "Résultat net"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Staff turnover is not measured in money.",
+              "explanation_fr": "La rotation du personnel ne se mesure pas en argent."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "NFPIs are usually timely and forward-looking.",
+              "question_fr": "Les NFPI sont généralement rapides et tournés vers l'avenir.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "They give early warning before financial results are affected.",
+              "explanation_fr": "Ils alertent tôt, avant que les résultats financiers soient touchés."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch09-l3",
+      "title": "Not-for-profit and value for money",
+      "title_fr": "Organisations à but non lucratif et optimisation des ressources",
+      "objective_fr": "Distinguer économie, efficience et efficacité.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A charity buys the same food parcels for less money. Which of the 3Es improved?",
+          "question_fr": "Une association achète les mêmes colis alimentaires moins cher. Lequel des 3E s'est amélioré ?",
+          "options": [
+            "Economy",
+            "Efficiency",
+            "Effectiveness",
+            "None"
+          ],
+          "options_fr": [
+            "Économie",
+            "Efficience",
+            "Efficacité",
+            "Aucun"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Economy is the cost of inputs.",
+          "explanation_fr": "L'économie est le coût des ressources."
+        },
+        {
+          "type": "concept",
+          "title": "Why profit does not work",
+          "title_fr": "Pourquoi le profit ne suffit pas",
+          "body_md": "Not-for-profit organisations have varied objectives, and their outputs are hard to value in money. So they use **value for money (VFM)** and the **3Es**:\n\n- **Economy**: cost of inputs (spend less)\n- **Efficiency**: outputs ÷ inputs (do more with each input)\n- **Effectiveness**: outputs against objectives (do the right thing)",
+          "body_fr_md": "Les organisations à but non lucratif ont des objectifs variés et des résultats difficiles à valoriser en argent. Elles utilisent l'**optimisation des ressources (VFM)** et les **3E** :\n\n- **Économie** : coût des ressources (dépenser moins)\n- **Efficience** : résultats ÷ ressources (faire plus avec chaque ressource)\n- **Efficacité** : résultats par rapport aux objectifs (faire ce qu'il faut)",
+          "key_terms": [
+            {
+              "en": "value for money",
+              "fr": "optimisation des ressources"
+            },
+            {
+              "en": "effectiveness",
+              "fr": "efficacité"
+            }
+          ],
+          "analogy_fr": "Faire ses courses : payer moins cher (économie), préparer plus de repas avec les mêmes courses (efficience), nourrir la famille comme prévu (efficacité)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A hospital treats more patients per nurse-hour. Which E?",
+          "question_fr": "Un hôpital soigne plus de patients par heure d'infirmier. Quel E ?",
+          "options": [
+            "Efficiency",
+            "Economy",
+            "Effectiveness",
+            "Equity"
+          ],
+          "options_fr": [
+            "Efficience",
+            "Économie",
+            "Efficacité",
+            "Équité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Output per unit of input.",
+          "explanation_fr": "Résultat par unité de ressource."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at a city library service. Targets: increase adult literacy course completions. This year the service bought books at 10% lower prices, ran 20% more sessions per librarian-hour, but only 55% of enrolled adults completed their course against a 75% target.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion d'un service de bibliothèques. Objectif : augmenter le nombre de cours d'alphabétisation terminés. Cette année, les livres ont été achetés 10 % moins cher, 20 % de séances en plus par heure de bibliothécaire, mais 55 % seulement des adultes inscrits ont terminé, pour une cible de 75 %.",
+          "qtype": "mcq",
+          "question": "Which statement is correct?",
+          "question_fr": "Quelle affirmation est correcte ?",
+          "options": [
+            "Economy and efficiency improved, but effectiveness is weak",
+            "All three Es improved",
+            "Effectiveness improved, economy worsened",
+            "Only efficiency is weak"
+          ],
+          "options_fr": [
+            "L'économie et l'efficience se sont améliorées, mais l'efficacité est faible",
+            "Les trois E se sont améliorés",
+            "L'efficacité s'est améliorée, l'économie s'est dégradée",
+            "Seule l'efficience est faible"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Cheaper inputs = economy; more output per hour = efficiency; 55% vs a 75% target = ineffective against the objective.",
+          "explanation_fr": "Intrants moins chers = économie ; plus de séances par heure = efficience ; 55 % contre 75 % = inefficace par rapport à l'objectif."
+        },
+        {
+          "type": "concept",
+          "title": "Efficient is not the same as effective",
+          "title_fr": "Efficient n'est pas efficace",
+          "body_md": "An organisation can be economical and efficient yet **ineffective**: very cheap, very fast, but not meeting its goals.\n\nFor exam answers, define each E and link it to the data in the question: inputs cost (economy), output per input (efficiency), output versus objective (effectiveness).",
+          "body_fr_md": "Une organisation peut être économe et efficiente mais **inefficace** : très peu chère, très rapide, mais sans atteindre ses buts.\n\nEn examen, définir chaque E et le relier aux données : coût des intrants (économie), résultat par ressource (efficience), résultat vs objectif (efficacité)."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "An organisation that is economical and efficient must also be effective.",
+          "question_fr": "Une organisation économe et efficiente est forcément efficace.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Effectiveness is judged against objectives, not against cost or speed.",
+          "explanation_fr": "L'efficacité se juge par rapport aux objectifs, pas au coût ni à la vitesse."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Not-for-profit objectives are varied and hard to value, so use VFM.",
+            "Economy = input cost. Efficiency = output / input. Effectiveness = output vs objective.",
+            "Cheap and fast does not mean the objective is met."
+          ],
+          "bullets_fr": [
+            "Objectifs variés et résultats difficiles à valoriser : on utilise la VFM.",
+            "Économie = coût des intrants. Efficience = résultat / ressource. Efficacité = résultat vs objectif.",
+            "Peu cher et rapide ne veut pas dire objectif atteint."
+          ],
+          "trap_fr": "Efficience (output par input) et efficacité (objectifs atteints) ne sont pas synonymes."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which E compares outputs with objectives?",
+              "question_fr": "Quel E compare les résultats aux objectifs ?",
+              "options": [
+                "Effectiveness",
+                "Economy",
+                "Efficiency",
+                "Evaluation"
+              ],
+              "options_fr": [
+                "Efficacité",
+                "Économie",
+                "Efficience",
+                "Évaluation"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Effectiveness = achieving the objectives.",
+              "explanation_fr": "Efficacité = atteindre les objectifs."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A school cuts cost per textbook by switching suppliers. This is mainly:",
+              "question_fr": "Une école réduit le coût par manuel en changeant de fournisseur. C'est surtout :",
+              "options": [
+                "Economy",
+                "Efficiency",
+                "Effectiveness",
+                "Profit"
+              ],
+              "options_fr": [
+                "Économie",
+                "Efficience",
+                "Efficacité",
+                "Profit"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Lower cost of inputs.",
+              "explanation_fr": "Coût des intrants réduit."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Efficiency means the cost of inputs.",
+              "question_fr": "L'efficience désigne le coût des intrants.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "That is economy; efficiency is outputs per input.",
+              "explanation_fr": "C'est l'économie ; l'efficience est le résultat par ressource."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch09-l4",
+      "title": "Benchmarking and the balanced scorecard",
+      "title_fr": "Étalonnage et tableau de bord prospectif",
+      "objective_fr": "Classer les types de benchmarking et les quatre perspectives du scorecard.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A retailer compares its delivery times with those of a logistics firm that is NOT a competitor. What type of benchmarking?",
+          "question_fr": "Un distributeur compare ses délais de livraison à ceux d'une entreprise de logistique qui n'est PAS un concurrent. Quel type de benchmarking ?",
+          "options": [
+            "Functional",
+            "Competitive",
+            "Internal",
+            "Customer"
+          ],
+          "options_fr": [
+            "Fonctionnel",
+            "Concurrentiel",
+            "Interne",
+            "Client"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Same function, non-competitor = functional.",
+          "explanation_fr": "Même fonction, non concurrent = fonctionnel."
+        },
+        {
+          "type": "concept",
+          "title": "Five types of benchmarking",
+          "title_fr": "Cinq types de benchmarking",
+          "body_md": "- **Internal**: other units of the same group\n- **Competitive**: rivals, including reverse engineering\n- **Functional**: same function in a non-competitor\n- **Strategic**: collaborative, often via a third party, aimed at strategic change\n- **Customer**: performance against customer expectations",
+          "body_fr_md": "- **Interne** : autres unités du même groupe\n- **Concurrentiel** : rivaux, y compris la rétro-ingénierie\n- **Fonctionnel** : même fonction chez un non-concurrent\n- **Stratégique** : collaboratif, souvent via un tiers, visant un changement stratégique\n- **Client** : performance face aux attentes des clients",
+          "key_terms": [
+            {
+              "en": "benchmarking",
+              "fr": "étalonnage"
+            },
+            {
+              "en": "reverse engineering",
+              "fr": "rétro-ingénierie"
+            }
+          ],
+          "analogy_fr": "Comparer ses temps de course à ceux de ses amis (interne), de ses rivaux de club (concurrentiel) ou d'un champion d'un autre sport (fonctionnel)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A firm dismantles a rival's product to study its design. What is this?",
+          "question_fr": "Une entreprise démonte le produit d'un rival pour étudier sa conception. De quoi s'agit-il ?",
+          "options": [
+            "Competitive benchmarking (reverse engineering)",
+            "Internal benchmarking",
+            "Functional benchmarking",
+            "Customer benchmarking"
+          ],
+          "options_fr": [
+            "Benchmarking concurrentiel (rétro-ingénierie)",
+            "Benchmarking interne",
+            "Benchmarking fonctionnel",
+            "Benchmarking client"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Reverse engineering of a rival's product is competitive benchmarking.",
+          "explanation_fr": "La rétro-ingénierie du produit d'un rival est un benchmarking concurrentiel."
+        },
+        {
+          "type": "concept",
+          "title": "The balanced scorecard",
+          "title_fr": "Le tableau de bord prospectif",
+          "body_md": "Kaplan and Norton: four perspectives linked to strategy.\n\n- **Financial**: cash, sales growth, ROI\n- **Customer**: retention, satisfaction, on-time delivery\n- **Internal business process**: cycle time, unit cost, new product introduction\n- **Learning and growth**: staff satisfaction and retention, time to market\n\nFinancial measures are **kept**, balanced by non-financial ones.",
+          "body_fr_md": "Kaplan et Norton : quatre perspectives reliées à la stratégie.\n\n- **Financière** : trésorerie, croissance des ventes, ROI\n- **Client** : rétention, satisfaction, livraison à temps\n- **Processus internes** : temps de cycle, coût unitaire, lancement de produits\n- **Apprentissage et croissance** : satisfaction et rétention du personnel, délai de mise sur le marché\n\nLes mesures financières sont **conservées**, équilibrées par des mesures non financières.",
+          "key_terms": [
+            {
+              "en": "balanced scorecard",
+              "fr": "tableau de bord prospectif"
+            },
+            {
+              "en": "cycle time",
+              "fr": "temps de cycle"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO measures belong to the INTERNAL BUSINESS PROCESS perspective?",
+          "question_fr": "Quelles DEUX mesures relèvent de la perspective PROCESSUS INTERNES ?",
+          "options": [
+            "Manufacturing cycle time",
+            "Customer complaints",
+            "Unit cost",
+            "Employee retention"
+          ],
+          "options_fr": [
+            "Temps de cycle de fabrication",
+            "Réclamations clients",
+            "Coût unitaire",
+            "Rétention des employés"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation_en": "Cycle time and unit cost describe internal processes. Complaints = customer; retention = learning and growth.",
+          "explanation_fr": "Temps de cycle et coût unitaire décrivent les processus. Réclamations = client ; rétention = apprentissage."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Corvid Telecom. The board proposes tracking: ROI, share of customers recommending the firm, average call-handling time, and training hours per employee.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Corvid Telecom. Le conseil propose de suivre : le ROI, la part de clients recommandant l'entreprise, le temps moyen de traitement d'un appel et les heures de formation par employé.",
+          "qtype": "mcq",
+          "question": "Which mapping to the four perspectives is correct?",
+          "question_fr": "Quelle correspondance avec les quatre perspectives est correcte ?",
+          "options": [
+            "ROI financial; recommendation customer; call time internal; training learning and growth",
+            "ROI customer; recommendation financial; call time learning; training internal",
+            "All four are financial",
+            "ROI internal; the rest customer"
+          ],
+          "options_fr": [
+            "ROI financier ; recommandation client ; temps d'appel processus ; formation apprentissage",
+            "ROI client ; recommandation financier ; temps d'appel apprentissage ; formation processus",
+            "Les quatre sont financiers",
+            "ROI processus ; le reste client"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Each measure matches the perspective of its subject.",
+          "explanation_fr": "Chaque mesure correspond à la perspective de son sujet."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Five benchmarking types: internal, competitive, functional, strategic, customer.",
+            "Functional = non-competitor. Competitive = rival. Internal = same group.",
+            "Scorecard: financial, customer, internal process, learning and growth.",
+            "Financial measures stay in the scorecard."
+          ],
+          "bullets_fr": [
+            "Cinq types : interne, concurrentiel, fonctionnel, stratégique, client.",
+            "Fonctionnel = non-concurrent. Concurrentiel = rival. Interne = même groupe.",
+            "Scorecard : financier, client, processus internes, apprentissage et croissance.",
+            "Les mesures financières restent dans le scorecard."
+          ],
+          "trap_fr": "Livraison à temps = client ; temps de cycle = processus internes."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Time to market belongs to which perspective?",
+              "question_fr": "Le délai de mise sur le marché relève de quelle perspective ?",
+              "options": [
+                "Learning and growth",
+                "Customer",
+                "Financial",
+                "Internal process only"
+              ],
+              "options_fr": [
+                "Apprentissage et croissance",
+                "Client",
+                "Financière",
+                "Processus uniquement"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It reflects the organisation's ability to innovate and learn.",
+              "explanation_fr": "Il reflète la capacité d'innover et d'apprendre."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The balanced scorecard removes financial measures.",
+              "question_fr": "Le scorecard supprime les mesures financières.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It keeps them and adds non-financial ones.",
+              "explanation_fr": "Il les conserve et ajoute des mesures non financières."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Benchmarking against another division of the same group is:",
+              "question_fr": "Comparer à une autre division du même groupe, c'est :",
+              "options": [
+                "Internal",
+                "Functional",
+                "Competitive",
+                "Strategic"
+              ],
+              "options_fr": [
+                "Interne",
+                "Fonctionnel",
+                "Concurrentiel",
+                "Stratégique"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Same group = internal.",
+              "explanation_fr": "Même groupe = interne."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

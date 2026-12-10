@@ -1,0 +1,523 @@
+[
+  {
+    "id": "f2-ch19-001",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Gross profit margin",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Brix Co had revenue of $2,400,000 and cost of sales of $1,560,000 for the year.\n\nWhat is the gross profit margin (in %)?",
+    "answer": [
+      35
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Gross profit = 2,400 - 1,560 = 840; 840 / 2,400 = 35%.",
+    "explanation_fr": "Marge brute = 2 400 - 1 560 = 840 ; 840 / 2 400 = 35 %.",
+    "trap": "Diviser par le coût des ventes (53,8 %), ce qui donne un taux de majoration.",
+    "question_fr": "Brix Co a réalisé un chiffre d'affaires de 2 400 000 $ et un coût des ventes de 1 560 000 $ sur l'exercice.\n\nQuelle est la marge brute (en %) ?"
+  },
+  {
+    "id": "f2-ch19-002",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Operating profit margin",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Revenue is $2,400,000, operating profit $300,000 and finance costs $40,000.\n\nWhat is the operating profit margin (in %, to one decimal place)?",
+    "answer": [
+      12.5
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "300 / 2,400 = 12.5%. Finance costs are below operating profit.",
+    "explanation_fr": "300 / 2 400 = 12,5 %. Les charges financières sont en dessous du résultat d'exploitation.",
+    "trap": "Utiliser le résultat après charges financières (10,8 %).",
+    "question_fr": "Le chiffre d'affaires est de 2 400 000 $, le résultat d'exploitation de 300 000 $ et les charges financières de 40 000 $.\n\nQuelle est la marge opérationnelle (en %, à une décimale) ?"
+  },
+  {
+    "id": "f2-ch19-003",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "ROCE",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Operating profit is $270,000. Equity is $700,000 and interest-bearing long-term debt is $300,000. Capital employed is defined as equity plus interest-bearing debt.\n\nWhat is ROCE (in %)?",
+    "answer": [
+      27
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Capital employed = 700 + 300 = 1,000; ROCE = 270 / 1,000 = 27%.",
+    "explanation_fr": "Capitaux engagés = 700 + 300 = 1 000 ; ROCE = 270 / 1 000 = 27 %.",
+    "trap": "Diviser par les seuls capitaux propres (38,6 %).",
+    "question_fr": "Le résultat d'exploitation est de 270 000 $. Les capitaux propres sont de 700 000 $ et la dette financière à long terme de 300 000 $. Les capitaux engagés (capital employed) = capitaux propres + dette financière.\n\nQuel est le ROCE (return on capital employed, en %) ?"
+  },
+  {
+    "id": "f2-ch19-004",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Asset turnover",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Revenue is $2,400,000 and capital employed is $1,000,000.\n\nWhat is the asset turnover (in times, to one decimal place)?",
+    "answer": [
+      2.4
+    ],
+    "tolerance": 0.05,
+    "unit": "times",
+    "explanation_en": "Revenue / capital employed = 2,400 / 1,000 = 2.4 times.",
+    "explanation_fr": "CA / capitaux engagés = 2 400 / 1 000 = 2,4 fois.",
+    "trap": "Inverser le ratio (0,4).",
+    "question_fr": "Le chiffre d'affaires est de 2 400 000 $ et les capitaux engagés de 1 000 000 $.\n\nQuelle est la rotation des actifs (asset turnover, en fois, à une décimale) ?"
+  },
+  {
+    "id": "f2-ch19-005",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "ROCE decomposition",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A company has an operating profit margin of 8% and an asset turnover of 3.5 times.\n\nWhat is its ROCE (in %)?",
+    "answer": [
+      28
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "ROCE = margin x asset turnover = 8% x 3.5 = 28%.",
+    "explanation_fr": "ROCE = marge x rotation = 8 % x 3,5 = 28 %.",
+    "trap": "Additionner au lieu de multiplier.",
+    "question_fr": "Une société a une marge opérationnelle de 8 % et une rotation des actifs de 3,5 fois.\n\nQuel est son ROCE (en %) ?"
+  },
+  {
+    "id": "f2-ch19-006",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Current ratio",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Current assets are $540,000 (including inventory of $180,000) and current liabilities are $360,000.\n\nWhat is the current ratio (to one decimal place)?",
+    "answer": [
+      1.5
+    ],
+    "tolerance": 0.05,
+    "explanation_en": "540 / 360 = 1.5.",
+    "explanation_fr": "540 / 360 = 1,5.",
+    "trap": "Retirer les stocks : c'est le ratio de liquidité réduite.",
+    "question_fr": "L'actif courant est de 540 000 $ (dont stocks 180 000 $) et le passif courant de 360 000 $.\n\nQuel est le ratio de liquidité générale (current ratio, à une décimale) ?"
+  },
+  {
+    "id": "f2-ch19-007",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Quick ratio",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Using the same figures (current assets $540,000 including inventory of $180,000; current liabilities $360,000), what is the quick (acid test) ratio (to one decimal place)?",
+    "answer": [
+      1.0
+    ],
+    "tolerance": 0.05,
+    "explanation_en": "(540 - 180) / 360 = 1.0.",
+    "explanation_fr": "(540 - 180) / 360 = 1,0.",
+    "trap": "Ne pas retirer les stocks (1,5).",
+    "question_fr": "Avec les mêmes chiffres (actif courant 540 000 $ dont stocks 180 000 $ ; passif courant 360 000 $), quel est le ratio de liquidité réduite (quick ratio, à une décimale) ?"
+  },
+  {
+    "id": "f2-ch19-008",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Receivables collection period",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Trade receivables are $320,000 and annual credit revenue is $2,920,000. Use 365 days.\n\nWhat is the receivables collection period (in days)?",
+    "answer": [
+      40
+    ],
+    "tolerance": 0.5,
+    "unit": "days",
+    "explanation_en": "320 / 2,920 x 365 = 40 days.",
+    "explanation_fr": "320 / 2 920 x 365 = 40 jours.",
+    "trap": "Utiliser le coût des ventes au dénominateur.",
+    "question_fr": "Les créances clients sont de 320 000 $ et le chiffre d'affaires à crédit annuel de 2 920 000 $. Utiliser 365 jours.\n\nQuel est le délai moyen de recouvrement des créances (en jours) ?"
+  },
+  {
+    "id": "f2-ch19-009",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Inventory holding period",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Inventory is $260,000 and cost of sales is $1,825,000. Use 365 days.\n\nWhat is the inventory holding period (in days)?",
+    "answer": [
+      52
+    ],
+    "tolerance": 0.5,
+    "unit": "days",
+    "explanation_en": "260 / 1,825 x 365 = 52 days.",
+    "explanation_fr": "260 / 1 825 x 365 = 52 jours.",
+    "trap": "Utiliser le chiffre d'affaires au dénominateur (32,5 jours).",
+    "question_fr": "Les stocks sont de 260 000 $ et le coût des ventes de 1 825 000 $. Utiliser 365 jours.\n\nQuelle est la durée moyenne de stockage (en jours) ?"
+  },
+  {
+    "id": "f2-ch19-010",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Payables payment period",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Trade payables are $175,000 and cost of sales is $1,825,000. Use 365 days.\n\nWhat is the payables payment period (in days)?",
+    "answer": [
+      35
+    ],
+    "tolerance": 0.5,
+    "unit": "days",
+    "explanation_en": "175 / 1,825 x 365 = 35 days.",
+    "explanation_fr": "175 / 1 825 x 365 = 35 jours.",
+    "trap": "Utiliser le chiffre d'affaires.",
+    "question_fr": "Les dettes fournisseurs sont de 175 000 $ et le coût des ventes de 1 825 000 $. Utiliser 365 jours.\n\nQuel est le délai moyen de paiement des fournisseurs (en jours) ?"
+  },
+  {
+    "id": "f2-ch19-011",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Working capital cycle",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Inventory days are 52, receivable days are 40 and payable days are 35.\n\nWhat is the working capital cycle (in days)?",
+    "answer": [
+      57
+    ],
+    "tolerance": 0.5,
+    "unit": "days",
+    "explanation_en": "52 + 40 - 35 = 57 days.",
+    "explanation_fr": "52 + 40 - 35 = 57 jours.",
+    "trap": "Additionner les trois (127).",
+    "question_fr": "La durée de stockage est de 52 jours, le délai clients de 40 jours et le délai fournisseurs de 35 jours.\n\nQuelle est la durée du cycle de fonds de roulement (en jours) ?"
+  },
+  {
+    "id": "f2-ch19-012",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Gearing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Long-term debt is $300,000 and equity is $700,000. Gearing is defined as debt / (debt + equity).\n\nWhat is gearing (in %)?",
+    "answer": [
+      30
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "300 / (300 + 700) = 30%.",
+    "explanation_fr": "300 / (300 + 700) = 30 %.",
+    "trap": "Diviser par les capitaux propres seuls (42,9 %).",
+    "question_fr": "La dette à long terme est de 300 000 $ et les capitaux propres de 700 000 $. Le gearing (taux d'endettement) = dette / (dette + capitaux propres).\n\nQuel est le gearing (en %) ?"
+  },
+  {
+    "id": "f2-ch19-013",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Debt to equity",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Debt is $450,000 and equity is $900,000.\n\nWhat is the debt to equity ratio (in %)?",
+    "answer": [
+      50
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "450 / 900 = 50%.",
+    "explanation_fr": "450 / 900 = 50 %.",
+    "trap": "Confondre avec le gearing dette / (dette + capitaux propres) = 33 %.",
+    "question_fr": "La dette est de 450 000 $ et les capitaux propres de 900 000 $.\n\nQuel est le ratio dette / capitaux propres (en %) ?"
+  },
+  {
+    "id": "f2-ch19-014",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Interest cover",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Operating profit is $270,000 and finance costs are $30,000.\n\nWhat is interest cover (in times)?",
+    "answer": [
+      9
+    ],
+    "tolerance": 0.05,
+    "unit": "times",
+    "explanation_en": "270 / 30 = 9 times.",
+    "explanation_fr": "270 / 30 = 9 fois.",
+    "question_fr": "Le résultat d'exploitation est de 270 000 $ et les charges financières de 30 000 $.\n\nQuel est le taux de couverture des intérêts (interest cover, en fois) ?"
+  },
+  {
+    "id": "f2-ch19-015",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Effective tax rate",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Profit before tax is $280,000 and includes the group's share of an associate's profit after tax of $40,000. The group tax charge is $48,000.\n\nWhat is the effective tax rate (in %), excluding the associate's profit from the denominator?",
+    "answer": [
+      20
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Associate profit is already net of tax. (280 - 40) = 240; 48 / 240 = 20%.",
+    "explanation_fr": "Le résultat de l'associée est déjà net d'impôt. (280 - 40) = 240 ; 48 / 240 = 20 %.",
+    "trap": "48 / 280 = 17,1 %.",
+    "question_fr": "Le résultat avant impôt est de 280 000 $ et inclut la quote-part du groupe dans le résultat net d'une associée de 40 000 $. L'impôt du groupe est de 48 000 $.\n\nQuel est le taux d'impôt effectif (en %), la quote-part de l'associée étant exclue du dénominateur ?"
+  },
+  {
+    "id": "f2-ch19-016",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Average borrowing rate",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Finance costs are $36,000 and borrowings are $450,000.\n\nWhat is the average rate of borrowing (in %)?",
+    "answer": [
+      8
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "36 / 450 = 8%.",
+    "explanation_fr": "36 / 450 = 8 %.",
+    "question_fr": "Les charges financières sont de 36 000 $ et les emprunts de 450 000 $.\n\nQuel est le taux moyen d'endettement (en %) ?"
+  },
+  {
+    "id": "f2-ch19-017",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Interpreting ROCE",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company's operating margin fell from 12% to 10% while its ROCE rose from 18% to 21%. The most likely explanation is that:",
+    "options": [
+      "Asset turnover fell",
+      "Operating profit rose faster than revenue",
+      "Capital employed doubled",
+      "Asset turnover improved"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "ROCE = margin x asset turnover. A lower margin and higher ROCE means asset turnover improved (1.5 to 2.1 times).",
+    "explanation_fr": "ROCE = marge x rotation. Marge en baisse et ROCE en hausse : la rotation s'est améliorée (1,5 à 2,1).",
+    "question_fr": "La marge opérationnelle d'une société a baissé de 12 % à 10 % alors que son ROCE est passé de 18 % à 21 %. L'explication la plus probable est que :",
+    "options_fr": [
+      "La rotation des actifs a baissé",
+      "Le résultat d'exploitation a augmenté plus vite que le chiffre d'affaires",
+      "Les capitaux engagés ont doublé",
+      "La rotation des actifs s'est améliorée"
+    ]
+  },
+  {
+    "id": "f2-ch19-018",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Interpreting receivable days",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Receivable days have risen from 38 to 55 with no change in credit terms. A possible explanation is:",
+    "options": [
+      "Better credit control",
+      "A decrease in credit sales",
+      "Lower inventory days",
+      "Weaker credit control or slow-paying customers"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Weaker credit control or customers in financial difficulty, potentially increasing irrecoverable debts and cash pressure.",
+    "explanation_fr": "Un recouvrement moins rigoureux ou des clients en difficulté, avec un risque de créances irrécouvrables et de tension de trésorerie.",
+    "question_fr": "Le délai clients est passé de 38 à 55 jours sans changement des conditions de crédit. Une explication possible est :",
+    "options_fr": [
+      "Meilleur contrôle du crédit",
+      "Baisse des ventes à crédit",
+      "Baisse de la durée de stockage",
+      "Contrôle du crédit moins rigoureux ou clients lents à payer"
+    ]
+  },
+  {
+    "id": "f2-ch19-019",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Overtrading",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which combination of symptoms best indicates overtrading?",
+    "options": [
+      "Rapid revenue growth, rising receivables and inventory, falling cash and liquidity",
+      "Falling revenue, rising cash, falling payables",
+      "Falling revenue, rising gearing, high liquidity",
+      "Stable revenue, falling inventory, high cash"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Rapid growth in revenue financed by overdraft and payables: rising inventory, receivables and payables, falling cash, falling liquidity ratios.",
+    "explanation_fr": "Forte croissance du chiffre d'affaires financée par découvert et dettes fournisseurs : stocks, créances et dettes en hausse, trésorerie et liquidité en baisse.",
+    "question_fr": "Quelle combinaison de symptômes indique le mieux un surendettement d'exploitation (overtrading) ?",
+    "options_fr": [
+      "Forte croissance du CA, hausse des créances et stocks, baisse de trésorerie et de liquidité",
+      "Baisse du CA, hausse de la trésorerie, baisse des dettes fournisseurs",
+      "Baisse du CA, hausse du gearing, forte liquidité",
+      "CA stable, baisse des stocks, trésorerie élevée"
+    ]
+  },
+  {
+    "id": "f2-ch19-020",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Limitations of ratio analysis",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO are limitations of ratio analysis?",
+    "options": [
+      "Ratios use historic information",
+      "Different accounting policies reduce comparability",
+      "Ratios eliminate the need for judgement",
+      "Ratios are always comparable between industries"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "Ratios use historic data and depend on accounting policies, so comparisons across entities can mislead.",
+    "explanation_fr": "Les ratios reposent sur des données historiques et sur les méthodes comptables : les comparaisons entre entités peuvent induire en erreur.",
+    "question_fr": "Lesquelles (DEUX réponses) sont des limites de l'analyse par les ratios ?",
+    "options_fr": [
+      "Les ratios reposent sur des informations historiques",
+      "Des méthodes comptables différentes réduisent la comparabilité",
+      "Les ratios suppriment le besoin de jugement",
+      "Les ratios sont toujours comparables entre secteurs"
+    ]
+  },
+  {
+    "id": "f2-ch19-021",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Gearing interpretation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A rise in gearing from 25% to 45% is most likely to concern:",
+    "options": [
+      "No one: debt is always cheaper",
+      "Only customers",
+      "Lenders and shareholders, because of higher financial risk",
+      "Only employees"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Higher gearing means more fixed finance costs and risk of default, which concerns lenders and ordinary shareholders (volatile returns).",
+    "explanation_fr": "Un gearing élevé implique plus de charges fixes et un risque de défaut : préoccupant pour prêteurs et actionnaires (rendement volatil).",
+    "question_fr": "Une hausse du gearing de 25 % à 45 % préoccupera surtout :",
+    "options_fr": [
+      "Personne : la dette est toujours moins chère",
+      "Uniquement les clients",
+      "Les prêteurs et actionnaires, à cause du risque financier accru",
+      "Uniquement les salariés"
+    ]
+  },
+  {
+    "id": "f2-ch19-022",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "High current ratio",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: a higher current ratio is always better for the entity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. Very high liquidity can signal idle cash, excess inventory or slow-collected receivables.",
+    "explanation_fr": "Faux. Une liquidité très élevée peut révéler de la trésorerie oisive, des stocks excessifs ou des créances lentes.",
+    "question_fr": "Vrai ou faux : un ratio de liquidité générale plus élevé est toujours meilleur pour l'entité.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch19-023",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Gross margin fall",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Revenue is steady, but gross margin falls from 38% to 33%. Which is the least likely cause?",
+    "options": [
+      "Higher purchase costs",
+      "Sales mix moving to lower-margin products",
+      "Price discounting",
+      "A fall in administrative expenses"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Higher input costs, discounting or a shift to lower-margin products reduce gross margin. A fall in administrative expenses does not affect gross margin.",
+    "explanation_fr": "Hausse du coût des intrants, remises ou mix moins margé réduisent la marge brute. Une baisse des frais administratifs ne l'affecte pas.",
+    "question_fr": "Le chiffre d'affaires est stable mais la marge brute passe de 38 % à 33 %. Quelle cause est la moins probable ?",
+    "options_fr": [
+      "Hausse du coût d'achat",
+      "Mix de ventes vers des produits moins margés",
+      "Remises sur les prix",
+      "Baisse des frais administratifs"
+    ]
+  },
+  {
+    "id": "f2-ch19-024",
+    "subject": "F2",
+    "chapter": 19,
+    "section": "E",
+    "topic": "Comparison issues",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "To interpret a ratio meaningfully, it should be compared with:",
+    "options": [
+      "Only the tax authority's average",
+      "Only the entity's budget",
+      "Prior periods, competitors or industry norms",
+      "Nothing: a single ratio is sufficient"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Prior periods, industry averages or competitors, and targets, calculated consistently.",
+    "explanation_fr": "À des périodes antérieures, aux moyennes sectorielles ou concurrents et aux objectifs, calculés de façon homogène.",
+    "question_fr": "Pour interpréter un ratio de façon pertinente, il faut le comparer :",
+    "options_fr": [
+      "À la moyenne du fisc uniquement",
+      "Au budget de l'entité uniquement",
+      "À des périodes précédentes, aux concurrents ou aux normes sectorielles",
+      "À rien : un seul ratio suffit"
+    ]
+  }
+]

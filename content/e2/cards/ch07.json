@@ -1,0 +1,659 @@
+[
+  {
+    "id": "e2-ch07-001",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Groups and teams",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Employees at Delta Ltd regularly eat lunch together and share news about the business. Nobody in management organised this, and members join because they enjoy each other's company.\nHow is this type of group best described?",
+    "options": [
+      "Informal group",
+      "Reference group",
+      "Formal team",
+      "Self-directed team"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "An informal group is joined voluntarily to meet social or security needs. A formal team is created by the organisation for a task, and a reference group is one the person wants to join but does not belong to.",
+    "explanation_fr": "Un groupe informel est rejoint volontairement pour des besoins sociaux ou de sécurité. L'équipe formelle est créée par l'organisation pour une tâche ; le groupe de référence est un groupe qu'on voudrait rejoindre.",
+    "trap": "Choisir 'reference group' : c'est un groupe auquel on n'appartient pas encore.",
+    "question_fr": "Les employés de Delta Ltd déjeunent régulièrement ensemble et échangent des nouvelles de l'entreprise. Personne dans la direction ne l'a organisé et les membres s'y joignent parce qu'ils apprécient la compagnie des autres.\nComment décrire au mieux ce type de groupe ?",
+    "options_fr": [
+      "Groupe informel (informal group)",
+      "Groupe de référence (reference group)",
+      "Équipe formelle (formal team)",
+      "Équipe autonome (self-directed team)"
+    ]
+  },
+  {
+    "id": "e2-ch07-002",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Groups and teams",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "An organisation brings together a finance analyst, an IT specialist and a marketing manager so that their different skills and experience can be pooled on a pricing review.\nWhat type of team is this?",
+    "options": [
+      "Multidisciplinary team",
+      "Multi-skilled team",
+      "Informal group",
+      "Reference group"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A multidisciplinary team combines different specialisms. A multi-skilled team consists of people who can each perform any of the team's tasks, so work is shared flexibly.",
+    "explanation_fr": "L'équipe pluridisciplinaire réunit des spécialités différentes. L'équipe polyvalente est composée de personnes pouvant toutes effectuer n'importe quelle tâche.",
+    "trap": "Confondre 'multi-skilled' (tous peuvent tout faire) et 'multidisciplinary' (spécialités complémentaires).",
+    "question_fr": "Une organisation réunit un analyste financier, un spécialiste informatique et un responsable marketing afin de mettre en commun leurs compétences et expériences différentes pour une revue des prix.\nDe quel type d'équipe s'agit-il ?",
+    "options_fr": [
+      "Équipe pluridisciplinaire (multidisciplinary team)",
+      "Équipe polyvalente (multi-skilled team)",
+      "Groupe informel",
+      "Groupe de référence"
+    ]
+  },
+  {
+    "id": "e2-ch07-003",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Problems with groups",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A board is deeply cohesive. Members dismiss warnings about a planned acquisition, believe the group cannot be wrong and discourage anyone who questions the consensus.\nWhich phenomenon is the board displaying?",
+    "options": [
+      "Groupthink",
+      "Risky shift",
+      "Social loafing",
+      "Role ambiguity"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Groupthink arises in cohesive groups that seek consensus without critically testing ideas, with an illusion of impregnability and unwavering belief in the group. Risky shift is specifically the tendency to take riskier decisions than individuals would alone.",
+    "explanation_fr": "La pensée de groupe apparaît dans les groupes soudés qui cherchent le consensus sans examen critique, avec un sentiment d'invulnérabilité. Le 'risky shift' concerne seulement des décisions plus risquées que celles prises individuellement.",
+    "trap": "Risky shift : le texte décrit un refus de la critique, pas une prise de risque accrue.",
+    "question_fr": "Un conseil d'administration est très soudé. Ses membres écartent les avertissements sur un projet d'acquisition, croient que le groupe ne peut pas se tromper et découragent ceux qui remettent le consensus en question.\nQuel phénomène le conseil manifeste-t-il ?",
+    "options_fr": [
+      "Pensée de groupe (groupthink)",
+      "Décision à risque accru (risky shift)",
+      "Tir au flanc (social loafing)",
+      "Ambiguïté des rôles (role ambiguity)"
+    ]
+  },
+  {
+    "id": "e2-ch07-004",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Problems with groups",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A family agrees to drive 100 miles to a restaurant. Each member privately did not want to go but assumed the others did, and nobody said so.\nWhich concept does this illustrate?",
+    "options": [
+      "The Abilene paradox",
+      "Groupthink",
+      "Group polarisation",
+      "Synergy"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The Abilene paradox is a group outcome that none of the members actually wanted, because each wrongly assumed the others did. Groupthink involves strong cohesion and suppression of doubt rather than mistaken beliefs about others' preferences.",
+    "explanation_fr": "Le paradoxe d'Abilene est un résultat que personne ne voulait, chacun croyant à tort que les autres le souhaitaient.",
+    "trap": "Groupthink : proche, mais ici le moteur est une mauvaise perception des préférences d'autrui.",
+    "question_fr": "Une famille accepte de rouler 100 miles jusqu'à un restaurant. Chacun ne voulait pas y aller en privé mais supposait que les autres en avaient envie, et personne ne l'a dit.\nQuel concept cela illustre-t-il ?",
+    "options_fr": [
+      "Le paradoxe d'Abilene (Abilene paradox)",
+      "La pensée de groupe (groupthink)",
+      "La polarisation de groupe (group polarisation)",
+      "La synergie (synergy)"
+    ]
+  },
+  {
+    "id": "e2-ch07-005",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Team development",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Using Tuckman's model, a newly formed team is arguing about who has authority. Members are testing the manager and challenging the roles they have been given.\nWhich stage is the team in?",
+    "options": [
+      "Storming",
+      "Forming",
+      "Norming",
+      "Performing"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Storming is the conflict stage where team members test the manager's authority and challenge roles. The manager needs strong conflict-resolution skills and should be flexible.",
+    "explanation_fr": "Dans la phase de confrontation, les membres testent l'autorité du manager et contestent les rôles ; conflit et tension apparaissent.",
+    "trap": "Forming : à ce stade les membres sont encore incertains de leurs rôles mais ne les contestent pas.",
+    "question_fr": "Selon le modèle de Tuckman, une équipe récemment constituée se dispute sur l'autorité. Les membres testent le manager et contestent les rôles qui leur ont été attribués.\nDans quelle phase se trouve l'équipe ?",
+    "options_fr": [
+      "Confrontation (storming)",
+      "Formation (forming)",
+      "Normalisation (norming)",
+      "Performance (performing)"
+    ]
+  },
+  {
+    "id": "e2-ch07-006",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Team development",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A long-established team has been in the 'performing' stage for years. It now operates on automatic pilot, maintaining itself has become a prime objective and it is unaware of changes in its environment.\nWhich stage of Tuckman's model is most likely to be needed next?",
+    "options": [
+      "Adjourning",
+      "Norming",
+      "Storming",
+      "Forming"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Tuckman's fifth stage, adjourning, applies where a team lingers in performing and groupthink develops; it may need to be suspended or disbanded. Not all teams follow every stage in sequence.",
+    "explanation_fr": "La cinquième phase, la dissolution, s'applique quand une équipe s'installe dans la performance et sombre dans la pensée de groupe : elle doit alors être suspendue.",
+    "trap": "Penser que 'performing' est le stade final souhaitable à vie.",
+    "question_fr": "Une équipe établie de longue date est en phase de performance depuis des années. Elle fonctionne en pilote automatique, son propre maintien est devenu un objectif prioritaire et elle ignore les changements de son environnement.\nQuelle phase du modèle de Tuckman est probablement nécessaire ensuite ?",
+    "options_fr": [
+      "Dissolution (adjourning)",
+      "Normalisation (norming)",
+      "Confrontation (storming)",
+      "Formation (forming)"
+    ]
+  },
+  {
+    "id": "e2-ch07-007",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Team development",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "According to Tuckman, which of the following statements about team development are correct?\nSelect ALL that apply.",
+    "options": [
+      "In the norming stage the manager begins to pass decision-making authority to the team",
+      "In the forming stage the manager needs to define initial processes and procedures",
+      "All teams pass through every stage in the same order",
+      "The storming stage requires the manager to be flexible and to resolve conflict",
+      "Adjourning was part of the original four-stage model"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "Norming sees control pass to the team, forming needs clear direction, and storming needs flexible leadership. Not all teams pass through every stage, and adjourning was added later as a fifth stage.",
+    "explanation_fr": "En normalisation, le contrôle passe à l'équipe ; en formation, direction claire ; en confrontation, souplesse et résolution des conflits. Toutes les équipes ne suivent pas toutes les phases, et la dissolution a été ajoutée plus tard.",
+    "trap": "Croire que l'adjourning appartient au modèle d'origine (il a été ajouté ensuite).",
+    "question_fr": "Selon Tuckman, lesquelles des affirmations suivantes sur le développement d'une équipe sont correctes ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Dans la phase de normalisation, le manager commence à déléguer le pouvoir de décision à l'équipe",
+      "Dans la phase de formation, le manager doit définir les processus et procédures initiaux",
+      "Toutes les équipes traversent chaque phase dans le même ordre",
+      "La phase de confrontation exige que le manager soit flexible et résolve les conflits",
+      "La dissolution faisait partie du modèle initial en quatre phases"
+    ]
+  },
+  {
+    "id": "e2-ch07-008",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Belbin's team roles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In a team, J is thoughtful and creative and generates original ideas, but often neglects practical details.\nWhich Belbin role does J best fit?",
+    "options": [
+      "Plant",
+      "Resource Investigator",
+      "Shaper",
+      "Implementer"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The Plant is the creative, original idea generator. The Resource Investigator brings ideas in from outside; the Shaper provides drive; the Implementer turns plans into schedules and practical action.",
+    "explanation_fr": "L'inventeur (plant) est le créatif qui génère des idées originales. L'investigateur de ressources cherche des idées à l'extérieur.",
+    "trap": "Resource Investigator : il rapporte des idées de l'extérieur, il ne les crée pas.",
+    "question_fr": "Dans une équipe, J est réfléchi et créatif et génère des idées originales, mais néglige souvent les détails pratiques.\nÀ quel rôle de Belbin J correspond-il le mieux ?",
+    "options_fr": [
+      "Inventeur (plant)",
+      "Investigateur de ressources (resource investigator)",
+      "Meneur (shaper)",
+      "Organisateur (implementer)"
+    ]
+  },
+  {
+    "id": "e2-ch07-009",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Belbin's team roles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "K is anxious and conscientious, scrutinises the team's work for errors and ensures high standards are met before anything is released.\nWhich Belbin role is K playing?",
+    "options": [
+      "Completer Finisher",
+      "Monitor Evaluator",
+      "Co-ordinator",
+      "Team worker"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The Completer Finisher checks for errors and acts as quality control. The Monitor Evaluator is logical and impartial in assessing options, rather than checking finished work.",
+    "explanation_fr": "Le finisseur traque les erreurs et assure le contrôle qualité. L'évaluateur-contrôleur analyse les options de façon impartiale.",
+    "trap": "Monitor Evaluator : analyse les options, ne vérifie pas le travail terminé.",
+    "question_fr": "K est anxieux et consciencieux, examine à la loupe le travail de l'équipe pour y repérer les erreurs et veille à ce que les normes élevées soient respectées avant toute livraison.\nQuel rôle de Belbin K joue-t-il ?",
+    "options_fr": [
+      "Finisseur (completer finisher)",
+      "Évaluateur-contrôleur (monitor evaluator)",
+      "Coordinateur (co-ordinator)",
+      "Soutien d'équipe (team worker)"
+    ]
+  },
+  {
+    "id": "e2-ch07-010",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Belbin's team roles",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "L is cooperative and diplomatic, is mainly concerned with relationships in the team and defuses conflict between colleagues.\nWhich Belbin role does L fit?",
+    "options": [
+      "Team worker",
+      "Co-ordinator",
+      "Specialist",
+      "Shaper"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The Team worker focuses on relationships and diffuses conflict. The Co-ordinator is mature and confident and keeps the team focused on objectives by delegating well.",
+    "explanation_fr": "Le team worker se concentre sur les relations et apaise les conflits. Le coordinateur recentre l'équipe sur ses objectifs et délègue.",
+    "trap": "Co-ordinator : tourné vers les objectifs et la délégation, pas vers l'harmonie relationnelle.",
+    "question_fr": "L est coopératif et diplomate, se soucie surtout des relations au sein de l'équipe et désamorce les conflits entre collègues.\nQuel rôle de Belbin correspond à L ?",
+    "options_fr": [
+      "Soutien d'équipe (team worker)",
+      "Coordinateur (co-ordinator)",
+      "Spécialiste (specialist)",
+      "Meneur (shaper)"
+    ]
+  },
+  {
+    "id": "e2-ch07-011",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Belbin's team roles",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following are among Belbin's nine team roles?\nSelect ALL that apply.",
+    "options": [
+      "Shaper",
+      "Monitor Evaluator",
+      "Innovator",
+      "Specialist",
+      "Arbitrator"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "Shaper, Monitor Evaluator and Specialist are Belbin roles. 'Innovator' and 'Arbitrator' are not; the idea-generating role is called the Plant.",
+    "explanation_fr": "Meneur, évaluateur-contrôleur et spécialiste sont des rôles de Belbin. 'Innovator' et 'Arbitrator' n'existent pas ; le créatif est le 'plant'.",
+    "trap": "Innovator : le rôle créatif de Belbin s'appelle 'Plant'.",
+    "question_fr": "Lesquels des TROIS éléments suivants font partie des neuf rôles d'équipe de Belbin ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Meneur (shaper)",
+      "Évaluateur-contrôleur (monitor evaluator)",
+      "Innovateur (innovator)",
+      "Spécialiste (specialist)",
+      "Arbitre (arbitrator)"
+    ]
+  },
+  {
+    "id": "e2-ch07-012",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "High-performing teams",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a characteristic of a high-performing team according to Vaill?",
+    "options": [
+      "Clarification of broad purposes and near-term objectives",
+      "Communication that is formal and heavily documented",
+      "Membership that is compulsory and decided by senior management",
+      "Teams that exist for an unlimited period"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Vaill's characteristics include clear purposes and near-term objectives, commitment to purpose, task-focused teamwork, strong leadership and generation of new methods. The other options contradict Peters and Waterman's view of successful teams.",
+    "explanation_fr": "Vaill retient : finalités et objectifs clarifiés, engagement, travail centré sur la tâche, leadership fort, innovation. Les autres propositions contredisent Peters et Waterman.",
+    "trap": "Mélanger Vaill et Peters-Waterman (communication informelle, adhésion volontaire).",
+    "question_fr": "Laquelle des caractéristiques suivantes est celle d'une équipe très performante selon Vaill ?",
+    "options_fr": [
+      "Clarification des finalités générales et des objectifs à court terme",
+      "Une communication formelle et très documentée",
+      "Une adhésion obligatoire décidée par la direction",
+      "Des équipes qui existent sans limite de durée"
+    ]
+  },
+  {
+    "id": "e2-ch07-013",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "High-performing teams",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "According to Peters and Waterman, which of the following are characteristics of a successful team?\nSelect ALL that apply.",
+    "options": [
+      "Small in number",
+      "Voluntary membership",
+      "Action-oriented",
+      "Formal, heavily documented communication",
+      "Existence for an indefinite period"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "They identify small numbers, limited duration, voluntary membership, informal communication with no status barriers, and an action orientation.",
+    "explanation_fr": "Ils retiennent : petit effectif, durée limitée, adhésion volontaire, communication informelle sans barrière de statut, orientation action.",
+    "trap": "Choisir la communication formelle : ils préconisent l'inverse.",
+    "question_fr": "Selon Peters et Waterman, lesquelles des caractéristiques suivantes sont celles d'une équipe efficace ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Effectif réduit",
+      "Adhésion volontaire",
+      "Orientée vers l'action",
+      "Communication formelle et très documentée",
+      "Existence pour une durée indéterminée"
+    ]
+  },
+  {
+    "id": "e2-ch07-014",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "High-performing teams",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A team has high levels of trust, members feel safe to speak up without fear of embarrassment or punishment, and there is a strong sense of closeness among members.\nWhich factor influencing team effectiveness is this MOST directly describing?",
+    "options": [
+      "Interpersonal dynamics",
+      "Team composition",
+      "Organising knowledge",
+      "Distributive leadership"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Trust, psychological safety and cohesion are elements of interpersonal dynamics. Team composition concerns the balance of skills and personalities; organising knowledge concerns how knowledge is shared.",
+    "explanation_fr": "Confiance, sécurité psychologique et cohésion relèvent de la dynamique interpersonnelle. La composition concerne l'équilibre des profils.",
+    "trap": "Team composition : on pense à Belbin, mais la question porte sur les attitudes et la confiance.",
+    "question_fr": "Une équipe affiche un haut niveau de confiance, ses membres se sentent libres de s'exprimer sans crainte d'être humiliés ou punis, et il règne un fort sentiment de proximité.\nQuel facteur d'efficacité d'équipe cela décrit-il le PLUS directement ?",
+    "options_fr": [
+      "La dynamique interpersonnelle (interpersonal dynamics)",
+      "La composition de l'équipe (team composition)",
+      "L'organisation des connaissances (organising knowledge)",
+      "Le leadership distribué (distributive leadership)"
+    ]
+  },
+  {
+    "id": "e2-ch07-015",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Building the team",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are recognised ways of improving team effectiveness?\nSelect ALL that apply.",
+    "options": [
+      "Setting challenging and specific team goals",
+      "Debriefing sessions held in a non-punitive environment",
+      "Team-building exercises that build trust and communication",
+      "Increasing the team size to reduce social loafing",
+      "Removing all team-level rewards"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Goal setting, debriefing and team building are interventions listed for improving effectiveness. Larger groups increase social loafing, and team rewards encourage cooperation and shared responsibility.",
+    "explanation_fr": "Objectifs, debriefing et team building améliorent l'efficacité. Une taille plus grande aggrave le tir au flanc ; les récompenses d'équipe favorisent la coopération.",
+    "trap": "Penser qu'une équipe plus grande est plus productive : la productivité moyenne baisse avec la taille.",
+    "question_fr": "Lesquelles des méthodes suivantes sont reconnues pour améliorer l'efficacité d'une équipe ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Fixer des objectifs d'équipe ambitieux et précis",
+      "Des séances de retour d'expérience (debriefing) dans un climat sans sanction",
+      "Des exercices de cohésion (team building) développant confiance et communication",
+      "Augmenter la taille de l'équipe pour réduire le tir au flanc",
+      "Supprimer toute récompense collective"
+    ]
+  },
+  {
+    "id": "e2-ch07-016",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Distributive leadership",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Team members at a consultancy regularly take the lead on different tasks depending on expertise, have a say in how the team works, support one another emotionally and share an understanding of the main objectives.\nWhich approach to leadership is this?",
+    "options": [
+      "Distributive (shared) leadership",
+      "Transactional leadership",
+      "Autocratic leadership",
+      "Contingent leadership"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Distributive (shared) leadership spreads the power base across members and is facilitated by shared purpose, social support and voice. It is more horizontal than traditional hierarchical leadership.",
+    "explanation_fr": "Le leadership distribué répartit le pouvoir entre les membres ; il est favorisé par la finalité partagée, le soutien social et la voix. Il est plus horizontal que le leadership hiérarchique.",
+    "trap": "Confondre leadership distribué et leadership transformationnel.",
+    "question_fr": "Dans un cabinet de conseil, les membres d'une équipe prennent à tour de rôle la direction selon leur expertise, ont leur mot à dire sur le fonctionnement de l'équipe, se soutiennent émotionnellement et partagent une compréhension des objectifs principaux.\nDe quelle approche du leadership s'agit-il ?",
+    "options_fr": [
+      "Leadership distribué (partagé)",
+      "Leadership transactionnel (transactional)",
+      "Leadership autocratique",
+      "Leadership contingent"
+    ]
+  },
+  {
+    "id": "e2-ch07-017",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Distributive leadership",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Distributive leadership is also known as transformational leadership and tends to be more vertical in nature than traditional leadership.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. Distributive leadership is also known as shared or collective leadership, and it is more horizontal than the vertical, hierarchical traditional model. Transformational leadership is a separate concept.",
+    "explanation_fr": "Faux. Le leadership distribué est aussi dit partagé ou collectif, et il est plus horizontal que le modèle hiérarchique. Le leadership transformationnel est un autre concept.",
+    "trap": "Associer 'distribué' à 'transformationnel' : ce sont deux notions distinctes.",
+    "question_fr": "Le leadership distribué est aussi appelé leadership transformationnel et tend à être plus vertical que le leadership traditionnel.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch07-018",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Inter-group conflict",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE conditions are required for inter-group conflict to arise?\nSelect ALL that apply.",
+    "options": [
+      "Employees perceive themselves as part of an identifiable group",
+      "There is an observable difference between the groups",
+      "One group's achievement of its goal is blocked or anticipated to be blocked (frustration)",
+      "Both groups are led by dominant personalities",
+      "The groups share superordinate goals"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "The three ingredients are group identification, an observable group difference and frustration. Superordinate goals are a way of managing conflict, not a cause of it.",
+    "explanation_fr": "Les trois ingrédients : identification au groupe, différence observable, frustration. Les objectifs supraordonnés servent à gérer le conflit.",
+    "trap": "Cocher les objectifs supraordonnés : c'est une solution, pas une cause.",
+    "question_fr": "Quelles TROIS conditions sont nécessaires pour qu'un conflit intergroupe apparaisse ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Les employés se perçoivent comme membres d'un groupe identifiable",
+      "Il existe une différence observable entre les groupes",
+      "L'atteinte de l'objectif d'un groupe est bloquée ou anticipée comme bloquée (frustration)",
+      "Les deux groupes sont dirigés par des personnalités dominantes",
+      "Les groupes partagent des objectifs supraordonnés"
+    ]
+  },
+  {
+    "id": "e2-ch07-019",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Managing inter-group conflict",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Two departments are in dispute over resources. Top management sets a new goal, a product launch deadline, that neither department can achieve without the other's cooperation.\nWhich approach to managing inter-group conflict is this?",
+    "options": [
+      "Superordinate goals",
+      "Member rotation",
+      "Confrontation",
+      "Third-party consultants"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Superordinate goals force interdependence between conflicting groups, who then share the same goal. Rotation moves individuals between departments; confrontation means direct engagement.",
+    "explanation_fr": "Les objectifs supraordonnés créent une interdépendance : les groupes partagent le même but.",
+    "trap": "Member rotation : ici personne ne change de service.",
+    "question_fr": "Deux services s'opposent sur les ressources. La direction générale fixe un nouvel objectif, une date de lancement de produit, qu'aucun service ne peut atteindre sans la coopération de l'autre.\nQuelle approche de gestion du conflit intergroupe est-ce ?",
+    "options_fr": [
+      "Objectifs supraordonnés (superordinate goals)",
+      "Rotation des membres (member rotation)",
+      "Confrontation",
+      "Consultants extérieurs (third-party consultants)"
+    ]
+  },
+  {
+    "id": "e2-ch07-020",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Managing inter-group conflict",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An accountant is temporarily moved into the sales department for six months so that she absorbs its values and problems and can explain finance's goals to her new colleagues.\nWhich conflict-management approach is being used?",
+    "options": [
+      "Member rotation",
+      "Inter-group training",
+      "Superordinate goals",
+      "Confrontation"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Member rotation places individuals in another department so that views and information are exchanged frankly. Inter-group training is a structured workshop held away from day-to-day work.",
+    "explanation_fr": "La rotation place des individus dans un autre service pour favoriser un échange franc d'informations. La formation intergroupe est un atelier structuré hors du travail quotidien.",
+    "question_fr": "Une comptable est temporairement affectée au service commercial pendant six mois afin d'en absorber les valeurs et les problèmes et d'expliquer les objectifs de la finance à ses nouveaux collègues.\nQuelle approche de gestion du conflit est utilisée ?",
+    "options_fr": [
+      "Rotation des membres (member rotation)",
+      "Formation intergroupe (inter-group training)",
+      "Objectifs supraordonnés",
+      "Confrontation"
+    ]
+  },
+  {
+    "id": "e2-ch07-021",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Team effectiveness measures",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "A team of 20 employees is available for 22 working days in a month (440 available employee-days). Absence totalled 33 employee-days.\nWhat is the absenteeism rate (%)?",
+    "answer": [
+      7.5
+    ],
+    "tolerance": 0.01,
+    "unit": "%",
+    "explanation_en": "Absenteeism rate = absent days / available days × 100 = 33 / 440 × 100 = 7.5%. It can be used, with labour turnover, as an indicator of team satisfaction.",
+    "explanation_fr": "Taux d'absentéisme = jours d'absence / jours disponibles × 100 = 33 / 440 × 100 = 7,5 %.",
+    "trap": "Diviser par 20 employés (165 %) ou par 22 jours (150 %) au lieu des 440 jours-employé disponibles.",
+    "question_fr": "Une équipe de 20 employés est disponible 22 jours ouvrés dans le mois (440 jours-employé disponibles). Les absences ont totalisé 33 jours-employé.\nQuel est le taux d'absentéisme (absenteeism rate) (%) ?"
+  },
+  {
+    "id": "e2-ch07-022",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Team effectiveness measures",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A department began the year with 48 employees and ended with 52. During the year 6 employees left.\nWhat is the labour turnover rate, based on the average number of employees (%)?",
+    "answer": [
+      12
+    ],
+    "tolerance": 0.01,
+    "unit": "%",
+    "explanation_en": "Average staff = (48 + 52) / 2 = 50. Labour turnover = leavers / average staff × 100 = 6 / 50 × 100 = 12%.",
+    "explanation_fr": "Effectif moyen = (48 + 52) / 2 = 50. Rotation = 6 / 50 × 100 = 12 %.",
+    "trap": "Utiliser l'effectif de début (12,5 %) ou de fin (11,5 %) au lieu de la moyenne.",
+    "question_fr": "Un service comptait 48 employés en début d'année et 52 en fin d'année. Pendant l'année, 6 employés sont partis.\nQuel est le taux de rotation du personnel (labour turnover), calculé sur l'effectif moyen (%) ?"
+  },
+  {
+    "id": "e2-ch07-023",
+    "subject": "E2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Group cohesiveness",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "As the size of a group increases, the average productivity of its members tends to fall and social loafing may increase.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. In larger groups there is less opportunity to participate, individual contributions are less obvious and cliques may form, so average productivity falls.",
+    "explanation_fr": "Vrai. Dans les grands groupes, la participation est moindre, les contributions individuelles moins visibles et des cliques se forment.",
+    "question_fr": "À mesure que la taille d'un groupe augmente, la productivité moyenne de ses membres tend à baisser et le tir au flanc (social loafing) peut augmenter.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  }
+]

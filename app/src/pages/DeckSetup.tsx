@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { CARDS, chapterTopic, chaptersOf } from '../content/load'
-import { P2_SECTION_LABELS, SECTIONS, type Section } from '../content/types'
+import { cardsOf, chapterTopic, chaptersOf } from '../content/load'
+import type { Section } from '../content/types'
+import { sectionLabel, sectionsOf, useSubject, type SubjectId } from '../lib/subjects'
+import { SubjectPicker } from '../components/SubjectPicker'
 import { updateSettings, useData, useSettings } from '../state/store'
 import { isDue } from '../lib/srs'
 import { Button, Chip, PageHeader, Panel, ProgressBar, toneFor } from '../components/ui'
@@ -11,15 +13,23 @@ export default function DeckSetup() {
   const nav = useNavigate()
   const data = useData()
   const settings = useSettings()
-  const chapters = chaptersOf('P2')
+  const [subject, setSubject] = useSubject()
+  const all = cardsOf(subject)
+  const chapters = chaptersOf(subject)
+  const sections = sectionsOf(subject)
   const [ch, setCh] = useState<number | null>(null)
   const [sec, setSec] = useState<Section | null>(null)
+
+  function pickSubject(id: SubjectId) {
+    setSubject(id)
+    setCh(null)
+    setSec(null)
+  }
   const [review, setReview] = useState(false)
   const [mix, setMix] = useState(true)
 
-  const pool = CARDS.filter(
+  const pool = all.filter(
     (c) =>
-      c.subject === 'P2' &&
       (ch === null || c.chapter === ch) &&
       (sec === null || c.section === sec) &&
       (!review || data.states[c.id]?.flagged || isDue(data.states[c.id])),
@@ -27,6 +37,7 @@ export default function DeckSetup() {
 
   function start() {
     const q = new URLSearchParams()
+    q.set('subject', subject)
     if (ch !== null) q.set('ch', String(ch))
     if (sec) q.set('sec', sec)
     if (review) q.set('review', '1')
@@ -36,22 +47,28 @@ export default function DeckSetup() {
 
   return (
     <div>
-      <PageHeader title="Réviser" subtitle="Compose ta session de cartes P2." />
+      <PageHeader title="Réviser" subtitle={`Compose ta session de cartes ${subject}.`} />
 
       <div className="space-y-5">
+        <SubjectPicker value={subject} onChange={pickSubject} />
+        {all.length === 0 && (
+          <p className="rounded-2xl bg-surface-2 p-4 text-sm text-muted">
+            Les cartes {subject} sont en préparation : elles apparaîtront ici dès qu'elles seront publiées.
+          </p>
+        )}
         <Panel>
           <h2 className="mb-3 font-semibold">Section</h2>
           <div className="flex flex-wrap gap-2">
             <Chip active={sec === null} onClick={() => setSec(null)}>
               Toutes
             </Chip>
-            {SECTIONS.map((s) => (
-              <Chip key={s} active={sec === s} onClick={() => setSec(sec === s ? null : s)} label={`Section ${s} : ${P2_SECTION_LABELS[s]}`}>
+            {sections.map((s) => (
+              <Chip key={s} active={sec === s} onClick={() => setSec(sec === s ? null : s)} label={`Section ${s} : ${sectionLabel(subject, s)}`}>
                 {s}
               </Chip>
             ))}
           </div>
-          {sec && <p className="mt-2 text-sm text-muted">{P2_SECTION_LABELS[sec]}</p>}
+          {sec && <p className="mt-2 text-sm text-muted">{sectionLabel(subject, sec)}</p>}
 
           <h2 className="mb-3 mt-5 font-semibold">Options</h2>
           <div className="flex flex-wrap gap-2">
@@ -73,17 +90,17 @@ export default function DeckSetup() {
           </h2>
           <ul className="grid gap-2 md:grid-cols-2">
             <li>
-              <ChapterRow active={ch === null} onClick={() => setCh(null)} title="Tous les chapitres" ratio={null} count={CARDS.filter((c) => c.subject === 'P2').length} />
+              <ChapterRow active={ch === null} onClick={() => setCh(null)} title="Tous les chapitres" ratio={null} count={all.length} />
             </li>
             {chapters.map((n) => {
-              const cs = CARDS.filter((c) => c.subject === 'P2' && c.chapter === n)
+              const cs = all.filter((c) => c.chapter === n)
               const m = cs.filter((c) => data.states[c.id]?.mastered).length
               return (
                 <li key={n}>
                   <ChapterRow
                     active={ch === n}
                     onClick={() => setCh(ch === n ? null : n)}
-                    title={`${n}. ${chapterTopic(n)}`}
+                    title={`${n}. ${chapterTopic(n, subject)}`}
                     ratio={cs.length ? m / cs.length : 0}
                     count={cs.length}
                   />

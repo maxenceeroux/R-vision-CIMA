@@ -1,0 +1,267 @@
+{
+  "subject": "P2",
+  "chapter": 1,
+  "section": "A",
+  "title": "Modern costing techniques (demo)",
+  "title_fr": "Techniques modernes de calcul des coûts (démo)",
+  "lessons": [
+    {
+      "id": "p2-ch01-l1",
+      "title": "Activity-based costing in 5 minutes",
+      "title_fr": "La méthode ABC en 5 minutes",
+      "objective_fr": "Savoir répartir des frais indirects par inducteur de coût.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A factory spreads all its overheads over products using labour hours. Which product is most likely to be **under-costed**?",
+          "question_fr": "Une usine répartit tous ses frais indirects selon les heures de main-d'œuvre. Quel produit risque le plus d'être **sous-évalué** ?",
+          "options": [
+            "A high-volume, simple product",
+            "A low-volume, complex product needing many set-ups",
+            "A product with high material cost",
+            "All products are costed correctly"
+          ],
+          "options_fr": [
+            "Un produit simple fabriqué en grande série",
+            "Un produit complexe en petite série, avec beaucoup de réglages",
+            "Un produit au coût matière élevé",
+            "Tous les produits sont correctement évalués"
+          ],
+          "answer": [1],
+          "explanation_en": "Small batches trigger many set-ups but few labour hours, so a volume-based rate gives them too little overhead.",
+          "explanation_fr": "Les petites séries déclenchent beaucoup de réglages mais peu d'heures : une clé « au volume » leur impute trop peu de frais."
+        },
+        {
+          "type": "concept",
+          "title": "Cost drivers",
+          "title_fr": "Les inducteurs de coût",
+          "body_md": "**Activity-based costing (ABC)** groups overheads into *activities* (set-ups, orders, inspections).\n\nEach activity has a **cost driver**: the factor that makes its cost rise.\n\n| Activity | Cost driver |\n|---|---|\n| Machine set-up | Number of set-ups |\n| Purchasing | Number of orders |",
+          "body_fr_md": "La **méthode ABC** regroupe les frais indirects en *activités* (réglages, commandes, contrôles).\n\nChaque activité a un **inducteur de coût** : ce qui fait monter son coût.\n\n| Activité | Inducteur |\n|---|---|\n| Réglage machine | Nombre de réglages |\n| Achats | Nombre de commandes |",
+          "key_terms": [
+            { "en": "cost driver", "fr": "inducteur de coût" },
+            { "en": "cost pool", "fr": "centre de regroupement" }
+          ],
+          "analogy_fr": "Au restaurant, on ne partage pas l'addition au nombre de convives mais selon ce que chacun a commandé."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "What is the most appropriate cost driver for purchasing department costs?",
+          "question_fr": "Quel est l'inducteur le plus pertinent pour les coûts du service achats ?",
+          "options": ["Machine hours", "Number of purchase orders", "Units produced", "Floor area"],
+          "options_fr": ["Heures machine", "Nombre de bons de commande", "Unités produites", "Surface au sol"],
+          "answer": [1],
+          "explanation_en": "Purchasing effort rises with each order placed, not with output volume.",
+          "explanation_fr": "La charge du service achats augmente avec chaque commande passée, pas avec le volume produit."
+        },
+        {
+          "type": "worked",
+          "title": "Set-up cost per unit",
+          "title_fr": "Coût de réglage par unité",
+          "context_md": "Set-up costs are **$84,000** a year. Alpha needs 30 set-ups, Beta 40 set-ups. Beta output: **1,000 units**.",
+          "context_fr_md": "Les coûts de réglage s'élèvent à **84 000 $** par an. Alpha demande 30 réglages, Beta 40. Production de Beta : **1 000 unités**.",
+          "rows": [
+            { "label": "Total set-ups", "label_fr": "Nombre total de réglages", "formula": "30 + 40", "value": 70, "unit": "", "explain_fr": "On additionne les réglages des deux produits.", "blank": false },
+            { "label": "Cost per set-up", "label_fr": "Coût par réglage", "formula": "84,000 / 70", "value": 1200, "unit": "$", "explain_fr": "Taux de l'inducteur = coût de l'activité / volume d'inducteur.", "blank": false },
+            { "label": "Set-up cost for Beta", "label_fr": "Coût de réglage de Beta", "formula": "40 × 1,200", "value": 48000, "unit": "$", "explain_fr": "Beta consomme 40 réglages.", "blank": false },
+            { "label": "Set-up cost per unit of Beta", "label_fr": "Coût de réglage par unité de Beta", "formula": "48,000 / 1,000", "value": 48, "unit": "$", "explain_fr": "On divise par la production de Beta.", "blank": false }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Kestrel Ltd**. The sales director wants to cut the price of the low-volume *Premium* range because \"it carries too much overhead\". Kestrel currently absorbs overheads on labour hours.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez **Kestrel Ltd**. Le directeur commercial veut baisser le prix de la gamme *Premium*, en petite série, car elle « supporte trop de frais ». Kestrel répartit aujourd'hui ses frais selon les heures de main-d'œuvre.",
+          "qtype": "truefalse",
+          "question": "Switching to ABC is likely to show that the Premium range carries **more** overhead than currently reported.",
+          "question_fr": "Passer en ABC montrera probablement que la gamme Premium supporte **plus** de frais qu'aujourd'hui.",
+          "options": ["True", "False"],
+          "options_fr": ["Vrai", "Faux"],
+          "answer": [0],
+          "explanation_en": "Low-volume, complex lines consume many batch-level activities, so ABC usually raises their overhead: a price cut could destroy margin.",
+          "explanation_fr": "Les gammes complexes en petite série consomment beaucoup d'activités liées aux lots : l'ABC augmente en général leur part de frais. Baisser le prix pourrait détruire la marge."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "ABC groups overheads by activity.",
+            "Each activity is charged using its cost driver.",
+            "Driver rate = activity cost / total driver volume.",
+            "Low-volume, complex products are often under-costed by volume-based absorption."
+          ],
+          "bullets_fr": [
+            "L'ABC regroupe les frais indirects par activité.",
+            "Chaque activité est imputée selon son inducteur.",
+            "Taux = coût de l'activité / volume total de l'inducteur.",
+            "Les produits complexes en petite série sont souvent sous-évalués par une clé au volume."
+          ],
+          "trap_fr": "Diviser le coût total par le nombre total d'unités (84 000 / 5 000) : c'est justement l'erreur que l'ABC corrige."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Inspection costs are $36,000 for 120 inspections. Product X needs 15 inspections for 500 units. What is the inspection cost per unit of X ($)?",
+              "question_fr": "Les coûts de contrôle sont de 36 000 $ pour 120 contrôles. Le produit X demande 15 contrôles pour 500 unités. Quel est le coût de contrôle par unité de X ($) ?",
+              "answer": [9],
+              "tolerance": 0.01,
+              "unit": "$",
+              "explanation_en": "$36,000 / 120 = $300 per inspection. 15 × $300 = $4,500. $4,500 / 500 = $9.",
+              "explanation_fr": "36 000 / 120 = 300 $ par contrôle. 15 × 300 = 4 500 $. 4 500 / 500 = 9 $."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which statement about ABC is correct?",
+              "question_fr": "Quelle affirmation sur l'ABC est exacte ?",
+              "options": [
+                "It removes the need for overhead absorption",
+                "It links overheads to the activities that cause them",
+                "It is cheaper to run than traditional absorption",
+                "It only applies to direct costs"
+              ],
+              "options_fr": [
+                "Elle supprime l'imputation des frais indirects",
+                "Elle relie les frais aux activités qui les causent",
+                "Elle coûte moins cher à mettre en œuvre que la méthode classique",
+                "Elle ne concerne que les coûts directs"
+              ],
+              "answer": [1],
+              "explanation_en": "ABC still absorbs overheads, but through activity-specific drivers. It is usually more costly to operate.",
+              "explanation_fr": "L'ABC impute toujours les frais, mais via des inducteurs propres à chaque activité. Elle coûte en général plus cher à faire tourner."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which TWO are typical cost drivers?",
+              "question_fr": "Quels sont les DEUX inducteurs de coût typiques ?",
+              "options": ["Number of set-ups", "Selling price", "Number of deliveries", "Profit margin"],
+              "options_fr": ["Nombre de réglages", "Prix de vente", "Nombre de livraisons", "Marge bénéficiaire"],
+              "answer": [0, 2],
+              "explanation_en": "Drivers measure activity volume (set-ups, deliveries), not prices or margins.",
+              "explanation_fr": "Un inducteur mesure un volume d'activité (réglages, livraisons), pas un prix ni une marge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch01-l2",
+      "title": "Target costing and the cost gap",
+      "title_fr": "Le coût cible et l'écart de coût",
+      "objective_fr": "Calculer un coût cible et l'écart à combler.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A product sells for $100 and the company wants a 20% margin on price. What is the maximum cost per unit ($)?",
+          "question_fr": "Un produit se vend 100 $ et l'entreprise veut 20 % de marge sur le prix. Quel est le coût maximal par unité ($) ?",
+          "answer": [80],
+          "tolerance": 0.01,
+          "unit": "$",
+          "explanation_en": "Target cost = price − required profit = $100 − $20 = $80.",
+          "explanation_fr": "Coût cible = prix − profit exigé = 100 − 20 = 80 $."
+        },
+        {
+          "type": "concept",
+          "title": "Price first, cost second",
+          "title_fr": "Le prix d'abord, le coût ensuite",
+          "body_md": "**Target costing** starts from the market price.\n\n*Target cost = target price − required profit*\n\nThe **cost gap** is the estimated cost minus the target cost. The team then closes the gap through value engineering before launch.",
+          "body_fr_md": "Le **coût cible** part du prix de marché.\n\n*Coût cible = prix cible − profit exigé*\n\nL'**écart de coût** = coût estimé − coût cible. L'équipe le comble par l'analyse de la valeur avant le lancement.",
+          "key_terms": [
+            { "en": "target cost", "fr": "coût cible" },
+            { "en": "cost gap", "fr": "écart de coût" },
+            { "en": "value engineering", "fr": "analyse de la valeur" }
+          ],
+          "analogy_fr": "Avec 30 € pour un cadeau, on part du budget et on cherche ce qui rentre dedans, pas l'inverse."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO actions can close a cost gap?",
+          "question_fr": "Quelles sont les DEUX actions qui peuvent combler un écart de coût ?",
+          "options": ["Value engineering", "Raising the target price above the market", "Using fewer, standard components", "Lowering the required margin without approval"],
+          "options_fr": ["L'analyse de la valeur", "Relever le prix cible au-dessus du marché", "Utiliser moins de composants, standardisés", "Baisser la marge exigée sans accord"],
+          "answer": [0, 2],
+          "explanation_en": "The price is set by the market and the margin by the business: the gap is closed on the cost side.",
+          "explanation_fr": "Le prix est fixé par le marché et la marge par l'entreprise : on agit sur les coûts."
+        },
+        {
+          "type": "worked",
+          "title": "Cost gap of a tablet",
+          "title_fr": "Écart de coût d'une tablette",
+          "context_md": "Target price **$250**, required margin **30%** of price, estimated cost **$190**.",
+          "context_fr_md": "Prix cible **250 $**, marge exigée **30 %** du prix, coût estimé **190 $**.",
+          "rows": [
+            { "label": "Required profit", "label_fr": "Profit exigé", "formula": "250 × 30%", "value": 75, "unit": "$", "explain_fr": "La marge porte sur le prix de vente.", "blank": true, "tolerance": 0.01 },
+            { "label": "Target cost", "label_fr": "Coût cible", "formula": "250 − 75", "value": 175, "unit": "$", "explain_fr": "Prix cible moins profit exigé.", "blank": true, "tolerance": 0.01 },
+            { "label": "Cost gap", "label_fr": "Écart de coût", "formula": "190 − 175", "value": 15, "unit": "$", "explain_fr": "Coût estimé moins coût cible.", "blank": true, "tolerance": 0.01 }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "In target costing, the selling price is derived by adding a mark-up to cost.",
+          "question_fr": "En coût cible, le prix de vente s'obtient en ajoutant une marge au coût.",
+          "options": ["True", "False"],
+          "options_fr": ["Vrai", "Faux"],
+          "answer": [1],
+          "explanation_en": "That is cost-plus pricing. Target costing works backwards from the market price.",
+          "explanation_fr": "C'est le « coût majoré ». Le coût cible part du prix de marché et remonte vers le coût."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Start from the market price.",
+            "Target cost = target price − required profit.",
+            "Cost gap = estimated cost − target cost.",
+            "Close the gap before launch with value engineering."
+          ],
+          "bullets_fr": [
+            "On part du prix de marché.",
+            "Coût cible = prix cible − profit exigé.",
+            "Écart = coût estimé − coût cible.",
+            "On comble l'écart avant le lancement par l'analyse de la valeur."
+          ],
+          "trap_fr": "Calculer la marge sur le coût au lieu du prix : 30 % de 190 n'est pas le profit exigé."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Target price $60, required margin 25% of price, estimated cost $48. What is the cost gap per unit ($)?",
+              "question_fr": "Prix cible 60 $, marge exigée 25 % du prix, coût estimé 48 $. Quel est l'écart de coût par unité ($) ?",
+              "answer": [3],
+              "tolerance": 0.01,
+              "unit": "$",
+              "explanation_en": "Target cost = $60 × 0.75 = $45. Gap = $48 − $45 = $3.",
+              "explanation_fr": "Coût cible = 60 × 0,75 = 45 $. Écart = 48 − 45 = 3 $."
+            },
+            {
+              "qtype": "mcq",
+              "question": "When is target costing most effective?",
+              "question_fr": "Quand le coût cible est-il le plus efficace ?",
+              "options": ["After launch", "At the design stage", "During the decline stage", "Only for services"],
+              "options_fr": ["Après le lancement", "Au stade de la conception", "En phase de déclin", "Uniquement pour les services"],
+              "answer": [1],
+              "explanation_en": "Most costs are committed at the design stage, so that is where they can be changed.",
+              "explanation_fr": "L'essentiel des coûts est engagé dès la conception : c'est là qu'on peut encore les modifier."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A negative cost gap means the estimated cost is already below the target cost.",
+              "question_fr": "Un écart de coût négatif signifie que le coût estimé est déjà sous le coût cible.",
+              "options": ["True", "False"],
+              "options_fr": ["Vrai", "Faux"],
+              "answer": [0],
+              "explanation_en": "Gap = estimated − target; if negative, the product already meets its target.",
+              "explanation_fr": "Écart = estimé − cible ; s'il est négatif, le produit atteint déjà sa cible."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

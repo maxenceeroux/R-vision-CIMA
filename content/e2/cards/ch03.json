@@ -1,0 +1,592 @@
+[
+  {
+    "id": "e2-ch03-001",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Digital disruption",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which description best fits digital disruption?",
+    "options": [
+      "A planned cost-cutting programme using accounting software",
+      "The change that occurs when new digital technologies and business models alter the value of an industry's existing products and services",
+      "A temporary fall in sales caused by a website outage",
+      "The legal break-up of a firm that dominates a digital market"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Digital disruption changes or breaks the status quo, forcing incumbents to re-evaluate their market and often their business model (for example ride-hailing apps versus traditional taxis).",
+    "explanation_fr": "La disruption numérique bouscule le statu quo et force les acteurs en place à réévaluer leur marché et souvent leur modèle économique.",
+    "question_fr": "Quelle description correspond le mieux à la disruption numérique (digital disruption) ?",
+    "options_fr": [
+      "Un programme de réduction des coûts planifié grâce à un logiciel comptable",
+      "Le changement qui se produit quand de nouvelles technologies et de nouveaux modèles numériques modifient la valeur des produits et services existants d'un secteur",
+      "Une baisse temporaire des ventes causée par une panne de site web",
+      "Le démantèlement légal d'une entreprise qui domine un marché numérique"
+    ]
+  },
+  {
+    "id": "e2-ch03-002",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Surviving disruption",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A long-established publisher delays launching a digital subscription service because it fears the service would cannibalise its profitable print sales.\nWhat is this situation called?",
+    "options": [
+      "The innovator's dilemma",
+      "The outcome economy",
+      "Brand atomisation",
+      "Mirrored design"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The innovator's dilemma arises when a disruptive technology competes with a firm's profitable existing business, so the firm is reluctant to disrupt itself. Nokia and Sony shelved music-player projects for this reason.",
+    "explanation_fr": "Le dilemme de l'innovateur apparaît quand une technologie disruptive concurrence l'activité rentable existante : l'entreprise hésite à se disrupter elle-même.",
+    "question_fr": "Un éditeur de longue date retarde le lancement d'un service d'abonnement numérique car il craint que celui-ci cannibalise ses ventes imprimées rentables.\nComment appelle-t-on cette situation ?",
+    "options_fr": [
+      "Le dilemme de l'innovateur (innovator's dilemma)",
+      "L'économie des résultats (outcome economy)",
+      "L'atomisation de la marque",
+      "La conception en miroir (mirrored design)"
+    ]
+  },
+  {
+    "id": "e2-ch03-003",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Myths about digital transformation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which statement about digital transformation is supported by the study material?",
+    "options": [
+      "Creating a digital business unit under a Chief Digital Officer is enough to transform the whole organisation",
+      "It is mainly an administrative exercise to reduce operating costs",
+      "Established firms that are not yet digital have already missed their chance",
+      "It should be driven from the top, with the CEO taking responsibility and securing buy-in from everyone"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The three myths are: non-digital firms have missed their chance, digital is only about efficiency, and a digital unit under a CDO is enough. In reality digitisation touches all employees and needs CEO ownership.",
+    "explanation_fr": "Les trois mythes : les entreprises non numériques ont raté le coche, le numérique n'est qu'une question d'efficacité, une unité dédiée suffit. En réalité, tous les salariés sont concernés et le directeur général doit porter le projet.",
+    "trap": "Croire qu'une unité numérique dédiée suffit.",
+    "question_fr": "Quelle affirmation sur la transformation numérique est confirmée par le cours ?",
+    "options_fr": [
+      "Créer une unité numérique dirigée par un directeur du numérique suffit à transformer toute l'organisation",
+      "C'est surtout un exercice administratif pour réduire les coûts d'exploitation",
+      "Les entreprises établies qui ne sont pas encore numériques ont déjà raté leur chance",
+      "Elle doit être portée par le sommet, le directeur général en assumant la responsabilité et en obtenant l'adhésion de tous"
+    ]
+  },
+  {
+    "id": "e2-ch03-004",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Accenture technology trends",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following are among the five emerging trends in Accenture's Technology Vision for digital strategies?",
+    "options": [
+      "The Internet of Me",
+      "The outcome economy",
+      "The platform (r)evolution",
+      "The learning organisation",
+      "The Internet of Things"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "The five trends are the Internet of Me, outcome economy, platform (r)evolution, intelligent enterprise and workforce reimagined. The learning organisation is Senge's concept, and the Internet of Things is a technology, not one of the five.",
+    "explanation_fr": "Les cinq tendances : Internet of Me, économie des résultats, révolution des plateformes, entreprise intelligente, main-d'œuvre réinventée. L'organisation apprenante est un concept de Senge.",
+    "question_fr": "Lesquelles des tendances suivantes figurent parmi les cinq tendances émergentes de l'Accenture Technology Vision pour les stratégies numériques ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "L'internet de « moi » (Internet of Me)",
+      "L'économie des résultats (outcome economy)",
+      "La (r)évolution des plateformes",
+      "L'organisation apprenante",
+      "L'internet des objets"
+    ]
+  },
+  {
+    "id": "e2-ch03-005",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Accenture technology trends",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A pump manufacturer stops selling pumps and instead sells guaranteed hours of uptime, measured with sensors in the pumps and paid per hour delivered.\nWhich Accenture trend does this reflect?",
+    "options": [
+      "Workforce reimagined",
+      "Outcome economy",
+      "The intelligent enterprise",
+      "The Internet of Me"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "In the outcome economy organisations measure the results of their services and customers prefer outcomes to products. Michelin selling tyre performance rather than tyres is the study text example.",
+    "explanation_fr": "Dans l'économie des résultats, les clients préfèrent des résultats à des produits. L'exemple du cours est Michelin vendant la performance des pneus.",
+    "question_fr": "Un fabricant de pompes cesse de vendre des pompes et vend à la place des heures de fonctionnement garanties, mesurées par des capteurs et payées à l'heure livrée.\nQuelle tendance d'Accenture cela reflète-t-il ?",
+    "options_fr": [
+      "Main-d'œuvre réinventée",
+      "Économie des résultats (outcome economy)",
+      "L'entreprise intelligente",
+      "L'internet de « moi »"
+    ]
+  },
+  {
+    "id": "e2-ch03-006",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Build, buy, partner, invest, incubate",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A grocery chain takes a 15% shareholding in a drone-delivery start-up, provides funds, and leaves the start-up to run itself independently.\nWhich of the World Economic Forum approaches is this?",
+    "options": [
+      "Invest",
+      "Build",
+      "Buy",
+      "Partner"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Investing in start-ups connects an established firm with new capabilities while avoiding hindering entrepreneurs with internal governance and reporting. Incubate/accelerate would involve deploying the firm's own infrastructure and resources.",
+    "explanation_fr": "Investir dans des start-up relie une entreprise établie à de nouvelles compétences sans l'enfermer dans la gouvernance interne. Incuber/accélérer impliquerait de mettre ses propres ressources à disposition.",
+    "trap": "Incuber/accélérer : proche, mais suppose un soutien opérationnel étroit de l'entreprise.",
+    "question_fr": "Une chaîne de supermarchés prend 15 % du capital d'une start-up de livraison par drone, apporte des fonds et la laisse fonctionner de façon indépendante.\nDe quelle approche du World Economic Forum s'agit-il ?",
+    "options_fr": [
+      "Investir (invest)",
+      "Construire (build)",
+      "Acheter (buy)",
+      "S'associer (partner)"
+    ]
+  },
+  {
+    "id": "e2-ch03-007",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Build, buy, partner, invest, incubate",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A pharmaceutical company teams up with a technology firm to co-develop a smart device. Its aim is to learn about the technology market and the partner's model, with possible deeper ties later.\nWhich approach is being used?",
+    "options": [
+      "Buy",
+      "Build",
+      "Incubate/accelerate",
+      "Partner"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Partnering with a digital disruptor lets a firm learn about emergent opportunities, with an eye toward deeper partnerships or acquisitions later.",
+    "explanation_fr": "S'associer à un acteur disruptif permet d'apprendre sur des opportunités émergentes, en vue de partenariats plus profonds ou d'acquisitions futures.",
+    "question_fr": "Un laboratoire pharmaceutique s'associe à une société technologique pour co-développer un dispositif connecté. Il veut apprendre le marché technologique et le modèle du partenaire, avec la possibilité de liens plus étroits plus tard.\nQuelle approche est utilisée ?",
+    "options_fr": [
+      "Acheter (buy)",
+      "Construire (build)",
+      "Incuber/accélérer",
+      "S'associer (partner)"
+    ]
+  },
+  {
+    "id": "e2-ch03-008",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Build, buy, partner, invest, incubate",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A bank runs an in-house lab that gives selected start-ups office space, data tools, mentors and its own staff, in return for the right to buy a stake if they succeed.\nWhich approach is this?",
+    "options": [
+      "Invest",
+      "Buy",
+      "Incubate/accelerate",
+      "Partner"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Incubation/acceleration is a closer relationship than a simple investment: the funder deploys internal capabilities, infrastructure and resources to the start-ups.",
+    "explanation_fr": "L'incubation/accélération est une relation plus étroite qu'un simple investissement : le financeur met à disposition ses capacités et infrastructures internes.",
+    "question_fr": "Une banque exploite un laboratoire interne qui offre à des start-up sélectionnées des bureaux, des outils de données, des mentors et son propre personnel, en échange du droit d'acquérir une participation si elles réussissent.\nDe quelle approche s'agit-il ?",
+    "options_fr": [
+      "Investir",
+      "Acheter",
+      "Incuber/accélérer",
+      "S'associer"
+    ]
+  },
+  {
+    "id": "e2-ch03-009",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Build, buy, partner, invest, incubate",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When is the 'build' route to a new business model most likely to be the best choice?",
+    "options": [
+      "When the opportunity is unrelated to the core business and talent is unavailable",
+      "When the opportunity relates to the core business and the firm wants maximum control at minimum cost",
+      "When a market change is imminent and the firm must own the market quickly",
+      "When the firm wants to learn about an emerging disruptor before committing"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Build suits opportunities close to the core, where control matters and costs can be minimised. The second and third options describe buy; the last describes partner.",
+    "explanation_fr": "Construire convient aux opportunités proches du cœur de métier, où le contrôle compte. Les options 1 et 3 décrivent plutôt l'achat, la dernière l'association.",
+    "question_fr": "Quand la voie « construire » (build) vers un nouveau modèle économique est-elle la plus susceptible d'être la meilleure ?",
+    "options_fr": [
+      "Quand l'opportunité n'a aucun lien avec le cœur de métier et que les talents manquent",
+      "Quand l'opportunité est liée au cœur de métier et que l'entreprise veut un contrôle maximal au moindre coût",
+      "Quand un changement de marché est imminent et que l'entreprise doit s'en emparer vite",
+      "Quand l'entreprise veut découvrir un acteur disruptif émergent avant de s'engager"
+    ]
+  },
+  {
+    "id": "e2-ch03-010",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Disrupting the firm itself",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In the three-step plan suggested for self-disruption, why is a project on the periphery deliberately funded with only a minimal budget?",
+    "options": [
+      "So that the team is forced to leverage external resources and tie into the ecosystem",
+      "Because the core business cannot spare more cash",
+      "Because peripheral projects always fail anyway",
+      "To keep the project secret from competitors"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The idea is to inspire innovation at the edge, with limited funding so the team must rely on external partners. The other steps are hiring digital-savvy people and copying successful firms.",
+    "explanation_fr": "L'idée est de susciter l'innovation en périphérie avec peu de moyens, afin que l'équipe s'appuie sur des partenaires externes.",
+    "question_fr": "Dans le plan en trois étapes suggéré pour se disrupter soi-même, pourquoi un projet en périphérie est-il volontairement doté d'un budget minimal ?",
+    "options_fr": [
+      "Pour que l'équipe soit contrainte de mobiliser des ressources externes et de s'insérer dans l'écosystème",
+      "Parce que le cœur de métier ne peut pas se permettre de verser plus",
+      "Parce que les projets périphériques échouent de toute façon",
+      "Pour garder le projet secret vis-à-vis des concurrents"
+    ]
+  },
+  {
+    "id": "e2-ch03-011",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "New business model methodologies",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A strategy team creates a new model by copying patterns that already work in other industries, reasoning that most new business models are not truly new.\nWhich design methodology is this?",
+    "options": [
+      "Epicentre-driven design",
+      "Scenario-based design",
+      "Unorthodox design",
+      "Mirrored design"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Mirrored design builds on the finding that about 90% of new business models are not new, so it creatively imitates patterns from other industries.",
+    "explanation_fr": "La conception en miroir part du constat qu'environ 90 % des nouveaux modèles ne sont pas nouveaux et imite de façon créative des schémas d'autres secteurs.",
+    "trap": "Unorthodox design : celle-ci remet en cause la logique du secteur au lieu de copier.",
+    "question_fr": "Une équipe stratégique crée un nouveau modèle en copiant des schémas qui fonctionnent déjà dans d'autres secteurs, en partant du principe que la plupart des nouveaux modèles ne sont pas vraiment nouveaux.\nQuelle méthodologie de conception est-ce ?",
+    "options_fr": [
+      "Conception pilotée par l'épicentre",
+      "Conception par scénarios",
+      "Conception non orthodoxe",
+      "Conception en miroir (mirrored design)"
+    ]
+  },
+  {
+    "id": "e2-ch03-012",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Digital operating models",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An online video service organises itself around analytics skills and an agile culture in which ideas are tested through empirical experiments.\nWhich digital operating model does this describe?",
+    "options": [
+      "Extra-frugal",
+      "Skynet",
+      "Data-powered",
+      "Customer-centric"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Data-powered organisations (Google, Netflix) are built on prowess in analytics and software intelligence, with an agile, experimental culture.",
+    "explanation_fr": "Les organisations pilotées par les données (Google, Netflix) reposent sur l'analytique et l'intelligence logicielle, avec une culture agile et expérimentale.",
+    "question_fr": "Un service de vidéo en ligne s'organise autour de compétences en analyse de données et d'une culture agile où les idées sont testées par des expériences empiriques.\nQuel modèle opérationnel numérique cela décrit-il ?",
+    "options_fr": [
+      "Extra-frugal",
+      "Skynet",
+      "Piloté par les données (data-powered)",
+      "Centré sur le client (customer-centric)"
+    ]
+  },
+  {
+    "id": "e2-ch03-013",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Digital operating models",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A manufacturer uses intensive automation to raise productivity and flexibility in production, and its culture is led by engineers dedicated to automation.\nWhich digital operating model is this?",
+    "options": [
+      "Open and liquid",
+      "Skynet",
+      "Customer-centric",
+      "Data-powered"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Skynet organisations make intensive use of machines to increase productivity and flexibility; the culture is engineer-led and focused on automation (Amazon, Rio Tinto).",
+    "explanation_fr": "Les organisations Skynet utilisent intensivement les machines ; la culture est menée par les ingénieurs et tournée vers l'automatisation (Amazon, Rio Tinto).",
+    "question_fr": "Un industriel utilise massivement l'automatisation pour accroître la productivité et la flexibilité de sa production, et sa culture est pilotée par des ingénieurs dédiés à l'automatisation.\nQuel modèle opérationnel numérique est-ce ?",
+    "options_fr": [
+      "Ouvert et fluide (open and liquid)",
+      "Skynet",
+      "Centré sur le client",
+      "Piloté par les données"
+    ]
+  },
+  {
+    "id": "e2-ch03-014",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Digital operating models",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which operating model thrives on a 'less is more' culture and a standardised organisational structure, optimising manufacturing, supply and support to give a quality service at low cost?",
+    "options": [
+      "Extra-frugal",
+      "Customer-centric",
+      "Open and liquid",
+      "Skynet"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The extra-frugal model (for example Michelin) focuses on standardisation and cost efficiency. Customer-centric focuses on front-office and empowered frontline staff.",
+    "explanation_fr": "Le modèle extra-frugal (par exemple Michelin) privilégie standardisation et efficacité des coûts. Le modèle centré client mise sur le front-office et des équipes autonomes.",
+    "question_fr": "Quel modèle opérationnel s'appuie sur une culture du « moins, c'est plus » et une structure standardisée, en optimisant production, approvisionnement et support pour offrir un service de qualité à bas coût ?",
+    "options_fr": [
+      "Extra-frugal",
+      "Centré sur le client",
+      "Ouvert et fluide",
+      "Skynet"
+    ]
+  },
+  {
+    "id": "e2-ch03-015",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Digital operating models",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "A fitness app rewards subscribers with discounts and branded goods for suggesting improvements, and constantly exchanges ideas with outside users to enrich its offer.\nWhich digital operating model is mainly being used?",
+    "options": [
+      "Data-powered",
+      "Extra-frugal",
+      "Customer-centric",
+      "Open and liquid"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Open and liquid models look outward to create an ecosystem that enriches the customer proposition, built around a sharing customer and a constant flow of dialogue with the outside world (Facebook, PayPal).",
+    "explanation_fr": "Le modèle ouvert et fluide regarde vers l'extérieur pour créer un écosystème enrichissant l'offre, autour d'un client qui partage et d'un dialogue permanent.",
+    "trap": "Data-powered : l'app collecte des données, mais l'élément distinctif ici est le dialogue avec la communauté.",
+    "question_fr": "Une application de fitness récompense ses abonnés par des réductions et des articles de marque lorsqu'ils proposent des améliorations, et échange constamment des idées avec des utilisateurs externes pour enrichir son offre.\nQuel modèle opérationnel numérique est principalement utilisé ?",
+    "options_fr": [
+      "Piloté par les données",
+      "Extra-frugal",
+      "Centré sur le client",
+      "Ouvert et fluide (open and liquid)"
+    ]
+  },
+  {
+    "id": "e2-ch03-016",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Fintech",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following are advantages that Fintech firms hold over traditional banks?",
+    "options": [
+      "Better use of data to understand customers",
+      "No costly physical branch network",
+      "A longer history of regulatory protection",
+      "A larger customer base from the outset"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "Fintechs benefit from data, frictionless app-based service, personalisation, low overheads and access to cheap growth capital. Many even fall outside current regulation, so a longer regulatory history is not their advantage.",
+    "explanation_fr": "Les Fintech profitent des données, d'un service fluide par application, de la personnalisation, de faibles frais et d'un capital bon marché.",
+    "question_fr": "Lesquels des atouts suivants les Fintech possèdent-elles par rapport aux banques traditionnelles ? Sélectionnez les DEUX bonnes réponses.",
+    "options_fr": [
+      "Une meilleure exploitation des données pour comprendre les clients",
+      "Pas de coûteux réseau d'agences physiques",
+      "Une plus longue histoire de protection réglementaire",
+      "Une clientèle plus importante dès le départ"
+    ]
+  },
+  {
+    "id": "e2-ch03-017",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Digital transformation myths",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Becoming a digital business is mainly about cutting costs through technology, rather than increasing the revenue sources available to the organisation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "This is one of the myths. Successful organisations use technology both to cut costs and, importantly, to increase revenue sources.",
+    "explanation_fr": "C'est l'un des mythes. Les organisations performantes utilisent la technologie pour réduire les coûts mais surtout pour accroître leurs sources de revenus.",
+    "question_fr": "Devenir une entreprise numérique consiste surtout à réduire les coûts grâce à la technologie, plutôt qu'à accroître les sources de revenus de l'organisation.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch03-018",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Leadership abilities for digital",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The finance director of a retailer presents lenders with a case showing how a cloud and AI investment will lift shareholder wealth, and when.\nWhich executive ability does this demonstrate?",
+    "options": [
+      "Influence external parties",
+      "Building talent",
+      "Execution",
+      "Establishing a strategic direction"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Persuading providers of finance and articulating a compelling value proposition is 'influence external parties'. Raising capital is likely to be necessary but showing the value that results is harder.",
+    "explanation_fr": "Convaincre les bailleurs de fonds et formuler une proposition de valeur crédible relève de « l'influence des parties externes ».",
+    "question_fr": "Le directeur financier d'un distributeur présente aux prêteurs une démonstration de la façon dont un investissement dans le cloud et l'IA augmentera la richesse des actionnaires, et à quelle échéance.\nQuelle aptitude de la direction cela illustre-t-il ?",
+    "options_fr": [
+      "Influencer les parties externes",
+      "Développer les talents",
+      "Exécution",
+      "Définir une orientation stratégique"
+    ]
+  },
+  {
+    "id": "e2-ch03-019",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Leadership abilities for digital",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A CEO decides that new skills are needed, funds retraining and creates a new board-level post of Chief Digital Officer.\nWhich ability is shown?",
+    "options": [
+      "Business judgement",
+      "Collaboration",
+      "Inspirational leadership",
+      "Building talent"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Building talent means identifying the skills staff need, managing training and recruitment, and creating new roles, possibly at the most senior level.",
+    "explanation_fr": "Développer les talents, c'est identifier les compétences requises, gérer formation et recrutement, et créer de nouveaux postes, y compris à haut niveau.",
+    "question_fr": "Un directeur général décide que de nouvelles compétences sont nécessaires, finance la reconversion et crée un nouveau poste de directeur du numérique au conseil.\nQuelle aptitude est illustrée ?",
+    "options_fr": [
+      "Jugement stratégique des affaires",
+      "Collaboration",
+      "Leadership inspirant",
+      "Développer les talents (building talent)"
+    ]
+  },
+  {
+    "id": "e2-ch03-020",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Leadership for digital",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "In the digital era, flatter organisational structures and a more risk-tolerant culture, in which failure is accepted and the focus is longer-term, help digital transformation succeed.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Hierarchical, autocratic structures fail to attract or get the best out of digital talent. Leaders should accept failure and take a longer-term view of performance.",
+    "explanation_fr": "Les structures hiérarchiques et autocratiques n'attirent pas les talents du numérique. Les dirigeants doivent accepter l'échec et adopter un horizon plus long.",
+    "question_fr": "À l'ère numérique, des structures plus plates et une culture plus tolérante au risque, où l'échec est accepté et l'horizon plus long, aident la transformation numérique à réussir.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch03-021",
+    "subject": "E2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Digital workforce",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "In the seven-step process proposed to build a digital workforce, which step comes immediately before 'Create environments where humans and robots can work successfully together'?",
+    "options": [
+      "Bring leadership into the digital age",
+      "Foster a digital culture in the enterprise",
+      "Integrate your on-demand workforce",
+      "Create a workforce with digital skills"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The order is: 1 attract and retain talent, 2 become an employer of choice, 3 create a workforce with digital skills, 4 bring leadership into the digital age, 5 foster a digital culture, 6 humans and robots working together, 7 integrate the on-demand workforce.",
+    "explanation_fr": "L'ordre : 1 attirer et retenir les talents, 2 devenir employeur de choix, 3 compétences numériques, 4 leadership numérique, 5 culture numérique, 6 humains et robots, 7 main-d'œuvre à la demande.",
+    "trap": "Confondre leadership (étape 4) et culture (étape 5).",
+    "question_fr": "Dans le processus en sept étapes proposé pour bâtir une main-d'œuvre numérique, quelle étape précède immédiatement « Créer des environnements où humains et robots travaillent ensemble avec succès » ?",
+    "options_fr": [
+      "Faire entrer le leadership dans l'ère numérique",
+      "Cultiver une culture numérique dans l'entreprise",
+      "Intégrer votre main-d'œuvre à la demande",
+      "Créer une main-d'œuvre dotée de compétences numériques"
+    ]
+  }
+]

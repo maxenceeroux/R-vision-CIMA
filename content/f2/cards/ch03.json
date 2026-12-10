@@ -1,0 +1,533 @@
+[
+  {
+    "id": "f2-ch03-001",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Initial measurement of liabilities",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Dacre Co issues $200,000 of 4% loan notes at a 5% discount. Issue costs are $3,000. The notes will be redeemed at par and are measured at amortised cost.\n\nAt what amount (in $) is the financial liability initially recognised?",
+    "answer": [
+      187000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Cash received = 200,000 x 95% = 190,000. Issue costs are deducted from the liability: 190,000 - 3,000 = $187,000. Dr Cash 187,000 / Cr Loan notes 187,000.",
+    "explanation_fr": "Trésorerie reçue = 200 000 x 95 % = 190 000. Les frais d'émission sont déduits du passif : 190 000 - 3 000 = 187 000 $. Dr Banque 187 000 / Cr Emprunt obligataire 187 000.",
+    "question_fr": "Dacre Co émet 200 000 $ d'obligations à 4 % avec une décote de 5 %. Les frais d'émission sont de 3 000 $. Les titres seront remboursés au pair et sont évalués au coût amorti (amortised cost).\n\nÀ quel montant (en $) le passif financier est-il comptabilisé initialement ?",
+    "trap": "Prendre le nominal (200 000 $) ou oublier les frais d'émission (190 000 $)."
+  },
+  {
+    "id": "f2-ch03-002",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Amortised cost of liabilities",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 January 20X1 Vero Co issued $100,000 of 5% loan notes. Net proceeds after discount and costs were $92,000. The notes are redeemable at par after 3 years and the effective interest rate is 8%. Interest is paid annually in arrears.\n\nWhat is the carrying amount of the loan notes at 31 December 20X1 (in $)?",
+    "answer": [
+      94360
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Finance cost = 92,000 x 8% = 7,360. Coupon paid = 5% x 100,000 = 5,000. Closing balance = 92,000 + 7,360 - 5,000 = $94,360.",
+    "explanation_fr": "Charge financière = 92 000 x 8 % = 7 360. Coupon payé = 5 % x 100 000 = 5 000. Solde de clôture = 92 000 + 7 360 - 5 000 = 94 360 $.",
+    "question_fr": "Le 1er janvier 20X1, Vero Co a émis 100 000 $ d'obligations à 5 %. Le produit net après décote et frais était de 92 000 $. Les titres sont remboursables au pair après 3 ans et le taux d'intérêt effectif (effective interest rate) est de 8 %. Les intérêts sont payés annuellement à terme échu.\n\nQuelle est la valeur comptable des obligations au 31 décembre 20X1 (en $) ?",
+    "trap": "Calculer la charge avec le taux du coupon (5 %) : 92 000 + 4 600 - 5 000 = 91 600 $."
+  },
+  {
+    "id": "f2-ch03-003",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Amortised cost of liabilities",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Continuing the previous data, Vero Co's loan notes had a carrying amount of $94,360 at 31 December 20X1 (effective rate 8%, coupon 5% on $100,000 nominal).\n\nWhat finance cost (in $, to the nearest dollar) is charged to profit or loss for the year ended 31 December 20X2?",
+    "answer": [
+      7549
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Finance cost = opening carrying amount x effective rate = 94,360 x 8% = 7,548.8, i.e. $7,549. Closing balance = 94,360 + 7,549 - 5,000 = 96,909.",
+    "explanation_fr": "Charge financière = valeur comptable d'ouverture x taux effectif = 94 360 x 8 % = 7 548,8, soit 7 549 $. Solde de clôture = 94 360 + 7 549 - 5 000 = 96 909.",
+    "question_fr": "Suite des données précédentes : les obligations de Vero Co ont une valeur comptable de 94 360 $ au 31 décembre 20X1 (taux effectif 8 %, coupon de 5 % sur 100 000 $ de nominal).\n\nQuelle charge financière (en $, au dollar près) est comptabilisée en résultat pour l'exercice clos le 31 décembre 20X2 ?",
+    "trap": "Appliquer 8 % sur le nominal (8 000 $) ou 5 % sur la valeur comptable."
+  },
+  {
+    "id": "f2-ch03-004",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Amortised cost of liabilities",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Kanto Co issues $30,000 of 0% loan notes at par on 1 January 20X1. They are redeemable after 3 years at a premium, and the effective interest rate is 9%. No cash interest is paid.\n\nWhat finance cost (in $, to the nearest dollar) is recognised in the year ended 31 December 20X2?",
+    "answer": [
+      2943
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Year 1: 30,000 x 9% = 2,700, closing 32,700. Year 2: 32,700 x 9% = 2,943, closing 35,643. With no coupon, the whole finance cost accrues to the liability.",
+    "explanation_fr": "Année 1 : 30 000 x 9 % = 2 700, solde 32 700. Année 2 : 32 700 x 9 % = 2 943, solde 35 643. Sans coupon, toute la charge financière s'ajoute au passif.",
+    "question_fr": "Kanto Co émet 30 000 $ d'obligations à 0 % au pair le 1er janvier 20X1. Elles sont remboursables après 3 ans avec une prime et le taux effectif est de 9 %. Aucun intérêt n'est payé en numéraire.\n\nQuelle charge financière (en $, au dollar près) est comptabilisée pour l'exercice clos le 31 décembre 20X2 ?",
+    "trap": "Calculer l'intérêt sur 30 000 chaque année (2 700 $)."
+  },
+  {
+    "id": "f2-ch03-005",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Effective interest rate",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A company issues $100,000 of 4% loan notes at 95% of nominal. Issue costs are $2,000. The notes are redeemed at par after 5 years.\n\nOver the life of the notes, what is the total finance cost charged to profit or loss (in $)?",
+    "answer": [
+      27000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Total cost = coupons + discount + issue costs = 5 x 4,000 + 5,000 + 2,000 = $27,000. Check: cash paid out 20,000 + 100,000 = 120,000 less net proceeds 93,000 = 27,000.",
+    "explanation_fr": "Coût total = coupons + décote + frais d'émission = 5 x 4 000 + 5 000 + 2 000 = 27 000 $. Contrôle : décaissements 20 000 + 100 000 = 120 000 moins produit net 93 000 = 27 000.",
+    "question_fr": "Une société émet 100 000 $ d'obligations à 4 % à 95 % du nominal. Les frais d'émission sont de 2 000 $. Les titres sont remboursés au pair après 5 ans.\n\nSur la durée de vie des titres, quelle est la charge financière totale comptabilisée en résultat (en $) ?",
+    "trap": "Ne compter que les coupons (20 000 $) et oublier décote et frais."
+  },
+  {
+    "id": "f2-ch03-006",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "IAS 32 classification",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Redeemable preference shares must be presented as equity because legally they are shares.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "IAS 32 applies substance over form. The issuer has a contractual obligation to pay dividends and to repay the capital, so the instrument is a financial liability.",
+    "explanation_fr": "IAS 32 applique la prééminence de la substance sur la forme. L'émetteur a l'obligation contractuelle de verser des dividendes et de rembourser le capital : il s'agit d'un passif financier.",
+    "question_fr": "Les actions de préférence remboursables doivent être présentées en capitaux propres car juridiquement ce sont des actions.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "trap": "Se fier à la forme juridique (action) plutôt qu'à l'obligation contractuelle."
+  },
+  {
+    "id": "f2-ch03-007",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "IAS 32 classification",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following instruments issued by an entity would be classified as financial liabilities under IAS 32?",
+    "options": [
+      "Preference shares redeemable in cash in five years",
+      "Cumulative irredeemable preference shares carrying a fixed dividend",
+      "Ordinary shares with discretionary dividends",
+      "Non-cumulative irredeemable preference shares with fully discretionary dividends"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "A contractual obligation to deliver cash makes an instrument a liability. Redemption creates it, and so does a cumulative fixed dividend that must be paid in a later period. Fully discretionary dividends with no redemption leave no obligation, so equity.",
+    "explanation_fr": "Une obligation contractuelle de remettre de la trésorerie fait un passif. Le remboursement la crée, tout comme un dividende fixe cumulatif à verser plus tard. Sans remboursement et avec dividende entièrement discrétionnaire, il n'y a pas d'obligation : capitaux propres.",
+    "question_fr": "Parmi les instruments suivants émis par une entité, lesquels seraient classés en passifs financiers selon IAS 32 (deux réponses) ?",
+    "options_fr": [
+      "Actions de préférence remboursables en numéraire dans cinq ans",
+      "Actions de préférence cumulatives irrémissibles à dividende fixe",
+      "Actions ordinaires à dividendes discrétionnaires",
+      "Actions de préférence non cumulatives irrémissibles à dividende entièrement discrétionnaire"
+    ],
+    "trap": "Croire qu'une action irrémissible est toujours un instrument de capitaux propres."
+  },
+  {
+    "id": "f2-ch03-008",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Dividends on liability instruments",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Dividends paid on preference shares that are classified as a financial liability should be presented:",
+    "options": [
+      "In the statement of changes in equity",
+      "As a finance cost in profit or loss",
+      "As a deduction from share premium",
+      "In other comprehensive income"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The treatment of dividends or interest follows the classification of the instrument. Liability: finance cost through profit or loss. Equity: shown in the statement of changes in equity.",
+    "explanation_fr": "Le traitement des dividendes ou intérêts suit la classification de l'instrument. Passif : charge financière en résultat. Capitaux propres : tableau de variation des capitaux propres.",
+    "question_fr": "Les dividendes versés sur des actions de préférence classées en passif financier doivent être présentés :",
+    "options_fr": [
+      "Dans le tableau de variation des capitaux propres",
+      "En charge financière dans le résultat",
+      "En déduction de la prime d'émission",
+      "Dans les autres éléments du résultat global"
+    ],
+    "trap": "Mettre un dividende sur instrument de dette en variation des capitaux propres."
+  },
+  {
+    "id": "f2-ch03-009",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Compound instruments",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "On 1 January 20X1 Zeno Co issues $4m of 5% convertible bonds at par, redeemable at par (or convertible into shares) after 3 years. Interest is paid annually in arrears. The market rate for similar non-convertible bonds is 9%. Use these factors at 9%: annuity years 1-3 = 2.531, year 3 discount factor = 0.772.\n\nWhat amount (in $) is credited to equity on initial recognition?",
+    "answer": [
+      405800
+    ],
+    "tolerance": 10,
+    "unit": "$",
+    "explanation_en": "Liability = interest 200,000 x 2.531 + redemption 4,000,000 x 0.772 = 506,200 + 3,088,000 = 3,594,200. Equity = balancing figure = 4,000,000 - 3,594,200 = $405,800.",
+    "explanation_fr": "Passif = intérêts 200 000 x 2,531 + remboursement 4 000 000 x 0,772 = 506 200 + 3 088 000 = 3 594 200. Capitaux propres = solde = 4 000 000 - 3 594 200 = 405 800 $.",
+    "question_fr": "Le 1er janvier 20X1, Zeno Co émet au pair 4 M$ d'obligations convertibles à 5 %, remboursables au pair (ou convertibles en actions) après 3 ans. Les intérêts sont payés annuellement à terme échu. Le taux de marché d'obligations non convertibles comparables est de 9 %. Utilisez ces facteurs à 9 % : annuité années 1-3 = 2,531, facteur d'actualisation année 3 = 0,772.\n\nQuel montant (en $) est crédité en capitaux propres à la comptabilisation initiale ?",
+    "trap": "Actualiser au taux du coupon (5 %) au lieu du taux de marché des obligations non convertibles."
+  },
+  {
+    "id": "f2-ch03-010",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Compound instruments",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Using the Zeno Co data (liability component recognised at $3,594,200 on 1 January 20X1, coupon $200,000 a year, effective rate 9%):\n\nWhat is the carrying amount of the liability component at 31 December 20X1 (in $)?",
+    "answer": [
+      3717678
+    ],
+    "tolerance": 5,
+    "unit": "$",
+    "explanation_en": "Finance cost = 3,594,200 x 9% = 323,478. Closing = 3,594,200 + 323,478 - 200,000 = $3,717,678. The equity component is never remeasured.",
+    "explanation_fr": "Charge financière = 3 594 200 x 9 % = 323 478. Solde = 3 594 200 + 323 478 - 200 000 = 3 717 678 $. La composante capitaux propres n'est jamais réévaluée.",
+    "question_fr": "Avec les données de Zeno Co (composante dette comptabilisée à 3 594 200 $ le 1er janvier 20X1, coupon de 200 000 $ par an, taux effectif 9 %) :\n\nQuelle est la valeur comptable de la composante dette au 31 décembre 20X1 (en $) ?",
+    "trap": "Partir des 4 M$ de nominal, ou réévaluer aussi la composante capitaux propres."
+  },
+  {
+    "id": "f2-ch03-011",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Compound instruments",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Brisk Co's convertible bond is converted in full. At that date the liability is carried at $20.0m and the equity component at $2.4m. Holders receive 40 million new ordinary shares of $0.25 nominal value.\n\nWhat amount (in $m) is credited to share premium?",
+    "answer": [
+      12.4
+    ],
+    "tolerance": 0.05,
+    "unit": "$m",
+    "explanation_en": "Share capital = 40m x 0.25 = $10.0m. Debits: liability 20.0 + equity 2.4 = 22.4. Share premium = 22.4 - 10.0 = $12.4m.",
+    "explanation_fr": "Capital social = 40 M x 0,25 = 10,0 M$. Débits : dette 20,0 + capitaux propres 2,4 = 22,4. Prime d'émission = 22,4 - 10,0 = 12,4 M$.",
+    "question_fr": "L'obligation convertible de Brisk Co est convertie en totalité. À cette date, la dette est comptabilisée pour 20,0 M$ et la composante capitaux propres pour 2,4 M$. Les porteurs reçoivent 40 millions de nouvelles actions ordinaires de 0,25 $ de nominal.\n\nQuel montant (en M$) est crédité en prime d'émission ?",
+    "trap": "Oublier de reclasser la composante capitaux propres (10,0 M$ de prime au lieu de 12,4 M$)."
+  },
+  {
+    "id": "f2-ch03-012",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Equity financial assets: FVPL",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 November 20X2 Orrin Co buys 5,000 shares in a listed company at $6.20 each, with transaction costs of $900. The shares are held for trading. At 31 December 20X2 their market price is $6.90.\n\nWhat is the net effect on profit before tax for the year (in $)? Enter a gain as a positive number.",
+    "answer": [
+      2600
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Held for trading = FVPL. Transaction costs are expensed (900 charge). Fair value gain = 5,000 x (6.90 - 6.20) = 3,500. Net = 3,500 - 900 = $2,600.",
+    "explanation_fr": "Détenues pour transaction = juste valeur par résultat (FVPL). Les frais de transaction sont passés en charges (900). Gain de juste valeur = 5 000 x (6,90 - 6,20) = 3 500. Net = 3 500 - 900 = 2 600 $.",
+    "question_fr": "Le 1er novembre 20X2, Orrin Co achète 5 000 actions d'une société cotée à 6,20 $ pièce, avec 900 $ de frais de transaction. Les actions sont détenues à des fins de transaction. Au 31 décembre 20X2, leur cours est de 6,90 $.\n\nQuel est l'effet net sur le résultat avant impôt de l'exercice (en $) ? Saisissez un gain comme nombre positif.",
+    "trap": "Capitaliser les frais de transaction comme pour un actif au FVOCI."
+  },
+  {
+    "id": "f2-ch03-013",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Equity financial assets: FVOCI",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Hobb Co buys 8,000 shares in a listed company at $2.50 each, with transaction costs of $600. It makes the irrevocable election to measure them at fair value through other comprehensive income (FVOCI). At the year end the share price is $2.80.\n\nWhat gain (in $) is recognised in other comprehensive income for the year?",
+    "answer": [
+      1800
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Initial cost includes transaction costs: 8,000 x 2.50 + 600 = 20,600. Year-end fair value = 8,000 x 2.80 = 22,400. OCI gain = 22,400 - 20,600 = $1,800.",
+    "explanation_fr": "Le coût initial inclut les frais de transaction : 8 000 x 2,50 + 600 = 20 600. Juste valeur à la clôture = 8 000 x 2,80 = 22 400. Gain en OCI = 22 400 - 20 600 = 1 800 $.",
+    "question_fr": "Hobb Co achète 8 000 actions d'une société cotée à 2,50 $ pièce, avec 600 $ de frais de transaction. Elle exerce l'option irrévocable de les évaluer à la juste valeur par autres éléments du résultat global (FVOCI). À la clôture, le cours est de 2,80 $.\n\nQuel gain (en $) est comptabilisé en autres éléments du résultat global sur l'exercice ?",
+    "trap": "Ignorer les frais capitalisés (gain de 2 400 $) ou passer le gain en résultat."
+  },
+  {
+    "id": "f2-ch03-014",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Classification of debt assets",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An entity holds a bond to collect its contractual cash flows to maturity. The cash flows are solely payments of principal and interest. How should the bond be measured?",
+    "options": [
+      "Fair value through profit or loss",
+      "Fair value through other comprehensive income",
+      "Amortised cost",
+      "Cost less impairment, with no interest recognised"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Hold-to-collect business model plus the solely-payments-of-principal-and-interest test gives amortised cost. FVOCI applies if the model is to both collect and sell.",
+    "explanation_fr": "Un modèle économique « détenir pour percevoir les flux » plus le test des flux de principal et d'intérêts uniquement donne le coût amorti. Le FVOCI s'applique si le modèle est de percevoir et de vendre.",
+    "question_fr": "Une entité détient une obligation pour en percevoir les flux contractuels jusqu'à l'échéance. Ces flux sont uniquement du principal et des intérêts. Comment l'obligation doit-elle être évaluée ?",
+    "options_fr": [
+      "Juste valeur par résultat",
+      "Juste valeur par autres éléments du résultat global",
+      "Coût amorti",
+      "Coût diminué des dépréciations, sans comptabiliser d'intérêts"
+    ],
+    "trap": "Retenir la juste valeur parce que l'obligation est cotée."
+  },
+  {
+    "id": "f2-ch03-015",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Classification of debt assets",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Alta Co invests in a convertible bond issued by another company. The bond pays a below-market coupon in exchange for the conversion option. Alta intends to hold it to maturity. How is the bond measured?",
+    "options": [
+      "Amortised cost, because the business model is to hold",
+      "Fair value through profit or loss, because the cash flows are not solely principal and interest",
+      "Fair value through OCI, because it is convertible",
+      "It is not recognised until converted"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The conversion option means part of the return is not principal and interest, so the contractual cash flow test fails. The default category, FVPL, applies whatever the business model.",
+    "explanation_fr": "L'option de conversion signifie qu'une partie du rendement n'est pas du principal ni des intérêts : le test des flux contractuels échoue. La catégorie par défaut, FVPL, s'applique quel que soit le modèle économique.",
+    "question_fr": "Alta Co investit dans une obligation convertible émise par une autre société. L'obligation verse un coupon inférieur au marché en contrepartie de l'option de conversion. Alta compte la conserver jusqu'à l'échéance. Comment est-elle évaluée ?",
+    "options_fr": [
+      "Coût amorti, car le modèle est de détenir",
+      "Juste valeur par résultat, car les flux ne sont pas uniquement du principal et des intérêts",
+      "Juste valeur par OCI, car elle est convertible",
+      "Elle n'est pas comptabilisée avant conversion"
+    ],
+    "trap": "Ne regarder que le modèle économique et oublier le test des flux contractuels."
+  },
+  {
+    "id": "f2-ch03-016",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Debt financial assets at amortised cost",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Sela Co buys $40,000 of 5% bonds at par on 1 January 20X1 and plans to hold them to maturity. The effective rate is 7%, and interest is received annually in arrears.\n\nWhat is the carrying amount of the bonds at 31 December 20X1 (in $)?",
+    "answer": [
+      40800
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Finance income = 40,000 x 7% = 2,800. Cash received = 5% x 40,000 = 2,000. Closing carrying amount = 40,000 + 2,800 - 2,000 = $40,800.",
+    "explanation_fr": "Produit financier = 40 000 x 7 % = 2 800. Encaissement = 5 % x 40 000 = 2 000. Valeur comptable finale = 40 000 + 2 800 - 2 000 = 40 800 $.",
+    "question_fr": "Sela Co achète au pair 40 000 $ d'obligations à 5 % le 1er janvier 20X1 et prévoit de les conserver jusqu'à l'échéance. Le taux effectif est de 7 %, et les intérêts sont perçus annuellement à terme échu.\n\nQuelle est la valeur comptable des obligations au 31 décembre 20X1 (en $) ?",
+    "trap": "Utiliser 5 % : l'actif resterait à 40 000 $."
+  },
+  {
+    "id": "f2-ch03-017",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Debt assets at FVOCI",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "For a debt financial asset measured at fair value through OCI, which statement is correct?",
+    "options": [
+      "Interest income is based on fair value and recognised in OCI",
+      "Interest income is calculated as for amortised cost, and fair value changes go to OCI",
+      "Fair value changes go to profit or loss",
+      "No interest income is recognised"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The effective interest income is taken to profit or loss exactly as under amortised cost. Only the remeasurement to fair value goes through OCI.",
+    "explanation_fr": "Le produit d'intérêt effectif va en résultat exactement comme au coût amorti. Seule la réévaluation à la juste valeur passe par l'OCI.",
+    "question_fr": "Pour un actif financier de dette évalué à la juste valeur par OCI, quelle affirmation est exacte ?",
+    "options_fr": [
+      "Les produits d'intérêts reposent sur la juste valeur et vont en OCI",
+      "Les produits d'intérêts sont calculés comme au coût amorti, et les variations de juste valeur vont en OCI",
+      "Les variations de juste valeur vont en résultat",
+      "Aucun produit d'intérêts n'est comptabilisé"
+    ],
+    "trap": "Croire que la juste valeur modifie le produit d'intérêts."
+  },
+  {
+    "id": "f2-ch03-018",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Derivatives",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 December 20X1 Marlo Co enters into a forward contract at nil cost to buy 10,000 tonnes of a commodity at $50 per tonne on 31 March 20X2. It does not intend to take delivery. At 31 December 20X1 the forward price for the same delivery date is $54 per tonne.\n\nWhat gain (in $) is recognised in profit or loss for the year ended 31 December 20X1?",
+    "answer": [
+      40000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "A derivative is measured at fair value through profit or loss. Value = 10,000 x (54 - 50) = 40,000. Dr Derivative asset 40,000 / Cr Profit or loss 40,000. At inception the fair value is nil, so nothing was recognised then.",
+    "explanation_fr": "Un dérivé est évalué à la juste valeur par résultat. Valeur = 10 000 x (54 - 50) = 40 000. Dr Dérivé actif 40 000 / Cr Résultat 40 000. À l'origine, la juste valeur est nulle : rien n'est comptabilisé.",
+    "question_fr": "Le 1er décembre 20X1, Marlo Co conclut sans coût un contrat à terme pour acheter 10 000 tonnes d'une matière première à 50 $ la tonne le 31 mars 20X2. Elle n'a pas l'intention de prendre livraison. Au 31 décembre 20X1, le cours à terme pour la même échéance est de 54 $ la tonne.\n\nQuel gain (en $) est comptabilisé en résultat pour l'exercice clos le 31 décembre 20X1 ?",
+    "trap": "Attendre la livraison pour comptabiliser le gain."
+  },
+  {
+    "id": "f2-ch03-019",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Derivatives",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Opal Co pays $0.80 per option for 20,000 call options over another company's shares. At the reporting date each option has a fair value of $1.15. The options are held as derivatives.\n\nWhat gain (in $) is recognised in profit or loss for the year, after recording the initial cost?",
+    "answer": [
+      7000
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Initial: Dr Derivative asset 16,000 / Cr Cash 16,000 (20,000 x 0.80). Year end fair value = 20,000 x 1.15 = 23,000. Gain = 23,000 - 16,000 = $7,000 to profit or loss.",
+    "explanation_fr": "Initial : Dr Dérivé actif 16 000 / Cr Banque 16 000 (20 000 x 0,80). Juste valeur à la clôture = 20 000 x 1,15 = 23 000. Gain = 23 000 - 16 000 = 7 000 $ en résultat.",
+    "question_fr": "Opal Co paie 0,80 $ par option pour 20 000 options d'achat (call options) sur les actions d'une autre société. À la date de clôture, chaque option a une juste valeur de 1,15 $. Les options sont détenues comme dérivés.\n\nQuel gain (en $) est comptabilisé en résultat sur l'exercice, après enregistrement du coût initial ?",
+    "trap": "Prendre 23 000 $ comme gain, sans déduire le coût d'acquisition."
+  },
+  {
+    "id": "f2-ch03-020",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Derivatives",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following are characteristics of a derivative financial instrument?",
+    "options": [
+      "Its value changes in response to an underlying item such as a price or rate",
+      "It requires a large initial investment equal to the underlying exposure",
+      "It is settled at a future date",
+      "It always gives the holder voting rights"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation_en": "A derivative derives its value from an underlying, needs little or no initial investment, and settles in the future. Large exposure with small outlay is why derivatives can produce large losses.",
+    "explanation_fr": "Un dérivé tire sa valeur d'un sous-jacent, exige peu ou pas d'investissement initial et se dénoue à une date future. Une grande exposition pour un faible décaissement explique les pertes potentiellement élevées.",
+    "question_fr": "Lesquelles des caractéristiques suivantes sont celles d'un instrument financier dérivé (deux réponses) ?",
+    "options_fr": [
+      "Sa valeur varie en fonction d'un sous-jacent tel qu'un prix ou un taux",
+      "Elle exige un investissement initial important égal à l'exposition sous-jacente",
+      "Il est réglé à une date future",
+      "Il donne toujours des droits de vote au détenteur"
+    ],
+    "trap": "Penser qu'un dérivé exige un investissement initial élevé."
+  },
+  {
+    "id": "f2-ch03-021",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Measurement rules",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "After initial recognition, an entity's own issued ordinary shares are remeasured to fair value at each reporting date.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Issued equity instruments are not remeasured. They stay at the amount originally recognised, whatever the market price does.",
+    "explanation_fr": "Les instruments de capitaux propres émis ne sont pas réévalués. Ils restent au montant initial, quelle que soit l'évolution du cours.",
+    "question_fr": "Après la comptabilisation initiale, les actions ordinaires émises par l'entité sont réévaluées à leur juste valeur à chaque date de clôture.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "trap": "Confondre les actions émises (non réévaluées) et les actions détenues en placement (réévaluées)."
+  },
+  {
+    "id": "f2-ch03-022",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Offsetting",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Under IAS 32, when may a financial asset and a financial liability be offset in the statement of financial position?",
+    "options": [
+      "Whenever they are with the same counterparty",
+      "When there is a legally enforceable right of set-off and an intention to settle net or simultaneously",
+      "Whenever the amounts are equal",
+      "Whenever the entity expects to settle within 12 months"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Offsetting is allowed only in very limited circumstances: an enforceable legal right to set off AND an intention to settle net or realise the asset and settle the liability together.",
+    "explanation_fr": "La compensation n'est admise que dans des cas très limités : droit juridiquement exécutoire de compensation ET intention de régler net ou de réaliser l'actif et régler le passif simultanément.",
+    "question_fr": "Selon IAS 32, quand un actif financier et un passif financier peuvent-ils être compensés dans l'état de la situation financière ?",
+    "options_fr": [
+      "Dès qu'ils concernent la même contrepartie",
+      "Lorsqu'il existe un droit juridiquement exécutoire de compensation et l'intention de régler net ou simultanément",
+      "Dès que les montants sont égaux",
+      "Dès que l'entité prévoit un règlement sous 12 mois"
+    ],
+    "trap": "Compenser dès qu'il y a la même contrepartie, sans droit exécutoire."
+  },
+  {
+    "id": "f2-ch03-023",
+    "subject": "F2",
+    "chapter": 3,
+    "section": "B",
+    "topic": "Transaction costs",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "How are directly attributable transaction costs treated when a financial liability is classified at fair value through profit or loss?",
+    "options": [
+      "Deducted from the liability",
+      "Added to the liability",
+      "Expensed immediately in profit or loss",
+      "Charged directly to equity"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "For FVPL items, transaction costs are expensed immediately. For amortised cost liabilities they are deducted from the carrying amount and spread through the effective interest rate.",
+    "explanation_fr": "Pour les éléments FVPL, les frais de transaction sont immédiatement passés en charges. Pour les passifs au coût amorti, ils sont déduits de la valeur comptable et étalés via le taux effectif.",
+    "question_fr": "Comment les frais de transaction directement attribuables sont-ils traités lorsqu'un passif financier est classé à la juste valeur par résultat ?",
+    "options_fr": [
+      "Déduits du passif",
+      "Ajoutés au passif",
+      "Passés immédiatement en charges au résultat",
+      "Imputés directement sur les capitaux propres"
+    ],
+    "trap": "Déduire du passif comme pour le coût amorti."
+  }
+]

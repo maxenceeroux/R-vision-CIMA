@@ -1,0 +1,1197 @@
+{
+  "subject": "P2",
+  "chapter": 7,
+  "section": "B",
+  "title": "The pricing decision",
+  "title_fr": "La décision de prix",
+  "lessons": [
+    {
+      "id": "p2-ch07-l1",
+      "title": "Price elasticity in 5 minutes",
+      "title_fr": "L'élasticité-prix en 5 minutes",
+      "objective_fr": "Calculer l'élasticité-prix (PED) et prévoir l'effet d'un changement de prix sur le chiffre d'affaires.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A shop raises a price by 10%. Quantity sold falls by 20%.\nWhat is the price elasticity of demand (ignore the sign)?",
+          "question_fr": "Un magasin augmente un prix de 10 %. Les quantités vendues baissent de 20 %.\nQuelle est l'élasticité-prix de la demande (ignorer le signe) ?",
+          "answer": [
+            2
+          ],
+          "tolerance": 0,
+          "unit": "",
+          "explanation_en": "PED = 20% / 10% = 2. Quantity reacts twice as much as price.",
+          "explanation_fr": "PED = 20 % / 10 % = 2. La quantité réagit deux fois plus que le prix."
+        },
+        {
+          "type": "concept",
+          "title": "What PED measures",
+          "title_fr": "Ce que mesure la PED",
+          "body_md": "**Price elasticity of demand (PED)** = % change in quantity demanded ÷ % change in price. Ignore the sign.\n\n- PED > 1: **elastic**. Customers react strongly. A price cut raises revenue.\n- PED < 1: **inelastic**. Customers barely react. A price rise raises revenue.\n- PED = 1: revenue does not change.",
+          "body_fr_md": "**PED** = variation en % de la quantité demandée ÷ variation en % du prix, sans le signe.\n\n- PED > 1 : **élastique**. Les clients réagissent fort. Baisser le prix augmente le chiffre d'affaires.\n- PED < 1 : **inélastique**. Ils réagissent peu. Monter le prix augmente le chiffre d'affaires.\n- PED = 1 : le chiffre d'affaires ne bouge pas.",
+          "key_terms": [
+            {
+              "en": "price elasticity of demand",
+              "fr": "élasticité-prix de la demande"
+            },
+            {
+              "en": "elastic / inelastic",
+              "fr": "élastique / inélastique"
+            }
+          ],
+          "analogy_fr": "Le prix du sel double : vous en achetez à peu près autant (inélastique). Les vacances en avion doublent : beaucoup renoncent (élastique)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Demand for a product is elastic (PED = 1.8). The firm wants more revenue. What should it do?",
+          "question_fr": "La demande d'un produit est élastique (PED = 1,8). L'entreprise veut plus de chiffre d'affaires. Que doit-elle faire ?",
+          "options": [
+            "Cut the price",
+            "Raise the price",
+            "Keep the price unchanged",
+            "Nothing can be said"
+          ],
+          "options_fr": [
+            "Baisser le prix",
+            "Augmenter le prix",
+            "Garder le prix",
+            "On ne peut rien dire"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Elastic: the quantity gain outweighs the lower price, so revenue rises.",
+          "explanation_fr": "Élastique : le gain en quantité compense la baisse de prix, donc le chiffre d'affaires monte."
+        },
+        {
+          "type": "worked",
+          "title": "PED and revenue: watch",
+          "title_fr": "PED et chiffre d'affaires : observez",
+          "context_md": "A candle sells 1,000 units a month at $20. The price rises to $22 and sales fall to 850 units.",
+          "context_fr_md": "Une bougie se vend à 1 000 unités par mois à 20 $. Le prix passe à 22 $ et les ventes tombent à 850 unités.",
+          "rows": [
+            {
+              "label": "% change in quantity",
+              "label_fr": "Variation de la quantité",
+              "formula": "(850 - 1,000) / 1,000",
+              "value": 15,
+              "unit": "%",
+              "explain_fr": "150 unités perdues sur 1 000 : 15 % (signe ignoré).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "% change in price",
+              "label_fr": "Variation du prix",
+              "formula": "(22 - 20) / 20",
+              "value": 10,
+              "unit": "%",
+              "explain_fr": "2 $ sur 20 $ : 10 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PED",
+              "label_fr": "PED",
+              "formula": "15 / 10",
+              "value": 1.5,
+              "unit": "",
+              "explain_fr": "15 / 10 = 1,5 > 1 : élastique.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Revenue before",
+              "label_fr": "CA avant",
+              "formula": "20 x 1,000",
+              "value": 20000,
+              "unit": "$",
+              "explain_fr": "Prix x quantité.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Revenue after",
+              "label_fr": "CA après",
+              "formula": "22 x 850",
+              "value": 18700,
+              "unit": "$",
+              "explain_fr": "Prix x quantité.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Change in revenue",
+              "label_fr": "Variation du CA",
+              "formula": "18,700 - 20,000",
+              "value": -1300,
+              "unit": "$",
+              "explain_fr": "Élastique + hausse de prix = le CA baisse.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "PED and revenue: your turn",
+          "title_fr": "PED et chiffre d'affaires : à vous",
+          "context_md": "A notebook sells 2,000 units at $5.00. The price falls to $4.50 and sales rise to 2,300 units.",
+          "context_fr_md": "Un cahier se vend à 2 000 unités à 5,00 $. Le prix baisse à 4,50 $ et les ventes montent à 2 300 unités.",
+          "rows": [
+            {
+              "label": "% change in quantity",
+              "label_fr": "Variation de la quantité",
+              "formula": "300 / 2,000",
+              "value": 15,
+              "unit": "%",
+              "explain_fr": "15 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "% change in price",
+              "label_fr": "Variation du prix",
+              "formula": "0.50 / 5.00",
+              "value": 10,
+              "unit": "%",
+              "explain_fr": "10 % (signe ignoré).",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PED",
+              "label_fr": "PED",
+              "formula": "15 / 10",
+              "value": 1.5,
+              "unit": "",
+              "explain_fr": "15 / 10 = 1,5.",
+              "blank": true,
+              "tolerance": 0.01
+            },
+            {
+              "label": "Revenue before",
+              "label_fr": "CA avant",
+              "formula": "5.00 x 2,000",
+              "value": 10000,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Revenue after",
+              "label_fr": "CA après",
+              "formula": "4.50 x 2,300",
+              "value": 10350,
+              "unit": "$",
+              "explain_fr": "4,50 x 2 300.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Change in revenue",
+              "label_fr": "Variation du CA",
+              "formula": "10,350 - 10,000",
+              "value": 350,
+              "unit": "$",
+              "explain_fr": "Élastique + baisse de prix = le CA monte.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "What makes demand inelastic",
+          "title_fr": "Ce qui rend la demande inélastique",
+          "body_md": "Demand is **more inelastic** when:\n\n- there are few close substitutes\n- the market is defined broadly (\"drinks\", not one brand)\n- the product is a small part of the budget or a necessity\n- buyers have poor price information\n- brand loyalty is strong\n\nA straight demand line has constant slope but elasticity still changes from point to point.",
+          "body_fr_md": "La demande est **plus inélastique** quand :\n\n- il y a peu de substituts proches\n- le marché est défini largement (« boissons », pas une marque)\n- le produit pèse peu dans le budget ou est de première nécessité\n- les acheteurs connaissent mal les prix\n- la fidélité à la marque est forte\n\nUne droite de demande a une pente constante, mais l'élasticité change à chaque point.",
+          "key_terms": [
+            {
+              "en": "substitute",
+              "fr": "substitut"
+            },
+            {
+              "en": "brand loyalty",
+              "fr": "fidélité à la marque"
+            }
+          ],
+          "analogy_fr": "Votre café préféré dans la seule boulangerie du village : vous le payez, même plus cher."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO factors make demand more inelastic?",
+          "question_fr": "Quels DEUX facteurs rendent la demande plus inélastique ?",
+          "options": [
+            "Many close substitutes",
+            "Strong brand loyalty",
+            "Buyers compare prices instantly online",
+            "Few alternatives exist"
+          ],
+          "options_fr": [
+            "Beaucoup de substituts proches",
+            "Forte fidélité à la marque",
+            "Les acheteurs comparent les prix instantanément en ligne",
+            "Peu d'alternatives existent"
+          ],
+          "answer": [
+            1,
+            3
+          ],
+          "explanation_en": "Loyalty and few alternatives reduce the reaction to a price rise. The other two make buyers switch easily.",
+          "explanation_fr": "La fidélité et le peu d'alternatives réduisent la réaction à une hausse. Les deux autres facilitent le changement de fournisseur."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at a regional bakery chain. The sales team knows that PED for its bread is about 0.6. The board proposes a 10% price rise.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion dans une chaîne de boulangeries. L'équipe commerciale estime la PED du pain à 0,6. La direction propose une hausse de prix de 10 %.",
+          "qtype": "numeric",
+          "question": "Quantity falls by 0.6 x 10% = 6%. By what percentage does revenue change? (1.10 x 0.94 = 1.034)",
+          "question_fr": "La quantité baisse de 0,6 x 10 % = 6 %. De quel pourcentage varie le chiffre d'affaires ? (1,10 x 0,94 = 1,034)",
+          "answer": [
+            3.4
+          ],
+          "tolerance": 0.05,
+          "unit": "%",
+          "explanation_en": "New revenue = 110% x 94% = 103.4% of the old. Revenue rises 3.4% because demand is inelastic.",
+          "explanation_fr": "Nouveau CA = 110 % x 94 % = 103,4 % de l'ancien : +3,4 %, car la demande est inélastique."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "PED = % change in quantity / % change in price (sign ignored).",
+            "PED > 1: cut price to raise revenue. PED < 1: raise price.",
+            "Substitutes, loyalty, budget share and information drive elasticity.",
+            "Elasticity differs at every point of a straight demand line."
+          ],
+          "bullets_fr": [
+            "PED = variation % quantité / variation % prix (signe ignoré).",
+            "PED > 1 : baisser le prix augmente le CA. PED < 1 : le monter.",
+            "Substituts, fidélité, part du budget et information déterminent l'élasticité.",
+            "L'élasticité diffère en chaque point d'une droite de demande."
+          ],
+          "trap_fr": "Ne pas inverser le numérateur et le dénominateur : on divise la variation de la QUANTITÉ par celle du PRIX."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Price is cut from $50 to $45. Quantity rises from 400 to 480 units. What is the PED (ignore the sign)?",
+              "question_fr": "Le prix baisse de 50 $ à 45 $. La quantité passe de 400 à 480 unités. Quelle est la PED (signe ignoré) ?",
+              "answer": [
+                2
+              ],
+              "tolerance": 0.01,
+              "unit": "",
+              "explanation_en": "Quantity +80/400 = 20%. Price -5/50 = 10%. PED = 20/10 = 2.",
+              "explanation_fr": "Quantité +20 %, prix -10 % : PED = 2."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A firm with PED = 0.4 raises its price. What happens to revenue?",
+              "question_fr": "Une entreprise dont la PED est de 0,4 augmente son prix. Que devient le chiffre d'affaires ?",
+              "options": [
+                "It rises",
+                "It falls",
+                "It stays the same",
+                "It cannot be known"
+              ],
+              "options_fr": [
+                "Il augmente",
+                "Il baisse",
+                "Il reste identique",
+                "On ne peut pas le savoir"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Inelastic demand: the % loss in quantity is smaller than the % gain in price.",
+              "explanation_fr": "Demande inélastique : la perte de quantité en % est inférieure au gain de prix en %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "On a straight-line demand curve, the elasticity is the same at every point.",
+              "question_fr": "Sur une droite de demande, l'élasticité est la même en chaque point.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The slope is constant but elasticity changes: a given $ change is a bigger % at low prices.",
+              "explanation_fr": "La pente est constante, mais pas l'élasticité : un même écart en $ pèse plus en % quand le prix est bas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch07-l2",
+      "title": "Finding the best price: MR = MC",
+      "title_fr": "Trouver le meilleur prix : RM = CM",
+      "objective_fr": "Établir la droite de demande et trouver le prix qui maximise le profit.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Demand is P = 50 - 0.01Q. What is the marginal revenue (MR) line?",
+          "question_fr": "La demande est P = 50 - 0,01Q. Quelle est la droite de recette marginale (MR) ?",
+          "options": [
+            "MR = 50 - 0.02Q",
+            "MR = 50 - 0.01Q",
+            "MR = 25 - 0.01Q",
+            "MR = 50"
+          ],
+          "options_fr": [
+            "MR = 50 - 0,02Q",
+            "MR = 50 - 0,01Q",
+            "MR = 25 - 0,01Q",
+            "MR = 50"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "MR has the same intercept but twice the slope: MR = a - 2bQ.",
+          "explanation_fr": "MR a la même ordonnée à l'origine mais une pente double : MR = a - 2bQ."
+        },
+        {
+          "type": "concept",
+          "title": "Building the demand line",
+          "title_fr": "Construire la droite de demande",
+          "body_md": "The demand line is **P = a - bQ**.\n\n- **b** = change in price ÷ change in quantity (per unit)\n- **a** = price when Q = 0, found as a = P + bQ at any known point\n\nExample: 1,000 units at $30, and each $1 rise loses 50 units. Then b = 1/50 = 0.02 and a = 30 + 0.02 x 1,000 = 50.",
+          "body_fr_md": "La droite de demande est **P = a - bQ**.\n\n- **b** = variation du prix ÷ variation de la quantité\n- **a** = prix quand Q = 0, soit a = P + bQ en un point connu\n\nExemple : 1 000 unités à 30 $, et chaque hausse de 1 $ fait perdre 50 unités. Alors b = 1/50 = 0,02 et a = 30 + 0,02 x 1 000 = 50.",
+          "key_terms": [
+            {
+              "en": "intercept",
+              "fr": "ordonnée à l'origine"
+            },
+            {
+              "en": "slope",
+              "fr": "pente"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "1,500 units sell at $40. Each $1 rise loses 100 units. What is a in P = a - bQ?",
+          "question_fr": "1 500 unités se vendent à 40 $. Chaque hausse de 1 $ fait perdre 100 unités. Quelle est la valeur de a dans P = a - bQ ?",
+          "answer": [
+            55
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "b = 1/100 = 0.01. a = 40 + 0.01 x 1,500 = 55.",
+          "explanation_fr": "b = 1/100 = 0,01. a = 40 + 0,01 x 1 500 = 55."
+        },
+        {
+          "type": "worked",
+          "title": "Optimal price: watch",
+          "title_fr": "Prix optimal : observez",
+          "context_md": "Demand is 4,000 units at $25. Each $1 price rise loses 200 units. Variable cost is $9 per unit.",
+          "context_fr_md": "La demande est de 4 000 unités à 25 $. Chaque hausse de 1 $ fait perdre 200 unités. Le coût variable est de 9 $ par unité.",
+          "rows": [
+            {
+              "label": "b",
+              "label_fr": "b",
+              "formula": "1 / 200",
+              "value": 0.005,
+              "unit": "",
+              "explain_fr": "Variation de prix / variation de quantité.",
+              "blank": false,
+              "tolerance": 0.0001
+            },
+            {
+              "label": "a",
+              "label_fr": "a",
+              "formula": "25 + 0.005 x 4,000",
+              "value": 45,
+              "unit": "$",
+              "explain_fr": "Prix pour Q = 0.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "MR = MC, so Q",
+              "label_fr": "RM = CM, donc Q",
+              "formula": "(45 - 9) / (2 x 0.005)",
+              "value": 3600,
+              "unit": "units",
+              "explain_fr": "45 - 0,01Q = 9, donc Q = 36 / 0,01.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Price",
+              "label_fr": "Prix",
+              "formula": "45 - 0.005 x 3,600",
+              "value": 27,
+              "unit": "$",
+              "explain_fr": "On remplace Q dans la droite de demande, pas dans MR.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Contribution",
+              "label_fr": "Contribution",
+              "formula": "(27 - 9) x 3,600",
+              "value": 64800,
+              "unit": "$",
+              "explain_fr": "Marge unitaire x quantité.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Optimal price: your turn",
+          "title_fr": "Prix optimal : à vous",
+          "context_md": "Demand is 1,200 units at $60. Each $2 price rise loses 100 units. Variable cost is $20 per unit.",
+          "context_fr_md": "La demande est de 1 200 unités à 60 $. Chaque hausse de 2 $ fait perdre 100 unités. Le coût variable est de 20 $ par unité.",
+          "rows": [
+            {
+              "label": "b",
+              "label_fr": "b",
+              "formula": "2 / 100",
+              "value": 0.02,
+              "unit": "",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0.0001
+            },
+            {
+              "label": "a",
+              "label_fr": "a",
+              "formula": "60 + 0.02 x 1,200",
+              "value": 84,
+              "unit": "$",
+              "explain_fr": "60 + 24.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Q at MR = MC",
+              "label_fr": "Q à RM = CM",
+              "formula": "(84 - 20) / (2 x 0.02)",
+              "value": 1600,
+              "unit": "units",
+              "explain_fr": "84 - 0,04Q = 20.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Price",
+              "label_fr": "Prix",
+              "formula": "84 - 0.02 x 1,600",
+              "value": 52,
+              "unit": "$",
+              "explain_fr": "Dans la droite de demande.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Contribution",
+              "label_fr": "Contribution",
+              "formula": "(52 - 20) x 1,600",
+              "value": 51200,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Why MR = MC",
+          "title_fr": "Pourquoi RM = CM",
+          "body_md": "To sell one more unit, the firm must cut the price on **all** units. So MR falls twice as fast as the price: **MR = a - 2bQ**.\n\nProfit rises while MR > MC and falls once MR < MC. So profit peaks at **MR = MC**. Revenue peaks earlier, at MR = 0.\n\nLimits: the demand line is hard to estimate, MC is rarely constant, and price is not the only driver of demand.",
+          "body_fr_md": "Pour vendre une unité de plus, il faut baisser le prix sur **toutes** les unités. RM baisse donc deux fois plus vite que le prix : **RM = a - 2bQ**.\n\nLe profit monte tant que RM > CM, puis baisse. Il est maximal quand **RM = CM**. Le CA, lui, est maximal plus tôt, à RM = 0.\n\nLimites : droite de demande difficile à estimer, CM rarement constant, le prix n'est pas le seul moteur de la demande.",
+          "key_terms": [
+            {
+              "en": "marginal revenue",
+              "fr": "recette marginale"
+            },
+            {
+              "en": "marginal cost",
+              "fr": "coût marginal"
+            }
+          ],
+          "analogy_fr": "Vous invitez un ami de plus à dîner : tant que son plaisir marginal dépasse le coût du plat, vous continuez."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Total revenue is maximised at the point where MR = MC.",
+          "question_fr": "Le chiffre d'affaires total est maximal au point où RM = CM.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Profit is maximised at MR = MC. Revenue is maximised at MR = 0.",
+          "explanation_fr": "Le profit est maximal à RM = CM. Le CA l'est à RM = 0."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Brew & Co, which sells an iced coffee machine. The demand line is P = 40 - 0.002Q and the variable cost is $10 per unit.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Brew & Co, qui vend une machine à café glacé. La droite de demande est P = 40 - 0,002Q et le coût variable est de 10 $ par unité.",
+          "qtype": "numeric",
+          "question": "What price maximises profit? (MR = 40 - 0.004Q)",
+          "question_fr": "Quel prix maximise le profit ? (RM = 40 - 0,004Q)",
+          "answer": [
+            25
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "MR = MC: 40 - 0.004Q = 10, so Q = 7,500. Price = 40 - 0.002 x 7,500 = $25.",
+          "explanation_fr": "RM = CM : 40 - 0,004Q = 10, donc Q = 7 500. Prix = 40 - 0,002 x 7 500 = 25 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Demand line: P = a - bQ, with b = price change / quantity change.",
+            "MR = a - 2bQ: same intercept, double slope.",
+            "Optimum: MR = MC to find Q, then P from the demand line.",
+            "Limits: estimating demand, non-constant MC, other drivers."
+          ],
+          "bullets_fr": [
+            "Droite de demande : P = a - bQ, b = variation de prix / variation de quantité.",
+            "RM = a - 2bQ : même ordonnée, pente double.",
+            "Optimum : RM = CM donne Q, puis P via la droite de demande.",
+            "Limites : estimer la demande, CM non constant, autres facteurs."
+          ],
+          "trap_fr": "Oublier le 2 dans RM revient à poser P = CM : contribution nulle."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Demand is P = 60 - 0.02Q. What is MR when Q = 500?",
+              "question_fr": "La demande est P = 60 - 0,02Q. Quelle est la RM pour Q = 500 ?",
+              "answer": [
+                40
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "MR = 60 - 0.04 x 500 = 40.",
+              "explanation_fr": "RM = 60 - 0,04 x 500 = 40."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is a limitation of the MR = MC model?",
+              "question_fr": "Quelle est une limite du modèle RM = CM ?",
+              "options": [
+                "The demand curve is hard to estimate",
+                "It ignores variable costs",
+                "It only works for loss-making firms",
+                "It maximises revenue, not profit"
+              ],
+              "options_fr": [
+                "La courbe de demande est difficile à estimer",
+                "Il ignore les coûts variables",
+                "Il ne vaut que pour les entreprises en perte",
+                "Il maximise le CA, pas le profit"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Real firms rarely know their demand curve with precision.",
+              "explanation_fr": "Une entreprise connaît rarement sa courbe de demande avec précision."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A firm sets Q where MR = MC. To find the price it should:",
+              "question_fr": "Une entreprise fixe Q là où RM = CM. Pour le prix, elle doit :",
+              "options": [
+                "Use the demand line at that Q",
+                "Use MR at that Q",
+                "Set price = MC",
+                "Add a mark-up to MC"
+              ],
+              "options_fr": [
+                "Lire la droite de demande à ce Q",
+                "Lire RM à ce Q",
+                "Poser prix = CM",
+                "Ajouter une marge au CM"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "MR gives the quantity; the price customers will pay at that quantity comes from the demand line.",
+              "explanation_fr": "RM donne la quantité ; le prix acceptable à cette quantité vient de la droite de demande."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch07-l3",
+      "title": "Cost-plus pricing: mark-up or margin?",
+      "title_fr": "Prix de revient majoré : taux de marque ou de marge ?",
+      "objective_fr": "Fixer un prix par la méthode du coût majoré et distinguer mark-up et margin.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A product costs $80. The firm wants a 20% margin on the selling price. What is the selling price?",
+          "question_fr": "Un produit coûte 80 $. L'entreprise veut une marge de 20 % sur le prix de vente. Quel est le prix de vente ?",
+          "answer": [
+            100
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Price = cost / (1 - 0.20) = 80 / 0.8 = $100. A 20% mark-up would give only $96.",
+          "explanation_fr": "Prix = coût / (1 - 0,20) = 80 / 0,8 = 100 $. Un taux de marque de 20 % sur coût donnerait 96 $."
+        },
+        {
+          "type": "concept",
+          "title": "Two cost-plus methods",
+          "title_fr": "Deux méthodes de coût majoré",
+          "body_md": "**Full cost-plus**: full cost (variable + absorbed fixed) plus a percentage. It covers fixed costs, but it is circular: unit cost depends on volume, and volume depends on price.\n\n**Marginal cost-plus**: variable cost plus a percentage. Good for one-off orders or spare capacity, but it can fail to cover fixed costs.\n\nBoth ignore demand.",
+          "body_fr_md": "**Coût complet majoré** : coût complet (variable + charges fixes imputées) plus un pourcentage. Il couvre les charges fixes, mais il est circulaire : le coût unitaire dépend du volume, qui dépend du prix.\n\n**Coût marginal majoré** : coût variable plus un pourcentage. Utile pour une commande ponctuelle ou en capacité libre, mais peut ne pas couvrir les charges fixes.\n\nLes deux ignorent la demande.",
+          "key_terms": [
+            {
+              "en": "full cost-plus",
+              "fr": "coût complet majoré"
+            },
+            {
+              "en": "absorbed fixed cost",
+              "fr": "charge fixe imputée"
+            }
+          ],
+          "analogy_fr": "Le restaurateur qui double le prix d'achat des ingrédients : simple, mais il ne regarde pas ce que le client accepte de payer."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Why is full cost-plus pricing 'circular'?",
+          "question_fr": "Pourquoi le coût complet majoré est-il « circulaire » ?",
+          "options": [
+            "Unit cost needs a volume, which depends on the price",
+            "It uses a circle of competitors",
+            "It ignores variable cost",
+            "It is used only once a year"
+          ],
+          "options_fr": [
+            "Le coût unitaire demande un volume, qui dépend du prix",
+            "Il s'appuie sur un cercle de concurrents",
+            "Il ignore le coût variable",
+            "Il n'est utilisé qu'une fois par an"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Fixed cost per unit = fixed cost / volume, and volume depends on the price chosen.",
+          "explanation_fr": "Charge fixe par unité = charges fixes / volume, et le volume dépend du prix choisi."
+        },
+        {
+          "type": "worked",
+          "title": "Full cost-plus: watch",
+          "title_fr": "Coût complet majoré : observez",
+          "context_md": "Variable cost is $12 per unit. Fixed overheads are $60,000, spread over 5,000 units. Compare a 30% mark-up on cost and a 20% margin on price.",
+          "context_fr_md": "Le coût variable est de 12 $ par unité. Les charges fixes sont de 60 000 $, réparties sur 5 000 unités. L'entreprise ajoute 30 % sur coût, ou bien une marge de 20 % sur le prix.",
+          "rows": [
+            {
+              "label": "Fixed cost per unit",
+              "label_fr": "Charge fixe unitaire",
+              "formula": "60,000 / 5,000",
+              "value": 12,
+              "unit": "$",
+              "explain_fr": "Charges fixes / volume.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Full cost per unit",
+              "label_fr": "Coût complet unitaire",
+              "formula": "12 + 12",
+              "value": 24,
+              "unit": "$",
+              "explain_fr": "Variable + fixe.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Price with 30% mark-up",
+              "label_fr": "Prix avec 30 % sur coût",
+              "formula": "24 x 1.30",
+              "value": 31.2,
+              "unit": "$",
+              "explain_fr": "Mark-up : coût x (1 + m).",
+              "blank": false,
+              "tolerance": 0.01
+            },
+            {
+              "label": "Price with 20% margin",
+              "label_fr": "Prix avec 20 % de marge",
+              "formula": "24 / (1 - 0.20)",
+              "value": 30,
+              "unit": "$",
+              "explain_fr": "Margin : coût / (1 - marge).",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Full cost-plus: your turn",
+          "title_fr": "Coût complet majoré : à vous",
+          "context_md": "Variable cost is $18 per unit. Fixed overheads are $90,000 over 6,000 units. Compare a 40% mark-up on cost and a 40% margin on price.",
+          "context_fr_md": "Coût variable de 18 $ par unité. Charges fixes de 90 000 $ sur 6 000 unités. Comparez 40 % sur coût et 40 % de marge sur prix.",
+          "rows": [
+            {
+              "label": "Fixed cost per unit",
+              "label_fr": "Charge fixe unitaire",
+              "formula": "90,000 / 6,000",
+              "value": 15,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Full cost per unit",
+              "label_fr": "Coût complet unitaire",
+              "formula": "18 + 15",
+              "value": 33,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Price with 40% mark-up",
+              "label_fr": "Prix avec 40 % sur coût",
+              "formula": "33 x 1.40",
+              "value": 46.2,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0.01
+            },
+            {
+              "label": "Price with 40% margin",
+              "label_fr": "Prix avec 40 % de marge",
+              "formula": "33 / (1 - 0.40)",
+              "value": 55,
+              "unit": "$",
+              "explain_fr": "33 / 0,6.",
+              "blank": true,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Mark-up vs margin",
+          "title_fr": "Mark-up et margin",
+          "body_md": "- **Mark-up** is a % of **cost**: price = cost x (1 + m).\n- **Margin** is a % of **price**: price = cost / (1 - margin).\n\nFor the same percentage, the margin gives the higher price. A 25% mark-up equals a 20% margin, because 0.25 / 1.25 = 0.20.\n\nRead the question carefully: the exam uses both words on purpose.",
+          "body_fr_md": "- **Mark-up** = % du **coût** : prix = coût x (1 + m).\n- **Margin** = % du **prix** : prix = coût / (1 - marge).\n\nÀ pourcentage égal, la marge donne le prix le plus élevé. Un mark-up de 25 % équivaut à une marge de 20 %, car 0,25 / 1,25 = 0,20.\n\nLisez bien l'énoncé : l'examen emploie les deux mots exprès.",
+          "key_terms": [
+            {
+              "en": "mark-up",
+              "fr": "taux de marque sur coût"
+            },
+            {
+              "en": "margin",
+              "fr": "taux de marge sur prix"
+            }
+          ],
+          "analogy_fr": "Une veste achetée 60 € et revendue 80 € : +33 % sur le coût, mais 25 % du prix."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A product costs $45. The firm wants a 25% margin on price. What is the price?",
+          "question_fr": "Un produit coûte 45 $. L'entreprise veut 25 % de marge sur le prix. Quel est le prix ?",
+          "answer": [
+            60
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "45 / (1 - 0.25) = 45 / 0.75 = 60.",
+          "explanation_fr": "45 / (1 - 0,25) = 45 / 0,75 = 60."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at a furniture workshop with spare capacity. A hotel offers $14 per chair for a one-off order of 2,000 chairs. The variable cost is $10 per chair. The usual full cost is $18 (including $8 of absorbed fixed cost), so the sales manager wants to refuse.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion dans un atelier de meubles avec de la capacité libre. Un hôtel propose 14 $ par chaise pour une commande unique de 2 000 chaises. Le coût variable est de 10 $. Le coût complet habituel est de 18 $ (dont 8 $ de charges fixes imputées) ; le directeur commercial veut refuser.",
+          "qtype": "numeric",
+          "question": "By how much does accepting the order change profit? (fixed costs do not change)",
+          "question_fr": "De combien l'acceptation de la commande modifie-t-elle le profit ? (les charges fixes ne changent pas)",
+          "answer": [
+            8000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Contribution = (14 - 10) x 2,000 = $8,000. The absorbed fixed cost is not extra, so the order adds profit.",
+          "explanation_fr": "Contribution = (14 - 10) x 2 000 = 8 000 $. Les charges fixes imputées ne sont pas supplémentaires : la commande augmente le profit."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Full cost-plus covers fixed costs but is circular and ignores demand.",
+            "Marginal cost-plus suits one-off orders and spare capacity.",
+            "Mark-up: cost x (1 + m). Margin: cost / (1 - margin).",
+            "The same % margin gives a higher price than the same % mark-up."
+          ],
+          "bullets_fr": [
+            "Le coût complet majoré couvre les charges fixes mais est circulaire et ignore la demande.",
+            "Le coût marginal majoré convient aux commandes ponctuelles et à la capacité libre.",
+            "Mark-up : coût x (1 + m). Margin : coût / (1 - marge).",
+            "À % égal, la marge donne un prix plus élevé que le mark-up."
+          ],
+          "trap_fr": "Ne jamais multiplier par (1 + marge) : une marge se calcule sur le prix, donc on divise."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Cost is $72. The firm wants a 20% mark-up on cost. What is the price?",
+              "question_fr": "Le coût est de 72 $. Mark-up de 20 % sur le coût. Quel est le prix ?",
+              "answer": [
+                86.4
+              ],
+              "tolerance": 0.01,
+              "unit": "$",
+              "explanation_en": "72 x 1.20 = 86.40.",
+              "explanation_fr": "72 x 1,20 = 86,40."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A firm uses a 25% mark-up. What margin on price is this?",
+              "question_fr": "Une entreprise applique un mark-up de 25 %. Quelle marge sur le prix cela représente-t-il ?",
+              "options": [
+                "20%",
+                "25%",
+                "33%",
+                "75%"
+              ],
+              "options_fr": [
+                "20 %",
+                "25 %",
+                "33 %",
+                "75 %"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "0.25 / 1.25 = 0.20.",
+              "explanation_fr": "0,25 / 1,25 = 0,20."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which TWO statements about cost-plus pricing are correct?",
+              "question_fr": "Quelles DEUX affirmations sur le prix de revient majoré sont exactes ?",
+              "options": [
+                "It ignores customer demand",
+                "Full cost-plus makes the price independent of volume",
+                "Marginal cost-plus may fail to cover fixed costs",
+                "It always maximises profit"
+              ],
+              "options_fr": [
+                "Il ignore la demande des clients",
+                "Le coût complet rend le prix indépendant du volume",
+                "Le coût marginal majoré peut ne pas couvrir les charges fixes",
+                "Il maximise toujours le profit"
+              ],
+              "answer": [
+                0,
+                2
+              ],
+              "explanation_en": "Cost-plus is simple but demand-blind; marginal cost-plus can under-recover fixed costs.",
+              "explanation_fr": "Méthode simple mais aveugle à la demande ; le coût marginal majoré peut sous-couvrir les charges fixes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch07-l4",
+      "title": "Pricing strategies and the life cycle",
+      "title_fr": "Stratégies de prix et cycle de vie",
+      "objective_fr": "Choisir la stratégie de prix adaptée à la situation et à la phase du cycle de vie.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A firm launches a new, patented gadget that early adopters will pay a lot for. Which pricing fits best?",
+          "question_fr": "Une entreprise lance un gadget breveté que les premiers adopteurs paieront cher. Quel prix convient le mieux ?",
+          "options": [
+            "Market skimming",
+            "Penetration",
+            "Loss leader",
+            "Cost of production only"
+          ],
+          "options_fr": [
+            "Écrémage",
+            "Pénétration",
+            "Produit d'appel",
+            "Coût de production seul"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "New product plus barriers to entry: start high and cut later (skimming).",
+          "explanation_fr": "Produit nouveau avec barrières à l'entrée : commencer haut puis baisser (écrémage)."
+        },
+        {
+          "type": "concept",
+          "title": "Skimming vs penetration",
+          "title_fr": "Écrémage et pénétration",
+          "body_md": "- **Skimming**: high launch price, lowered over time. Fits new products, barriers to entry, buyers who value novelty. The price is temporary.\n- **Penetration**: low launch price to win share fast. Fits elastic demand, economies of scale, and a wish to deter entrants.\n- **Premium**: a price kept permanently above rivals, backed by quality or brand.",
+          "body_fr_md": "- **Écrémage** : prix de lancement élevé, baissé ensuite. Pour produits nouveaux, barrières à l'entrée, acheteurs sensibles à la nouveauté. Le prix est temporaire.\n- **Pénétration** : prix bas au lancement pour gagner vite des parts. Pour demande élastique, économies d'échelle, volonté de décourager les entrants.\n- **Premium** : prix durablement supérieur aux rivaux, justifié par la qualité ou la marque.",
+          "key_terms": [
+            {
+              "en": "market skimming",
+              "fr": "écrémage"
+            },
+            {
+              "en": "penetration pricing",
+              "fr": "prix de pénétration"
+            }
+          ],
+          "analogy_fr": "Le dernier smartphone : prix fort au début, puis promotions quand le modèle vieillit."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "A premium price is a temporary price that is lowered after the launch period.",
+          "question_fr": "Un prix premium est un prix temporaire baissé après le lancement.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "That describes skimming. A premium price is permanently above rivals.",
+          "explanation_fr": "C'est l'écrémage. Le prix premium reste durablement supérieur à celui des rivaux."
+        },
+        {
+          "type": "concept",
+          "title": "Price discrimination and others",
+          "title_fr": "Discrimination par les prix et autres",
+          "body_md": "**Price discrimination** = different prices for the same product. It needs:\n\n- separate market segments\n- no resale between segments\n- different elasticities in each segment\n\nBases: time, customer type, place, quantity, outlet, version.\n\nOthers: **loss leader** (cheap product to pull in sales of profitable items), **captive products** (cheap printer, costly ink), **bundling**.",
+          "body_fr_md": "**Discrimination par les prix** = prix différents pour un même produit. Il faut :\n\n- des segments de marché séparés\n- pas de revente entre segments\n- des élasticités différentes\n\nCritères : moment, type de client, lieu, quantité, canal, version.\n\nAutres : **produit d'appel** (produit bradé pour attirer vers des produits rentables), **produits captifs** (imprimante bon marché, encre chère), **vente groupée**.",
+          "key_terms": [
+            {
+              "en": "price discrimination",
+              "fr": "discrimination par les prix"
+            },
+            {
+              "en": "loss leader",
+              "fr": "produit d'appel"
+            },
+            {
+              "en": "bundling",
+              "fr": "vente groupée"
+            }
+          ],
+          "analogy_fr": "Le cinéma moins cher le mardi, tarif étudiant, tarif senior : même film, prix différents."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO conditions are needed for price discrimination to work?",
+          "question_fr": "Quelles DEUX conditions sont nécessaires à la discrimination par les prix ?",
+          "options": [
+            "Customers cannot resell between segments",
+            "The same elasticity in every segment",
+            "Separate market segments",
+            "A monopoly on raw materials"
+          ],
+          "options_fr": [
+            "Les clients ne peuvent pas revendre d'un segment à l'autre",
+            "La même élasticité dans chaque segment",
+            "Des segments de marché séparés",
+            "Un monopole sur les matières premières"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation_en": "You need separable segments and no arbitrage. Different elasticities are the reason it pays.",
+          "explanation_fr": "Il faut des segments séparables et pas d'arbitrage. Ce sont les élasticités différentes qui rendent la pratique rentable."
+        },
+        {
+          "type": "concept",
+          "title": "Price over the life cycle",
+          "title_fr": "Le prix au fil du cycle de vie",
+          "body_md": "- **Introduction**: skim or penetrate.\n- **Growth**: usually the most profitable stage. Demand rises and rivals arrive.\n- **Maturity**: differentiate the product to lower elasticity, and avoid price wars.\n- **Decline**: price cuts and price wars are common. Consider harvesting or leaving.\n\nThe right price depends on the stage, not only on cost.",
+          "body_fr_md": "- **Lancement** : écrémage ou pénétration.\n- **Croissance** : phase souvent la plus rentable. La demande monte, les rivaux arrivent.\n- **Maturité** : différencier le produit pour réduire l'élasticité, éviter les guerres de prix.\n- **Déclin** : baisses de prix et guerres de prix fréquentes. Envisager de récolter ou de sortir.\n\nLe bon prix dépend de la phase, pas seulement du coût.",
+          "key_terms": [
+            {
+              "en": "product life cycle",
+              "fr": "cycle de vie du produit"
+            },
+            {
+              "en": "price war",
+              "fr": "guerre des prix"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "In which stage is a firm most likely to differentiate its product so that demand becomes less elastic?",
+          "question_fr": "À quelle phase une entreprise différencie-t-elle surtout son produit pour rendre la demande moins élastique ?",
+          "options": [
+            "Maturity",
+            "Introduction",
+            "Decline",
+            "Pre-launch"
+          ],
+          "options_fr": [
+            "Maturité",
+            "Lancement",
+            "Déclin",
+            "Pré-lancement"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "In a crowded mature market, differentiation protects the price.",
+          "explanation_fr": "Sur un marché mature encombré, la différenciation protège le prix."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at a games publisher. A console will be released next month. A rival will launch a similar console in about 6 months. The market is price sensitive and large volumes cut unit costs sharply.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez un éditeur de jeux. Une console sort le mois prochain. Un rival lancera une console similaire dans environ 6 mois. Le marché est sensible au prix et les gros volumes réduisent fortement le coût unitaire.",
+          "qtype": "mcq",
+          "question": "Which launch strategy is most suitable?",
+          "question_fr": "Quelle stratégie de lancement est la plus adaptée ?",
+          "options": [
+            "Penetration pricing",
+            "Skimming",
+            "Premium pricing",
+            "Loss leader on the console only, with no other sales"
+          ],
+          "options_fr": [
+            "Prix de pénétration",
+            "Écrémage",
+            "Prix premium",
+            "Produit d'appel sans autre vente"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Price-sensitive demand, economies of scale and a coming rival all favour a low launch price to build share and deter entry.",
+          "explanation_fr": "Demande sensible au prix, économies d'échelle et rival imminent : un prix bas gagne des parts et décourage l'entrée."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Skimming: high then lower. Penetration: low to win share. Premium: permanently high.",
+            "Price discrimination needs segments, no resale and different elasticities.",
+            "Loss leaders, captive products and bundles link prices across products.",
+            "Strategy changes with the life-cycle stage."
+          ],
+          "bullets_fr": [
+            "Écrémage : haut puis baisse. Pénétration : bas pour gagner des parts. Premium : durablement haut.",
+            "La discrimination exige segments, pas de revente et élasticités différentes.",
+            "Produit d'appel, produits captifs et ventes groupées relient les prix entre produits.",
+            "La stratégie évolue avec la phase du cycle de vie."
+          ],
+          "trap_fr": "Skimming = temporaire ; premium = permanent. L'examen teste cette confusion."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A cheap razor with expensive blades is an example of:",
+              "question_fr": "Un rasoir bon marché avec des lames chères illustre :",
+              "options": [
+                "Captive product pricing",
+                "Skimming",
+                "Penetration",
+                "Price discrimination by time"
+              ],
+              "options_fr": [
+                "La tarification de produits captifs",
+                "L'écrémage",
+                "La pénétration",
+                "La discrimination par le moment"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The customer is tied to the blades once they own the razor.",
+              "explanation_fr": "Une fois le rasoir acheté, le client est captif des lames."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Price discrimination works best when the segments have the same elasticity.",
+              "question_fr": "La discrimination par les prix marche mieux quand les segments ont la même élasticité.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Different elasticities are what make charging different prices profitable.",
+              "explanation_fr": "Ce sont les élasticités différentes qui rendent rentable la différenciation des prix."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which stage of the life cycle is usually the most profitable?",
+              "question_fr": "Quelle phase du cycle de vie est généralement la plus rentable ?",
+              "options": [
+                "Growth",
+                "Introduction",
+                "Decline",
+                "Maturity, always"
+              ],
+              "options_fr": [
+                "Croissance",
+                "Lancement",
+                "Déclin",
+                "Maturité, toujours"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Demand is rising and competition is not yet intense.",
+              "explanation_fr": "La demande monte et la concurrence n'est pas encore intense."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

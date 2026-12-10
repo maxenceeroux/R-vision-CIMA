@@ -18,6 +18,10 @@ export default defineConfig(({ command }) => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
+        // SW custom (precache + rappels push) : src/sw.ts
+        strategies: 'injectManifest',
+        srcDir: 'src',
+        filename: 'sw.ts',
         includeAssets: ['icon.svg', 'favicon.ico', 'apple-touch-icon.png', 'robots.txt'],
         manifest: {
           name: 'Révision CIMA P2',
@@ -36,10 +40,11 @@ export default defineConfig(({ command }) => {
             { src: 'pwa-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
           ],
         },
-        workbox: {
+        // même précache qu'avec generateSW ; le fallback de navigation
+        // vers index.html est déclaré dans src/sw.ts
+        injectManifest: {
           globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2}'],
           globIgnores: ['**/splash-*.png', '**/og-image.png'],
-          navigateFallback: 'index.html',
           maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         },
       }),

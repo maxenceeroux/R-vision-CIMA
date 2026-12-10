@@ -1,0 +1,482 @@
+[
+  {
+    "id": "f2-ch12-001",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Consolidated revenue",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Orla Co acquired 100% of Pyke Co on 1 March 20X7. Both have a 31 December year end. Revenue for the year: Orla $900,000, Pyke $500,000 (earned evenly through the year). Since acquisition, Orla has sold goods to Pyke for $60,000.\n\nWhat is consolidated revenue for the year ended 31 December 20X7 (in $)?",
+    "answer": [
+      1256667
+    ],
+    "tolerance": 2,
+    "unit": "$",
+    "explanation_en": "Pyke is included for 10 months: 500,000 x 10/12 = 416,667. Revenue = 900,000 + 416,667 - intra-group sales 60,000 = 1,256,667.",
+    "explanation_fr": "Pyke est incluse 10 mois : 416 667. CA = 900 000 + 416 667 - 60 000 de ventes intragroupe = 1 256 667.",
+    "question_fr": "Orla Co a acquis 100 % de Pyke Co le 1er mars 20X7. Les deux clôturent au 31 décembre. Chiffre d'affaires de l'exercice : Orla 900 000 $, Pyke 500 000 $ (réalisé régulièrement). Depuis l'acquisition, Orla a vendu à Pyke pour 60 000 $ de marchandises.\n\nQuel est le chiffre d'affaires consolidé de l'exercice clos le 31 décembre 20X7 (en $) ?",
+    "trap": "Inclure 12 mois de Pyke (1 340 000) ou oublier d'éliminer les ventes internes."
+  },
+  {
+    "id": "f2-ch12-002",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Consolidated cost of sales",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Quill Co acquired 100% of Rune Co exactly six months into the year. Cost of sales for the year: Quill $540,000; Rune $300,000 (evenly over the year). Quill sold goods to Rune after acquisition for $80,000, and $6,000 of unrealised profit remains in Rune's closing inventory. There was no opening inventory from intra-group trade.\n\nWhat is consolidated cost of sales (in $)?",
+    "answer": [
+      616000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "540,000 + 300,000 x 6/12 (150,000) - intra-group purchases 80,000 + unrealised profit in closing inventory 6,000 = 616,000.",
+    "explanation_fr": "540 000 + 150 000 - 80 000 d'achats intragroupe + 6 000 de PUP = 616 000.",
+    "question_fr": "Quill Co a acquis 100 % de Rune Co exactement six mois après le début de l'exercice. Coût des ventes de l'exercice : Quill 540 000 $ ; Rune 300 000 $ (réparti régulièrement). Quill a vendu à Rune après l'acquisition pour 80 000 $ de marchandises ; 6 000 $ de profit non réalisé figurent dans les stocks de clôture de Rune. Pas de stock initial lié au commerce intragroupe.\n\nQuel est le coût des ventes consolidé (en $) ?",
+    "trap": "Soustraire le PUP au lieu de l'ajouter (il augmente le coût des ventes)."
+  },
+  {
+    "id": "f2-ch12-003",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Consolidated cost of sales",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "For the year, Gale Co (parent) cost of sales is $400,000 and Hart Co (100% subsidiary, owned all year) cost of sales is $250,000. Intra-group purchases by Hart from Gale were $70,000. Unrealised profit in inventory was $4,000 at the start of the year and $9,000 at the end of the year.\n\nWhat is consolidated cost of sales (in $)?",
+    "answer": [
+      585000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "400,000 + 250,000 - 70,000 intra-group + (9,000 closing URP - 4,000 opening URP released) = 585,000.",
+    "explanation_fr": "400 000 + 250 000 - 70 000 + (9 000 - 4 000) = 585 000. Le PUP d'ouverture est libéré, celui de clôture est ajouté.",
+    "question_fr": "Sur l'exercice, le coût des ventes de Gale Co (mère) est de 400 000 $ et celui de Hart Co (filiale à 100 % toute l'année) de 250 000 $. Les achats intragroupe de Hart auprès de Gale s'élèvent à 70 000 $. Le profit non réalisé dans les stocks était de 4 000 $ en début d'exercice et de 9 000 $ en fin d'exercice.\n\nQuel est le coût des ventes consolidé (en $) ?",
+    "trap": "Ajouter 9 000 sans libérer le PUP d'ouverture."
+  },
+  {
+    "id": "f2-ch12-004",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Profit attributable to NCI",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Sigma Co owns 70% of Tau Co. Tau's profit after tax for the year (all post-acquisition) is $200,000. Extra depreciation on fair value uplifts at acquisition is $10,000 for the year. NCI is measured at its proportionate share of net assets.\n\nWhat profit for the year is attributable to the non-controlling interest (in $)?",
+    "answer": [
+      57000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Adjusted subsidiary profit = 200,000 - 10,000 = 190,000. NCI = 30% x 190,000 = 57,000.",
+    "explanation_fr": "Résultat ajusté de la filiale = 190 000. NCI = 30 % x 190 000 = 57 000.",
+    "question_fr": "Sigma Co détient 70 % de Tau Co. Le résultat net de Tau de l'exercice (entièrement postérieur à l'acquisition) est de 200 000 $. L'amortissement supplémentaire sur les plus-values de juste valeur est de 10 000 $ pour l'exercice. Les NCI sont évalués à la quote-part de l'actif net.\n\nQuel résultat de l'exercice revient aux NCI (en $) ?",
+    "trap": "Calculer sur 200 000 sans tenir compte de l'amortissement supplémentaire (60 000)."
+  },
+  {
+    "id": "f2-ch12-005",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Profit attributable to NCI",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Ulva Co owns 75% of Vale Co. Vale's profit after tax is $150,000. During the year Vale sold goods to Ulva, and $12,000 of unrealised profit remains in Ulva's closing inventory.\n\nWhat profit is attributable to the non-controlling interest (in $)?",
+    "answer": [
+      34500
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Vale (the subsidiary) made the sale, so its profit is adjusted: 150,000 - 12,000 = 138,000. NCI = 25% x 138,000 = 34,500.",
+    "explanation_fr": "Vale est vendeuse : son résultat est ajusté, 150 000 - 12 000 = 138 000. NCI = 25 % x 138 000 = 34 500.",
+    "question_fr": "Ulva Co détient 75 % de Vale Co. Le résultat net de Vale est de 150 000 $. Dans l'exercice, Vale a vendu des marchandises à Ulva et 12 000 $ de profit non réalisé figurent dans les stocks de clôture d'Ulva.\n\nQuel résultat revient aux NCI (en $) ?",
+    "trap": "Ne pas ajuster le résultat de la filiale pour le PUP (NCI = 37 500)."
+  },
+  {
+    "id": "f2-ch12-006",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Impairment and NCI",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Wren Co owns 80% of Xeno Co and measures NCI at fair value (full goodwill method). Xeno's profit after tax is $300,000. Goodwill has been impaired by $50,000 this year.\n\nWhat profit is attributable to the non-controlling interest (in $)?",
+    "answer": [
+      50000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Under the full goodwill method the impairment is shared by ownership. NCI = 20% x (300,000 - 50,000) = 50,000. (Under the proportionate method it would be 60,000.)",
+    "explanation_fr": "En goodwill complet, la dépréciation est partagée. NCI = 20 % x (300 000 - 50 000) = 50 000 (60 000 en méthode proportionnelle).",
+    "question_fr": "Wren Co détient 80 % de Xeno Co et évalue les NCI à la juste valeur (goodwill complet). Le résultat net de Xeno est de 300 000 $. Le goodwill a été déprécié de 50 000 $ cette année.\n\nQuel résultat revient aux NCI (en $) ?",
+    "trap": "Ne pas imputer aux NCI leur part de la dépréciation du goodwill complet."
+  },
+  {
+    "id": "f2-ch12-007",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Profit attributable to owners",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Yarrow Co's own profit after tax for the year is $330,000, which includes $24,000 of dividend income from its 80% subsidiary Zinn Co. Zinn's profit after tax for the full year is $150,000, earned evenly. Yarrow acquired Zinn exactly 4 months into the year, so Zinn was a subsidiary for 8 months. Goodwill impairment for the year is $18,000 (NCI at proportionate share).\n\nWhat profit is attributable to the owners of Yarrow (in $)?",
+    "answer": [
+      368000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Parent 330,000 - dividend from subsidiary 24,000 (eliminated) = 306,000. Share of subsidiary post-acquisition profit = 80% x 150,000 x 8/12 = 80,000. Less impairment 18,000. Total = 368,000.",
+    "explanation_fr": "Mère 330 000 - dividende interne 24 000 = 306 000. Quote-part du résultat post-acquisition = 80 % x 100 000 = 80 000. Moins dépréciation 18 000. Total = 368 000.",
+    "question_fr": "Le résultat net propre de Yarrow Co est de 330 000 $, dont 24 000 $ de dividendes reçus de sa filiale à 80 % Zinn Co. Le résultat net annuel de Zinn est de 150 000 $, réalisé régulièrement. Yarrow a acquis Zinn exactement 4 mois après le début de l'exercice : Zinn est donc filiale depuis 8 mois. La dépréciation du goodwill de l'exercice est de 18 000 $ (NCI à la quote-part de l'actif net).\n\nQuel résultat revient aux propriétaires de Yarrow (en $) ?",
+    "trap": "Laisser les dividendes de la filiale dans le résultat consolidé, ou prendre 12 mois de résultat."
+  },
+  {
+    "id": "f2-ch12-008",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Intra-group interest",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Parent Co lent $500,000 to its subsidiary at 6% a year. Finance costs in the individual accounts for the year: Parent $40,000, Subsidiary $55,000 (including the interest on the loan from Parent). Parent records the interest receivable as finance income.\n\nWhat are consolidated finance costs (in $)?",
+    "answer": [
+      65000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Intra-group interest = 500,000 x 6% = 30,000. Eliminate it from both finance income (Parent) and finance costs (Subsidiary): 40,000 + 55,000 - 30,000 = 65,000.",
+    "explanation_fr": "Intérêts internes = 30 000, éliminés des produits financiers de la mère et des charges de la filiale : 40 000 + 55 000 - 30 000 = 65 000.",
+    "question_fr": "Parent Co a prêté 500 000 $ à sa filiale à 6 % par an. Charges financières des comptes individuels : mère 40 000 $, filiale 55 000 $ (y compris les intérêts sur le prêt de la mère). La mère comptabilise les intérêts à recevoir en produits financiers.\n\nQuelles sont les charges financières consolidées (en $) ?",
+    "trap": "Oublier d'éliminer côté charges (95 000)."
+  },
+  {
+    "id": "f2-ch12-009",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Non-current asset transfers",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "At the start of the year Sub Co (60% owned by Parent Co) sold a machine to Parent for $90,000. Its carrying amount in Sub's books was $60,000. Parent depreciates it straight line over 3 years.\n\nBy how much is the profit attributable to the non-controlling interest reduced because of this transfer (in $)?",
+    "answer": [
+      8000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Unrealised profit 30,000; excess depreciation 30,000 / 3 = 10,000 is added back. Net reduction in Sub's profit = 20,000. Sub made the sale, so NCI bears 40% x 20,000 = 8,000.",
+    "explanation_fr": "Profit non réalisé 30 000 ; amortissement excédentaire 10 000 à rétablir. Réduction nette 20 000. Sub est vendeuse : NCI = 40 % x 20 000 = 8 000.",
+    "question_fr": "En début d'exercice, Sub Co (détenue à 60 % par Parent Co) a vendu une machine à Parent pour 90 000 $. Sa valeur comptable chez Sub était de 60 000 $. Parent l'amortit linéairement sur 3 ans.\n\nDe combien le résultat revenant aux NCI est-il réduit du fait de ce transfert (en $) ?",
+    "trap": "Oublier de rétablir l'amortissement excédentaire (NCI : 12 000)."
+  },
+  {
+    "id": "f2-ch12-010",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Dividends",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A subsidiary pays a dividend to its parent. How is this treated in the consolidated statement of profit or loss?",
+    "options": [
+      "The dividend income and the dividend paid are eliminated",
+      "The dividend income is included in other income",
+      "It is shown as a reduction of non-controlling interest",
+      "It is included at the parent's percentage holding"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Le produit de dividende et le dividende versé sont éliminés",
+      "Le produit de dividende est inclus dans les autres produits",
+      "Il est présenté en réduction des NCI",
+      "Il est inclus au pourcentage de détention de la mère"
+    ],
+    "explanation_en": "Intra-group dividends are transfers within the group. The parent's investment income is cancelled against the subsidiary's dividend, which is not a group expense.",
+    "explanation_fr": "Les dividendes intragroupe sont des transferts internes : le produit de la mère est éliminé en contrepartie du dividende de la filiale.",
+    "question_fr": "Une filiale verse un dividende à sa mère. Comment est-il traité dans le compte de résultat consolidé ?",
+    "trap": "Laisser le dividende en produit : le groupe se verserait un dividende à lui-même."
+  },
+  {
+    "id": "f2-ch12-011",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Unrealised profit",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Parent Co sells goods to its 70% subsidiary at a profit. Some goods remain in the subsidiary's inventory at the year end. Which profit is reduced in the consolidated accounts?",
+    "options": [
+      "The subsidiary's profit, by the whole unrealised profit",
+      "The parent's profit by 70% and the NCI by 30%",
+      "Neither, as the sale is between group companies",
+      "The parent's profit only, by the whole unrealised profit"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Le résultat de la filiale, pour la totalité du profit non réalisé",
+      "Le résultat de la mère de 70 % et les NCI de 30 %",
+      "Aucun, la vente étant interne au groupe",
+      "Le résultat de la mère seulement, pour la totalité du profit non réalisé"
+    ],
+    "explanation_en": "The seller made the profit. When the parent sells, the adjustment is all against the parent's profit and the NCI is unchanged.",
+    "explanation_fr": "Le vendeur a réalisé le profit. Si la mère vend, l'ajustement pèse entièrement sur son résultat ; les NCI sont inchangés.",
+    "question_fr": "Parent Co vend des marchandises à sa filiale à 70 % avec profit. Une partie reste en stock chez la filiale à la clôture. Quel résultat est réduit dans les comptes consolidés ?"
+  },
+  {
+    "id": "f2-ch12-012",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Mid-year acquisition",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A subsidiary is acquired nine months into the parent's year. What is included in the consolidated statement of profit or loss?",
+    "options": [
+      "The subsidiary's results for the full year, with pre-acquisition profit shown as a deduction",
+      "The subsidiary's results for the nine months before acquisition",
+      "The subsidiary's income and expenses for the three months after acquisition",
+      "Only the subsidiary's net profit for the year, as one line"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Les résultats annuels de la filiale, le résultat pré-acquisition étant déduit",
+      "Les résultats de la filiale des neuf mois avant l'acquisition",
+      "Les produits et charges de la filiale pour les trois mois suivant l'acquisition",
+      "Uniquement le résultat net de la filiale, sur une ligne"
+    ],
+    "explanation_en": "Income and expenses are consolidated line by line from the date control is gained. Pre-acquisition results are excluded.",
+    "explanation_fr": "Produits et charges sont consolidés ligne à ligne à partir de la date de prise de contrôle. Les résultats pré-acquisition sont exclus.",
+    "question_fr": "Une filiale est acquise neuf mois après le début de l'exercice de la mère. Qu'inclut le compte de résultat consolidé ?"
+  },
+  {
+    "id": "f2-ch12-013",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Profit attribution",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which statement describes how profit for the year is shown in the consolidated statement of profit or loss?",
+    "options": [
+      "Only the parent's share of the subsidiary's results is included",
+      "100% of the subsidiary's results are included, then profit is split between owners of the parent and NCI",
+      "The NCI share is deducted from revenue",
+      "NCI is shown as an expense above profit before tax"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Seule la quote-part de la mère dans les résultats de la filiale est incluse",
+      "100 % des résultats de la filiale sont inclus, puis le résultat est réparti entre propriétaires de la mère et NCI",
+      "La part des NCI est déduite du chiffre d'affaires",
+      "Les NCI sont présentés en charge avant le résultat avant impôt"
+    ],
+    "explanation_en": "Full consolidation adds 100% of income and expenses; attribution of profit and total comprehensive income to owners and NCI is shown at the bottom of the statement.",
+    "explanation_fr": "La consolidation intégrale additionne 100 % des produits et charges ; l'attribution aux propriétaires et aux NCI figure en bas de l'état.",
+    "question_fr": "Quelle affirmation décrit la présentation du résultat de l'exercice au compte de résultat consolidé ?",
+    "trap": "Appliquer le % de détention aux lignes (méthode proportionnelle, interdite pour les filiales)."
+  },
+  {
+    "id": "f2-ch12-014",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Total comprehensive income",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "A 60%-owned subsidiary reports profit for the year of $100,000 and a revaluation gain in OCI of $40,000. How much total comprehensive income is attributable to the NCI?",
+    "options": [
+      "$56,000",
+      "$40,000",
+      "$84,000",
+      "$60,000"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "56 000 $",
+      "40 000 $",
+      "84 000 $",
+      "60 000 $"
+    ],
+    "explanation_en": "NCI share of TCI = 40% x (100,000 + 40,000) = 56,000. The NCI shares in OCI items as well as in profit.",
+    "explanation_fr": "Part des NCI dans le résultat global = 40 % x 140 000 = 56 000. Les NCI participent aussi aux éléments d'OCI.",
+    "question_fr": "Une filiale détenue à 60 % présente un résultat de 100 000 $ et un gain de réévaluation en OCI de 40 000 $. Quel résultat global revient aux NCI ?",
+    "trap": "Ne calculer que sur le résultat (40 000) en oubliant l'OCI."
+  },
+  {
+    "id": "f2-ch12-015",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Impairment",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "A parent measures NCI at its proportionate share of net assets and records a goodwill impairment of $20,000. How does it affect the consolidated statement of profit or loss attribution?",
+    "options": [
+      "It reduces profit attributable to owners and NCI in proportion to ownership",
+      "It reduces profit attributable to the NCI only",
+      "It has no effect on the attribution",
+      "It reduces profit attributable to owners of the parent only"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Elle réduit le résultat des propriétaires et des NCI proportionnellement aux détentions",
+      "Elle réduit uniquement le résultat des NCI",
+      "Elle est sans effet sur l'attribution",
+      "Elle réduit uniquement le résultat revenant aux propriétaires de la mère"
+    ],
+    "explanation_en": "The recognised goodwill is the parent's only, so the whole impairment falls on the owners. Under the fair value method the NCI share would bear its part.",
+    "explanation_fr": "Le goodwill comptabilisé est celui de la mère : la dépréciation pèse sur les propriétaires. En juste valeur, les NCI en supporteraient une part.",
+    "question_fr": "Une mère évalue les NCI à la quote-part de l'actif net et constate une dépréciation du goodwill de 20 000 $. Quel est l'effet sur l'attribution du résultat consolidé ?"
+  },
+  {
+    "id": "f2-ch12-016",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Consolidation adjustments",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following adjustments are made when preparing a consolidated statement of profit or loss? Select ALL that apply.",
+    "options": [
+      "Eliminate intra-group sales and purchases",
+      "Add depreciation on fair value uplifts",
+      "Increase cost of sales by unrealised profit in closing inventory",
+      "Include dividends received from the subsidiary as income"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Éliminer les ventes et achats intragroupe",
+      "Ajouter l'amortissement des plus-values de juste valeur",
+      "Augmenter le coût des ventes du PUP des stocks de clôture",
+      "Inclure les dividendes reçus de la filiale en produits"
+    ],
+    "explanation_en": "Intra-group sales go; extra depreciation and the URP increase costs. Dividends from consolidated subsidiaries are eliminated, not included.",
+    "explanation_fr": "Les ventes internes sont éliminées ; amortissement supplémentaire et PUP augmentent les charges. Les dividendes des filiales consolidées sont éliminés.",
+    "question_fr": "Lesquels des ajustements suivants sont effectués pour établir un compte de résultat consolidé ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch12-017",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Consolidation adjustments",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "Which of the following are TRUE for the consolidated statement of profit or loss? Select ALL that apply.",
+    "options": [
+      "Eliminating intra-group sales alone does not change consolidated profit",
+      "Intra-group management charges are eliminated",
+      "A subsidiary's pre-acquisition profits are included in group profit",
+      "Group profit is changed by unrealised profit in closing inventory"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "L'élimination seule des ventes internes ne change pas le résultat consolidé",
+      "Les redevances de gestion internes sont éliminées",
+      "Les résultats pré-acquisition d'une filiale sont inclus dans le résultat du groupe",
+      "Le résultat du groupe est modifié par le PUP des stocks de clôture"
+    ],
+    "explanation_en": "Eliminating equal sales and purchases leaves profit unchanged. Profit moves only through URP, extra depreciation and impairment. Pre-acquisition results are excluded.",
+    "explanation_fr": "Éliminer ventes et achats égaux ne change pas le résultat. Seuls PUP, amortissements supplémentaires et dépréciations le modifient. Les résultats pré-acquisition sont exclus.",
+    "question_fr": "Lesquelles des affirmations suivantes sont VRAIES pour le compte de résultat consolidé ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch12-018",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Attribution",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which items are attributed between owners of the parent and non-controlling interest in the consolidated statement of profit or loss and OCI? Select ALL that apply.",
+    "options": [
+      "Profit for the year",
+      "Other comprehensive income for the year",
+      "Total comprehensive income",
+      "Revenue"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Le résultat de l'exercice",
+      "Les autres éléments du résultat global de l'exercice",
+      "Le résultat global total",
+      "Le chiffre d'affaires"
+    ],
+    "explanation_en": "Profit, OCI and total comprehensive income are each split. Revenue and other line items are shown at 100%.",
+    "explanation_fr": "Résultat, OCI et résultat global sont répartis. Le CA et les autres lignes figurent à 100 %.",
+    "question_fr": "Quels éléments sont répartis entre propriétaires de la mère et participations ne donnant pas le contrôle dans l'état consolidé du résultat et de l'OCI ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch12-019",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "Intra-group trading",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Eliminating intra-group revenue and purchases reduces both consolidated revenue and consolidated cost of sales by the same amount.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "Both lines are reduced by the intra-group sales figure, so profit is unchanged until unrealised profit is considered.",
+    "explanation_fr": "Les deux lignes baissent du montant des ventes internes : le résultat est inchangé tant que l'on ne traite pas le PUP.",
+    "question_fr": "L'élimination du chiffre d'affaires et des achats intragroupe réduit le CA consolidé et le coût des ventes consolidé du même montant."
+  },
+  {
+    "id": "f2-ch12-020",
+    "subject": "F2",
+    "chapter": 12,
+    "section": "C",
+    "topic": "NCI",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "The NCI's share of profit is calculated on the subsidiary's profit after tax even when the unrealised profit arises on goods sold by the parent to the subsidiary.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "When the parent is the seller the URP adjustment is made to the parent's profit, so the NCI share of the subsidiary's profit is unaffected.",
+    "explanation_fr": "Quand la mère est vendeuse, le PUP est imputé au résultat de la mère : la part des NCI dans le résultat de la filiale n'est pas modifiée.",
+    "question_fr": "La part des NCI dans le résultat est calculée sur le résultat net de la filiale même lorsque le profit non réalisé provient de marchandises vendues par la mère à la filiale."
+  }
+]

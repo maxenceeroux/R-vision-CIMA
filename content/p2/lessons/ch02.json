@@ -1,0 +1,986 @@
+{
+ "subject": "P2",
+ "chapter": 2,
+ "section": "A",
+ "title": "The modern business environment: JIT, TQM, TOC, Kaizen, BPR",
+ "title_fr": "L'environnement moderne : JIT, TQM, TOC, Kaizen, BPR",
+ "lessons": [
+  {
+   "id": "p2-ch02-l1",
+   "title": "Just-in-time: pull, not push",
+   "title_fr": "Le juste-à-temps : tirer plutôt que pousser",
+   "objective_fr": "Expliquer le JIT, ses conditions de réussite et ses limites.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "In a just-in-time system, what starts production of an item?",
+     "question_fr": "Dans un système juste-à-temps, qu'est-ce qui déclenche la production d'un article ?",
+     "options": [
+      "A sales forecast made a year ahead",
+      "Actual customer demand",
+      "The machines being free",
+      "A fixed monthly schedule"
+     ],
+     "options_fr": [
+      "Une prévision de ventes à un an",
+      "La demande réelle du client",
+      "Des machines disponibles",
+      "Un planning mensuel fixe"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "JIT is a pull system: demand pulls production and purchases.",
+     "explanation_fr": "Le JIT est un flux tiré : la demande déclenche production et achats."
+    },
+    {
+     "type": "concept",
+     "title": "A pull system",
+     "title_fr": "Un flux tiré",
+     "body_md": "**JIT** produces and buys only what is needed, when it is needed. Demand triggers each step backwards through the line. The aim is **zero inventory buffers** and no waste.\n\nIt needs: flexible, multi-skilled workers; cells organised by product line; **kanban** cards to signal demand; zero defects; and a few reliable suppliers with frequent deliveries.",
+     "body_fr_md": "Le JIT produit et achète seulement ce qui est nécessaire, au moment voulu. La demande déclenche chaque étape en remontant la chaîne. But : aucun stock tampon, aucun gaspillage. Il exige des ouvriers polyvalents, des cellules par ligne de produits, des cartes kanban, zéro défaut, et peu de fournisseurs fiables livrant souvent.",
+     "key_terms": [
+      {
+       "en": "Kanban",
+       "fr": "kanban (étiquette de signal)"
+      },
+      {
+       "en": "Pull system",
+       "fr": "flux tiré"
+      }
+     ],
+     "analogy_fr": "Une boulangerie qui cuit le pain à la commande plutôt que d'en cuire 200 le matin."
+    },
+    {
+     "type": "check",
+     "qtype": "truefalse",
+     "question": "In a JIT system the factory builds up safety inventory to protect against late suppliers.",
+     "question_fr": "Dans un système JIT, l'usine constitue un stock de sécurité contre les retards de fournisseurs.",
+     "options": [
+      "True",
+      "False"
+     ],
+     "options_fr": [
+      "Vrai",
+      "Faux"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "JIT removes inventory buffers, so suppliers must be reliable.",
+     "explanation_fr": "Le JIT supprime les stocks tampons : les fournisseurs doivent donc être fiables."
+    },
+    {
+     "type": "concept",
+     "title": "Benefits and costs",
+     "title_fr": "Avantages et coûts",
+     "body_md": "**Savings**: storage space, handling, obsolescence, inventory financing, waste.\n\n**Extra costs**: more frequent set-ups, training for flexible workers, higher-quality materials, frequent small deliveries.\n\nBecause there is no buffer, a problem **stops the line**. That is intended: it exposes the weakness so it is fixed at source.",
+     "body_fr_md": "Gains : place de stockage, manutention, obsolescence, financement du stock, gaspillage. Coûts supplémentaires : réglages plus fréquents, formation de personnel polyvalent, matières de meilleure qualité, livraisons fréquentes. Sans tampon, un problème arrête la ligne : c'est voulu, la faiblesse apparaît et se corrige à la source."
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "Which is a likely extra cost of adopting JIT?",
+     "question_fr": "Quel est un coût supplémentaire probable du JIT ?",
+     "options": [
+      "Larger warehouse",
+      "Frequent small deliveries from suppliers",
+      "Higher obsolescence of stock",
+      "More inventory financing"
+     ],
+     "options_fr": [
+      "Entrepôt plus grand",
+      "Livraisons fréquentes de petites quantités",
+      "Plus d'obsolescence du stock",
+      "Plus de financement de stock"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "The other three are costs JIT removes.",
+     "explanation_fr": "Les trois autres sont des coûts que le JIT supprime."
+    },
+    {
+     "type": "concept",
+     "title": "Who is JIT suited to?",
+     "title_fr": "À qui convient le JIT ?",
+     "body_md": "JIT works best with **stable, predictable demand**, short supply lead times and suppliers close by. It is risky if suppliers are unreliable, demand is erratic, or a strike or disaster can stop supply.\n\nBecause the whole chain depends on every link, one late delivery can halt production at once.",
+     "body_fr_md": "Le JIT convient surtout à une demande stable et prévisible, des délais courts et des fournisseurs proches. Il est risqué si les fournisseurs sont peu fiables, la demande erratique ou si une grève ou un sinistre peut couper l'approvisionnement. Une seule livraison en retard peut arrêter la production."
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Delmar Motors. The board wants JIT. Your main supplier of seats is 600 km away, has missed 1 delivery in 5 and carries no buffer stock itself.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Delmar Motors. La direction veut passer au JIT. Votre principal fournisseur de sièges est à 600 km, a manqué 1 livraison sur 5 et ne garde aucun stock tampon.",
+     "qtype": "mcq",
+     "question": "What is the best advice?",
+     "question_fr": "Quel est le meilleur conseil ?",
+     "options": [
+      "Adopt JIT now, delays will fix themselves",
+      "Improve supplier reliability or find a nearer supplier before adopting JIT",
+      "Hold a large safety stock and still call it JIT",
+      "Cancel quality checks to save time"
+     ],
+     "options_fr": [
+      "Adopter le JIT tout de suite",
+      "Fiabiliser le fournisseur ou en trouver un plus proche avant le JIT",
+      "Garder un gros stock de sécurité et l'appeler JIT",
+      "Supprimer les contrôles qualité"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "JIT needs few, reliable, frequent suppliers. Without them the line will repeatedly stop.",
+     "explanation_fr": "Le JIT exige peu de fournisseurs, fiables et fréquents. Sinon la ligne s'arrêtera sans cesse."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "JIT is a pull system: demand triggers production and purchases.",
+      "Needs flexible workers, kanban, zero defects, reliable suppliers.",
+      "Saves storage and waste; adds set-up, training and delivery costs.",
+      "No buffers: problems stop the line and get fixed."
+     ],
+     "bullets_fr": [
+      "Le JIT est un flux tiré : la demande déclenche production et achats.",
+      "Il exige polyvalence, kanban, zéro défaut, fournisseurs fiables.",
+      "Il économise stockage et gaspillage, mais ajoute réglages, formation, livraisons.",
+      "Sans tampon : un problème arrête la ligne et se corrige."
+     ],
+     "trap_fr": "Piège : un « JIT » avec gros stock de sécurité n'est plus du JIT."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "mcq",
+       "question": "Kanban is...",
+       "question_fr": "Le kanban est...",
+       "options": [
+        "a quality award",
+        "a signal card that triggers production or supply",
+        "a type of standard cost",
+        "a supplier contract"
+       ],
+       "options_fr": [
+        "un label qualité",
+        "une carte signal qui déclenche production ou approvisionnement",
+        "un type de coût standard",
+        "un contrat fournisseur"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Kanban signals that more parts are needed.",
+       "explanation_fr": "Le kanban signale qu'il faut de nouvelles pièces."
+      },
+      {
+       "qtype": "multi",
+       "question": "Which are prerequisites of JIT? (select all that apply)",
+       "question_fr": "Quelles sont des conditions du JIT ? (plusieurs réponses)",
+       "options": [
+        "Multi-skilled workers",
+        "Large safety stocks",
+        "Reliable suppliers",
+        "Near-zero defects"
+       ],
+       "options_fr": [
+        "Ouvriers polyvalents",
+        "Gros stocks de sécurité",
+        "Fournisseurs fiables",
+        "Quasi zéro défaut"
+       ],
+       "answer": [
+        0,
+        2,
+        3
+       ],
+       "explanation_en": "Large safety stocks contradict JIT.",
+       "explanation_fr": "De gros stocks de sécurité contredisent le JIT."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "JIT reduces obsolescence and storage costs.",
+       "question_fr": "Le JIT réduit l'obsolescence et les coûts de stockage.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        0
+       ],
+       "explanation_en": "Less inventory held means less to store and less to become obsolete.",
+       "explanation_fr": "Moins de stock détenu : moins à stocker et à rendre obsolète."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch02-l2",
+   "title": "TQM and the costs of quality",
+   "title_fr": "La TQM et les coûts de la qualité",
+   "objective_fr": "Classer les coûts de qualité et expliquer la logique « la qualité est gratuite ».",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "A firm spends heavily on training staff and auditing suppliers. Which type of quality cost is this?",
+     "question_fr": "Une entreprise investit beaucoup dans la formation du personnel et l'audit des fournisseurs. De quel type de coût qualité s'agit-il ?",
+     "options": [
+      "Prevention",
+      "Appraisal",
+      "Internal failure",
+      "External failure"
+     ],
+     "options_fr": [
+      "Prévention",
+      "Évaluation",
+      "Défaillance interne",
+      "Défaillance externe"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "Training and supplier audits stop defects from occurring: prevention.",
+     "explanation_fr": "Formation et audits fournisseurs empêchent les défauts : prévention."
+    },
+    {
+     "type": "concept",
+     "title": "Two ideas behind TQM",
+     "title_fr": "Les deux idées de la TQM",
+     "body_md": "**Total quality management** rests on:\n1. **Get it right first time**: prevention costs less than correction.\n2. **Continuous improvement**: always look for a better way.\n\nQuality is measured in **parts per million** defective, not an acceptable quality level (AQL). A **quality circle** is a voluntary group of 4 to 12 people from the same area who solve work problems.",
+     "body_fr_md": "La TQM repose sur : (1) faire juste du premier coup, car prévenir coûte moins que corriger ; (2) l'amélioration continue. On mesure en parties par million de défauts, pas en niveau de qualité acceptable (AQL). Un cercle de qualité est un groupe volontaire de 4 à 12 personnes du même secteur qui résolvent des problèmes de travail.",
+     "key_terms": [
+      {
+       "en": "Quality circle",
+       "fr": "cercle de qualité"
+      },
+      {
+       "en": "Continuous improvement",
+       "fr": "amélioration continue"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "A quality circle is best described as...",
+     "question_fr": "Un cercle de qualité se décrit au mieux comme...",
+     "options": [
+      "a team of inspectors",
+      "a voluntary group solving problems in their own work area",
+      "a board committee",
+      "a supplier panel"
+     ],
+     "options_fr": [
+      "une équipe d'inspecteurs",
+      "un groupe volontaire qui résout des problèmes dans son secteur",
+      "un comité de direction",
+      "un panel de fournisseurs"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "It is voluntary, small, from the same area.",
+     "explanation_fr": "Il est volontaire, petit, issu du même secteur."
+    },
+    {
+     "type": "concept",
+     "title": "Four costs of quality",
+     "title_fr": "Les quatre coûts de la qualité",
+     "body_md": "**Conformance** (spent to get quality):\n- **Prevention**: training, supplier audits, design review.\n- **Appraisal**: inspection, testing, calibrating test equipment.\n\n**Non-conformance** (cost of failure):\n- **Internal failure**: scrap, rework, downtime found before delivery.\n- **External failure**: warranty, returns, complaints, lost reputation.",
+     "body_fr_md": "Conformité (pour obtenir la qualité) : prévention (formation, audits fournisseurs, revue de conception) et évaluation (contrôle, tests, étalonnage des équipements de test). Non-conformité (coût des défauts) : défaillance interne (rebuts, reprises, arrêts détectés avant livraison) et externe (garantie, retours, réclamations, image dégradée).",
+     "key_terms": [
+      {
+       "en": "Appraisal",
+       "fr": "évaluation"
+      },
+      {
+       "en": "External failure",
+       "fr": "défaillance externe"
+      }
+     ],
+     "analogy_fr": "Prévention = se laver les mains ; évaluation = prendre sa température ; défaillance = soigner la maladie."
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "Customer warranty claims are...",
+     "question_fr": "Les réclamations sous garantie sont...",
+     "options": [
+      "prevention costs",
+      "appraisal costs",
+      "internal failure costs",
+      "external failure costs"
+     ],
+     "options_fr": [
+      "des coûts de prévention",
+      "des coûts d'évaluation",
+      "des coûts de défaillance interne",
+      "des coûts de défaillance externe"
+     ],
+     "answer": [
+      3
+     ],
+     "explanation_en": "The defect reached the customer: external failure.",
+     "explanation_fr": "Le défaut est arrivé chez le client : défaillance externe."
+    },
+    {
+     "type": "concept",
+     "title": "Quality is free",
+     "title_fr": "La qualité est gratuite",
+     "body_md": "Spending more on prevention and appraisal usually cuts failure costs by more than it adds, so the programme **pays for itself**.\n\n**Drawbacks**: conformance costs rise first, benefits are slow, and people may resist change.",
+     "body_fr_md": "Dépenser plus en prévention et évaluation réduit en général les coûts de défaillance de plus que cela ne coûte : le programme se finance lui-même. Inconvénients : les coûts de conformité montent d'abord, les gains sont lents, et le personnel peut résister au changement."
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Kestrel Appliances. Last year: staff training $20,000, inspection of finished goods $35,000, scrap and rework $90,000, warranty repairs $60,000.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Kestrel Appliances. Année dernière : formation 20 000 $, contrôle des produits finis 35 000 $, rebuts et reprises 90 000 $, réparations sous garantie 60 000 $.",
+     "qtype": "numeric",
+     "question": "What is the total cost of non-conformance (failure)?",
+     "question_fr": "Quel est le coût total de non-conformité (défaillance) ?",
+     "answer": [
+      150000
+     ],
+     "tolerance": 0,
+     "explanation_en": "Internal failure 90,000 + external failure 60,000 = $150,000. Training and inspection are conformance costs.",
+     "explanation_fr": "Défaillance interne 90 000 + externe 60 000 = 150 000 $. Formation et contrôle sont des coûts de conformité.",
+     "unit": "$"
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "TQM: right first time + continuous improvement.",
+      "Conformance = prevention + appraisal; non-conformance = internal + external failure.",
+      "More prevention usually lowers total quality cost.",
+      "Drawbacks: higher early cost, slow benefits, resistance."
+     ],
+     "bullets_fr": [
+      "TQM : juste du premier coup + amélioration continue.",
+      "Conformité = prévention + évaluation ; non-conformité = défaillances interne + externe.",
+      "Plus de prévention réduit en général le coût total.",
+      "Limites : coût initial, gains lents, résistance."
+     ],
+     "trap_fr": "Piège : l'étalonnage du matériel de test est de l'évaluation ; formation et audits fournisseurs, de la prévention."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "mcq",
+       "question": "Scrap found before the goods leave the factory is...",
+       "question_fr": "Les rebuts détectés avant la sortie d'usine sont...",
+       "options": [
+        "external failure",
+        "internal failure",
+        "appraisal",
+        "prevention"
+       ],
+       "options_fr": [
+        "défaillance externe",
+        "défaillance interne",
+        "évaluation",
+        "prévention"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Found internally: internal failure.",
+       "explanation_fr": "Détecté en interne : défaillance interne."
+      },
+      {
+       "qtype": "multi",
+       "question": "Which are conformance costs? (select all that apply)",
+       "question_fr": "Lesquels sont des coûts de conformité ? (plusieurs réponses)",
+       "options": [
+        "Supplier audits",
+        "Product testing",
+        "Rework",
+        "Customer refunds"
+       ],
+       "options_fr": [
+        "Audits fournisseurs",
+        "Tests produits",
+        "Reprises",
+        "Remboursements clients"
+       ],
+       "answer": [
+        0,
+        1
+       ],
+       "explanation_en": "Rework and refunds are failure costs.",
+       "explanation_fr": "Reprises et remboursements sont des coûts de défaillance."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "TQM aims at an acceptable quality level (AQL) rather than parts per million.",
+       "question_fr": "La TQM vise un niveau de qualité acceptable (AQL) plutôt que des parties par million.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "TQM moves away from AQL towards parts per million.",
+       "explanation_fr": "La TQM s'éloigne de l'AQL vers les parties par million."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch02-l3",
+   "title": "Throughput accounting and the theory of constraints",
+   "title_fr": "La comptabilité du débit et la théorie des contraintes",
+   "objective_fr": "Calculer le TPAR et appliquer les 5 étapes de la TOC.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "A factory has one machine that limits total output. Where should management focus to increase profit?",
+     "question_fr": "Une usine a une machine qui limite la production totale. Où la direction doit-elle concentrer ses efforts pour augmenter le profit ?",
+     "options": [
+      "On every machine equally",
+      "On the bottleneck machine",
+      "On the fastest machine",
+      "On labour costs"
+     ],
+     "options_fr": [
+      "Sur toutes les machines également",
+      "Sur la machine goulet",
+      "Sur la machine la plus rapide",
+      "Sur les coûts de main-d'œuvre"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Output of the whole system equals output of its bottleneck.",
+     "explanation_fr": "La production de l'ensemble égale celle de son goulet d'étranglement."
+    },
+    {
+     "type": "concept",
+     "title": "Throughput and the bottleneck",
+     "title_fr": "Débit et goulet",
+     "body_md": "**Throughput accounting** (Goldratt): only **direct materials** are variable. Labour and overheads are fixed factory costs.\n\n**Throughput = sales - direct materials**\n\nThe **bottleneck** (limiting resource) decides output, so judge products by what they earn **per bottleneck hour**.",
+     "body_fr_md": "Comptabilité du débit (Goldratt) : seules les matières directes sont variables ; main-d'œuvre et frais sont des coûts fixes d'usine. Débit = ventes - matières directes. Le goulet (ressource limitante) décide de la production : on juge les produits sur ce qu'ils rapportent par heure de goulet.",
+     "key_terms": [
+      {
+       "en": "Throughput",
+       "fr": "débit (marge sur coût matières)"
+      },
+      {
+       "en": "Bottleneck",
+       "fr": "goulet d'étranglement"
+      }
+     ],
+     "analogy_fr": "Un sablier : le goulot fixe le débit de sable, quelle que soit la taille du haut."
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "In throughput accounting, which cost is deducted from sales to get throughput?",
+     "question_fr": "En comptabilité du débit, quel coût déduit-on des ventes pour obtenir le débit ?",
+     "options": [
+      "Direct labour",
+      "Direct materials",
+      "Factory overheads",
+      "Depreciation"
+     ],
+     "options_fr": [
+      "Main-d'œuvre directe",
+      "Matières directes",
+      "Frais généraux d'usine",
+      "Amortissement"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "Only direct materials are treated as variable.",
+     "explanation_fr": "Seules les matières directes sont variables."
+    },
+    {
+     "type": "concept",
+     "title": "The TPAR",
+     "title_fr": "Le ratio TPAR",
+     "body_md": "- Return per factory hour = throughput per unit / bottleneck hours per unit\n- Cost per factory hour = total factory costs / total bottleneck hours available\n- **TPAR = return per hour / cost per hour**\n\nTPAR above 1: the product earns more than the factory costs. Below 1: it loses money. Divide by bottleneck time, **not** total time.",
+     "body_fr_md": "Rendement par heure = débit unitaire / heures de goulet par unité. Coût par heure = coûts d'usine totaux / heures de goulet disponibles. TPAR = rendement par heure / coût par heure. Au-dessus de 1, le produit gagne plus que ce que coûte l'usine ; en dessous, il perd de l'argent. On divise par le temps du goulet, pas le temps total.",
+     "key_terms": [
+      {
+       "en": "TPAR",
+       "fr": "ratio de comptabilité du débit"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "Throughput is $24 per unit and a unit needs 0.4 bottleneck hours. What is the return per factory hour?",
+     "question_fr": "Le débit est de 24 $ par unité et une unité demande 0,4 heure de goulet. Quel rendement par heure d'usine ?",
+     "answer": [
+      60
+     ],
+     "tolerance": 0,
+     "explanation_en": "24 / 0.4 = $60 per bottleneck hour.",
+     "explanation_fr": "24 / 0,4 = 60 $ par heure de goulet.",
+     "unit": "$"
+    },
+    {
+     "type": "worked",
+     "title": "TPAR of a product",
+     "title_fr": "TPAR d'un produit",
+     "context_md": "Price $50; materials $18.50; 0.5 bottleneck hours per unit. 6 machines x 40 hours = 240 bottleneck hours. Total factory costs $7,200.",
+     "context_fr_md": "Prix 50 $ ; matières 18,50 $ ; 0,5 heure de goulet par unité. 6 machines x 40 h = 240 heures de goulet. Coûts d'usine totaux 7 200 $.",
+     "rows": [
+      {
+       "label": "Throughput per unit",
+       "label_fr": "Débit par unité",
+       "formula": "50.00 - 18.50",
+       "value": 31.5,
+       "unit": "$",
+       "explain_fr": "Prix moins matières, rien d'autre.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Return per hour",
+       "label_fr": "Rendement par heure",
+       "formula": "31.50 / 0.5",
+       "value": 63.0,
+       "unit": "$",
+       "explain_fr": "Divisé par le temps du goulet.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Cost per hour",
+       "label_fr": "Coût par heure",
+       "formula": "7,200 / 240",
+       "value": 30.0,
+       "unit": "$",
+       "explain_fr": "Coûts d'usine / heures de goulet.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "TPAR",
+       "label_fr": "TPAR",
+       "formula": "63 / 30",
+       "value": 2.1,
+       "unit": "",
+       "explain_fr": "Supérieur à 1 : produit rentable.",
+       "blank": false,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: a second product",
+     "title_fr": "À vous : un second produit",
+     "context_md": "Same factory (cost per hour $30). Product B: price $36; materials $14.40; 0.6 bottleneck hours per unit.",
+     "context_fr_md": "Même usine (coût par heure 30 $). Produit B : prix 36 $ ; matières 14,40 $ ; 0,6 heure de goulet par unité.",
+     "rows": [
+      {
+       "label": "Throughput per unit",
+       "label_fr": "Débit par unité",
+       "formula": "36.00 - 14.40",
+       "value": 21.6,
+       "unit": "$",
+       "explain_fr": "Prix moins matières.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Return per hour",
+       "label_fr": "Rendement par heure",
+       "formula": "21.60 / 0.6",
+       "value": 36.00000000000001,
+       "unit": "$",
+       "explain_fr": "Divisé par 0,6 heure.",
+       "blank": true,
+       "tolerance": 0.01
+      },
+      {
+       "label": "TPAR",
+       "label_fr": "TPAR",
+       "formula": "36 / 30",
+       "value": 1.2000000000000002,
+       "unit": "",
+       "explain_fr": "Rendement / coût par heure.",
+       "blank": true,
+       "tolerance": 0.01
+      }
+     ]
+    },
+    {
+     "type": "concept",
+     "title": "The five steps of TOC",
+     "title_fr": "Les cinq étapes de la TOC",
+     "body_md": "1. **Identify** the bottleneck.\n2. **Exploit** it: never let it idle, no defective inputs.\n3. **Subordinate** everything else to its pace.\n4. **Elevate** it: add capacity.\n5. **Repeat**: a new bottleneck appears, possibly market demand.\n\nThe goal is to maximise throughput, not to keep every machine busy.",
+     "body_fr_md": "1. Identifier le goulet. 2. L'exploiter : jamais à l'arrêt, pas d'intrants défectueux. 3. Subordonner le reste à son rythme. 4. Le relever : ajouter de la capacité. 5. Recommencer : un nouveau goulet apparaît, peut-être la demande du marché. Le but est de maximiser le débit, pas d'occuper toutes les machines."
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Ordway Plastics. The moulding machine is the bottleneck. Product X earns throughput $20 and needs 0.4 moulding hours; product Y earns $27 and needs 0.6 moulding hours. Demand for both is unlimited.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Ordway Plastics. La mouleuse est le goulet. Le produit X rapporte un débit de 20 $ pour 0,4 h de moulage ; Y rapporte 27 $ pour 0,6 h. La demande est illimitée.",
+     "qtype": "mcq",
+     "question": "Which product should get priority?",
+     "question_fr": "Quel produit doit être prioritaire ?",
+     "options": [
+      "Y, higher throughput per unit",
+      "X, higher throughput per bottleneck hour",
+      "Both equally",
+      "Neither: they must be costed first"
+     ],
+     "options_fr": [
+      "Y, débit unitaire plus élevé",
+      "X, débit par heure de goulet plus élevé",
+      "Les deux également",
+      "Aucun : il faut d'abord les coûter"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "X: 20 / 0.4 = $50 per hour. Y: 27 / 0.6 = $45 per hour.",
+     "explanation_fr": "X : 20 / 0,4 = 50 $ par heure. Y : 27 / 0,6 = 45 $ par heure."
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Throughput = sales - direct materials; labour is a fixed cost.",
+      "TPAR = return per bottleneck hour / cost per factory hour.",
+      "TPAR above 1 earns more than the factory costs.",
+      "TOC: identify, exploit, subordinate, elevate, repeat."
+     ],
+     "bullets_fr": [
+      "Débit = ventes - matières directes ; la main-d'œuvre est fixe.",
+      "TPAR = rendement par heure de goulet / coût par heure d'usine.",
+      "TPAR > 1 : le produit gagne plus que le coût de l'usine.",
+      "TOC : identifier, exploiter, subordonner, relever, recommencer."
+     ],
+     "trap_fr": "Piège : ne jamais déduire la main-d'œuvre du débit ; ne pas diviser par le temps total."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Price $40, materials $16, 0.8 bottleneck hours per unit. What is the return per factory hour?",
+       "question_fr": "Prix 40 $, matières 16 $, 0,8 heure de goulet par unité. Quel rendement par heure d'usine ?",
+       "answer": [
+        30
+       ],
+       "tolerance": 0,
+       "explanation_en": "(40 - 16) / 0.8 = 24 / 0.8 = $30.",
+       "explanation_fr": "(40 - 16) / 0,8 = 24 / 0,8 = 30 $.",
+       "unit": "$"
+      },
+      {
+       "qtype": "numeric",
+       "question": "Return per hour is $45 and cost per hour is $36. What is the TPAR?",
+       "question_fr": "Rendement par heure 45 $, coût par heure 36 $. Quel est le TPAR ?",
+       "answer": [
+        1.25
+       ],
+       "tolerance": 0.01,
+       "explanation_en": "45 / 36 = 1.25. Above 1: acceptable.",
+       "explanation_fr": "45 / 36 = 1,25. Supérieur à 1 : acceptable."
+      },
+      {
+       "qtype": "mcq",
+       "question": "After elevating a bottleneck, the next step is to...",
+       "question_fr": "Après avoir relevé un goulet, l'étape suivante est de...",
+       "options": [
+        "stop the programme",
+        "repeat: find the new bottleneck",
+        "cut labour",
+        "raise the price"
+       ],
+       "options_fr": [
+        "arrêter le programme",
+        "recommencer : trouver le nouveau goulet",
+        "réduire la main-d'œuvre",
+        "augmenter le prix"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Step 5: a new constraint appears.",
+       "explanation_fr": "Étape 5 : une nouvelle contrainte apparaît."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2-ch02-l4",
+   "title": "Kaizen, BPR and value-adding time",
+   "title_fr": "Kaizen, BPR et temps à valeur ajoutée",
+   "objective_fr": "Distinguer Kaizen et BPR, calculer le pourcentage de temps à valeur ajoutée.",
+   "minutes": 5,
+   "steps": [
+    {
+     "type": "pretest",
+     "qtype": "mcq",
+     "question": "Which approach makes many small improvements, suggested by workers on the shop floor?",
+     "question_fr": "Quelle approche fait de nombreuses petites améliorations, proposées par les ouvriers ?",
+     "options": [
+      "Kaizen",
+      "Business process re-engineering",
+      "Target costing only",
+      "Capital budgeting"
+     ],
+     "options_fr": [
+      "Kaizen",
+      "Reconfiguration des processus (BPR)",
+      "Coût cible seulement",
+      "Budget d'investissement"
+     ],
+     "answer": [
+      0
+     ],
+     "explanation_en": "Kaizen is small, continuous and bottom-up.",
+     "explanation_fr": "Le Kaizen est petit, continu et ascendant."
+    },
+    {
+     "type": "concept",
+     "title": "Kaizen",
+     "title_fr": "Le Kaizen",
+     "body_md": "**Kaizen** means continuous, small, **bottom-up** improvement by everyone. Areas: housekeeping, waste removal, standardisation.\n\n**Kaizen costing** sets monthly cost-reduction targets on products already in production. **Standard costing** sets annual targets and controls costs. Kaizen = cost **reduction**; standard = cost **control**.",
+     "body_fr_md": "Kaizen : amélioration continue, par petites touches, de bas en haut, par tous. Domaines : ordre et propreté, élimination des gaspillages, standardisation. Le coût Kaizen fixe des objectifs mensuels de réduction sur des produits déjà en production. Le coût standard fixe des objectifs annuels et sert au contrôle. Kaizen = réduction ; standard = contrôle.",
+     "key_terms": [
+      {
+       "en": "Kaizen costing",
+       "fr": "coût Kaizen"
+      }
+     ]
+    },
+    {
+     "type": "check",
+     "qtype": "numeric",
+     "question": "Cost base $200,000; the Kaizen target is a $10,000 reduction. What is the target reduction rate (%)?",
+     "question_fr": "Base de coûts 200 000 $ ; objectif Kaizen : réduction de 10 000 $. Quel taux de réduction visé (%) ?",
+     "answer": [
+      5
+     ],
+     "tolerance": 0,
+     "explanation_en": "10,000 / 200,000 = 5%.",
+     "explanation_fr": "10 000 / 200 000 = 5 %.",
+     "unit": "%"
+    },
+    {
+     "type": "concept",
+     "title": "BPR",
+     "title_fr": "La reconfiguration des processus (BPR)",
+     "body_md": "**BPR** (Hammer and Champy) is **radical, top-down** redesign of processes. Stages: identification, rationalisation, re-design (prototype), re-assembly.\n\nCriticisms: used as an excuse for job cuts; only automates old processes; improves one part and harms the whole.\n\nBPR = big change at once. Kaizen = small steps for ever.",
+     "body_fr_md": "BPR (Hammer et Champy) : refonte radicale, descendante, des processus. Étapes : identification, rationalisation, re-conception (prototype), réassemblage. Critiques : prétexte à des suppressions d'emplois, simple automatisation de l'ancien, optimisation locale qui nuit à l'ensemble. BPR = grand changement d'un coup ; Kaizen = petits pas continus."
+    },
+    {
+     "type": "check",
+     "qtype": "mcq",
+     "question": "Which is a criticism of BPR?",
+     "question_fr": "Quelle est une critique du BPR ?",
+     "options": [
+      "It is too gradual",
+      "It is often used as a pretext for cuts",
+      "It ignores processes",
+      "It needs no top management"
+     ],
+     "options_fr": [
+      "Il est trop progressif",
+      "Il sert souvent de prétexte à des réductions d'effectifs",
+      "Il ignore les processus",
+      "Il n'a pas besoin de la direction"
+     ],
+     "answer": [
+      1
+     ],
+     "explanation_en": "It can be radical for cost-cutting reasons, hurting staff morale.",
+     "explanation_fr": "Il peut servir à couper dans les effectifs, avec un effet sur le moral."
+    },
+    {
+     "type": "concept",
+     "title": "Value-adding time",
+     "title_fr": "Le temps à valeur ajoutée",
+     "body_md": "Total lead time = processing + inspection + moving + waiting.\n\n**Value-added % = processing time / total lead time**\n\nOnly processing (the customer pays) adds value. Inspection, moving and waiting are non-value-adding. A low percentage points to where BPR or Kaizen can attack.",
+     "body_fr_md": "Délai total = fabrication + contrôle + déplacement + attente. % à valeur ajoutée = temps de fabrication / délai total. Seule la fabrication ajoute de la valeur (le client paie). Contrôle, déplacement, attente n'en ajoutent pas. Un faible pourcentage indique où appliquer BPR ou Kaizen.",
+     "key_terms": [
+      {
+       "en": "Lead time",
+       "fr": "délai total"
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Value-added percentage",
+     "title_fr": "Pourcentage à valeur ajoutée",
+     "context_md": "One batch: processing 3 hours; inspection 1 hour; moving 2 hours; waiting 6 hours.",
+     "context_fr_md": "Un lot : fabrication 3 h ; contrôle 1 h ; déplacement 2 h ; attente 6 h.",
+     "rows": [
+      {
+       "label": "Total lead time",
+       "label_fr": "Délai total",
+       "formula": "3 + 1 + 2 + 6",
+       "value": 12,
+       "unit": "hours",
+       "explain_fr": "Somme de toutes les étapes.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Value-added %",
+       "label_fr": "% à valeur ajoutée",
+       "formula": "3 / 12 x 100",
+       "value": 25,
+       "unit": "%",
+       "explain_fr": "Seule la fabrication compte.",
+       "blank": false,
+       "tolerance": 0
+      },
+      {
+       "label": "Non-value-adding time",
+       "label_fr": "Temps sans valeur ajoutée",
+       "formula": "12 - 3",
+       "value": 9,
+       "unit": "hours",
+       "explain_fr": "Tout le reste.",
+       "blank": false,
+       "tolerance": 0
+      }
+     ]
+    },
+    {
+     "type": "worked",
+     "title": "Your turn: after improvement",
+     "title_fr": "À vous : après amélioration",
+     "context_md": "After redesign: processing 4.5 hours; inspection 0.5; moving 1; waiting 6.",
+     "context_fr_md": "Après refonte : fabrication 4,5 h ; contrôle 0,5 ; déplacement 1 ; attente 6.",
+     "rows": [
+      {
+       "label": "Total lead time",
+       "label_fr": "Délai total",
+       "formula": "4.5 + 0.5 + 1 + 6",
+       "value": 12,
+       "unit": "hours",
+       "explain_fr": "Somme.",
+       "blank": true,
+       "tolerance": 0
+      },
+      {
+       "label": "Value-added %",
+       "label_fr": "% à valeur ajoutée",
+       "formula": "4.5 / 12 x 100",
+       "value": 37.5,
+       "unit": "%",
+       "explain_fr": "Fabrication / délai total.",
+       "blank": true,
+       "tolerance": 0.1
+      }
+     ]
+    },
+    {
+     "type": "case",
+     "scenario_md": "You are the management accountant at Halden Print. Orders take 10 days; only 1.5 days are printing. The rest is queueing and moving between 5 departments. The CEO wants one big redesign of the order flow; the supervisors suggest small weekly fixes.",
+     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Halden Print. Les commandes prennent 10 jours dont 1,5 jour d'impression ; le reste est attente et déplacements entre 5 services. Le PDG veut une refonte complète du flux ; les chefs d'équipe proposent de petites corrections hebdomadaires.",
+     "qtype": "numeric",
+     "question": "What is the value-added percentage of the process?",
+     "question_fr": "Quel est le pourcentage à valeur ajoutée du processus ?",
+     "answer": [
+      15
+     ],
+     "tolerance": 0,
+     "explanation_en": "1.5 / 10 = 15%. The CEO's plan is BPR; the supervisors' is Kaizen.",
+     "explanation_fr": "1,5 / 10 = 15 %. Le plan du PDG est du BPR ; celui des chefs d'équipe du Kaizen.",
+     "unit": "%"
+    },
+    {
+     "type": "recap",
+     "bullets_en": [
+      "Kaizen: small, continuous, bottom-up; kaizen costing reduces cost monthly.",
+      "Standard costing controls cost; targets are annual.",
+      "BPR: radical, top-down redesign of processes.",
+      "Value-added % = processing time / total lead time."
+     ],
+     "bullets_fr": [
+      "Kaizen : petit, continu, ascendant ; coût Kaizen = réduction mensuelle.",
+      "Le coût standard contrôle ; objectifs annuels.",
+      "BPR : refonte radicale et descendante des processus.",
+      "% VA = temps de fabrication / délai total."
+     ],
+     "trap_fr": "Piège : BPR radical et descendant ≠ Kaizen incrémental et ascendant."
+    },
+    {
+     "type": "quiz",
+     "questions": [
+      {
+       "qtype": "numeric",
+       "question": "Processing 2 hours in a total lead time of 16 hours. Value-added %?",
+       "question_fr": "Fabrication 2 h pour un délai total de 16 h. % à valeur ajoutée ?",
+       "answer": [
+        12.5
+       ],
+       "tolerance": 0,
+       "explanation_en": "2 / 16 = 12.5%.",
+       "explanation_fr": "2 / 16 = 12,5 %.",
+       "unit": "%"
+      },
+      {
+       "qtype": "mcq",
+       "question": "Kaizen costing differs from standard costing because it...",
+       "question_fr": "Le coût Kaizen diffère du coût standard car il...",
+       "options": [
+        "controls costs against annual targets",
+        "aims at continuous cost reduction with monthly targets",
+        "ignores workers",
+        "applies only to new designs"
+       ],
+       "options_fr": [
+        "contrôle les coûts selon des objectifs annuels",
+        "vise une réduction continue avec objectifs mensuels",
+        "ignore les ouvriers",
+        "ne s'applique qu'aux nouveaux produits"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "Monthly reduction targets on existing production.",
+       "explanation_fr": "Objectifs mensuels de réduction sur la production existante."
+      },
+      {
+       "qtype": "truefalse",
+       "question": "Waiting time is a value-adding activity.",
+       "question_fr": "Le temps d'attente est une activité à valeur ajoutée.",
+       "options": [
+        "True",
+        "False"
+       ],
+       "options_fr": [
+        "Vrai",
+        "Faux"
+       ],
+       "answer": [
+        1
+       ],
+       "explanation_en": "The customer does not pay for waiting.",
+       "explanation_fr": "Le client ne paie pas l'attente."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

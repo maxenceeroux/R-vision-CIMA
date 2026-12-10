@@ -1,0 +1,376 @@
+[
+ {
+  "id": "mcs-ch05-001",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Which opening best suits a level-5 'recommend' task?",
+  "options": [
+   "The recommendation in the first lines",
+   "A history of the company",
+   "A definition of the verb",
+   "An apology for brevity"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Lead with the answer so the reader gets the decision at once, then support it.",
+  "explanation_fr": "Commencer par la réponse : le lecteur a la décision tout de suite, puis les arguments.",
+  "question_fr": "Quelle ouverture convient à une tâche « recommander » (niveau 5) ?",
+  "options_fr": [
+   "La recommandation dès les premières lignes",
+   "L'historique de l'entreprise",
+   "La définition du verbe",
+   "Des excuses pour la brièveté"
+  ]
+ },
+ {
+  "id": "mcs-ch05-002",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "multi",
+  "difficulty": 2,
+  "question": "Which belong in a strong paragraph?",
+  "options": [
+   "A clear point",
+   "Case evidence",
+   "Explanation of what it means",
+   "A copied textbook paragraph"
+  ],
+  "answer": [
+   0,
+   1,
+   2
+  ],
+  "explanation_en": "Point, evidence, explanation (and so-what).",
+  "explanation_fr": "Idée, preuve, explication (et conséquence).",
+  "question_fr": "Que contient un bon paragraphe ?",
+  "options_fr": [
+   "Une idée claire",
+   "Une preuve issue du cas",
+   "L'explication de sa portée",
+   "Un paragraphe de manuel recopié"
+  ]
+ },
+ {
+  "id": "mcs-ch05-003",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Choose the stronger extract.\nA: 'The company should consider outsourcing as it may cut costs.'\nB: 'Outsource packaging: the quote of 1.10 per unit against 1.35 in-house saves 100,000 a year on 400,000 units; keep quality audits.'",
+  "options": [
+   "A",
+   "B",
+   "Both equal",
+   "Neither"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation_en": "B uses case figures, quantifies the saving and manages a risk. A is generic.",
+  "explanation_fr": "B utilise des chiffres, quantifie l'économie et gère un risque. A est générique.",
+  "question_fr": "Choisissez l'extrait le plus fort.\nA : « L'entreprise devrait envisager l'externalisation car elle peut réduire les coûts. »\nB : « Externaliser le conditionnement : devis 1,10 par unité contre 1,35 en interne, soit 100 000 d'économie par an sur 400 000 unités ; garder des audits qualité. »",
+  "options_fr": [
+   "A",
+   "B",
+   "Égaux",
+   "Aucun"
+  ]
+ },
+ {
+  "id": "mcs-ch05-004",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "An email task needs a subject line and a professional greeting and sign-off.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Using the requested format is part of Impact and people skills.",
+  "explanation_fr": "Respecter le format demandé fait partie de l'impact et du savoir-être.",
+  "question_fr": "Une tâche email demande un objet, une salutation et une formule de fin professionnelles.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch05-005",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Which is the best structure for advice on an investment?",
+  "options": [
+   "Recommendation, financial case, risks, next steps",
+   "Theory, theory, theory",
+   "Risks only",
+   "Long narrative then no decision"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "A decision-ready structure gives the verdict, the case, caveats and actions.",
+  "explanation_fr": "Structure orientée décision : verdict, justification, réserves, actions.",
+  "question_fr": "Quelle est la meilleure structure pour un conseil d'investissement ?",
+  "options_fr": [
+   "Recommandation, analyse financière, risques, prochaines étapes",
+   "Théorie, théorie, théorie",
+   "Risques seulement",
+   "Long récit sans décision"
+  ]
+ },
+ {
+  "id": "mcs-ch05-006",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 2,
+  "question": "Which extract shows INSIGHT rather than just information?",
+  "options": [
+   "'Margin fell from 11 % to 8 %, mainly because raw material prices rose faster than selling prices.'",
+   "'Margin was 8 %.'",
+   "'Margins exist in every company.'",
+   "'The table shows margins.'"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Insight explains the cause and meaning of a number.",
+  "explanation_fr": "L'analyse explique la cause et le sens d'un chiffre.",
+  "question_fr": "Quel extrait montre l'ANALYSE plutôt que la simple information ?",
+  "options_fr": [
+   "« La marge est passée de 11 % à 8 %, surtout car les matières premières ont augmenté plus vite que les prix de vente. »",
+   "« La marge était de 8 %. »",
+   "« Toute entreprise a des marges. »",
+   "« Le tableau montre les marges. »"
+  ]
+ },
+ {
+  "id": "mcs-ch05-007",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "Repeating the question at length in your opening scores marks.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   1
+  ],
+  "explanation_en": "It wastes time and earns nothing.",
+  "explanation_fr": "C'est une perte de temps sans point.",
+  "question_fr": "Répéter longuement la question en introduction rapporte des points.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch05-008",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "When asked to 'discuss', the strongest finish is:",
+  "options": [
+   "A reasoned view after weighing both sides",
+   "A list of pros only",
+   "No conclusion",
+   "A new unrelated topic"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Discussion means argument for and against then a judgement.",
+  "explanation_fr": "Discuter = pour et contre, puis jugement.",
+  "question_fr": "Pour « discuter », la meilleure conclusion est :",
+  "options_fr": [
+   "Un avis argumenté après avoir pesé les deux côtés",
+   "Une liste d'avantages seulement",
+   "Pas de conclusion",
+   "Un nouveau sujet sans lien"
+  ]
+ },
+ {
+  "id": "mcs-ch05-009",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "multi",
+  "difficulty": 2,
+  "question": "Ways to make an answer case-specific:",
+  "options": [
+   "Name the company, product or person",
+   "Quote a relevant figure",
+   "Use generic 'a company'",
+   "Reference the unseen email"
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation_en": "Specific facts anchor your argument in the scenario.",
+  "explanation_fr": "Des faits précis ancrent l'argument dans le scénario.",
+  "question_fr": "Moyens de rendre une réponse spécifique au cas :",
+  "options_fr": [
+   "Nommer l'entreprise, le produit ou la personne",
+   "Citer un chiffre pertinent",
+   "Dire « une entreprise » de façon générique",
+   "Référencer l'email unseen"
+  ]
+ },
+ {
+  "id": "mcs-ch05-010",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "What should limitations or assumptions look like?",
+  "options": [
+   "Brief, explicit, tied to the recommendation",
+   "Hidden in a footnote",
+   "Long enough to replace the answer",
+   "Omitted"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Stating them shows judgement without diluting the answer.",
+  "explanation_fr": "Les énoncer montre du jugement sans diluer la réponse.",
+  "question_fr": "À quoi doivent ressembler limites et hypothèses ?",
+  "options_fr": [
+   "Brèves, explicites, liées à la recommandation",
+   "Cachées en note",
+   "Aussi longues que la réponse",
+   "Omises"
+  ]
+ },
+ {
+  "id": "mcs-ch05-011",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "A report was requested but you wrote an email. Effect?",
+  "options": [
+   "Lost Impact and format marks",
+   "No effect",
+   "Bonus marks",
+   "Task cancelled"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Format is part of what the reader asked for.",
+  "explanation_fr": "Le format fait partie de la demande du lecteur.",
+  "question_fr": "Un rapport était demandé et vous avez écrit un email. Effet ?",
+  "options_fr": [
+   "Perte de points d'impact et de format",
+   "Aucun effet",
+   "Points bonus",
+   "Tâche annulée"
+  ]
+ },
+ {
+  "id": "mcs-ch05-012",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "numeric",
+  "difficulty": 1,
+  "question": "You plan 3 developed points at 3 minutes each plus 6 minutes for intro and conclusion. Total writing minutes?",
+  "answer": [
+   15
+  ],
+  "tolerance": 0,
+  "unit": "min",
+  "explanation_en": "3 x 3 + 6 = 15.",
+  "explanation_fr": "3 x 3 + 6 = 15.",
+  "question_fr": "Vous prévoyez 3 points développés de 3 min chacun plus 6 min d'intro et conclusion. Total de rédaction ?"
+ },
+ {
+  "id": "mcs-ch05-013",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "truefalse",
+  "difficulty": 1,
+  "question": "A bullet list with short developed justifications is acceptable in the MCS.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "Format can be concise if each point is explained and linked to the case.",
+  "explanation_fr": "Le format peut être concis si chaque point est expliqué et lié au cas.",
+  "question_fr": "Une liste à puces avec courtes justifications développées est acceptable au MCS.",
+  "options_fr": [
+   "Vrai",
+   "Faux"
+  ]
+ },
+ {
+  "id": "mcs-ch05-014",
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "topic": "Structure of a good answer",
+  "type": "mcq",
+  "difficulty": 1,
+  "question": "Which closing sentence has the most Impact?",
+  "options": [
+   "'I recommend approving the 12-month trial and reviewing results in Q3.'",
+   "'There are many factors.'",
+   "'Further study may help.'",
+   "'That is all.'"
+  ],
+  "answer": [
+   0
+  ],
+  "explanation_en": "A concrete action and date makes the recommendation usable.",
+  "explanation_fr": "Une action et une date concrètes rendent la recommandation exploitable.",
+  "question_fr": "Quelle phrase de conclusion a le plus d'impact ?",
+  "options_fr": [
+   "« Je recommande d'approuver l'essai de 12 mois et d'examiner les résultats au T3. »",
+   "« Il y a de nombreux facteurs. »",
+   "« Une étude complémentaire pourrait aider. »",
+   "« Voilà. »"
+  ]
+ }
+]

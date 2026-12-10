@@ -14,6 +14,7 @@ import { ExamTables } from '../components/Tables'
 import { Dialog } from '../components/Dialog'
 import { Button } from '../components/ui'
 import { Icon } from '../components/Icon'
+import { subjectConfig } from '../lib/subjects'
 
 function fmt(ms: number): string {
   const s = Math.max(0, Math.ceil(ms / 1000))
@@ -37,6 +38,7 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
   const [confirm, setConfirm] = useState(false)
   const [dir, setDir] = useState(1)
   const { questionLang } = useSettings()
+  const hasTables = subjectConfig(exam.subject).tables.length > 0
 
   const remaining = exam.startedAt + exam.durationMs - now
   const i = Math.min(exam.current, cards.length - 1)
@@ -147,7 +149,7 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
           </div>
           <div className="ml-auto flex items-center gap-1">
             <ToolButton icon="calc" label="Calculatrice" onClick={() => setCalc(true)} />
-            <ToolButton icon="table" label="Tables" onClick={() => setTables(true)} />
+            {hasTables && <ToolButton icon="table" label="Tables" onClick={() => setTables(true)} />}
             <ToolButton icon="grid" label="Revue des réponses" onClick={() => setView(view === 'review' ? 'question' : 'review')} active={view === 'review'} />
           </div>
         </div>
@@ -243,7 +245,7 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
         <Calculator />
       </Dialog>
       <Dialog open={tables} onClose={() => setTables(false)} title="Tables" wide>
-        <ExamTables />
+        <ExamTables subject={exam.subject} />
       </Dialog>
       <Dialog open={confirm} onClose={() => setConfirm(false)} title="Soumettre ?">
         <p>

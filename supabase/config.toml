@@ -16,7 +16,7 @@ major_version = 15
 enabled = true
 port = 54323
 
-# Local mail catcher: magic-link emails are visible at http://localhost:54324
+# Local mail catcher (the app sends no email: email + password, no confirmation)
 [local_smtp]
 enabled = true
 port = 54324
@@ -34,15 +34,28 @@ jwt_expiry = 3600
 enable_refresh_token_rotation = true
 enable_signup = true
 enable_anonymous_sign_ins = false
+# Email + password only. Minimum length enforced server-side.
+minimum_password_length = 8
+password_requirements = ""
 
 [auth.rate_limit]
-# Magic-link emails sent per hour (anti-abuse)
-email_sent = 4
+# No email is ever sent (no confirmation, no magic link); keep the cap low anyway
+email_sent = 2
+# Password sign-ins / sign-ups per 5 min per IP (anti brute force)
+sign_in_sign_ups = 30
 
 [auth.email]
 enable_signup = true
 double_confirm_changes = true
+# No confirmation email: the account is usable right after sign-up.
 enable_confirmations = false
+secure_password_change = false
 otp_length = 6
 otp_expiry = 3600
 max_frequency = "60s"
+
+# Edge Function called by pg_cron/pg_net with a shared secret (x-cron-secret),
+# not with a user JWT: the function checks the secret itself.
+[functions.send-reminders]
+enabled = true
+verify_jwt = false

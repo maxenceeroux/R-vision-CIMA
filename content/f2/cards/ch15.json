@@ -1,0 +1,473 @@
+[
+  {
+    "id": "f2-ch15-001",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Dividends paid to NCI",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Extract from the consolidated statement of financial position and profit or loss of a group with no acquisitions or disposals in the year:\n\n| $000 | Opening | Closing |\n|---|---|---|\n| Non-controlling interest | 420 | 460 |\n\nProfit for the year attributable to the NCI was $85,000.\n\nWhat dividend was paid to the NCI in the year (in $000)?",
+    "answer": [
+      45
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "NCI account: opening 420 + profit 85 - dividend = closing 460, so dividend = 420 + 85 - 460 = 45.",
+    "explanation_fr": "Compte NCI : ouverture 420 + résultat 85 - dividende = clôture 460, donc dividende = 45.",
+    "trap": "Calculer 460 - 420 = 40 en oubliant la part du résultat des NCI.",
+    "question_fr": "Extrait du bilan consolidé et du compte de résultat d'un groupe sans acquisition ni cession dans l'année :\n\n| milliers de $ | Ouverture | Clôture |\n|---|---|---|\n| Participations ne donnant pas le contrôle (NCI) | 420 | 460 |\n\nLe résultat de l'exercice attribuable aux NCI est de 85 000 $.\n\nQuel dividende a été versé aux NCI dans l'année (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-002",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Classification of NCI dividends",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "In the consolidated statement of cash flows, dividends paid to non-controlling interests are normally shown:",
+    "options": [
+      "Not at all, as they are intra-group",
+      "In financing activities, separately from dividends paid to parent shareholders",
+      "In operating activities as a deduction from profit",
+      "In investing activities"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "They are a payment to providers of equity finance outside the group, shown separately from the parent's dividends in financing activities.",
+    "explanation_fr": "Ils rémunèrent des apporteurs de capitaux extérieurs au groupe ; en financement, séparément des dividendes de la mère.",
+    "trap": "Croire que le dividende aux NCI est intragroupe : seule la part de la mère l'est.",
+    "question_fr": "Dans le tableau consolidé des flux de trésorerie, les dividendes versés aux participations ne donnant pas le contrôle figurent normalement :",
+    "options_fr": [
+      "Nulle part, car intragroupe",
+      "En flux de financement, séparément des dividendes des actionnaires de la mère",
+      "En flux d'exploitation, en déduction du résultat",
+      "En flux d'investissement"
+    ]
+  },
+  {
+    "id": "f2-ch15-003",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Dividends from associates",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A group receives a cash dividend from an associate. In the group statement of cash flows (as presented in the F2 text) this is shown in:",
+    "options": [
+      "It is excluded from the statement",
+      "Financing activities",
+      "Operating activities",
+      "Investing activities"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Dividends received from an associate are a return on an investment: investing activities, while the share of associate profit is deducted in the operating reconciliation.",
+    "explanation_fr": "Le dividende reçu d'une associée est le rendement d'un placement : flux d'investissement ; la quote-part de résultat est déduite dans le rapprochement d'exploitation.",
+    "question_fr": "Un groupe encaisse un dividende d'une entreprise associée. Dans le tableau des flux de trésorerie du groupe (présentation du manuel F2), il figure en :",
+    "options_fr": [
+      "Il est exclu du tableau",
+      "Flux de financement",
+      "Flux d'exploitation",
+      "Flux d'investissement"
+    ]
+  },
+  {
+    "id": "f2-ch15-004",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Associate dividend working",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A group's investment in an associate was $250,000 at the start of the year and $270,000 at the end. The group's share of the associate's profit after tax for the year was $60,000. There were no other movements.\n\nWhat dividend did the group receive from the associate (in $000)?",
+    "answer": [
+      40
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Opening 250 + share of profit 60 - dividend = closing 270, so dividend = 40.",
+    "explanation_fr": "Ouverture 250 + quote-part 60 - dividende = clôture 270, donc dividende = 40.",
+    "trap": "Répondre 20 (variation du poste) ou 60.",
+    "question_fr": "La participation du groupe dans une entreprise associée était de 250 000 $ à l'ouverture et de 270 000 $ à la clôture. La quote-part du groupe dans le résultat net de l'associée est de 60 000 $. Pas d'autre mouvement.\n\nQuel dividende le groupe a-t-il reçu de l'associée (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-005",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Acquisition of a subsidiary",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "During the year a group acquired 100% of Nova for cash consideration of $900,000. Nova's bank balance at the acquisition date was $140,000.\n\nWhat net amount is shown in investing activities for the acquisition (in $000, outflow)?",
+    "answer": [
+      760
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Cash paid less cash acquired: 900 - 140 = 760 net outflow.",
+    "explanation_fr": "Prix payé moins trésorerie acquise : 900 - 140 = 760 décaissement net.",
+    "trap": "Présenter 900 brut ou ajouter 140.",
+    "question_fr": "Dans l'année, un groupe a acquis 100 % de Nova pour un prix payé en numéraire de 900 000 $. Le solde bancaire de Nova à la date d'acquisition était de 140 000 $.\n\nQuel montant net figure en flux d'investissement pour l'acquisition (en milliers de $, décaissement) ?"
+  },
+  {
+    "id": "f2-ch15-006",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Associate profit",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When reconciling profit before tax to cash generated from operations, the group's share of an associate's profit is:",
+    "options": [
+      "Deducted",
+      "Shown in financing activities",
+      "Ignored",
+      "Added back"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "It is included in profit but is not a cash flow, so it is deducted; only dividends actually received are cash.",
+    "explanation_fr": "Elle est dans le résultat mais n'est pas un flux de trésorerie : elle est déduite ; seuls les dividendes reçus sont des flux.",
+    "question_fr": "Lors du rapprochement du résultat avant impôt avec la trésorerie générée par l'exploitation, la quote-part du groupe dans le résultat d'une associée est :",
+    "options_fr": [
+      "Déduite",
+      "Présentée en financement",
+      "Ignorée",
+      "Ajoutée"
+    ]
+  },
+  {
+    "id": "f2-ch15-007",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Cash generated from operations",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A group's profit before tax is $700,000, after including its share of an associate's profit of $60,000 and finance costs of $40,000. Depreciation was $120,000. Inventory increased by $40,000, receivables decreased by $25,000 and payables increased by $30,000.\n\nWhat is cash generated from operations (in $000)?",
+    "answer": [
+      815
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "700 - 60 + 40 + 120 = 800; working capital: -40 + 25 + 30 = +15; total 815.",
+    "explanation_fr": "700 - 60 + 40 + 120 = 800 ; variation du BFR : -40 + 25 + 30 = +15 ; total 815.",
+    "trap": "Oublier de déduire la quote-part de l'associée (875) ou de réintégrer les charges financières (775).",
+    "question_fr": "Le résultat avant impôt d'un groupe est de 700 000 $, après prise en compte de sa quote-part dans le résultat d'une associée de 60 000 $ et de charges financières de 40 000 $. Les dotations aux amortissements sont de 120 000 $. Les stocks ont augmenté de 40 000 $, les créances diminué de 25 000 $ et les dettes fournisseurs augmenté de 30 000 $.\n\nQuelle est la trésorerie générée par l'exploitation (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-008",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Investing activities",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE items are shown in investing activities of a consolidated statement of cash flows?",
+    "options": [
+      "Acquisition of a subsidiary, net of cash acquired",
+      "Dividends received from an associate",
+      "Proceeds from sale of equipment",
+      "Dividends paid to NCI"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Acquisition of a subsidiary (net of cash), dividends received from an associate and proceeds from selling equipment are investing flows. Dividends paid to NCI are financing.",
+    "explanation_fr": "L'acquisition d'une filiale (nette de trésorerie), les dividendes d'associée et le produit de cession d'une immobilisation sont des flux d'investissement. Les dividendes aux NCI sont en financement.",
+    "question_fr": "Quels éléments (TROIS réponses) figurent en flux d'investissement d'un tableau consolidé des flux de trésorerie ?",
+    "options_fr": [
+      "Acquisition d'une filiale, nette de la trésorerie acquise",
+      "Dividendes reçus d'une entreprise associée",
+      "Produit de la cession d'un équipement",
+      "Dividendes versés aux NCI"
+    ]
+  },
+  {
+    "id": "f2-ch15-009",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Non-cash consideration",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: where a subsidiary is acquired entirely by issuing shares, the consideration appears as an outflow in investing activities.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. A share exchange involves no cash; only any cash balance acquired with the subsidiary would be shown (as an inflow).",
+    "explanation_fr": "Faux. Un échange d'actions ne génère pas de trésorerie ; seule la trésorerie de la filiale acquise apparaîtrait (encaissement).",
+    "question_fr": "Vrai ou faux : lorsqu'une filiale est acquise intégralement par émission d'actions, le prix figure en décaissement dans les flux d'investissement.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch15-010",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "PPE purchases",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Property, plant and equipment (PPE) in the group statement of financial position rose from $1,500,000 to $1,800,000. Depreciation was $200,000, disposals at net book value $100,000 and a revaluation surplus of $80,000 was recognised. PPE of $150,000 was acquired as part of a subsidiary purchased in the year.\n\nWhat were cash purchases of PPE (in $000)?",
+    "answer": [
+      370
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "1,500 + purchases + 150 + 80 - 200 - 100 = 1,800, so purchases = 370.",
+    "explanation_fr": "1 500 + achats + 150 + 80 - 200 - 100 = 1 800, donc achats = 370.",
+    "trap": "Oublier les immobilisations apportées par la filiale (520) : elles ne sont pas un décaissement.",
+    "question_fr": "Les immobilisations corporelles du groupe sont passées de 1 500 000 $ à 1 800 000 $. L'amortissement est de 200 000 $, les cessions à la valeur nette comptable de 100 000 $ et un écart de réévaluation de 80 000 $ a été constaté. Des immobilisations de 150 000 $ ont été acquises avec une filiale achetée dans l'année.\n\nQuels sont les achats d'immobilisations payés en trésorerie (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-011",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Tax paid",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Group tax liability was $120,000 at the start of the year and $140,000 at the end. The profit or loss charge was $210,000. A subsidiary acquired in the year brought a tax liability of $15,000.\n\nWhat was tax paid (in $000)?",
+    "answer": [
+      205
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "120 + 15 (acquired) + 210 - paid = 140, so paid = 205.",
+    "explanation_fr": "120 + 15 (acquis) + 210 - payé = 140, donc payé = 205.",
+    "trap": "Ignorer la dette reprise (190).",
+    "question_fr": "La dette d'impôt du groupe était de 120 000 $ à l'ouverture et de 140 000 $ à la clôture. La charge d'impôt du compte de résultat est de 210 000 $. Une filiale acquise dans l'année a apporté une dette d'impôt de 15 000 $.\n\nQuel impôt a été payé (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-012",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Acquired working capital",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "A subsidiary is acquired during the year. When calculating the movement in inventory for the cash flow reconciliation, the group should:",
+    "options": [
+      "Exclude inventory acquired with the subsidiary from the movement",
+      "Ignore inventory movements",
+      "Use the difference between opening and closing balances only",
+      "Add the subsidiary's inventory to the cash flow"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Inventory acquired with the subsidiary increased the group balance without any operating cash flow, so it must be removed from the movement.",
+    "explanation_fr": "Les stocks apportés par la filiale ont augmenté le poste sans flux d'exploitation : il faut les retirer de la variation.",
+    "trap": "Prendre la variation brute du bilan, qui surestime l'augmentation des stocks.",
+    "question_fr": "Une filiale est acquise dans l'année. Pour calculer la variation de stocks dans le rapprochement des flux de trésorerie, le groupe doit :",
+    "options_fr": [
+      "Exclure de la variation les stocks acquis avec la filiale",
+      "Ignorer la variation des stocks",
+      "Utiliser uniquement l'écart entre ouverture et clôture",
+      "Ajouter les stocks de la filiale au flux"
+    ]
+  },
+  {
+    "id": "f2-ch15-013",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Interest paid",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "The finance cost in profit or loss is $80,000. Accrued interest payable was $12,000 at the start of the year and $20,000 at the end.\n\nWhat was interest paid (in $000)?",
+    "answer": [
+      72
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "12 + 80 - paid = 20, so paid = 72.",
+    "explanation_fr": "12 + 80 - payé = 20, donc payé = 72.",
+    "trap": "Ajouter la variation au lieu de la déduire (88).",
+    "question_fr": "La charge financière du compte de résultat est de 80 000 $. Les intérêts courus à payer étaient de 12 000 $ à l'ouverture et de 20 000 $ à la clôture.\n\nQuels intérêts ont été payés (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-014",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Share issue proceeds",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Share capital plus share premium rose from $800,000 to $1,100,000. A bonus issue of $100,000 was made from reserves during the year.\n\nWhat cash was raised from share issues (in $000)?",
+    "answer": [
+      200
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Increase 300 less non-cash bonus issue 100 = 200.",
+    "explanation_fr": "Augmentation 300 moins attribution gratuite non monétaire 100 = 200.",
+    "trap": "Prendre 300 : la gratuite n'est pas un flux.",
+    "question_fr": "Capital social plus prime d'émission sont passés de 800 000 $ à 1 100 000 $. Une attribution gratuite d'actions de 100 000 $ a été prélevée sur les réserves.\n\nQuelle trésorerie a été levée par émission d'actions (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-015",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Cash and cash equivalents",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A group has: cash at bank $120,000; an overdraft repayable on demand $45,000; a deposit maturing in two months from the date of purchase $60,000; and a deposit maturing in six months $90,000.\n\nWhat are cash and cash equivalents for the statement of cash flows (in $000)?",
+    "answer": [
+      135
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "120 - 45 + 60 = 135. The six-month deposit is not an equivalent.",
+    "explanation_fr": "120 - 45 + 60 = 135. Le dépôt à six mois n'est pas un équivalent.",
+    "trap": "Inclure le dépôt à six mois (225) ou oublier le découvert.",
+    "question_fr": "Un groupe a : 120 000 $ en banque ; un découvert remboursable à vue de 45 000 $ ; un dépôt arrivant à échéance deux mois après sa date d'achat de 60 000 $ ; et un dépôt à six mois de 90 000 $.\n\nQuels sont la trésorerie et équivalents de trésorerie du tableau des flux (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-016",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Disposal of equipment",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Equipment with a net book value of $50,000 is sold at a loss of $8,000. In the statement of cash flows:",
+    "options": [
+      "$50,000 inflow in investing; loss deducted from profit",
+      "$58,000 inflow in investing; loss deducted",
+      "$42,000 inflow in investing; loss added back to profit",
+      "$42,000 outflow in investing; loss added back"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Proceeds = 50 - 8 = 42, shown in investing activities; the $8,000 loss is added back in the operating reconciliation as a non-cash item.",
+    "explanation_fr": "Produit = 50 - 8 = 42, en investissement ; la perte de 8 est réintégrée dans le rapprochement d'exploitation (non monétaire).",
+    "question_fr": "Un équipement de valeur nette comptable 50 000 $ est cédé avec une perte de 8 000 $. Dans le tableau des flux de trésorerie :",
+    "options_fr": [
+      "Encaissement de 50 000 $ en investissement ; perte déduite",
+      "Encaissement de 58 000 $ en investissement ; perte déduite",
+      "Encaissement de 42 000 $ en investissement ; perte réintégrée",
+      "Décaissement de 42 000 $ en investissement ; perte réintégrée"
+    ]
+  },
+  {
+    "id": "f2-ch15-017",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Goodwill impairment",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Impairment of goodwill is treated in the reconciliation of profit to operating cash flow as:",
+    "options": [
+      "A deduction",
+      "A financing outflow",
+      "An addition (add back)",
+      "An investing outflow"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Impairment is a non-cash charge deducted in arriving at profit, so it is added back.",
+    "explanation_fr": "C'est une charge non monétaire déduite du résultat : elle est réintégrée.",
+    "question_fr": "La dépréciation du goodwill est traitée dans le rapprochement du résultat avec les flux d'exploitation comme :",
+    "options_fr": [
+      "Une déduction",
+      "Un décaissement de financement",
+      "Une réintégration",
+      "Un décaissement d'investissement"
+    ]
+  },
+  {
+    "id": "f2-ch15-018",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Non-cash items",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO items are added back to profit before tax in the reconciliation to cash generated from operations?",
+    "options": [
+      "Depreciation",
+      "Loss on disposal of PPE",
+      "Profit on disposal of PPE",
+      "Share of profit of an associate"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "Depreciation and a loss on disposal are non-cash charges. Profit on disposal and the associate's profit are deducted.",
+    "explanation_fr": "L'amortissement et une perte de cession sont des charges non monétaires. Un profit de cession et le résultat de l'associée sont déduits.",
+    "question_fr": "Quels éléments (DEUX réponses) sont réintégrés au résultat avant impôt dans le rapprochement avec la trésorerie générée par l'exploitation ?",
+    "options_fr": [
+      "Amortissements",
+      "Perte sur cession d'immobilisations",
+      "Profit sur cession d'immobilisations",
+      "Quote-part du résultat d'une associée"
+    ]
+  },
+  {
+    "id": "f2-ch15-019",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "NCI dividends with acquisition",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "NCI at the start of the year was $300,000 and at the end $380,000. During the year the group acquired a subsidiary, giving rise to NCI of $60,000 at acquisition. Profit attributable to NCI was $50,000.\n\nWhat dividend was paid to the NCI (in $000)?",
+    "answer": [
+      30
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "300 + 60 + 50 - dividend = 380, so dividend = 30.",
+    "explanation_fr": "300 + 60 + 50 - dividende = 380, donc dividende = 30.",
+    "trap": "Oublier les NCI à l'acquisition (différence négative, impossible).",
+    "question_fr": "Les NCI étaient de 300 000 $ à l'ouverture et de 380 000 $ à la clôture. Dans l'année, le groupe a acquis une filiale, générant des NCI de 60 000 $ à l'acquisition. Le résultat attribuable aux NCI est de 50 000 $.\n\nQuel dividende a été versé aux NCI (en milliers de $) ?"
+  },
+  {
+    "id": "f2-ch15-020",
+    "subject": "F2",
+    "chapter": 15,
+    "section": "C",
+    "topic": "Operating cash flow method",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Under IAS 7, which statement about the indirect method of reporting operating cash flows is correct?",
+    "options": [
+      "It starts from profit and adjusts for non-cash items and working capital movements",
+      "It ignores changes in receivables",
+      "It lists gross cash receipts from customers",
+      "It is prohibited for groups"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The indirect method starts from profit (before tax) and adjusts for non-cash items and working capital changes; the direct method lists gross receipts and payments.",
+    "explanation_fr": "La méthode indirecte part du résultat et corrige les éléments non monétaires et la variation du BFR ; la directe liste encaissements et décaissements bruts.",
+    "question_fr": "Selon IAS 7, quelle affirmation sur la méthode indirecte de présentation des flux d'exploitation est exacte ?",
+    "options_fr": [
+      "Elle part du résultat et corrige des éléments non monétaires et de la variation du BFR",
+      "Elle ignore la variation des créances",
+      "Elle liste les encaissements bruts des clients",
+      "Elle est interdite pour les groupes"
+    ]
+  }
+]

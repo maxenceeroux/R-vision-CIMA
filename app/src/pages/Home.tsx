@@ -1,86 +1,90 @@
+import { useMemo, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'motion/react'
-import { CARDS, usingFixtures } from '../content/load'
+import { usingFixtures } from '../content/load'
 import { useData, useSettings } from '../state/store'
 import { useAuth } from '../state/auth'
-import { isDue } from '../lib/srs'
-import { didStudyToday, streak, weeklyXp } from '../lib/stats'
-import { examPlan } from '../lib/insights'
-import { Icon, type IconName } from '../components/Icon'
+import { didStudyToday, streak, type Attempt } from '../lib/stats'
+import { Icon } from '../components/Icon'
+import { Avatar } from '../components/Avatar'
 import { ProgressBar } from '../components/ui'
+import { LIcon } from '../components/lesson/kit'
+import { useDailyPlan } from '../components/lesson/useDailyPlan'
+import { useProfileLite } from '../components/lesson/useProfileLite'
+import { useLessonProgress } from '../lib/lessonProgress'
+import { SUBJECT_NAMES, nextLesson, pathProgress } from '../lib/lessons'
 import { DEFAULT_EXAM_DATE } from '../config'
 
-const SUBJECTS = [
-  { code: 'P2', name: 'Advanced Management Accounting', active: true },
-  { code: 'E2', name: 'Managing Performance', active: false },
-  { code: 'F2', name: 'Advanced Financial Reporting', active: false },
-  { code: 'MCS', name: 'Management Case Study', active: false },
-]
+function daysUntil(date: string, now: Date): number | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date)
+  if (!m) return null
+  const exam = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]))
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate())
+  return Math.round((exam.getTime() - today.getTime()) / 86400e3)
+}
+
+function hello(now: Date): string {
+  const h = now.getHours()
+  return h < 5 || h >= 18 ? 'Bonsoir' : 'Bonjour'
+}
 
 export default function Home() {
   const data = useData()
-  const { displayName, session } = useAuth()
+  const { session } = useAuth()
   const { examDate } = useSettings()
+  const { firstName, avatarUrl } = useProfileLite()
+  const lessons = useLessonProgress()
+  const plan = useDailyPlan()
   const now = new Date()
-  const p2 = CARDS.filter((c) => c.subject === 'P2')
-  const due = p2.filter((c) => isDue(data.states[c.id], now)).length
-  const fresh = p2.filter((c) => !data.states[c.id]).length
-  const mastered = p2.filter((c) => data.states[c.id]?.mastered).length
-  const s = streak(data.attempts, now)
-  const today = didStudyToday(data.attempts, now)
-  const xp = weeklyXp(data.attempts, now)
-  // objectif du jour = cartes révisées ; les questions d'examen blanc (même laissées vides) n'y comptent pas
-  const todayCount = data.attempts.filter((a) => a.mode === 'swipe' && new Date(a.created_at).toDateString() === now.toDateString()).length
-  const plan = examPlan(examDate ?? DEFAULT_EXAM_DATE, p2.length - mastered, now)
+
+  // La série compte aussi les jours où une leçon a été terminée
+  const days = useMemo(() => {
+    const lessonDays: Attempt[] = Object.values(lessons.lessons)
+      .filter((r) => r.done && r.completed_at)
+      .map((r) => ({ card_id: '', subject: '', chapter: 0, section: '', correct: true, mode: 'swipe', ms: 0, created_at: r.completed_at! }))
+    return [...data.attempts, ...lessonDays]
+  }, [data.attempts, lessons.lessons])
+  const s = streak(days, now)
+  const today = didStudyToday(days, now)
+
+  const j = daysUntil(examDate ?? DEFAULT_EXAM_DATE, now)
+  const subject = plan.subject
+  const path = pathProgress(subject, lessons.lessons)
+  const next = nextLesson(subject, lessons.lessons)
+  const remaining = Math.max(1, Math.ceil(plan.estimatedMin))
+  const goalPct = plan.goalMin ? Math.min(1, plan.doneMin / plan.goalMin) : 0
 
   return (
     <div className="space-y-6">
       <header className="flex items-center justify-between gap-3">
-        <div>
-          <p className="text-sm text-muted">Bonjour</p>
-          <h1 className="text-2xl font-bold tracking-tight md:text-3xl">{displayName}</h1>
+        <div className="flex min-w-0 items-center gap-3">
+          <Link to="/profil" aria-label="Mon profil" className="rounded-full">
+            <Avatar url={avatarUrl} name={firstName} size={48} />
+          </Link>
+          <div className="min-w-0">
+            <p className="text-sm text-muted">{hello(now)}</p>
+            <h1 className="truncate text-2xl font-bold tracking-tight md:text-3xl">{firstName} 👋</h1>
+          </div>
         </div>
-        <Link
-          to="/reglages"
-          aria-label="Réglages et profil"
-          className="grid size-11 shrink-0 place-items-center rounded-full border border-line text-muted hover:bg-surface-2"
-        >
-          <Icon name="user" />
-        </Link>
+        <div className="flex shrink-0 items-center gap-2">
+          <span
+            className={`inline-flex min-h-10 items-center gap-1 rounded-full px-3 font-bold tabular-nums ${today ? 'bg-warn-soft text-warn' : 'bg-surface-2 text-muted'}`}
+            title={today ? 'Série prolongée aujourd’hui' : 'Fais ta session pour prolonger ta série'}
+          >
+            <span aria-hidden="true">🔥</span> {s}
+            <span className="sr-only">jour{s > 1 ? 's' : ''} de série</span>
+          </span>
+          {j !== null && (
+            <Link
+              to="/reglages"
+              className="inline-flex min-h-10 items-center rounded-full bg-accent-soft px-3 font-bold tabular-nums text-accent"
+              aria-label={j > 0 ? `Examen dans ${j} jours` : j === 0 ? 'Examen aujourd’hui' : 'Date d’examen passée'}
+            >
+              {j > 0 ? `J-${j}` : j === 0 ? 'Jour J' : 'Passé'}
+            </Link>
+          )}
+        </div>
       </header>
-
-      {plan ? (
-        <Link
-          to="/reglages"
-          className="flex items-center gap-4 rounded-3xl border border-line bg-surface p-4 shadow-card transition hover:border-accent"
-          aria-label={`Examen ${plan.days > 0 ? `dans ${plan.days} jours` : plan.days === 0 ? 'aujourd’hui' : 'passé'}, objectif ${plan.dailyGoal} cartes par jour`}
-        >
-          <span className="grid min-w-16 shrink-0 place-items-center rounded-2xl bg-accent-soft px-2 py-3 text-xl font-bold tabular-nums text-accent">
-            {plan.days > 0 ? `J-${plan.days}` : plan.days === 0 ? 'Jour J' : 'Passé'}
-          </span>
-          <span className="min-w-0 flex-1">
-            <span className="block font-semibold">
-              {plan.days >= 0 ? `Objectif : ${plan.dailyGoal} cartes par jour` : 'Date d’examen passée'}
-            </span>
-            {plan.days >= 0 ? (
-              <span className="mt-1.5 block">
-                <ProgressBar value={todayCount / plan.dailyGoal} label="Objectif du jour" tone={todayCount >= plan.dailyGoal ? 'ok' : 'accent'} />
-                <span className="mt-1 block text-xs text-muted">
-                  {todayCount}/{plan.dailyGoal} aujourd’hui · {p2.length - mastered} carte{p2.length - mastered > 1 ? 's' : ''} non maîtrisée{p2.length - mastered > 1 ? 's' : ''}
-                </span>
-              </span>
-            ) : (
-              <span className="block text-sm text-muted">Mets à jour ta date dans les réglages.</span>
-            )}
-          </span>
-        </Link>
-      ) : (
-        <Link to="/reglages" className="flex items-center gap-3 rounded-3xl border border-dashed border-line p-4 text-sm text-muted hover:border-accent">
-          <Icon name="timer" className="text-accent" />
-          <span className="flex-1">Indique ta date d’examen pour un compte à rebours et un objectif quotidien.</span>
-          <Icon name="right" size={18} />
-        </Link>
-      )}
 
       {usingFixtures && (
         <p className="rounded-2xl bg-warn-soft px-4 py-3 text-sm text-warn" role="note">
@@ -88,95 +92,92 @@ export default function Home() {
         </p>
       )}
 
-      <motion.section
-        initial={{ opacity: 0, y: 8 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="grid grid-cols-3 gap-3"
-        aria-label="Résumé du jour"
-      >
-        <Stat icon="flame" label="Série" value={`${s} j`} hint={today ? 'fait aujourd’hui' : s ? 'à prolonger' : 'commence !'} tone={today ? 'text-warn' : 'text-muted'} />
-        <Stat icon="repeat" label="Dues" value={String(due)} hint={`${fresh} nouvelle${fresh > 1 ? 's' : ''}`} tone="text-accent" />
-        <Stat icon="bolt" label="XP 7 j" value={String(xp)} hint={`${todayCount} carte${todayCount > 1 ? 's' : ''} auj.`} tone="text-ok" />
-      </motion.section>
+      <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
+        <Link
+          to="/apprendre/session"
+          className={`group block rounded-3xl p-5 shadow-card transition active:scale-[0.99] ${plan.finished ? 'bg-ok-soft text-fg' : 'bg-accent text-accent-fg'}`}
+        >
+          <span className="flex items-center gap-4">
+            <span className={`grid size-14 shrink-0 place-items-center rounded-2xl ${plan.finished ? 'bg-ok text-white dark:text-black' : 'bg-white/15'}`}>
+              {plan.finished ? <Icon name="check" size={28} /> : <LIcon name="play" size={28} filled />}
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-xl font-bold">{plan.finished ? 'Fini pour aujourd’hui 🎉' : `Ma session du jour (~${remaining} min)`}</span>
+              <span className="block text-sm opacity-85">
+                {plan.finished
+                  ? 'Objectif atteint, reviens demain.'
+                  : [
+                      plan.lesson && '1 leçon',
+                      plan.due.length && `${plan.due.length} à revoir`,
+                      plan.fresh.length && `${plan.fresh.length} nouvelle${plan.fresh.length > 1 ? 's' : ''}`,
+                    ]
+                      .filter(Boolean)
+                      .join(' · ')}
+              </span>
+            </span>
+            <Icon name="right" className="transition group-hover:translate-x-1" />
+          </span>
+          <span className="mt-4 block">
+            <span className="mb-1 flex justify-between text-xs font-medium opacity-85">
+              <span>Objectif du jour</span>
+              <span className="tabular-nums">
+                {Math.round(Math.min(plan.doneMin, plan.goalMin))}/{plan.goalMin} min
+              </span>
+            </span>
+            <span className={`block h-2 overflow-hidden rounded-full ${plan.finished ? 'bg-ok/20' : 'bg-white/20'}`} aria-hidden="true">
+              <span className={`block h-full rounded-full ${plan.finished ? 'bg-ok' : 'bg-white'}`} style={{ width: `${Math.round(goalPct * 100)}%` }} />
+            </span>
+          </span>
+        </Link>
+      </motion.div>
 
-      <Link
-        to={due > 0 ? '/deck?review=1' : '/deck?mix=1'}
-        className="group flex items-center gap-4 rounded-3xl bg-accent p-5 text-accent-fg shadow-card transition active:scale-[0.99]"
-      >
-        <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-white/15">
-          <Icon name="cards" size={28} />
-        </span>
-        <span className="min-w-0 flex-1">
-          <span className="block text-lg font-bold">{due > 0 ? `Réviser ${Math.min(due, 20)} carte${Math.min(due, 20) > 1 ? 's' : ''} due${Math.min(due, 20) > 1 ? 's' : ''}` : 'Session du jour'}</span>
-          <span className="block text-sm opacity-85">{due > 0 ? 'Répétition espacée FSRS' : 'Questions mélangées, toutes sections'}</span>
-        </span>
-        <Icon name="right" className="transition group-hover:translate-x-1" />
-      </Link>
+      {path.total > 0 && (
+        <Link to="/apprendre" className="block rounded-3xl border border-line bg-surface p-4 shadow-card transition hover:border-accent">
+          <div className="flex items-center gap-3">
+            <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent">
+              <LIcon name="path" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="font-semibold">
+                Parcours {subject} <span className="font-normal text-muted">· {SUBJECT_NAMES[subject] ?? ''}</span>
+              </p>
+              <p className="truncate text-sm text-muted">
+                {next ? `Prochaine leçon : ${next.lesson.title_fr || next.lesson.title}` : 'Parcours terminé, bravo !'}
+              </p>
+            </div>
+            <span className="text-sm font-semibold tabular-nums text-muted">
+              {path.done}/{path.total}
+            </span>
+          </div>
+          <div className="mt-3">
+            <ProgressBar value={path.done / path.total} label={`Parcours ${subject}`} tone={path.done === path.total ? 'ok' : 'accent'} />
+          </div>
+        </Link>
+      )}
 
-      <section aria-labelledby="acces">
-        <h2 id="acces" className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">Accès rapides</h2>
+      <section aria-labelledby="raccourcis">
+        <h2 id="raccourcis" className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">
+          Raccourcis
+        </h2>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          <Quick to="/reviser" icon="grid" label="Par chapitre" />
-          <Quick to="/fiches" icon="book" label="Fiches" />
-          <Quick to="/examen" icon="timer" label="Examen blanc" />
-          {session ? <Quick to="/leaderboard" icon="trophy" label="Classement" /> : <Quick to="/dashboard" icon="chart" label="Progrès" />}
+          <Quick to="/apprendre" icon={<LIcon name="path" />} label="Apprendre" />
+          <Quick to="/reviser" icon={<Icon name="cards" />} label="Réviser" />
+          <Quick to="/examen" icon={<Icon name="timer" />} label="Examen blanc" />
+          {session ? (
+            <Quick to="/leaderboard" icon={<Icon name="trophy" />} label="Classements" />
+          ) : (
+            <Quick to="/dashboard" icon={<Icon name="chart" />} label="Progrès" />
+          )}
         </div>
       </section>
-
-      <section aria-labelledby="matieres">
-        <h2 id="matieres" className="mb-3 text-sm font-semibold uppercase tracking-wide text-muted">Matières</h2>
-        <ul className="grid gap-3 md:grid-cols-2">
-          {SUBJECTS.map((sub) => (
-            <li key={sub.code}>
-              {sub.active ? (
-                <Link to="/reviser" className="block rounded-3xl border border-line bg-surface p-4 shadow-card transition hover:border-accent">
-                  <div className="flex items-center gap-3">
-                    <span className="grid size-11 place-items-center rounded-2xl bg-accent-soft font-bold text-accent">{sub.code}</span>
-                    <div className="min-w-0 flex-1">
-                      <p className="font-semibold">{sub.name}</p>
-                      <p className="text-sm text-muted">
-                        {mastered}/{p2.length} cartes maîtrisées
-                      </p>
-                    </div>
-                  </div>
-                  <div className="mt-3">
-                    <ProgressBar value={p2.length ? mastered / p2.length : 0} label={`Maîtrise ${sub.code}`} />
-                  </div>
-                </Link>
-              ) : (
-                <div className="flex items-center gap-3 rounded-3xl border border-dashed border-line p-4 opacity-70" aria-disabled="true">
-                  <span className="grid size-11 place-items-center rounded-2xl bg-surface-2 font-bold text-muted">{sub.code}</span>
-                  <div className="min-w-0 flex-1">
-                    <p className="font-semibold">{sub.name}</p>
-                    <p className="text-sm text-muted">Bientôt</p>
-                  </div>
-                </div>
-              )}
-            </li>
-          ))}
-        </ul>
-      </section>
     </div>
   )
 }
 
-function Stat({ icon, label, value, hint, tone }: { icon: IconName; label: string; value: string; hint: string; tone: string }) {
-  return (
-    <div className="rounded-3xl border border-line bg-surface p-3 shadow-card md:p-4">
-      <div className={`flex items-center gap-1.5 text-xs font-medium ${tone}`}>
-        <Icon name={icon} size={16} />
-        {label}
-      </div>
-      <p className="mt-1 text-2xl font-bold tabular-nums">{value}</p>
-      <p className="truncate text-xs text-muted">{hint}</p>
-    </div>
-  )
-}
-
-function Quick({ to, icon, label }: { to: string; icon: IconName; label: string }) {
+function Quick({ to, icon, label }: { to: string; icon: ReactNode; label: string }) {
   return (
     <Link to={to} className="flex min-h-20 flex-col justify-between rounded-3xl border border-line bg-surface p-4 shadow-card transition hover:border-accent">
-      <Icon name={icon} className="text-accent" />
+      <span className="text-accent">{icon}</span>
       <span className="font-semibold">{label}</span>
     </Link>
   )

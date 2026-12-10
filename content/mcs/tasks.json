@@ -1,0 +1,575 @@
+[
+ {
+  "id": "mcs-t01",
+  "title": "Performance memo: ratios",
+  "title_fr": "Note de performance : ratios",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nThe Finance Director wants a short view of group performance before the board.\n\n| | Year 1 | Year 2 |\n|---|---|---|\n| Revenue (m) | 100.0 | 112.0 |\n| Operating profit (m) | 11.0 | 10.08 |\n| Capital employed (m) | 80.0 | 96.0 |\n| Debt (m) | 20.0 | 32.0 |\n| Current ratio | 1.6 | 1.2 |",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nLe directeur financier veut une vue rapide de la performance du groupe avant le conseil.\n\n| | Année 1 | Année 2 |\n|---|---|---|\n| CA (m) | 100,0 | 112,0 |\n| Résultat d'exploitation (m) | 11,0 | 10,08 |\n| Capitaux engagés (m) | 80,0 | 96,0 |\n| Dette (m) | 20,0 | 32,0 |\n| Ratio de liquidité générale | 1,6 | 1,2 |",
+  "task_md": "Write a memo to the Finance Director that analyses group performance and recommends two priority actions.",
+  "task_fr_md": "Rédigez une note au directeur financier qui analyse la performance du groupe et recommande deux actions prioritaires.",
+  "competencies": [
+   "F2",
+   "P2",
+   "business",
+   "people"
+  ],
+  "marking_guide": [
+   {
+    "point": "Revenue growth 12 % (1)",
+    "marks": 2
+   },
+   {
+    "point": "Operating margin falls 11.0 % to 9.0 % (2)",
+    "marks": 3
+   },
+   {
+    "point": "ROCE falls 13.75 % to 10.5 % (2)",
+    "marks": 3
+   },
+   {
+    "point": "Gearing debt/capital employed 25 % to 33 % and liquidity 1.6 to 1.2 (3)",
+    "marks": 4
+   },
+   {
+    "point": "Insight: growth bought at the price of profitability and cash, causes to investigate (3)",
+    "marks": 4
+   },
+   {
+    "point": "Two clear, justified recommendations (3)",
+    "marks": 3
+   },
+   {
+    "point": "Memo format and tone (1)",
+    "marks": 1
+   }
+  ],
+  "model_answer_md": "**To:** Marcus Hale  **Subject:** Year 2 performance - growth without profit\n\n**Summary.** Revenue grew 12.0 % (100.0m to 112.0m) but operating profit fell 8.4 % and margin dropped from 11.0 % to 9.0 %. ROCE fell from 13.75 % (11.0/80.0) to 10.5 % (10.08/96.0) as capital employed rose 20 %.\n\n**Financial position.** Debt rose from 20m to 32m, so debt/capital employed went from 25 % to 33 %. The current ratio fell from 1.6 to 1.2, so short-term headroom is thinner.\n\n**Insight.** Sales growth was funded with debt and expansion, yet returns declined: either price discounts or rising unit costs are eroding margin, and new capital is not yet productive.\n\n**Recommendations.** (1) Review pricing and cost drivers by division to restore margin to about 11 %. (2) Pause non-essential capex until ROCE recovers and agree a liquidity floor (current ratio above 1.4).",
+  "tips_fr": "Chiffrez d'abord (croissance, marge, ROCE, gearing), puis interprétez : la valeur est dans le « pourquoi ». Terminez par deux actions concrètes et un ton de note interne."
+ },
+ {
+  "id": "mcs-t02",
+  "title": "Investment appraisal: new motor line",
+  "title_fr": "Évaluation d'investissement : nouvelle ligne de moteurs",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nOperations proposes a new assembly line costing 4.5m now. It would generate net cash inflows of 1.6m a year for 5 years. KD's cost of capital is 10 % (5-year annuity factor 3.791). Demand depends on a regulatory change that is not yet confirmed.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nLes opérations proposent une nouvelle ligne d'assemblage coûtant 4,5 m maintenant. Elle générerait des flux nets de 1,6 m par an pendant 5 ans. Le coût du capital de KD est de 10 % (facteur d'annuité 5 ans : 3,791). La demande dépend d'un changement réglementaire pas encore confirmé.",
+  "task_md": "Prepare a briefing for the Board: calculate NPV and payback, test sensitivity, and recommend whether to proceed.",
+  "task_fr_md": "Préparez une note pour le conseil : calculez la VAN et le délai de récupération, testez la sensibilité et recommandez de poursuivre ou non.",
+  "competencies": [
+   "P2",
+   "E2",
+   "technical",
+   "business"
+  ],
+  "marking_guide": [
+   {
+    "point": "NPV calculation (3)",
+    "marks": 3
+   },
+   {
+    "point": "Payback 2.8 years (2)",
+    "marks": 2
+   },
+   {
+    "point": "Break-even inflow about 1.19m, a 26 % fall (3)",
+    "marks": 3
+   },
+   {
+    "point": "Risk: regulation, demand, technology (3)",
+    "marks": 3
+   },
+   {
+    "point": "Non-financial and strategic factors (2)",
+    "marks": 2
+   },
+   {
+    "point": "Clear recommendation with conditions (4)",
+    "marks": 4
+   },
+   {
+    "point": "Structure and clarity (3)",
+    "marks": 3
+   }
+  ],
+  "model_answer_md": "**NPV** = 1.6m x 3.791 - 4.5m = 6.066m - 4.5m = **+1.57m**. **Payback** = 4.5 / 1.6 = 2.8 years (undiscounted).\n\n**Sensitivity.** Break-even annual inflow = 4.5 / 3.791 = 1.19m, i.e. inflows can fall 26 % before NPV turns negative. This gives a solid margin of safety.\n\n**Risks.** The regulatory change is unconfirmed; if demand does not materialise inflows could miss the break-even. Technology obsolescence and ramp-up costs also matter.\n\n**Recommendation.** Proceed in principle, but stage the commitment: sign long-lead orders only once the regulation is confirmed, and agree a post-completion review. The project supports KD's strategy of leading the premium e-bike motor market.",
+  "tips_fr": "Montrez le calcul de VAN avec le facteur donné, ajoutez une sensibilité chiffrée et concluez par une recommandation conditionnelle plutôt qu'un simple « oui »."
+ },
+ {
+  "id": "mcs-t03",
+  "title": "Target costing for a new motor",
+  "title_fr": "Coût cible pour un nouveau moteur",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nMarketing says competitors sell a similar motor at 240 per unit. KD requires a 25 % margin on selling price. The engineering estimate of unit cost is: materials 110, labour 38, overheads 50. Planned volume is 30,000 units.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nLe marketing indique que les concurrents vendent un moteur similaire à 240 l'unité. KD exige une marge de 25 % sur le prix de vente. Coût unitaire estimé par l'ingénierie : matières 110, main-d'oeuvre 38, frais généraux 50. Volume prévu : 30 000 unités.",
+  "task_md": "Calculate the target cost and cost gap, then recommend how the gap can be closed in an email to the Operations Director.",
+  "task_fr_md": "Calculez le coût cible et l'écart, puis recommandez comment le combler dans un email à la directrice des opérations.",
+  "competencies": [
+   "P2",
+   "technical",
+   "people"
+  ],
+  "marking_guide": [
+   {
+    "point": "Target cost 180 (2)",
+    "marks": 3
+   },
+   {
+    "point": "Estimated cost 198, gap 18 per unit (3)",
+    "marks": 3
+   },
+   {
+    "point": "Total gap 540,000 (2)",
+    "marks": 2
+   },
+   {
+    "point": "Value engineering ideas (4)",
+    "marks": 4
+   },
+   {
+    "point": "Supplier negotiation or design simplification (3)",
+    "marks": 3
+   },
+   {
+    "point": "Trade-offs: quality, brand (3)",
+    "marks": 3
+   },
+   {
+    "point": "Email tone and format (2)",
+    "marks": 2
+   }
+  ],
+  "model_answer_md": "**Target cost** = 240 x (1 - 25 %) = 180. Estimated cost = 110 + 38 + 50 = 198. **Gap** = 18 per unit, or 540,000 on 30,000 units.\n\n**Email to Priya.** Our target requires 18 savings per unit. Options: (1) value engineering to standardise housing parts and cut material by 8-10 (about 7-9 % of materials); (2) renegotiate volume discounts with two key suppliers; (3) automate winding to cut labour; (4) review overhead absorption. Protect quality as the brand is premium. I propose a cross-functional workshop within two weeks and a monthly gap report.",
+  "tips_fr": "Calculez le coût cible à partir du prix du marché, jamais l'inverse. Proposez des leviers concrets et respectez le ton collaboratif vis-à-vis d'une collègue."
+ },
+ {
+  "id": "mcs-t04",
+  "title": "Product mix with scarce machine hours",
+  "title_fr": "Mix produit avec heures-machine limitées",
+  "minutes": 40,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nMachine hours are limited to 12,000 per period. Data per unit:\n\n| | X | Y | Z |\n|---|---|---|---|\n| Price | 300 | 250 | 400 |\n| Variable cost | 190 | 160 | 280 |\n| Machine hours | 2 | 1.5 | 3 |\n| Max demand (units) | 3,000 | 4,000 | 1,500 |",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nLes heures-machine sont limitées à 12 000 par période. Données par unité :\n\n| | X | Y | Z |\n|---|---|---|---|\n| Prix | 300 | 250 | 400 |\n| Coût variable | 190 | 160 | 280 |\n| Heures-machine | 2 | 1,5 | 3 |\n| Demande max (unités) | 3 000 | 4 000 | 1 500 |",
+  "task_md": "Determine the production plan that maximises contribution and advise the Sales Director on the implications.",
+  "task_fr_md": "Déterminez le plan de production qui maximise la marge sur coûts variables et conseillez le directeur commercial sur les implications.",
+  "competencies": [
+   "P2",
+   "technical",
+   "business"
+  ],
+  "marking_guide": [
+   {
+    "point": "Contribution per unit: 110, 90, 120 (2)",
+    "marks": 2
+   },
+   {
+    "point": "Per hour: 55, 60, 40 (3)",
+    "marks": 3
+   },
+   {
+    "point": "Ranking Y, X, Z (2)",
+    "marks": 2
+   },
+   {
+    "point": "Plan: Y 4,000, X 3,000, Z 0 (4)",
+    "marks": 4
+   },
+   {
+    "point": "Total contribution 690,000 (2)",
+    "marks": 2
+   },
+   {
+    "point": "Z not produced, customer implications and options (3)",
+    "marks": 3
+   },
+   {
+    "point": "Recommendation to Tom, tone (4)",
+    "marks": 4
+   }
+  ],
+  "model_answer_md": "Contribution per unit: X 110, Y 90, Z 120. Per machine hour: X 55, Y 60, Z 40. Rank: Y, X, Z.\n\nPlan: Y 4,000 units (6,000 hours); remaining 6,000 hours give X 3,000 units. Z receives zero. Contribution = 4,000 x 90 + 3,000 x 110 = 360,000 + 330,000 = **690,000**.\n\n**Implications.** Z has the highest unit contribution but uses scarce hours least profitably. Tom should know any Z customers will be unserved. Options: raise Z's price to at least 460 (to reach 60 per hour: 280 + 3 x 60), outsource Z, or add capacity if available. Strategic customers should be weighed before dropping Z.",
+  "tips_fr": "Classez par marge par unité de facteur limitant, pas par marge unitaire. Pensez ensuite aux conséquences commerciales (prix de Z, sous-traitance)."
+ },
+ {
+  "id": "mcs-t05",
+  "title": "Material variances and controls",
+  "title_fr": "Écarts matières et contrôles",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nStandard for a motor: 6 kg of copper-based material at 12 per kg. Last month KD made 22,000 motors, used 135,000 kg and paid 1,687,500 for it. Operations says the overspend is 'just a supplier problem'.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nStandard d'un moteur : 6 kg de matière à base de cuivre à 12 le kg. Le mois dernier, KD a fabriqué 22 000 moteurs, utilisé 135 000 kg et payé 1 687 500. Les opérations disent que le dépassement est « un problème fournisseur ».",
+  "task_md": "Calculate the material price and usage variances and write a short report that tests the Operations view and proposes controls.",
+  "task_fr_md": "Calculez les écarts sur prix et sur quantité matières et rédigez un court rapport qui teste l'avis des opérations et propose des contrôles.",
+  "competencies": [
+   "P2",
+   "technical",
+   "business",
+   "leadership"
+  ],
+  "marking_guide": [
+   {
+    "point": "Flexed standard 1,584,000 (2)",
+    "marks": 2
+   },
+   {
+    "point": "Price variance 67,500 A (3)",
+    "marks": 3
+   },
+   {
+    "point": "Usage variance 36,000 A (3)",
+    "marks": 3
+   },
+   {
+    "point": "Total 103,500 A (1)",
+    "marks": 1
+   },
+   {
+    "point": "Challenge: price is 65 % of the total, usage too (3)",
+    "marks": 3
+   },
+   {
+    "point": "Causes: scrap, quality, supplier mix (3)",
+    "marks": 3
+   },
+   {
+    "point": "Controls and responsibilities (3)",
+    "marks": 3
+   },
+   {
+    "point": "Report format (2)",
+    "marks": 2
+   }
+  ],
+  "model_answer_md": "Actual price = 1,687,500 / 135,000 = 12.50 per kg. **Price variance** = (12.00 - 12.50) x 135,000 = 67,500 A. Standard quantity for 22,000 units = 132,000 kg, so **usage variance** = (132,000 - 135,000) x 12 = 36,000 A. Total = 103,500 A (flexed standard 1,584,000 vs actual 1,687,500).\n\n**Assessment.** The supplier explains about two thirds of the overspend; one third (36,000) arises inside KD through scrap or waste, which Operations controls. So the view is only partly right.\n\n**Controls.** Agree price contracts or hedging with purchasing; monitor scrap by shift; set weekly usage reports to Priya. Investigate whether a cheaper supplier changed quality and caused waste.",
+  "tips_fr": "Faites toujours le test d'hypothèse : les chiffres confirment-ils l'explication donnée ? Séparez ce qui relève des achats et de la production."
+ },
+ {
+  "id": "mcs-t06",
+  "title": "Troubled project briefing",
+  "title_fr": "Point sur un projet en difficulté",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nKD's new factory control system had a budget of 2.0m. After 8 months: 1.7m spent, about 60 % of the work completed, and the schedule is four months late. The vendor wants an extra payment to add features.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nLe nouveau système de pilotage d'usine de KD avait un budget de 2,0 m. Après 8 mois : 1,7 m dépensés, environ 60 % du travail réalisé et 4 mois de retard. Le fournisseur veut un paiement supplémentaire pour ajouter des fonctions.",
+  "task_md": "Brief the steering committee: estimate the cost at completion, assess the project's status and recommend next steps.",
+  "task_fr_md": "Informez le comité de pilotage : estimez le coût à terminaison, évaluez l'état du projet et recommandez les prochaines étapes.",
+  "competencies": [
+   "E2",
+   "P2",
+   "leadership",
+   "business"
+  ],
+  "marking_guide": [
+   {
+    "point": "Earned value 1.2m (2)",
+    "marks": 2
+   },
+   {
+    "point": "Cost performance index 0.71 (3)",
+    "marks": 3
+   },
+   {
+    "point": "Forecast at completion about 2.83m, overrun 0.83m (3)",
+    "marks": 3
+   },
+   {
+    "point": "Causes and scope creep (3)",
+    "marks": 3
+   },
+   {
+    "point": "Options: stop, continue, rescope (3)",
+    "marks": 3
+   },
+   {
+    "point": "Governance and risk steps (3)",
+    "marks": 3
+   },
+   {
+    "point": "Recommendation (3)",
+    "marks": 3
+   }
+  ],
+  "model_answer_md": "Earned value = 60 % x 2.0m = 1.2m. Actual cost 1.7m, so CPI = 1.2/1.7 = 0.71. If the same efficiency continues, estimate at completion = 1.7/0.6 = 2.83m, an **overrun of 0.83m (42 %)**, and the project is late.\n\n**Options.** (1) Continue unchanged; (2) rescope to essentials and refuse the extra features; (3) pause and re-tender. Option 2 keeps the benefits while limiting cost. Reject the vendor's extra payment until a change-control process exists.\n\n**Recommendation.** Rescope, set a revised baseline with contingency, report fortnightly, and review the vendor contract for penalty clauses.",
+  "tips_fr": "Appuyez-vous sur la valeur acquise : indice de coût, estimation à terminaison. Proposez ensuite des options et un mécanisme de contrôle des changements."
+ },
+ {
+  "id": "mcs-t07",
+  "title": "Ethics: provision under pressure",
+  "title_fr": "Éthique : provision sous pression",
+  "minutes": 35,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nYear-end approaches. Tom Reyes asks you to delay recognising a 450,000 warranty provision until next year so the Sales bonus target is met. The auditors have not yet seen the data. Reducing profit this year would also worry the lenders.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nLa fin d'exercice approche. Tom Reyes vous demande de repousser à l'an prochain la comptabilisation d'une provision pour garantie de 450 000 afin que l'objectif de bonus des ventes soit atteint. Les auditeurs n'ont pas encore vu les données. Une baisse du résultat inquiéterait aussi les prêteurs.",
+  "task_md": "Write an email replying to Tom and a short note to Marcus Hale explaining how you will handle the issue.",
+  "task_fr_md": "Rédigez un email de réponse à Tom et une courte note à Marcus Hale expliquant comment vous traiterez le sujet.",
+  "competencies": [
+   "E2",
+   "leadership",
+   "people"
+  ],
+  "marking_guide": [
+   {
+    "point": "Identify the ethical principles: integrity, objectivity, behaviour (4)",
+    "marks": 4
+   },
+   {
+    "point": "Explain why the provision must be recognised (3)",
+    "marks": 3
+   },
+   {
+    "point": "Consequences: misstatement, lenders, auditors (3)",
+    "marks": 3
+   },
+   {
+    "point": "Constructive tone with Tom (3)",
+    "marks": 3
+   },
+   {
+    "point": "Escalation to FD and documentation (3)",
+    "marks": 3
+   },
+   {
+    "point": "Alternative: discuss bonus design (2)",
+    "marks": 2
+   },
+   {
+    "point": "Format (2)",
+    "marks": 2
+   }
+  ],
+  "model_answer_md": "**Email to Tom.** Thanks for raising this. I cannot defer the provision: if the obligation exists at year-end it must be recognised, otherwise the accounts would be misstated and I would breach integrity and objectivity. I understand the bonus pressure; I suggest we ask Marcus and HR to review the target definition for next year and, meanwhile, work on actions that cut warranty costs.\n\n**Note to Marcus.** Tom asked to delay a 450,000 provision. I have declined and recommend that we book it in full, inform the auditors, and brief the lenders early about the effect on profit. I have documented the exchange.",
+  "tips_fr": "Nommez les principes éthiques, refusez poliment, proposez une alternative et escaladez. Ne cachez pas l'information aux auditeurs."
+ },
+ {
+  "id": "mcs-t08",
+  "title": "Divisional performance: ROI or RI",
+  "title_fr": "Performance divisionnelle : ROI ou RI",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nMotors earns profit of 6.0m on capital employed of 40m. Batteries earns 3.0m on 30m. KD's cost of capital is 9 %. Motors can invest 8m in a project earning 12 % (0.96m profit). The Motors manager is bonus-linked to ROI and wants to reject it.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nMotors réalise un profit de 6,0 m sur 40 m de capitaux engagés. Batteries : 3,0 m sur 30 m. Le coût du capital est de 9 %. Motors peut investir 8 m dans un projet à 12 % (0,96 m de profit). Le responsable de Motors est rémunéré sur le ROI et veut refuser.",
+  "task_md": "Calculate ROI and residual income for both divisions and the effect of the project, and advise on a better performance measure.",
+  "task_fr_md": "Calculez le ROI et le résultat résiduel des deux divisions et l'effet du projet, puis conseillez une meilleure mesure de performance.",
+  "competencies": [
+   "P2",
+   "technical",
+   "business",
+   "leadership"
+  ],
+  "marking_guide": [
+   {
+    "point": "ROI 15 % and 10 % (2)",
+    "marks": 2
+   },
+   {
+    "point": "RI 2.4m and 0.3m (3)",
+    "marks": 3
+   },
+   {
+    "point": "Project: Motors ROI falls to 14.5 % (3)",
+    "marks": 3
+   },
+   {
+    "point": "Project RI +0.24m (3)",
+    "marks": 3
+   },
+   {
+    "point": "Goal congruence explanation (3)",
+    "marks": 3
+   },
+   {
+    "point": "Recommendation: use RI, other measures (3)",
+    "marks": 3
+   },
+   {
+    "point": "Limitations and controllable items (3)",
+    "marks": 3
+   }
+  ],
+  "model_answer_md": "ROI: Motors 6.0/40 = 15 %, Batteries 3.0/30 = 10 %. RI: Motors 6.0 - 9 % x 40 = 2.4m; Batteries 3.0 - 2.7 = 0.3m.\n\nProject in Motors: ROI becomes (6.0 + 0.96)/48 = 14.5 %, below 15 %, so the manager would refuse even though the project earns 12 %, above the 9 % cost of capital. RI would rise by 0.96 - 0.72 = **0.24m**.\n\n**Advice.** ROI creates goal incongruence. Use RI (or EVA) as the main bonus measure, alongside a balanced scorecard. Limit measures to controllable profit and capital, and review fairness of transfer prices.",
+  "tips_fr": "Montrez le conflit d'intérêts entre ROI et valeur pour l'actionnaire : c'est le grand classique. Chiffrez chaque affirmation."
+ },
+ {
+  "id": "mcs-t09",
+  "title": "Funding choice and WACC",
+  "title_fr": "Choix de financement et CMPC",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nKD needs 12m. Market values: equity 90m (cost of equity 11 %), debt 30m (pre-tax cost 6 %, tax 25 %). Operating profit is 10.08m. The board is considering borrowing the 12m at the same cost.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nKD a besoin de 12 m. Valeurs de marché : capitaux propres 90 m (coût 11 %), dette 30 m (coût avant impôt 6 %, impôt 25 %). Le résultat d'exploitation est de 10,08 m. Le conseil envisage d'emprunter les 12 m au même coût.",
+  "task_md": "Calculate the current WACC, the gearing and interest cover after borrowing, and recommend a funding approach.",
+  "task_fr_md": "Calculez le CMPC actuel, l'endettement et la couverture des intérêts après emprunt, et recommandez un mode de financement.",
+  "competencies": [
+   "F2",
+   "E2",
+   "technical",
+   "business"
+  ],
+  "marking_guide": [
+   {
+    "point": "WACC 9.375 % (4)",
+    "marks": 4
+   },
+   {
+    "point": "Gearing 25 % to 31.8 % (3)",
+    "marks": 3
+   },
+   {
+    "point": "Interest cover 5.6 to 4.0 (3)",
+    "marks": 3
+   },
+   {
+    "point": "Cost versus risk of debt (3)",
+    "marks": 3
+   },
+   {
+    "point": "Equity or mixed alternative (3)",
+    "marks": 3
+   },
+   {
+    "point": "Covenants and cash flow (2)",
+    "marks": 2
+   },
+   {
+    "point": "Recommendation (2)",
+    "marks": 2
+   }
+  ],
+  "model_answer_md": "WACC = 90/120 x 11 % + 30/120 x 6 % x 0.75 = 8.25 % + 1.125 % = **9.375 %**.\n\nBorrowing 12m: debt 42m, gearing 42/132 = 31.8 % (from 25 %). Interest rises from 1.8m to 2.52m, so interest cover falls from 5.6 to 4.0 (10.08/2.52).\n\nDebt is cheaper (4.5 % after tax) but raises financial risk and may trigger covenants; liquidity is already thinner. **Recommendation:** raise about 8m debt and 4m through retained earnings or a smaller equity placement, keep cover above 4.5, and check lender covenants first.",
+  "tips_fr": "Faites le CMPC en valeurs de marché et discutez le risque financier, pas seulement le coût. Une solution mixte est souvent bien notée."
+ },
+ {
+  "id": "mcs-t10",
+  "title": "Risk register for connected motors",
+  "title_fr": "Registre des risques : moteurs connectés",
+  "minutes": 40,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nKD plans a connected motor that sends usage data to the cloud. Initial risk estimates: data breach (10 % chance, 3.0m impact), single-supplier chip failure (20 %, 1.5m), regulatory change on data privacy (30 %, 0.5m).",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nKD prépare un moteur connecté qui envoie des données d'usage vers le cloud. Estimations initiales : fuite de données (10 %, impact 3,0 m), défaillance d'un fournisseur unique de puces (20 %, 1,5 m), changement réglementaire sur les données (30 %, 0,5 m).",
+  "task_md": "Prepare a risk assessment for the board: calculate expected losses, prioritise the risks and recommend mitigations.",
+  "task_fr_md": "Préparez une évaluation des risques pour le conseil : calculez les pertes espérées, hiérarchisez et recommandez des mesures.",
+  "competencies": [
+   "E2",
+   "P2",
+   "business",
+   "leadership"
+  ],
+  "marking_guide": [
+   {
+    "point": "Expected losses 0.30m, 0.30m, 0.15m (4)",
+    "marks": 4
+   },
+   {
+    "point": "Prioritisation with reasons, including severity not only expected value (4)",
+    "marks": 4
+   },
+   {
+    "point": "Mitigation: security, dual sourcing, compliance (5)",
+    "marks": 5
+   },
+   {
+    "point": "Residual risk and monitoring (3)",
+    "marks": 3
+   },
+   {
+    "point": "Link to strategy and value (2)",
+    "marks": 2
+   },
+   {
+    "point": "Clarity and structure (2)",
+    "marks": 2
+   }
+  ],
+  "model_answer_md": "Expected loss: breach 0.1 x 3.0 = 0.30m; chip failure 0.2 x 1.5 = 0.30m; regulation 0.3 x 0.5 = 0.15m.\n\nBreach and chip failure tie on expected value, but a breach has catastrophic impact and reputational damage, so rank it first, then chips, then regulation.\n\n**Mitigations:** encryption, penetration tests and incident plan for the breach; qualify a second chip supplier or hold buffer stock; appoint a data-protection lead. Track risk owners and review quarterly. Value is protected: connected features support premium pricing.",
+  "tips_fr": "Perte espérée = probabilité x impact, mais hiérarchisez aussi sur la gravité (impact extrême). Chaque risque : propriétaire, mesure, suivi."
+ },
+ {
+  "id": "mcs-t11",
+  "title": "Sustainability briefing for investors",
+  "title_fr": "Note durabilité pour investisseurs",
+  "minutes": 40,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nKD made 100,000 motors last year at 14.0 kg CO2 per motor and 110,000 this year at 12.6 kg per motor. Supply-chain (Scope 3) emissions are not measured. Investors ask for a climate update.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nKD a fabriqué 100 000 moteurs l'an dernier à 14,0 kg de CO2 par moteur et 110 000 cette année à 12,6 kg. Les émissions de la chaîne d'approvisionnement (scope 3) ne sont pas mesurées. Les investisseurs demandent un point climat.",
+  "task_md": "Write a briefing note that calculates the change in emissions intensity and total emissions, explains what it means and proposes next steps.",
+  "task_fr_md": "Rédigez une note qui calcule l'évolution de l'intensité et des émissions totales, explique ce que cela signifie et propose les étapes suivantes.",
+  "competencies": [
+   "F2",
+   "E2",
+   "business",
+   "people"
+  ],
+  "marking_guide": [
+   {
+    "point": "Intensity -10 % (3)",
+    "marks": 3
+   },
+   {
+    "point": "Totals 1,400t to 1,386t (-1 %) (3)",
+    "marks": 3
+   },
+   {
+    "point": "Interpretation: growth offsets gains (3)",
+    "marks": 3
+   },
+   {
+    "point": "Scope 3 gap and data quality (3)",
+    "marks": 3
+   },
+   {
+    "point": "Stakeholder expectations and risk (3)",
+    "marks": 3
+   },
+   {
+    "point": "Targets, assurance, next steps (3)",
+    "marks": 3
+   },
+   {
+    "point": "Tone suited to investors (2)",
+    "marks": 2
+   }
+  ],
+  "model_answer_md": "Intensity: 14.0 to 12.6 kg, a **10 % fall**. Total: 100,000 x 14.0 = 1,400 tonnes; 110,000 x 12.6 = 1,386 tonnes, only **1 % lower**, because volume rose 10 %.\n\nInvestors will notice that absolute emissions barely moved. Scope 3 is missing, so the reported footprint may understate impact.\n\n**Next steps:** measure Scope 3 for top suppliers, set an absolute reduction target, seek independent assurance, and integrate climate metrics into management reporting.",
+  "tips_fr": "Distinguez intensité et émissions absolues : le piège habituel. Admettez les limites de vos données, c'est crédible pour des investisseurs."
+ },
+ {
+  "id": "mcs-t12",
+  "title": "Make or buy battery casings",
+  "title_fr": "Fabriquer ou acheter les boîtiers de batterie",
+  "minutes": 45,
+  "scenario_md": "**Context.** You are the Finance Manager of Kestrel Drives plc (KD), a UK manufacturer of e-bike motors (Motors division) and battery packs (Batteries division). Revenue is about 112m. You report to the Finance Director, Marcus Hale. Other key people: CEO Anna Lindqvist, Sales Director Tom Reyes, Operations Director Priya Nair.\n\nKD makes 400,000 battery casings a year in-house. Variable cost is 6.20 per unit. Fixed costs: 0.5m avoidable if production stops, 0.8m unavoidable. A supplier offers them at 7.00 per unit. Closing the line would affect 25 employees.",
+  "scenario_fr_md": "**Contexte.** Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs de vélos électriques (division Motors) et de batteries (division Batteries). Le CA est d'environ 112 m. Vous rendez compte au directeur financier, Marcus Hale. Autres acteurs : la DG Anna Lindqvist, le directeur commercial Tom Reyes, la directrice des opérations Priya Nair.\n\nKD fabrique 400 000 boîtiers de batterie par an en interne. Coût variable 6,20 l'unité. Frais fixes : 0,5 m évitables si la production s'arrête, 0,8 m inévitables. Un fournisseur propose 7,00 l'unité. La fermeture toucherait 25 salariés.",
+  "task_md": "Evaluate the make-or-buy decision financially and non-financially, and recommend, with a plan for staff communication.",
+  "task_fr_md": "Évaluez financièrement et non financièrement la décision fabriquer/acheter et recommandez, avec un plan de communication aux salariés.",
+  "competencies": [
+   "P2",
+   "E2",
+   "people",
+   "leadership"
+  ],
+  "marking_guide": [
+   {
+    "point": "Relevant cost to make 2.98m (4)",
+    "marks": 4
+   },
+   {
+    "point": "Cost to buy 2.80m, saving 180,000 (3)",
+    "marks": 3
+   },
+   {
+    "point": "Unavoidable 0.8m ignored (2)",
+    "marks": 2
+   },
+   {
+    "point": "Non-financial: quality, supply risk, control (3)",
+    "marks": 3
+   },
+   {
+    "point": "Stakeholders: employees, customers (3)",
+    "marks": 3
+   },
+   {
+    "point": "Recommendation (3)",
+    "marks": 3
+   },
+   {
+    "point": "Communication plan and ethics (2)",
+    "marks": 2
+   }
+  ],
+  "model_answer_md": "Relevant cost of making = 400,000 x 6.20 + 0.5m = 2.98m. Buying = 400,000 x 7.00 = 2.80m. Buying saves **180,000** a year. The 0.8m unavoidable fixed cost is irrelevant.\n\nBut the saving is only 6 % of the cost of making, and exposes KD to supplier failure, quality and price rises. Redundancy affects 25 people.\n\n**Recommendation:** negotiate a multi-year contract with quality clauses and penalties; redeploy staff where possible; communicate openly and early with employees and customers; review after 12 months.",
+  "tips_fr": "Ne gardez que les coûts pertinents (évitables, futurs). Une économie faible face aux risques et à l'impact social appelle une recommandation prudente."
+ }
+]

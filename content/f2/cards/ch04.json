@@ -1,0 +1,487 @@
+[
+  {
+    "id": "f2-ch04-001",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Basic EPS",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Fenn plc had 1,200,000 ordinary shares in issue on 1 January 20X4. On 1 April 20X4 it issued 400,000 further shares at full market price. Earnings attributable to ordinary shareholders for the year ended 31 December 20X4 were $540,000.\n\nWhat is basic EPS (in cents)?",
+    "answer": [
+      36.0
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Weighted average shares = 1,200,000 + 400,000 x 9/12 = 1,500,000. EPS = 540,000 / 1,500,000 = 36.0c.",
+    "explanation_fr": "Nombre moyen pondéré d'actions = 1 200 000 + 400 000 x 9/12 = 1 500 000. EPS = 540 000 / 1 500 000 = 36,0 c.",
+    "question_fr": "Fenn plc avait 1 200 000 actions ordinaires en circulation au 1er janvier 20X4. Le 1er avril 20X4, elle a émis 400 000 actions supplémentaires au prix de marché. Le résultat revenant aux actionnaires ordinaires de l'exercice clos le 31 décembre 20X4 était de 540 000 $.\n\nQuel est le résultat de base par action (earnings per share, EPS) (en cents) ?",
+    "trap": "Utiliser les 1 600 000 actions de clôture (33,75 c)."
+  },
+  {
+    "id": "f2-ch04-002",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Basic EPS",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Brenn Co had 1,500,000 ordinary shares in issue on 1 January 20X6 and issued 500,000 more at full market price on 1 September 20X6. Earnings for the year ended 31 December 20X6 were $840,000.\n\nWhat is basic EPS (in cents, to 1 decimal place)?",
+    "answer": [
+      50.4
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Weighted average = 1,500,000 + 500,000 x 4/12 = 1,666,667. EPS = 840,000 / 1,666,667 = 50.4c.",
+    "explanation_fr": "Moyenne pondérée = 1 500 000 + 500 000 x 4/12 = 1 666 667. EPS = 840 000 / 1 666 667 = 50,4 c.",
+    "question_fr": "Brenn Co avait 1 500 000 actions ordinaires au 1er janvier 20X6 et en a émis 500 000 de plus au prix de marché le 1er septembre 20X6. Le résultat de l'exercice clos le 31 décembre 20X6 était de 840 000 $.\n\nQuel est l'EPS de base (en cents, à 1 décimale) ?",
+    "trap": "Pondérer par 8/12 au lieu de 4/12 (nombre de mois depuis l'émission)."
+  },
+  {
+    "id": "f2-ch04-003",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Bonus issues",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Selma plc had 2,000,000 ordinary shares in issue at 1 January 20X5. On 1 August 20X5 it made a 1 for 4 bonus issue. There were no other share issues. Earnings for the year ended 31 December 20X5 were $660,000.\n\nWhat is basic EPS (in cents)?",
+    "answer": [
+      26.4
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Bonus issue shares are treated as always in issue: weighted average = 2,000,000 x 5/4 = 2,500,000. EPS = 660,000 / 2,500,000 = 26.4c.",
+    "explanation_fr": "Les actions gratuites sont réputées toujours en circulation : moyenne pondérée = 2 000 000 x 5/4 = 2 500 000. EPS = 660 000 / 2 500 000 = 26,4 c.",
+    "question_fr": "Selma plc avait 2 000 000 d'actions ordinaires au 1er janvier 20X5. Le 1er août 20X5, elle a procédé à une attribution gratuite (bonus issue) de 1 action pour 4. Il n'y a pas eu d'autre émission. Le résultat de l'exercice clos le 31 décembre 20X5 était de 660 000 $.\n\nQuel est l'EPS de base (en cents) ?",
+    "trap": "Pondérer les actions gratuites par 5/12 comme une émission au prix de marché (EPS de 29,9 c)."
+  },
+  {
+    "id": "f2-ch04-004",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Bonus issues",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Selma plc reported basic EPS of 30.0 cents for the previous year. In the current year it made a 1 for 4 bonus issue.\n\nWhat comparative EPS (in cents) should be shown in the current year's financial statements?",
+    "answer": [
+      24.0
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Restate by the inverse of the bonus fraction: bonus fraction = 5/4, so comparative = 30.0 x 4/5 = 24.0c.",
+    "explanation_fr": "On retraite par l'inverse du coefficient d'attribution gratuite : coefficient = 5/4, donc comparatif = 30,0 x 4/5 = 24,0 c.",
+    "question_fr": "Selma plc avait publié un EPS de base de 30,0 cents l'an dernier. Cette année, elle a procédé à une attribution gratuite de 1 pour 4.\n\nQuel EPS comparatif (en cents) doit figurer dans les états financiers de l'exercice en cours ?",
+    "trap": "Multiplier par 5/4 (37,5 c) : c'est la fraction dans le mauvais sens."
+  },
+  {
+    "id": "f2-ch04-005",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Bonus and full-price issues",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "At 1 January 20X7 Tarn plc had 6,000,000 ordinary shares. On 1 April it issued 1,500,000 shares at full market price. On 1 October it made a 1 for 5 bonus issue. Earnings for the year ended 31 December 20X7 were $3,600,000.\n\nWhat is basic EPS (in cents, to 1 decimal place)?",
+    "answer": [
+      42.1
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Jan-Mar: 6,000,000 x 3/12 x 6/5 = 1,800,000. Apr-Sep: 7,500,000 x 6/12 x 6/5 = 4,500,000. Oct-Dec: 9,000,000 x 3/12 = 2,250,000. Total 8,550,000. EPS = 3,600,000 / 8,550,000 = 42.1c.",
+    "explanation_fr": "Janv-mars : 6 000 000 x 3/12 x 6/5 = 1 800 000. Avr-sept : 7 500 000 x 6/12 x 6/5 = 4 500 000. Oct-déc : 9 000 000 x 3/12 = 2 250 000. Total 8 550 000. EPS = 3 600 000 / 8 550 000 = 42,1 c.",
+    "question_fr": "Au 1er janvier 20X7, Tarn plc avait 6 000 000 d'actions ordinaires. Le 1er avril, elle a émis 1 500 000 actions au prix de marché. Le 1er octobre, elle a procédé à une attribution gratuite de 1 pour 5. Le résultat de l'exercice clos le 31 décembre 20X7 était de 3 600 000 $.\n\nQuel est l'EPS de base (en cents, à 1 décimale) ?",
+    "trap": "Appliquer le coefficient aux actions postérieures à l'attribution gratuite, ou l'oublier sur la période avant."
+  },
+  {
+    "id": "f2-ch04-006",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Theoretical ex-rights price",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Vale plc shares trade at $2.00 cum rights. It makes a 1 for 4 rights issue at $1.60 per share.\n\nWhat is the theoretical ex-rights price (in $, to 2 decimal places)?",
+    "answer": [
+      1.92
+    ],
+    "tolerance": 0.005,
+    "unit": "$",
+    "explanation_en": "TERP = (4 x 2.00 + 1 x 1.60) / 5 = 9.60 / 5 = $1.92.",
+    "explanation_fr": "TERP = (4 x 2,00 + 1 x 1,60) / 5 = 9,60 / 5 = 1,92 $.",
+    "question_fr": "Les actions de Vale plc cotent 2,00 $ droit attaché. La société réalise une augmentation de capital avec droits de 1 pour 4 à 1,60 $ par action.\n\nQuel est le cours théorique ex-droit (TERP) (en $, à 2 décimales) ?",
+    "trap": "Faire la moyenne de 2,00 et 1,60 (1,80)."
+  },
+  {
+    "id": "f2-ch04-007",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Rights issue bonus fraction",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A company makes a 1 for 2 rights issue at $1.20. The share price just before the issue is $1.80 cum rights.\n\nWhat is the bonus fraction (cum rights price / TERP) to apply to shares in issue before the rights issue? Give the answer as a decimal to 3 places.",
+    "answer": [
+      1.125
+    ],
+    "tolerance": 0.002,
+    "unit": "",
+    "explanation_en": "TERP = (2 x 1.80 + 1.20) / 3 = 4.80 / 3 = 1.60. Bonus fraction = 1.80 / 1.60 = 1.125.",
+    "explanation_fr": "TERP = (2 x 1,80 + 1,20) / 3 = 4,80 / 3 = 1,60. Coefficient = 1,80 / 1,60 = 1,125.",
+    "question_fr": "Une société réalise une augmentation de capital avec droits de 1 pour 2 à 1,20 $. Le cours juste avant l'opération est de 1,80 $ droit attaché.\n\nQuel est le coefficient d'ajustement (cours cum rights / TERP) à appliquer aux actions existantes avant l'opération ? Donnez la réponse en décimal à 3 chiffres.",
+    "trap": "Inverser la fraction (TERP / cours cum rights = 0,889)."
+  },
+  {
+    "id": "f2-ch04-008",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Rights issues and EPS",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "At 1 January 20X8 Wick plc had 4,000,000 ordinary shares. On 1 April it made a 1 for 4 rights issue at $1.60. The price immediately before the issue was $2.00 cum rights (TERP is $1.92). Earnings for the year ended 31 December 20X8 were $900,000.\n\nWhat is basic EPS (in cents, to 1 decimal place)?",
+    "answer": [
+      18.8
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Before: 4,000,000 x 3/12 x 2.00/1.92 = 1,041,667. After: 5,000,000 x 9/12 = 3,750,000. Weighted average = 4,791,667. EPS = 900,000 / 4,791,667 = 18.8c.",
+    "explanation_fr": "Avant : 4 000 000 x 3/12 x 2,00/1,92 = 1 041 667. Après : 5 000 000 x 9/12 = 3 750 000. Moyenne pondérée = 4 791 667. EPS = 900 000 / 4 791 667 = 18,8 c.",
+    "question_fr": "Au 1er janvier 20X8, Wick plc avait 4 000 000 d'actions ordinaires. Le 1er avril, elle a réalisé une augmentation de capital avec droits de 1 pour 4 à 1,60 $. Le cours juste avant l'opération était de 2,00 $ droit attaché (le TERP est de 1,92 $). Le résultat de l'exercice clos le 31 décembre 20X8 était de 900 000 $.\n\nQuel est l'EPS de base (en cents, à 1 décimale) ?",
+    "trap": "Oublier l'élément gratuit (EPS de 18,9 c sur 4 750 000 actions) ou appliquer le coefficient aux actions après l'émission."
+  },
+  {
+    "id": "f2-ch04-009",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Rights issues and EPS",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Wick plc reported basic EPS of 20.0 cents last year. This year it made a rights issue where the cum rights price was $2.00 and the TERP was $1.92.\n\nWhat comparative EPS (in cents) should be shown this year?",
+    "answer": [
+      19.2
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Multiply the old EPS by the inverse of the bonus fraction: 20.0 x TERP / cum rights price = 20.0 x 1.92 / 2.00 = 19.2c.",
+    "explanation_fr": "On multiplie l'ancien EPS par l'inverse du coefficient : 20,0 x TERP / cours cum rights = 20,0 x 1,92 / 2,00 = 19,2 c.",
+    "question_fr": "Wick plc avait publié un EPS de base de 20,0 cents l'an dernier. Cette année, elle a réalisé une augmentation de capital avec droits dont le cours cum rights était de 2,00 $ et le TERP de 1,92 $.\n\nQuel EPS comparatif (en cents) doit être présenté cette année ?",
+    "trap": "Multiplier par 2,00/1,92 (20,8 c)."
+  },
+  {
+    "id": "f2-ch04-010",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Rights issues",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "For EPS purposes, a rights issue is treated as a combination of an issue at full market price and a bonus issue.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Shares are issued below market price, so part of each new share is 'free'. The bonus element is adjusted for the whole period (via CRP / TERP) and the shares are also time-weighted from the issue date.",
+    "explanation_fr": "Les actions sont émises sous le cours, donc une partie de chaque action nouvelle est « gratuite ». L'élément gratuit est ajusté sur toute la période (via CRP / TERP) et les actions sont aussi pondérées dans le temps depuis la date d'émission.",
+    "question_fr": "Pour le calcul de l'EPS, une augmentation de capital avec droits est traitée comme la combinaison d'une émission au prix de marché et d'une attribution gratuite.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "trap": "Traiter l'opération comme une émission pure au prix de marché."
+  },
+  {
+    "id": "f2-ch04-011",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Bonus issues",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Why are bonus issue shares treated as if they had always been in issue when calculating EPS?",
+    "options": [
+      "They raise cash that earns returns from the start of the year",
+      "They raise no new resources, so they cannot have increased earnings",
+      "They carry a higher dividend",
+      "They are issued at nominal value"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A bonus issue brings in no cash. Shareholders own the same proportion before and after. Treating the shares as always in issue keeps EPS comparable across periods.",
+    "explanation_fr": "Une attribution gratuite n'apporte aucune trésorerie. Les actionnaires détiennent la même proportion avant et après. Les considérer comme toujours émises préserve la comparabilité de l'EPS.",
+    "question_fr": "Pourquoi les actions gratuites sont-elles traitées comme toujours en circulation dans le calcul de l'EPS ?",
+    "options_fr": [
+      "Elles apportent de la trésorerie qui rapporte dès le début de l'année",
+      "Elles n'apportent aucune ressource nouvelle, donc ne peuvent pas avoir augmenté le résultat",
+      "Elles portent un dividende plus élevé",
+      "Elles sont émises à la valeur nominale"
+    ],
+    "trap": "Croire qu'elles apportent des fonds."
+  },
+  {
+    "id": "f2-ch04-012",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Comparatives",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In which of the following situations must the previous year's EPS be restated?",
+    "options": [
+      "The company issued shares at full market price during the year",
+      "The company made a bonus issue during the year",
+      "The company repaid a bank loan during the year",
+      "The company paid an interim dividend"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Bonus issues and the bonus element of rights issues change the number of shares without changing resources, so prior-year EPS is restated. A full price issue only affects the year in which it occurs.",
+    "explanation_fr": "Les attributions gratuites et l'élément gratuit des augmentations avec droits modifient le nombre d'actions sans modifier les ressources : l'EPS antérieur est retraité. Une émission au prix de marché n'affecte que l'exercice concerné.",
+    "question_fr": "Dans laquelle des situations suivantes l'EPS de l'exercice précédent doit-il être retraité ?",
+    "options_fr": [
+      "La société a émis des actions au prix de marché dans l'année",
+      "La société a procédé à une attribution gratuite dans l'année",
+      "La société a remboursé un emprunt bancaire dans l'année",
+      "La société a versé un acompte sur dividende"
+    ],
+    "trap": "Retraiter après toute émission d'actions."
+  },
+  {
+    "id": "f2-ch04-013",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Earnings for EPS",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Corvo plc had profit after tax of $750,000. It has 1,000,000 of $1 5% cumulative irredeemable preference shares and 3,500,000 ordinary shares in issue throughout the year.\n\nWhat is basic EPS (in cents)?",
+    "answer": [
+      20.0
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Earnings for ordinary shareholders = 750,000 - preference dividend (5% x 1,000,000 = 50,000) = 700,000. EPS = 700,000 / 3,500,000 = 20.0c.",
+    "explanation_fr": "Résultat des ordinaires = 750 000 - dividende de préférence (5 % x 1 000 000 = 50 000) = 700 000. EPS = 700 000 / 3 500 000 = 20,0 c.",
+    "question_fr": "Corvo plc a réalisé un résultat net de 750 000 $. Elle a en circulation toute l'année 1 000 000 d'actions de préférence cumulatives irrémissibles de 1 $ à 5 % et 3 500 000 actions ordinaires.\n\nQuel est l'EPS de base (en cents) ?",
+    "trap": "Oublier de déduire le dividende de préférence (21,4 c)."
+  },
+  {
+    "id": "f2-ch04-014",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Earnings for EPS",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO items are deducted from group profit after tax when calculating earnings for basic EPS?",
+    "options": [
+      "Profit attributable to non-controlling interests",
+      "Dividends on irredeemable preference shares",
+      "Dividends paid on ordinary shares",
+      "Income tax expense"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "Earnings = profit attributable to ordinary equity holders of the parent: deduct NCI share and irredeemable preference dividends. Ordinary dividends are a distribution, not a deduction. Tax is already deducted in profit after tax.",
+    "explanation_fr": "Résultat = bénéfice revenant aux actionnaires ordinaires de la mère : on déduit la part des minoritaires et les dividendes de préférence irrémissibles. Les dividendes ordinaires sont une distribution, non une déduction. L'impôt est déjà déduit.",
+    "question_fr": "Quels éléments sont déduits du résultat net du groupe pour calculer le résultat servant au calcul de l'EPS de base (deux réponses) ?",
+    "options_fr": [
+      "Le résultat revenant aux participations ne donnant pas le contrôle",
+      "Les dividendes des actions de préférence irrémissibles",
+      "Les dividendes versés sur les actions ordinaires",
+      "La charge d'impôt sur le résultat"
+    ],
+    "trap": "Déduire les dividendes ordinaires."
+  },
+  {
+    "id": "f2-ch04-015",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Diluted EPS: convertible bonds",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Quarr plc earned $1,200,000 attributable to ordinary shareholders and had 5,000,000 ordinary shares in issue all year. It has convertible bonds with a liability component of $2,000,000 and an effective interest rate of 8%. Full conversion would create 800,000 new shares. Tax is 30%. The bonds were in issue all year.\n\nWhat is diluted EPS (in cents, to 1 decimal place)?",
+    "answer": [
+      22.6
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Interest saved = 2,000,000 x 8% = 160,000; after tax 160,000 x 0.7 = 112,000. Adjusted earnings = 1,312,000. Shares = 5,000,000 + 800,000 = 5,800,000. DEPS = 22.6c (basic EPS 24.0c).",
+    "explanation_fr": "Intérêts économisés = 2 000 000 x 8 % = 160 000 ; après impôt 160 000 x 0,7 = 112 000. Résultat ajusté = 1 312 000. Actions = 5 000 000 + 800 000 = 5 800 000. EPS dilué = 22,6 c (EPS de base 24,0 c).",
+    "question_fr": "Quarr plc a réalisé un résultat de 1 200 000 $ revenant aux actionnaires ordinaires et avait 5 000 000 d'actions ordinaires toute l'année. Elle a des obligations convertibles dont la composante dette est de 2 000 000 $ et le taux effectif de 8 %. La conversion totale créerait 800 000 actions nouvelles. L'impôt est de 30 %. Les obligations existaient toute l'année.\n\nQuel est l'EPS dilué (diluted EPS) (en cents, à 1 décimale) ?",
+    "trap": "Ajouter les intérêts avant impôt (23,4 c) ou calculer sur le coupon au lieu du taux effectif."
+  },
+  {
+    "id": "f2-ch04-016",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Diluted EPS: convertible bonds",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Ridge Co's convertible bonds were issued on 1 October 20X3 and would produce 1,200,000 new ordinary shares on conversion. The year end is 31 December 20X3.\n\nHow many notional shares (to add to the weighted average) should be included in the diluted EPS denominator for 20X3?",
+    "answer": [
+      300000
+    ],
+    "tolerance": 1,
+    "unit": "shares",
+    "explanation_en": "Conversion is assumed from the date of issue, if later than the start of the year. Notional shares = 1,200,000 x 3/12 = 300,000.",
+    "explanation_fr": "La conversion est supposée à la date d'émission si celle-ci est postérieure au début de l'exercice. Actions fictives = 1 200 000 x 3/12 = 300 000.",
+    "question_fr": "Les obligations convertibles de Ridge Co ont été émises le 1er octobre 20X3 et produiraient 1 200 000 actions ordinaires nouvelles en cas de conversion. La clôture est le 31 décembre 20X3.\n\nCombien d'actions fictives (à ajouter à la moyenne pondérée) faut-il inclure au dénominateur de l'EPS dilué pour 20X3 ?",
+    "trap": "Inclure les 1 200 000 actions sans prorata temporel."
+  },
+  {
+    "id": "f2-ch04-017",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Diluted EPS: options",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Sable plc earned $450,000 for ordinary shareholders and had 3,000,000 ordinary shares in issue all year. Options are outstanding over 600,000 shares at an exercise price of $2.40. The average fair value of an ordinary share in the year was $3.00.\n\nWhat is diluted EPS (in cents, to 1 decimal place)?",
+    "answer": [
+      14.4
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Free shares = 600,000 x (3.00 - 2.40) / 3.00 = 120,000. DEPS = 450,000 / (3,000,000 + 120,000) = 14.4c (basic 15.0c).",
+    "explanation_fr": "Actions gratuites = 600 000 x (3,00 - 2,40) / 3,00 = 120 000. EPS dilué = 450 000 / (3 000 000 + 120 000) = 14,4 c (de base 15,0 c).",
+    "question_fr": "Sable plc a réalisé 450 000 $ pour les actionnaires ordinaires et avait 3 000 000 d'actions ordinaires toute l'année. Des options sont en cours sur 600 000 actions à un prix d'exercice de 2,40 $. La juste valeur moyenne d'une action ordinaire sur l'année était de 3,00 $.\n\nQuel est l'EPS dilué (en cents, à 1 décimale) ?",
+    "trap": "Ajouter les 600 000 options en totalité (12,5 c)."
+  },
+  {
+    "id": "f2-ch04-018",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Diluted EPS: options",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Thorn Co has 400,000 share options outstanding with an exercise price of $1.80. The average fair value of an ordinary share during the year was $2.25.\n\nHow many shares issued for no consideration (the free element) are added to the diluted EPS denominator?",
+    "answer": [
+      80000
+    ],
+    "tolerance": 1,
+    "unit": "shares",
+    "explanation_en": "Free shares = options x (FV - EP) / FV = 400,000 x (2.25 - 1.80) / 2.25 = 80,000. Check: cash raised 720,000 buys 320,000 shares at $2.25, so 80,000 of the 400,000 are free.",
+    "explanation_fr": "Actions gratuites = options x (JV - PE) / JV = 400 000 x (2,25 - 1,80) / 2,25 = 80 000. Contrôle : 720 000 de trésorerie achètent 320 000 actions à 2,25 $, donc 80 000 des 400 000 sont gratuites.",
+    "question_fr": "Thorn Co a 400 000 options de souscription en cours avec un prix d'exercice de 1,80 $. La juste valeur moyenne d'une action ordinaire sur l'année était de 2,25 $.\n\nCombien d'actions émises à titre gratuit (élément gratuit) faut-il ajouter au dénominateur de l'EPS dilué ?",
+    "trap": "Prendre le nombre total d'options (400 000)."
+  },
+  {
+    "id": "f2-ch04-019",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Diluted EPS: convertible preference shares",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Umber plc had profit after tax of $960,000 and 4,000,000 ordinary shares in issue. It has $1,000,000 of 6% convertible preference shares (preference dividend $60,000), which would convert into 500,000 ordinary shares. Tax rate 30%.\n\nWhat is diluted EPS (in cents, to 1 decimal place)?",
+    "answer": [
+      21.3
+    ],
+    "tolerance": 0.1,
+    "unit": "cents",
+    "explanation_en": "Basic earnings = 960,000 - 60,000 = 900,000, basic EPS = 22.5c. On conversion the preference dividend is saved: add back 60,000 with no tax adjustment (dividends give no tax relief). DEPS = 960,000 / 4,500,000 = 21.3c.",
+    "explanation_fr": "Résultat de base = 960 000 - 60 000 = 900 000, EPS de base = 22,5 c. À la conversion, le dividende de préférence est économisé : on réintègre 60 000 sans ajustement fiscal (pas d'économie d'impôt sur les dividendes). EPS dilué = 960 000 / 4 500 000 = 21,3 c.",
+    "question_fr": "Umber plc a réalisé un résultat net de 960 000 $ et avait 4 000 000 d'actions ordinaires. Elle a 1 000 000 $ d'actions de préférence convertibles à 6 % (dividende de préférence de 60 000 $), qui se convertiraient en 500 000 actions ordinaires. Taux d'impôt 30 %.\n\nQuel est l'EPS dilué (en cents, à 1 décimale) ?",
+    "trap": "Appliquer (1 - 30 %) au dividende de préférence réintégré."
+  },
+  {
+    "id": "f2-ch04-020",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Diluted EPS",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What is the purpose of disclosing diluted EPS alongside basic EPS?",
+    "options": [
+      "To show EPS if all profits were distributed",
+      "To warn users of the potential fall in EPS if existing commitments to issue shares are exercised",
+      "To show EPS excluding non-recurring items",
+      "To show EPS on a cash basis"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Convertibles and options may create new shares later without proportionate new earnings. Diluted EPS shows the worst-case effect on current EPS.",
+    "explanation_fr": "Les convertibles et options peuvent créer des actions nouvelles sans résultat supplémentaire proportionnel. L'EPS dilué montre l'effet le plus défavorable sur l'EPS actuel.",
+    "question_fr": "Quel est l'objectif de la publication de l'EPS dilué à côté de l'EPS de base ?",
+    "options_fr": [
+      "Montrer l'EPS si tous les bénéfices étaient distribués",
+      "Alerter les utilisateurs sur la baisse potentielle de l'EPS si les engagements existants d'émettre des actions sont exercés",
+      "Montrer l'EPS hors éléments non récurrents",
+      "Montrer l'EPS sur base de trésorerie"
+    ],
+    "trap": "Confondre dilution et distribution."
+  },
+  {
+    "id": "f2-ch04-021",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Diluted EPS: adjustments",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When calculating diluted EPS for convertible bonds, which adjustment is made to the earnings figure?",
+    "options": [
+      "Deduct the interest saved after tax",
+      "Add back the interest on the liability component, net of tax",
+      "Add back the full coupon before tax",
+      "No adjustment is made"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Conversion removes the finance cost, so earnings rise by the interest charge (liability component x effective rate) less the tax relief that would be lost.",
+    "explanation_fr": "La conversion supprime la charge financière : le résultat augmente de la charge d'intérêt (composante dette x taux effectif) diminuée de l'économie d'impôt perdue.",
+    "question_fr": "Pour le calcul de l'EPS dilué avec des obligations convertibles, quel ajustement est apporté au résultat ?",
+    "options_fr": [
+      "Déduire l'intérêt économisé après impôt",
+      "Réintégrer l'intérêt sur la composante dette, net d'impôt",
+      "Réintégrer le coupon complet avant impôt",
+      "Aucun ajustement"
+    ],
+    "trap": "Réintégrer l'intérêt avant impôt."
+  },
+  {
+    "id": "f2-ch04-022",
+    "subject": "F2",
+    "chapter": 4,
+    "section": "C",
+    "topic": "Rights issue timing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company has a rights issue on 1 July (year end 31 December). Which statement about the weighted average number of shares is correct?",
+    "options": [
+      "Pre-issue shares are multiplied by TERP / cum rights price",
+      "Pre-issue shares are multiplied by cum rights price / TERP and weighted 6/12",
+      "Post-issue shares are multiplied by cum rights price / TERP",
+      "All shares are weighted 12/12"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Only shares in issue before the rights issue are scaled up by CRP / TERP, and they count for the 6 months before the issue. The post-issue shares count at face for the final 6 months.",
+    "explanation_fr": "Seules les actions existant avant l'opération sont majorées par CRP / TERP, pour les 6 mois précédents. Les actions d'après comptent pour leur nombre réel sur les 6 derniers mois.",
+    "question_fr": "Une société réalise une augmentation de capital avec droits le 1er juillet (clôture le 31 décembre). Quelle affirmation sur le nombre moyen pondéré d'actions est exacte ?",
+    "options_fr": [
+      "Les actions d'avant sont multipliées par TERP / cours cum rights",
+      "Les actions d'avant sont multipliées par cours cum rights / TERP et pondérées 6/12",
+      "Les actions d'après sont multipliées par cours cum rights / TERP",
+      "Toutes les actions sont pondérées 12/12"
+    ],
+    "trap": "Appliquer le coefficient aux actions postérieures."
+  }
+]

@@ -1,0 +1,597 @@
+[
+  {
+    "id": "e2-ch02-001",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Traditional business model",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which list gives the four key aspects of the traditional business model?",
+    "options": [
+      "Plan value, produce value, sell value, report value",
+      "Define value, create value, deliver value, capture value",
+      "Identify value, price value, promote value, protect value",
+      "Create value, store value, transfer value, tax value"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The traditional model is built on four linked aspects: define value, create value, deliver value and capture (and share) residual value. They must connect and align with each other and with the operating environment.",
+    "explanation_fr": "Le modèle traditionnel repose sur quatre aspects liés : définir, créer, délivrer et capter (et partager) la valeur résiduelle. Ils doivent être cohérents entre eux et avec l'environnement.",
+    "question_fr": "Quelle liste donne les quatre aspects clés du modèle économique traditionnel (business model) ?",
+    "options_fr": [
+      "Planifier la valeur, produire la valeur, vendre la valeur, rendre compte de la valeur",
+      "Définir la valeur, créer la valeur, délivrer la valeur, capter la valeur",
+      "Identifier la valeur, fixer son prix, la promouvoir, la protéger",
+      "Créer la valeur, la stocker, la transférer, la taxer"
+    ]
+  },
+  {
+    "id": "e2-ch02-002",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Traditional business model",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A supermarket chain works with its suppliers to source a quality range that meets and anticipates shoppers' needs.\nWhich aspect of the business model does this activity mainly represent?",
+    "options": [
+      "Creating value",
+      "Defining value",
+      "Delivering value",
+      "Capturing value"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Creating value is about how resources are sourced and turned into outputs that customers want, so supplier relationships are central. Delivering value concerns segments and channels.",
+    "explanation_fr": "Créer la valeur, c'est sourcer des ressources et les transformer en produits souhaités : les relations fournisseurs sont centrales. Délivrer concerne segments et canaux.",
+    "trap": "Délivrer la valeur : le produit est certes proposé aux clients, mais l'activité décrite est l'approvisionnement.",
+    "question_fr": "Une chaîne de supermarchés travaille avec ses fournisseurs pour s'approvisionner en une gamme de qualité qui répond aux besoins des clients et les anticipe.\nQuel aspect du modèle économique cette activité représente-t-elle principalement ?",
+    "options_fr": [
+      "Créer la valeur",
+      "Définir la valeur",
+      "Délivrer la valeur",
+      "Capter la valeur"
+    ]
+  },
+  {
+    "id": "e2-ch02-003",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Stakeholder analysis",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under Mendelow's matrix, how should a major shareholder with both high power and high interest in a proposed strategy be treated?",
+    "options": [
+      "Keep informed",
+      "Minimal effort",
+      "Keep satisfied",
+      "Key player"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "High power and high interest places the stakeholder in the Key players quadrant (directors, major shareholders, trade unions), whose views must be actively managed.",
+    "explanation_fr": "Pouvoir élevé et intérêt élevé : quadrant des acteurs clés (dirigeants, grands actionnaires, syndicats), dont l'avis doit être géré activement.",
+    "question_fr": "Dans la matrice de Mendelow, comment traiter un actionnaire important qui a à la fois un pouvoir élevé et un intérêt élevé pour une stratégie proposée ?",
+    "options_fr": [
+      "Tenir informé (keep informed)",
+      "Effort minimal (minimal effort)",
+      "Maintenir satisfait (keep satisfied)",
+      "Acteur clé (key player)"
+    ]
+  },
+  {
+    "id": "e2-ch02-004",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Stakeholder analysis",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A government tax authority has little day-to-day interest in the strategy of a manufacturer but could use its powers if it saw a risk to compliance.\nWhich Mendelow strategy fits this stakeholder?",
+    "options": [
+      "Keep informed",
+      "Key player",
+      "Keep satisfied",
+      "Minimal effort"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Low interest and high power means the stakeholder is kept satisfied: it will not intervene unless its stake is threatened, but it could.",
+    "explanation_fr": "Faible intérêt et fort pouvoir : on maintient la partie prenante satisfaite ; elle n'interviendra que si son enjeu est menacé, mais elle le peut.",
+    "trap": "Choisir effort minimal en oubliant que le pouvoir est élevé.",
+    "question_fr": "Une administration fiscale s'intéresse peu à la stratégie courante d'un industriel, mais pourrait user de ses pouvoirs si elle voyait un risque pour la conformité.\nQuelle stratégie de Mendelow convient à ce partie prenante ?",
+    "options_fr": [
+      "Tenir informé",
+      "Acteur clé",
+      "Maintenir satisfait",
+      "Effort minimal"
+    ]
+  },
+  {
+    "id": "e2-ch02-005",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Stakeholder analysis",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Employees of a firm are keen to influence its plans but have no say in strategic decisions.\nWhere do they sit in Mendelow's matrix and what is the recommended approach?",
+    "options": [
+      "High power, low interest: keep satisfied",
+      "Low power, high interest: keep informed",
+      "High power, high interest: key player",
+      "Low power, low interest: minimal effort"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "High interest but low power describes staff, customers and suppliers, who are kept informed.",
+    "explanation_fr": "Intérêt élevé mais pouvoir faible : c'est le cas du personnel, des clients et des fournisseurs, que l'on tient informés.",
+    "question_fr": "Les salariés d'une entreprise souhaitent influencer ses projets mais n'ont aucun poids dans les décisions stratégiques.\nOù se situent-ils dans la matrice de Mendelow et quelle approche recommande-t-on ?",
+    "options_fr": [
+      "Pouvoir élevé, intérêt faible : maintenir satisfait",
+      "Pouvoir faible, intérêt élevé : tenir informé",
+      "Pouvoir élevé, intérêt élevé : acteur clé",
+      "Pouvoir faible, intérêt faible : effort minimal"
+    ]
+  },
+  {
+    "id": "e2-ch02-006",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Stakeholder prioritisation",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "When ranking stakeholders for value creation, which THREE attributes are used?",
+    "options": [
+      "Power",
+      "Legitimacy",
+      "Urgency",
+      "Geographical distance",
+      "Share price sensitivity"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Stakeholders are ranked on power (ability to impose their will), legitimacy (fit with the norms and values of the firm and society) and urgency (need for immediate action on their claim).",
+    "explanation_fr": "On classe les parties prenantes selon le pouvoir, la légitimité (conformité aux normes et valeurs) et l'urgence (nécessité d'agir immédiatement sur leur demande).",
+    "question_fr": "Pour classer les parties prenantes lors de la création de valeur, quels attributs sont utilisés ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Pouvoir (power)",
+      "Légitimité (legitimacy)",
+      "Urgence (urgency)",
+      "Distance géographique",
+      "Sensibilité au cours de bourse"
+    ]
+  },
+  {
+    "id": "e2-ch02-007",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Stakeholder analysis",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A firm is applying the four-step process for defining value. It has already identified its stakeholders and ranked them by power, legitimacy and urgency.\nWhat is the next step?",
+    "options": [
+      "Formulate value propositions",
+      "Measure residual value",
+      "Share the surplus with shareholders",
+      "Establish the needs of the high priority stakeholders"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The sequence is: identify stakeholders, rank and prioritise them, establish the needs of the high-priority ones, then formulate value propositions that meet those needs.",
+    "explanation_fr": "L'ordre est : identifier, classer, établir les besoins des parties prioritaires, puis formuler des propositions de valeur répondant à ces besoins.",
+    "trap": "Aller directement aux propositions de valeur sans avoir cerné les besoins.",
+    "question_fr": "Une entreprise applique le processus en quatre étapes pour définir la valeur. Elle a déjà identifié ses parties prenantes et les a classées selon le pouvoir, la légitimité et l'urgence.\nQuelle est l'étape suivante ?",
+    "options_fr": [
+      "Formuler des propositions de valeur",
+      "Mesurer la valeur résiduelle",
+      "Partager l'excédent avec les actionnaires",
+      "Établir les besoins des parties prenantes prioritaires"
+    ]
+  },
+  {
+    "id": "e2-ch02-008",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Concept of value",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Price, cost, profit and cash flow are not the same as value; they act as measures or stores of value.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Value can be financial or non-financial and tangible or intangible. Price, cost, profit and cash flow are related concepts that measure or store value.",
+    "explanation_fr": "La valeur peut être financière ou non financière, tangible ou intangible. Prix, coût, profit et trésorerie en sont des mesures ou des réserves.",
+    "question_fr": "Le prix, le coût, le profit et les flux de trésorerie ne sont pas la valeur ; ce sont des mesures ou des réserves de valeur.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch02-009",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Concept of value",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which statement about the time dimension of value is correct?",
+    "options": [
+      "Future value is mainly used in external financial reporting, and past value in investment appraisal",
+      "Past value is often used in reporting, present value in operational management and future value in investment appraisal",
+      "Value is only a short-term concept, since long-term value cannot be assessed",
+      "Short-term value should always be maximised, because survival is not at risk"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Past value feeds reporting, present value operations and future value investment appraisal. Short-term value matters for survival but must not undermine long-term value.",
+    "explanation_fr": "La valeur passée alimente le reporting, la présente l'exploitation, la future l'évaluation des investissements. Le court terme compte pour survivre mais ne doit pas détruire le long terme.",
+    "question_fr": "Quelle affirmation sur la dimension temporelle de la valeur est exacte ?",
+    "options_fr": [
+      "La valeur future sert surtout au reporting externe, la valeur passée à l'évaluation des investissements",
+      "La valeur passée sert souvent au reporting, la valeur présente à la gestion opérationnelle, la valeur future à l'évaluation des investissements",
+      "La valeur est uniquement un concept de court terme, car le long terme ne peut être évalué",
+      "Il faut toujours maximiser la valeur à court terme, car la survie n'est pas en jeu"
+    ]
+  },
+  {
+    "id": "e2-ch02-010",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Concept of value",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "To lift this year's profit, a firm cuts its staff training budget sharply. Management has full knowledge that the training gap will weaken service quality.\nWhat does this decision illustrate about value?",
+    "options": [
+      "Short-term value gained at the expense of long-term value",
+      "Intangible value converted into tangible value at no cost",
+      "Improved long-term present value of future returns",
+      "A shift from financial to non-financial value that is neutral overall"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "With perfect knowledge, a short-term profit boost that weakens capability is likely to damage expected long-term returns. Short-term value must not undermine long-term value.",
+    "explanation_fr": "Avec une information parfaite, un gain de profit à court terme qui affaiblit les compétences nuira vraisemblablement aux rendements futurs.",
+    "trap": "Croire qu'un profit plus élevé augmente automatiquement la valeur actuelle des rendements futurs.",
+    "question_fr": "Pour augmenter le profit de l'année, une entreprise réduit fortement son budget de formation. La direction sait parfaitement que ce déficit de formation dégradera la qualité de service.\nQu'illustre cette décision à propos de la valeur ?",
+    "options_fr": [
+      "De la valeur à court terme gagnée au détriment de la valeur à long terme",
+      "De la valeur intangible convertie en valeur tangible sans coût",
+      "Une amélioration de la valeur actuelle des rendements futurs à long terme",
+      "Un passage de la valeur financière à la valeur non financière, neutre globalement"
+    ]
+  },
+  {
+    "id": "e2-ch02-011",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Delivering value",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is part of DELIVERING value, rather than creating it, in the traditional business model?",
+    "options": [
+      "Building relationships with key suppliers",
+      "Designing processes to convert inputs into outputs",
+      "Securing critical resources such as water or raw materials",
+      "Choosing and managing customer segments and sales channels"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Delivery gets value to the customers it was created for, via segments and communication, distribution and sales channels. The other options are creation activities (partners, processes, resources).",
+    "explanation_fr": "La livraison amène la valeur aux clients visés, via segments et canaux. Les autres options relèvent de la création (partenaires, processus, ressources).",
+    "question_fr": "Lequel des éléments suivants relève de la livraison (delivering) de la valeur, et non de sa création, dans le modèle économique traditionnel ?",
+    "options_fr": [
+      "Construire des relations avec les fournisseurs clés",
+      "Concevoir des processus transformant les intrants en produits",
+      "Sécuriser des ressources critiques comme l'eau ou les matières premières",
+      "Choisir et gérer les segments de clientèle et les canaux de vente"
+    ]
+  },
+  {
+    "id": "e2-ch02-012",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Delivering value",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "A segment is only useful if it meets certain criteria. Which THREE of the following are among those criteria?",
+    "options": [
+      "Measurable and meaningful",
+      "Mutually exclusive",
+      "Substantial",
+      "Overlapping with other segments",
+      "Highly volatile"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Segments should be measurable and meaningful, mutually exclusive, stable, substantial and easy to understand. Overlap and volatility are the opposite.",
+    "explanation_fr": "Un segment doit être mesurable et significatif, mutuellement exclusif, stable, substantiel et facile à comprendre. Chevauchement et volatilité en sont l'inverse.",
+    "question_fr": "Un segment n'est utile que s'il respecte certains critères. Lesquels des suivants en font partie ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Mesurable et significatif",
+      "Mutuellement exclusif",
+      "Substantiel (de taille suffisante)",
+      "Chevauchant les autres segments",
+      "Très volatil"
+    ]
+  },
+  {
+    "id": "e2-ch02-013",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Delivering value",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A retailer groups its customers by the revenue each generates and by the cost of acquiring and maintaining the relationship.\nWhich segmentation method is this?",
+    "options": [
+      "Demographic segmentation",
+      "Value-based segmentation",
+      "Behavioural segmentation",
+      "Geographic segmentation"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Value-based segmentation looks at groups of customers in terms of the revenue they generate and the cost of establishing and maintaining relationships with them.",
+    "explanation_fr": "La segmentation par la valeur regarde les groupes de clients selon le revenu généré et le coût de la relation.",
+    "question_fr": "Un distributeur regroupe ses clients selon le chiffre d'affaires que chacun génère et le coût d'acquisition et d'entretien de la relation.\nDe quelle méthode de segmentation s'agit-il ?",
+    "options_fr": [
+      "Segmentation démographique",
+      "Segmentation par la valeur (value-based)",
+      "Segmentation comportementale",
+      "Segmentation géographique"
+    ]
+  },
+  {
+    "id": "e2-ch02-014",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Delivering value",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "If a firm fails to connect its sales channels, its brand reputation and ability to satisfy customers may erode, and competitive advantage can be lost.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Customers expect a consistent, personalised experience across channels. Failure to integrate channels erodes reputation, satisfaction and competitive advantage.",
+    "explanation_fr": "Les clients attendent une expérience cohérente et personnalisée sur tous les canaux. Un manque d'intégration érode réputation, satisfaction et avantage concurrentiel.",
+    "question_fr": "Si une entreprise ne relie pas ses canaux de vente, sa réputation de marque et sa capacité à satisfaire ses clients peuvent s'éroder et l'avantage concurrentiel peut être perdu.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch02-015",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Capturing and sharing value",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is NOT one of the four key factors that determine the total cost within the cost model?",
+    "options": [
+      "Efficiency of processes",
+      "Levels of activity",
+      "Price paid for resources",
+      "The collection policy applied to customers"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Total cost depends on process efficiency, levels of activity, resources consumed and the price paid for resources. Collection policy belongs to the revenue model, because it governs how fast revenue turns into cash.",
+    "explanation_fr": "Le coût total dépend de l'efficacité des processus, du niveau d'activité, des ressources consommées et de leur prix. La politique de recouvrement relève du modèle de revenus.",
+    "trap": "Mélanger modèle de coûts et modèle de revenus.",
+    "question_fr": "Lequel des éléments suivants N'EST PAS l'un des quatre facteurs clés qui déterminent le coût total dans le modèle de coûts ?",
+    "options_fr": [
+      "Efficacité des processus",
+      "Niveaux d'activité",
+      "Prix payé pour les ressources",
+      "La politique de recouvrement appliquée aux clients"
+    ]
+  },
+  {
+    "id": "e2-ch02-016",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Capturing and sharing value",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When is value captured by a firm in the traditional business model?",
+    "options": [
+      "When it first identifies a customer need",
+      "When its shareholders receive their first dividend",
+      "When revenue earned from delivering value exceeds the cost of creating it",
+      "When its suppliers are paid in full"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Value is captured when revenue exceeds the cost of creating value. The resulting surplus (residual value) is then shared with stakeholders such as government (tax), shareholders (dividends), executives (incentives) and the firm (retained income).",
+    "explanation_fr": "La valeur est captée quand les revenus dépassent le coût de création. Cet excédent est ensuite partagé : État (impôts), actionnaires (dividendes), dirigeants (primes), entreprise (réserves).",
+    "question_fr": "Quand une entreprise capte-t-elle de la valeur dans le modèle économique traditionnel ?",
+    "options_fr": [
+      "Lorsqu'elle identifie pour la première fois un besoin client",
+      "Lorsque ses actionnaires reçoivent leur premier dividende",
+      "Lorsque les revenus tirés de la livraison de valeur dépassent le coût de sa création",
+      "Lorsque ses fournisseurs sont payés en totalité"
+    ]
+  },
+  {
+    "id": "e2-ch02-017",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Capturing and sharing value",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO of the following are normal ways in which residual value is shared among stakeholders?",
+    "options": [
+      "Taxes paid to government",
+      "Retained income for reinvestment",
+      "Refunds of raw materials to suppliers",
+      "Cancellation of customer orders"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "Residual value is shared through government (taxes), shareholders (dividends), executives (performance pay) and the firm itself (retained income for reinvestment).",
+    "explanation_fr": "La valeur résiduelle est partagée via l'État (impôts), les actionnaires (dividendes), les dirigeants (primes de performance) et l'entreprise (réserves pour réinvestir).",
+    "question_fr": "Lesquelles des méthodes suivantes sont des façons habituelles de partager la valeur résiduelle entre les parties prenantes ? Sélectionnez les DEUX bonnes réponses.",
+    "options_fr": [
+      "Impôts versés à l'État",
+      "Résultat mis en réserve pour réinvestir",
+      "Remboursement de matières premières aux fournisseurs",
+      "Annulation de commandes de clients"
+    ]
+  },
+  {
+    "id": "e2-ch02-018",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Business model frameworks",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In the Christison and Choo five-model framework, which model describes HOW the business runs, covering processes, data, technology systems, people and governance of capabilities?",
+    "options": [
+      "Operating model",
+      "Mission model",
+      "Value model",
+      "Transformation model"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The operating model is the HOW (design, build, test and deliver value propositions). The business model is the WHAT, the value model deals with what constitutes value, and the transformation model covers the roadmap of change.",
+    "explanation_fr": "Le modèle opérationnel est le COMMENT. Le modèle économique est le QUOI, le modèle de valeur définit ce qu'est la valeur, le modèle de transformation couvre la feuille de route du changement.",
+    "trap": "Business model : il décrit ce qui fait tourner l'entreprise (le quoi), pas le comment.",
+    "question_fr": "Dans le cadre à cinq modèles de Christison et Choo, quel modèle décrit COMMENT l'entreprise fonctionne, en couvrant processus, données, systèmes technologiques, personnes et gouvernance des capacités ?",
+    "options_fr": [
+      "Modèle opérationnel (operating model)",
+      "Modèle de mission",
+      "Modèle de valeur",
+      "Modèle de transformation"
+    ]
+  },
+  {
+    "id": "e2-ch02-019",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Business model purpose",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which is a stated reason why firms use the concept of a business model?",
+    "options": [
+      "It guarantees protection from disruption by new entrants",
+      "It replaces the need for a strategy",
+      "It removes the need to consult stakeholders",
+      "Some jurisdictions require firms to describe it when reporting to shareholders"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Three reasons are given: legal or regulatory reporting requirements (for example the UK Corporate Governance Code), creating long-term value by exploiting opportunities, and responding to disruption by firms with new or better models.",
+    "explanation_fr": "Trois raisons : exigences réglementaires de reporting, création de valeur à long terme par l'exploitation d'opportunités, et réponse à la disruption.",
+    "question_fr": "Quelle est l'une des raisons avancées pour lesquelles les entreprises utilisent le concept de modèle économique ?",
+    "options_fr": [
+      "Il garantit la protection contre la disruption de nouveaux entrants",
+      "Il remplace le besoin d'une stratégie",
+      "Il supprime le besoin de consulter les parties prenantes",
+      "Certaines juridictions exigent de le décrire dans le reporting aux actionnaires"
+    ]
+  },
+  {
+    "id": "e2-ch02-020",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Stakeholder value",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following match a stakeholder with the main contribution it typically makes to a successful business?",
+    "options": [
+      "Customers: advocacy",
+      "Investors: capital",
+      "Employees: know-how",
+      "Investors: advocacy",
+      "Customers: capital"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Customers bring loyalty and advocacy, investors bring financial resources, employees bring know-how and effort.",
+    "explanation_fr": "Les clients apportent fidélité et recommandation, les investisseurs le capital, les salariés le savoir-faire.",
+    "question_fr": "Lesquelles des associations suivantes relient correctement une partie prenante à sa principale contribution à la réussite d'une entreprise ? Sélectionnez les TROIS bonnes réponses.",
+    "options_fr": [
+      "Clients : recommandation (advocacy)",
+      "Investisseurs : capital",
+      "Salariés : savoir-faire (know-how)",
+      "Investisseurs : recommandation",
+      "Clients : capital"
+    ]
+  },
+  {
+    "id": "e2-ch02-021",
+    "subject": "E2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Stakeholders",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Freeman defines a stakeholder as any person or group that can affect, or be affected by, the policies or activities of an organisation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "This broad definition covers customers, suppliers, employees, investors, government and the community. Which one takes priority depends on the industry and circumstances.",
+    "explanation_fr": "Cette définition large couvre clients, fournisseurs, salariés, investisseurs, État et collectivité. La priorité dépend du secteur et des circonstances.",
+    "question_fr": "Freeman définit une partie prenante comme toute personne ou tout groupe pouvant affecter, ou être affecté par, les politiques ou activités d'une organisation.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  }
+]

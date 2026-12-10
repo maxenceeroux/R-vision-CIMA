@@ -1,0 +1,619 @@
+[
+  {
+    "id": "f2-ch18-001",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Purpose of integrated reporting",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "According to the <IR> Framework, the primary purpose of an integrated report is to explain to providers of financial capital:",
+    "options": [
+      "How the organisation complies with accounting standards",
+      "How the organisation will distribute dividends",
+      "How much tax the organisation pays",
+      "How the organisation creates, preserves or erodes value over time"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "How the organisation creates, preserves or erodes value over time. Other stakeholders also benefit.",
+    "explanation_fr": "Comment l'organisation crée, préserve ou érode de la valeur dans le temps. Les autres parties prenantes en bénéficient aussi.",
+    "question_fr": "Selon le cadre <IR>, l'objectif principal d'un rapport intégré est d'expliquer aux apporteurs de capitaux financiers :",
+    "options_fr": [
+      "Comment l'organisation respecte les normes comptables",
+      "Comment l'organisation distribuera ses dividendes",
+      "Le montant d'impôt payé par l'organisation",
+      "Comment l'organisation crée, préserve ou érode de la valeur dans le temps"
+    ]
+  },
+  {
+    "id": "f2-ch18-002",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Integrated reporting and financial statements",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: an integrated report replaces the need to produce financial statements.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. It is a broader communication that complements the financial statements.",
+    "explanation_fr": "Faux. C'est une communication plus large qui complète les états financiers.",
+    "question_fr": "Vrai ou faux : un rapport intégré remplace l'obligation de produire des états financiers.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch18-003",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Six capitals",
+    "type": "multi",
+    "difficulty": 1,
+    "question": "Which THREE of the following are capitals identified in the <IR> Framework?",
+    "options": [
+      "Human capital",
+      "Natural capital",
+      "Political capital",
+      "Intellectual capital"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "The six capitals are financial, manufactured, intellectual, human, social and relationship, and natural. 'Political' and 'regulatory' are not capitals in the framework.",
+    "explanation_fr": "Les six capitaux sont financier, manufacturé, intellectuel, humain, social et relationnel, et naturel. « Politique » et « réglementaire » n'en font pas partie.",
+    "question_fr": "Lesquels (TROIS réponses) des éléments suivants sont des capitaux identifiés dans le cadre <IR> ?",
+    "options_fr": [
+      "Capital humain",
+      "Capital naturel",
+      "Capital politique",
+      "Capital intellectuel"
+    ]
+  },
+  {
+    "id": "f2-ch18-004",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Classifying capitals",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company's patents, software and tacit knowledge are best classified as which capital?",
+    "options": [
+      "Human capital",
+      "Social and relationship capital",
+      "Manufactured capital",
+      "Intellectual capital"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Organisational, knowledge-based intangibles (IP, systems, procedures) form intellectual capital.",
+    "explanation_fr": "Les incorporels fondés sur la connaissance (propriété intellectuelle, systèmes, procédures) constituent le capital intellectuel.",
+    "trap": "Confondre avec le capital humain : les compétences des personnes, pas les actifs de connaissance de l'organisation.",
+    "question_fr": "Les brevets, logiciels et savoir-faire tacite d'une société relèvent de quel capital ?",
+    "options_fr": [
+      "Capital humain",
+      "Capital social et relationnel",
+      "Capital manufacturé",
+      "Capital intellectuel"
+    ]
+  },
+  {
+    "id": "f2-ch18-005",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Classifying capitals",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Employee training that improves staff competencies increases which capital?",
+    "options": [
+      "Manufactured capital",
+      "Human capital",
+      "Natural capital",
+      "Financial capital"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Competencies, capabilities and experience of people are human capital. The training cost reduces financial capital: capitals transform into each other.",
+    "explanation_fr": "Les compétences et l'expérience des personnes forment le capital humain. Le coût diminue le capital financier : les capitaux se transforment.",
+    "question_fr": "Une formation qui améliore les compétences du personnel accroît quel capital ?",
+    "options_fr": [
+      "Capital manufacturé",
+      "Capital humain",
+      "Capital naturel",
+      "Capital financier"
+    ]
+  },
+  {
+    "id": "f2-ch18-006",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Classifying capitals",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company's brand reputation and its trust-based relationships with local communities are part of:",
+    "options": [
+      "Intellectual capital",
+      "Social and relationship capital",
+      "Manufactured capital",
+      "Financial capital"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Social and relationship capital includes stakeholder relationships, brand and reputation, and the social licence to operate.",
+    "explanation_fr": "Le capital social et relationnel inclut les relations avec les parties prenantes, la marque, la réputation et la licence sociale d'exploitation.",
+    "question_fr": "La réputation de marque et les relations de confiance d'une société avec les communautés locales relèvent du :",
+    "options_fr": [
+      "Capital intellectuel",
+      "Capital social et relationnel",
+      "Capital manufacturé",
+      "Capital financier"
+    ]
+  },
+  {
+    "id": "f2-ch18-007",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Classifying capitals",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A factory building and delivery vehicles owned by the entity are:",
+    "options": [
+      "Financial capital",
+      "Natural capital",
+      "Manufactured capital",
+      "Human capital"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Manufactured physical objects used in production or service delivery are manufactured capital.",
+    "explanation_fr": "Les objets physiques fabriqués utilisés pour produire ou fournir un service sont du capital manufacturé.",
+    "trap": "Capital naturel = ressources environnementales (eau, forêts), pas les objets fabriqués.",
+    "question_fr": "Un bâtiment d'usine et des véhicules de livraison détenus par l'entité sont du :",
+    "options_fr": [
+      "Capital financier",
+      "Capital naturel",
+      "Capital manufacturé",
+      "Capital humain"
+    ]
+  },
+  {
+    "id": "f2-ch18-008",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Natural capital",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following is natural capital?",
+    "options": [
+      "A purchased warehouse",
+      "A water source that an entity uses in production",
+      "A staff pension scheme",
+      "A bank loan"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Water, land, forests, minerals, biodiversity and eco-system health.",
+    "explanation_fr": "Eau, terres, forêts, minéraux, biodiversité et santé des écosystèmes.",
+    "question_fr": "Lequel des éléments suivants est du capital naturel ?",
+    "options_fr": [
+      "Un entrepôt acheté",
+      "Une source d'eau utilisée en production",
+      "Un régime de retraite du personnel",
+      "Un prêt bancaire"
+    ]
+  },
+  {
+    "id": "f2-ch18-009",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Transformation of capitals",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company spends $2m on training. Which description of the effect on capitals is most accurate?",
+    "options": [
+      "Only financial capital changes",
+      "Financial capital falls and human capital rises",
+      "Natural capital rises",
+      "Human capital falls"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Spending reduces financial capital and increases human capital: capitals are stocks that are increased, decreased or transformed.",
+    "explanation_fr": "La dépense réduit le capital financier et accroît le capital humain : les capitaux sont des stocks qui augmentent, diminuent ou se transforment.",
+    "question_fr": "Une société dépense 2 M$ en formation. Quelle description de l'effet sur les capitaux est la plus exacte ?",
+    "options_fr": [
+      "Seul le capital financier varie",
+      "Le capital financier baisse et le capital humain augmente",
+      "Le capital naturel augmente",
+      "Le capital humain baisse"
+    ]
+  },
+  {
+    "id": "f2-ch18-010",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Integrated thinking",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Integrated thinking is best described as:",
+    "options": [
+      "Combining the financial statements of the group",
+      "Thinking only about shareholders",
+      "Preparing a single report instead of several",
+      "Active consideration of the relationships between operating units and the capitals used or affected"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The active consideration of relationships between operating and functional units and the capitals the organisation uses or affects.",
+    "explanation_fr": "La prise en compte active des relations entre les unités opérationnelles et fonctionnelles et les capitaux que l'organisation utilise ou affecte.",
+    "question_fr": "La réflexion intégrée (integrated thinking) se décrit au mieux comme :",
+    "options_fr": [
+      "Combiner les états financiers du groupe",
+      "Ne penser qu'aux actionnaires",
+      "Produire un seul rapport au lieu de plusieurs",
+      "Prise en compte active des relations entre unités opérationnelles et capitaux utilisés ou affectés"
+    ]
+  },
+  {
+    "id": "f2-ch18-011",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "The IIRC",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The role of the International Integrated Reporting Council (IIRC) was to:",
+    "options": [
+      "Audit integrated reports",
+      "Issue IFRS accounting standards",
+      "Enforce integrated reporting for all companies",
+      "Create the International <IR> Framework"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "It created the International <IR> Framework; it did not enforce or audit reports.",
+    "explanation_fr": "Il a créé le cadre international <IR> ; il n'imposait ni n'auditait les rapports.",
+    "question_fr": "Le rôle de l'International Integrated Reporting Council (IIRC) était de :",
+    "options_fr": [
+      "Auditer les rapports intégrés",
+      "Émettre les normes comptables IFRS",
+      "Imposer le rapport intégré à toutes les sociétés",
+      "Créer le cadre international <IR>"
+    ]
+  },
+  {
+    "id": "f2-ch18-012",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Benefits of <IR>",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which TWO are benefits of integrated reporting?",
+    "options": [
+      "More forward-looking information for decisions",
+      "Improved reputation through transparency",
+      "The report is always audited",
+      "Easy comparison across all sectors"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation_en": "More forward-looking information and better stakeholder reputation through transparency are benefits. Bias and information overload are limitations.",
+    "explanation_fr": "Davantage d'informations prospectives et une meilleure réputation grâce à la transparence sont des avantages. Biais et surabondance d'informations sont des limites.",
+    "trap": "Croire que le rapport <IR> est audité obligatoirement.",
+    "question_fr": "Lesquels (DEUX réponses) sont des avantages du rapport intégré ?",
+    "options_fr": [
+      "Plus d'informations prospectives pour les décisions",
+      "Meilleure réputation grâce à la transparence",
+      "Le rapport est toujours audité",
+      "Comparaison aisée entre tous les secteurs"
+    ]
+  },
+  {
+    "id": "f2-ch18-013",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Limitations of <IR>",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a limitation of integrated reporting?",
+    "options": [
+      "It reduces transparency",
+      "It is mandatory for all entities worldwide",
+      "It cannot include non-financial information",
+      "There is potential for bias as reports need not be audited"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Reports are not required to be audited, which creates a risk of bias; entities may also be reluctant to disclose competitive information.",
+    "explanation_fr": "Les rapports ne sont pas obligatoirement audités, d'où un risque de biais ; les entités peuvent aussi hésiter à divulguer des informations concurrentielles.",
+    "question_fr": "Laquelle des propositions suivantes est une limite du rapport intégré ?",
+    "options_fr": [
+      "Il réduit la transparence",
+      "Il est obligatoire pour toutes les entités du monde",
+      "Il ne peut pas inclure d'informations non financières",
+      "Risque de biais car les rapports ne sont pas obligatoirement audités"
+    ]
+  },
+  {
+    "id": "f2-ch18-014",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "ISSB",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The International Sustainability Standards Board (ISSB) was established by:",
+    "options": [
+      "The United Nations",
+      "The IIRC alone",
+      "The Global Reporting Initiative",
+      "The IFRS Foundation"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The IFRS Foundation, to deliver a global baseline of sustainability disclosure standards.",
+    "explanation_fr": "La Fondation IFRS, pour fournir un socle mondial de normes d'informations sur la durabilité.",
+    "question_fr": "L'International Sustainability Standards Board (ISSB) a été créé par :",
+    "options_fr": [
+      "Les Nations Unies",
+      "L'IIRC seul",
+      "La Global Reporting Initiative",
+      "La Fondation IFRS"
+    ]
+  },
+  {
+    "id": "f2-ch18-015",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "IFRS S1 content",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "IFRS S1 requires disclosures on four areas. Which THREE of the following are among them?",
+    "options": [
+      "Governance",
+      "Strategy",
+      "Dividend policy",
+      "Metrics and targets"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "Governance, strategy, risk management, and metrics and targets. Dividend policy is not one of them.",
+    "explanation_fr": "Gouvernance, stratégie, gestion des risques, indicateurs et objectifs. La politique de dividendes n'en fait pas partie.",
+    "question_fr": "IFRS S1 exige des informations sur quatre domaines. Lesquels (TROIS réponses) en font partie ?",
+    "options_fr": [
+      "Gouvernance",
+      "Stratégie",
+      "Politique de dividendes",
+      "Indicateurs et objectifs"
+    ]
+  },
+  {
+    "id": "f2-ch18-016",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "IFRS S1 scope",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "IFRS S1 requires disclosure of sustainability-related risks and opportunities that:",
+    "options": [
+      "Relate only to climate",
+      "Could reasonably be expected to affect cash flows, access to finance or cost of capital",
+      "Exist anywhere in the world",
+      "Are mentioned by NGOs"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital over the short, medium or long term.",
+    "explanation_fr": "Pourraient raisonnablement affecter les flux de trésorerie, l'accès au financement ou le coût du capital de l'entité à court, moyen ou long terme.",
+    "trap": "Penser que S1 vise l'impact de l'entité sur la société (c'est l'approche de la GRI).",
+    "question_fr": "IFRS S1 exige de publier les risques et opportunités liés à la durabilité qui :",
+    "options_fr": [
+      "Concernent uniquement le climat",
+      "Pourraient raisonnablement affecter flux de trésorerie, accès au financement ou coût du capital",
+      "Existent n'importe où dans le monde",
+      "Sont mentionnés par des ONG"
+    ]
+  },
+  {
+    "id": "f2-ch18-017",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "IFRS S1 adoption",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false: the ISSB has the power to make IFRS S1 mandatory for all companies.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. The ISSB sets standards; adoption is a matter for jurisdictions, and entities may apply them voluntarily.",
+    "explanation_fr": "Faux. L'ISSB émet les normes ; l'adoption relève des juridictions et les entités peuvent les appliquer volontairement.",
+    "question_fr": "Vrai ou faux : l'ISSB peut rendre IFRS S1 obligatoire pour toutes les sociétés.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "f2-ch18-018",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "IFRS S2",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "IFRS S2 deals with:",
+    "options": [
+      "Employee benefits",
+      "Climate-related disclosures",
+      "Revenue recognition",
+      "Related parties"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Climate-related disclosures.",
+    "explanation_fr": "Informations à fournir relatives au climat.",
+    "question_fr": "IFRS S2 traite de :",
+    "options_fr": [
+      "Avantages du personnel",
+      "Informations relatives au climat",
+      "Comptabilisation du chiffre d'affaires",
+      "Parties liées"
+    ]
+  },
+  {
+    "id": "f2-ch18-019",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "GRI",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The Global Reporting Initiative (GRI) standards primarily aim to:",
+    "options": [
+      "Support capital markets only",
+      "Report impacts on people and the environment to a wide range of stakeholders",
+      "Audit financial statements",
+      "Replace IFRS"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Ensure transparency of an organisation's economic, environmental and social impacts on people and the environment, for a wide stakeholder audience.",
+    "explanation_fr": "Assurer la transparence des impacts économiques, environnementaux et sociaux de l'organisation sur les personnes et l'environnement, pour un large public.",
+    "question_fr": "Les normes de la Global Reporting Initiative (GRI) visent principalement à :",
+    "options_fr": [
+      "Servir uniquement les marchés de capitaux",
+      "Rendre compte des impacts sur les personnes et l'environnement à de nombreuses parties prenantes",
+      "Auditer les états financiers",
+      "Remplacer les IFRS"
+    ]
+  },
+  {
+    "id": "f2-ch18-020",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "UN Global Compact",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under the UN Global Compact, a participating company is encouraged to produce each year:",
+    "options": [
+      "A Communication on Progress report",
+      "A tax return",
+      "A dividend declaration",
+      "An IFRS S1 audit"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A Communication on Progress describing actions on human rights, labour, environment and anti-corruption.",
+    "explanation_fr": "Une communication sur le progrès décrivant les actions en matière de droits de l'homme, travail, environnement et lutte contre la corruption.",
+    "question_fr": "Dans le cadre du Pacte mondial des Nations Unies, une société participante est encouragée à produire chaque année :",
+    "options_fr": [
+      "Une communication sur le progrès (Communication on Progress)",
+      "Une déclaration fiscale",
+      "Une déclaration de dividendes",
+      "Un audit IFRS S1"
+    ]
+  },
+  {
+    "id": "f2-ch18-021",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "Why sustainability reporting",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which is NOT a typical reason for an entity to report on sustainable development?",
+    "options": [
+      "Identify growth opportunities in sustainable products",
+      "Avoid paying tax",
+      "Meet investors' growing interest",
+      "Reduce reputational and regulatory risk"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Reputation, regulatory risk, access to funding and growth opportunities motivate reporting. Reporting does not remove the legal obligation to pay tax.",
+    "explanation_fr": "Réputation, risque réglementaire, accès au financement et croissance motivent le reporting. Il ne supprime pas l'obligation fiscale.",
+    "question_fr": "Laquelle n'est PAS une raison courante, pour une entité, de rendre compte du développement durable ?",
+    "options_fr": [
+      "Identifier des opportunités de croissance sur les produits durables",
+      "Éviter de payer l'impôt",
+      "Répondre à l'intérêt croissant des investisseurs",
+      "Réduire le risque de réputation et réglementaire"
+    ]
+  },
+  {
+    "id": "f2-ch18-022",
+    "subject": "F2",
+    "chapter": 18,
+    "section": "D",
+    "topic": "VRF history",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Which sequence correctly describes events affecting the IIRC?",
+    "options": [
+      "IIRC became part of the IASB in 2010",
+      "IIRC merged with SASB (VRF) in 2021, then VRF joined the IFRS Foundation in 2022",
+      "IIRC was formed in 2022 from the ISSB",
+      "IIRC merged with the GRI in 2021"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The IIRC merged with SASB in 2021 to form the Value Reporting Foundation, which was consolidated into the IFRS Foundation in 2022.",
+    "explanation_fr": "L'IIRC a fusionné avec le SASB en 2021 pour former la Value Reporting Foundation, intégrée à la Fondation IFRS en 2022.",
+    "question_fr": "Quelle séquence décrit correctement les événements concernant l'IIRC ?",
+    "options_fr": [
+      "L'IIRC est devenu une partie de l'IASB en 2010",
+      "Fusion IIRC et SASB (VRF) en 2021, puis VRF dans la Fondation IFRS en 2022",
+      "L'IIRC a été créé en 2022 à partir de l'ISSB",
+      "Fusion de l'IIRC avec la GRI en 2021"
+    ]
+  }
+]

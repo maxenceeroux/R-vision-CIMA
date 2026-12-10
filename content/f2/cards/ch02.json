@@ -1,0 +1,507 @@
+[
+  {
+    "id": "f2-ch02-001",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Dividend valuation model",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Brava plc shares are quoted at $3.90 cum div. A dividend of 30 cents per share is about to be paid. Dividends are expected to stay constant for the foreseeable future.\n\nWhat is the cost of equity (in %, to 1 decimal place)?",
+    "answer": [
+      8.3
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Ex div price = 3.90 - 0.30 = $3.60. ke = d / P0 = 0.30 / 3.60 = 8.3%.",
+    "explanation_fr": "Cours ex div = 3,90 - 0,30 = 3,60 $. ke = d / P0 = 0,30 / 3,60 = 8,3 %.",
+    "question_fr": "Les actions de Brava plc sont cotées 3,90 $ dividende attaché (cum div). Un dividende de 30 cents par action est sur le point d'être versé. Les dividendes devraient rester constants.\n\nQuel est le coût des capitaux propres (cost of equity) (en %, à 1 décimale) ?",
+    "trap": "Utiliser le cours cum div (0,30 / 3,90 = 7,7 %)."
+  },
+  {
+    "id": "f2-ch02-002",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Dividend growth model",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Kestrel Co shares are quoted at $5.40 ex div. A dividend of 45 cents per share has just been paid and dividends are expected to grow at 4% a year.\n\nWhat is the cost of equity (in %, to 1 decimal place)?",
+    "answer": [
+      12.7
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "ke = d0(1 + g)/P0 + g = 0.45 x 1.04 / 5.40 + 0.04 = 0.0867 + 0.04 = 12.7%.",
+    "explanation_fr": "ke = d0(1 + g)/P0 + g = 0,45 x 1,04 / 5,40 + 0,04 = 0,0867 + 0,04 = 12,7 %.",
+    "question_fr": "Les actions de Kestrel Co sont cotées 5,40 $ ex div. Un dividende de 45 cents par action vient d'être versé et les dividendes devraient croître de 4 % par an.\n\nQuel est le coût des capitaux propres (en %, à 1 décimale) ?",
+    "trap": "Oublier de multiplier d0 par (1 + g) : 0,45/5,40 + 4 % = 12,3 %."
+  },
+  {
+    "id": "f2-ch02-003",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Dividend growth model",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Lindor plc shares are quoted at $6.15 cum div. A dividend of 45 cents per share is about to be paid. Dividends are expected to grow at 5% a year.\n\nWhat is the cost of equity (in %, to 1 decimal place)?",
+    "answer": [
+      13.3
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Ex div price = 6.15 - 0.45 = $5.70. ke = 0.45 x 1.05 / 5.70 + 0.05 = 0.0829 + 0.05 = 13.3%.",
+    "explanation_fr": "Cours ex div = 6,15 - 0,45 = 5,70 $. ke = 0,45 x 1,05 / 5,70 + 0,05 = 0,0829 + 0,05 = 13,3 %.",
+    "question_fr": "Les actions de Lindor plc sont cotées 6,15 $ cum div. Un dividende de 45 cents par action est sur le point d'être versé. Les dividendes devraient croître de 5 % par an.\n\nQuel est le coût des capitaux propres (en %, à 1 décimale) ?",
+    "trap": "Ne pas retrancher le dividende du cours cum div (12,9 %)."
+  },
+  {
+    "id": "f2-ch02-004",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Estimating dividend growth",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Tamsin Co paid a dividend of 20 cents per share five years ago. The dividend just paid is 26.5 cents. The current share price is $3.10 ex div.\n\nUsing the historic average growth rate, what is the cost of equity (in %, to 1 decimal place)?",
+    "answer": [
+      14.8
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "g = (26.5/20)^(1/5) - 1 = 5.79%. ke = 26.5 x 1.0579 / 310 + 0.0579 = 0.0904 + 0.0579 = 14.8%.",
+    "explanation_fr": "g = (26,5/20)^(1/5) - 1 = 5,79 %. ke = 26,5 x 1,0579 / 310 + 0,0579 = 0,0904 + 0,0579 = 14,8 %.",
+    "question_fr": "Tamsin Co a versé un dividende de 20 cents par action il y a cinq ans. Le dividende qui vient d'être versé est de 26,5 cents. Le cours actuel est de 3,10 $ ex div.\n\nEn utilisant le taux de croissance moyen historique, quel est le coût des capitaux propres (en %, à 1 décimale) ?",
+    "trap": "Utiliser 6 périodes ou une croissance arithmétique (32,5 % / 5 = 6,5 %)."
+  },
+  {
+    "id": "f2-ch02-005",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Estimating dividend growth",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Norwen Co is financed entirely by equity. It pays out 60% of its profit after tax as dividends and reinvests the rest at a return of 15%. The dividend just paid is 24 cents per share and the share price is $2.50 ex div.\n\nWhat is the cost of equity (in %, to 1 decimal place)?",
+    "answer": [
+      16.2
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Retention b = 40%. g = r x b = 15% x 40% = 6%. ke = 0.24 x 1.06 / 2.50 + 0.06 = 0.1018 + 0.06 = 16.2%.",
+    "explanation_fr": "Rétention b = 40 %. g = r x b = 15 % x 40 % = 6 %. ke = 0,24 x 1,06 / 2,50 + 0,06 = 0,1018 + 0,06 = 16,2 %.",
+    "question_fr": "Norwen Co est financée uniquement par fonds propres. Elle distribue 60 % de son résultat net en dividendes et réinvestit le reste avec un rendement de 15 %. Le dividende qui vient d'être versé est de 24 cents par action et le cours est de 2,50 $ ex div.\n\nQuel est le coût des capitaux propres (en %, à 1 décimale) ?",
+    "trap": "Utiliser le taux de distribution (60 %) comme b : g = 9 %."
+  },
+  {
+    "id": "f2-ch02-006",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cost of preference shares",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Orbit Co has 8% irredeemable preference shares of $1 nominal value in issue. They are currently quoted at 80 cents ex div.\n\nWhat is the cost of the preference shares (in %, to 1 decimal place)?",
+    "answer": [
+      10.0
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Dividend = 8% x $1 = 8 cents. kp = 0.08 / 0.80 = 10.0%. No tax adjustment: preference dividends are not tax deductible.",
+    "explanation_fr": "Dividende = 8 % x 1 $ = 8 cents. kp = 0,08 / 0,80 = 10,0 %. Pas d'ajustement fiscal : les dividendes de préférence ne sont pas déductibles.",
+    "question_fr": "Orbit Co a émis des actions de préférence irrémissibles (irredeemable) à 8 % de 1 $ de nominal. Elles sont cotées 80 cents ex div.\n\nQuel est le coût des actions de préférence (en %, à 1 décimale) ?",
+    "trap": "Diviser par le nominal (8 %) ou appliquer (1 - T)."
+  },
+  {
+    "id": "f2-ch02-007",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cost of debt",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "An entity has 6% irredeemable bonds in issue, quoted at $80 per $100 nominal ex interest. Corporation tax is 25%.\n\nWhat is the post-tax cost of debt (in %, to 1 decimal place)?",
+    "answer": [
+      5.6
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "kd = i(1 - T) / P0 = 6 x 0.75 / 80 = 5.6%.",
+    "explanation_fr": "kd = i(1 - T) / P0 = 6 x 0,75 / 80 = 5,6 %.",
+    "question_fr": "Une entité a émis des obligations irrémissibles à 6 % cotées 80 $ pour 100 $ de nominal ex intérêts. Le taux d'impôt sur les sociétés est de 25 %.\n\nQuel est le coût de la dette après impôt (en %, à 1 décimale) ?",
+    "trap": "Diviser les intérêts avant impôt par le cours (7,5 %) ou par le nominal (4,5 %)."
+  },
+  {
+    "id": "f2-ch02-008",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cost of debt",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "A company has a bank loan at an annual interest rate of 7.5%. The corporation tax rate is 24%.\n\nWhat is the post-tax cost of the bank loan (in %, to 1 decimal place)?",
+    "answer": [
+      5.7
+    ],
+    "tolerance": 0.05,
+    "unit": "%",
+    "explanation_en": "kd = r(1 - T) = 7.5% x (1 - 0.24) = 5.7%.",
+    "explanation_fr": "kd = r(1 - T) = 7,5 % x (1 - 0,24) = 5,7 %.",
+    "question_fr": "Une société a un emprunt bancaire au taux annuel de 7,5 %. Le taux d'impôt sur les sociétés est de 24 %.\n\nQuel est le coût après impôt de cet emprunt (en %, à 1 décimale) ?",
+    "trap": "Oublier l'économie d'impôt (7,5 %)."
+  },
+  {
+    "id": "f2-ch02-009",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cost of redeemable debt",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "An entity has 7% bonds quoted at $96.00 ex interest, redeemable at par in 4 years. Corporation tax is 20%.\n\nUsing discount rates of 5% and 10% and linear interpolation, what is the post-tax cost of debt (in %, to 1 decimal place)?",
+    "answer": [
+      6.9
+    ],
+    "tolerance": 0.15,
+    "unit": "%",
+    "explanation_en": "Flows: t0 -96; t1-4 interest 7 x 0.8 = 5.60; t4 redemption 100. NPV at 5% = +6.13; NPV at 10% = -9.95. IRR = 5% + 6.13/(6.13 + 9.95) x 5% = 6.9%.",
+    "explanation_fr": "Flux : t0 -96 ; t1-4 intérêts 7 x 0,8 = 5,60 ; t4 remboursement 100. VAN à 5 % = +6,13 ; VAN à 10 % = -9,95. TRI = 5 % + 6,13/(6,13 + 9,95) x 5 % = 6,9 %.",
+    "question_fr": "Une entité a émis des obligations à 7 % cotées 96,00 $ ex intérêts, remboursables au pair dans 4 ans. Le taux d'impôt est de 20 %.\n\nÀ l'aide des taux d'actualisation de 5 % et 10 % et d'une interpolation linéaire, quel est le coût de la dette après impôt (en %, à 1 décimale) ?",
+    "trap": "Utiliser les intérêts avant impôt (7 $) : on obtiendrait un TRI trop élevé (environ 8,2 %)."
+  },
+  {
+    "id": "f2-ch02-010",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cost of redeemable debt",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A company has 6% bonds quoted at $90.00 ex interest. They will be redeemed in 5 years at $105 per $100 nominal. Corporation tax is 30%.\n\nUsing discount rates of 5% and 10% and linear interpolation, what is the post-tax cost of debt (in %, to 1 decimal place)?",
+    "answer": [
+      7.7
+    ],
+    "tolerance": 0.2,
+    "unit": "%",
+    "explanation_en": "Flows: t0 -90; t1-5 interest 6 x 0.7 = 4.20; t5 redemption 105, so the year-5 flow is 4.20 + 105 = 109.20. NPV at 5% = +10.45; NPV at 10% = -8.88. IRR = 5% + 10.45/(10.45 + 8.88) x 5% = 7.7%.",
+    "explanation_fr": "Flux : t0 -90 ; t1-5 intérêts 6 x 0,7 = 4,20 ; t5 remboursement 105 (soit 109,20 avec le dernier intérêt). VAN à 5 % = +10,45 ; VAN à 10 % = -8,88. TRI = 5 % + 10,45/(10,45 + 8,88) x 5 % = 7,7 %.",
+    "question_fr": "Une société a émis des obligations à 6 % cotées 90,00 $ ex intérêts. Elles seront remboursées dans 5 ans à 105 $ pour 100 $ de nominal. Le taux d'impôt est de 30 %.\n\nÀ l'aide des taux de 5 % et 10 % et d'une interpolation linéaire, quel est le coût de la dette après impôt (en %, à 1 décimale) ?",
+    "trap": "Rembourser à 100 au lieu de 105 : le coût serait sous-estimé."
+  },
+  {
+    "id": "f2-ch02-011",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Convertible bonds",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A convertible bond of $100 nominal can be redeemed in 4 years either at par in cash or by converting into 12 ordinary shares. The ordinary share price is currently $8.00 and is expected to grow at 6% a year.\n\nWhat redemption value per bond (in $, to 2 decimal places) should be used when calculating the cost of the convertible debt, assuming investors act rationally?",
+    "answer": [
+      121.2
+    ],
+    "tolerance": 0.1,
+    "unit": "$",
+    "explanation_en": "Cash option = $100. Conversion option = 12 x (8.00 x 1.06^4) = 12 x 10.10 = $121.20. Rational investors choose the higher value, so $121.20 is the redemption flow in the IRR.",
+    "explanation_fr": "Option numéraire = 100 $. Option conversion = 12 x (8,00 x 1,06^4) = 12 x 10,10 = 121,20 $. Des investisseurs rationnels choisissent la valeur la plus élevée : 121,20 $ est le flux de remboursement du TRI.",
+    "question_fr": "Une obligation convertible de 100 $ de nominal peut être remboursée dans 4 ans soit au pair en numéraire, soit par conversion en 12 actions ordinaires. L'action vaut actuellement 8,00 $ et devrait croître de 6 % par an.\n\nQuelle valeur de remboursement par obligation (en $, à 2 décimales) faut-il retenir pour calculer le coût de la dette convertible, en supposant des investisseurs rationnels ?",
+    "trap": "Retenir 100 $ (nominal) sans comparer avec la valeur de conversion."
+  },
+  {
+    "id": "f2-ch02-012",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "WACC",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Quill Co has 2.5 million ordinary shares quoted at $2.40 ex div. The dividend just paid is 18 cents per share and dividends are expected to grow at 5% a year. It also has $1.5m nominal of 8% irredeemable bonds quoted at $95 per $100 nominal ex interest. Corporation tax is 25%.\n\nWhat is Quill Co's WACC (in %, to 1 decimal place), using market values?",
+    "answer": [
+      11.6
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "ke = 0.18 x 1.05/2.40 + 0.05 = 12.9%. kd = 8 x 0.75/95 = 6.3%. Equity MV = 2.5m x 2.40 = $6.0m; bonds MV = 1.5m x 0.95 = $1.425m. WACC = (6.0 x 12.875% + 1.425 x 6.316%) / 7.425 = 11.6%.",
+    "explanation_fr": "ke = 0,18 x 1,05/2,40 + 0,05 = 12,9 %. kd = 8 x 0,75/95 = 6,3 %. VM fonds propres = 2,5 M x 2,40 = 6,0 M$ ; VM obligations = 1,5 M x 0,95 = 1,425 M$. WACC = (6,0 x 12,875 % + 1,425 x 6,316 %) / 7,425 = 11,6 %.",
+    "question_fr": "Quill Co a 2,5 millions d'actions ordinaires cotées 2,40 $ ex div. Le dividende qui vient d'être versé est de 18 cents par action et devrait croître de 5 % par an. Elle a aussi 1,5 M$ nominal d'obligations irrémissibles à 8 % cotées 95 $ pour 100 $ de nominal ex intérêts. Le taux d'impôt est de 25 %.\n\nQuel est le coût moyen pondéré du capital (weighted average cost of capital, WACC) de Quill Co (en %, à 1 décimale), en valeurs de marché ?",
+    "trap": "Pondérer par les valeurs comptables ou par le nominal des obligations (1,5 M$)."
+  },
+  {
+    "id": "f2-ch02-013",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "WACC",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Ravel Co has the following capital structure at market values: ordinary shares $3.6m (cost of equity 13%), 10% preference shares with nominal value $1.0m quoted at 80% of nominal, and 6% irredeemable bonds with nominal value $2.0m quoted at $95 per $100. Corporation tax is 20%.\n\nWhat is the WACC (in %, to 1 decimal place)?",
+    "answer": [
+      10.5
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "kp = 10/80 = 12.5% (no tax relief). kd = 6 x 0.8/95 = 5.05%. MVs: equity 3.6m, preference 0.8m, bonds 2.0m x 0.95 = 1.9m, total 6.3m. WACC = (3.6 x 13% + 0.8 x 12.5% + 1.9 x 5.05%) / 6.3 = 10.5%.",
+    "explanation_fr": "kp = 10/80 = 12,5 % (pas d'économie d'impôt). kd = 6 x 0,8/95 = 5,05 %. VM : fonds propres 3,6 M, préférence 0,8 M, obligations 2,0 M x 0,95 = 1,9 M, total 6,3 M. WACC = (3,6 x 13 % + 0,8 x 12,5 % + 1,9 x 5,05 %) / 6,3 = 10,5 %.",
+    "question_fr": "Ravel Co a la structure de capital suivante en valeurs de marché : actions ordinaires 3,6 M$ (coût des fonds propres 13 %), actions de préférence à 10 % de 1,0 M$ de nominal cotées à 80 % du nominal, et obligations irrémissibles à 6 % de 2,0 M$ de nominal cotées 95 $ pour 100 $. Le taux d'impôt est de 20 %.\n\nQuel est le WACC (en %, à 1 décimale) ?",
+    "trap": "Utiliser le nominal des actions de préférence (1,0 M$) comme poids, ou ajuster kp de l'impôt."
+  },
+  {
+    "id": "f2-ch02-014",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "WACC",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A company's finance consists of the following, at market value:\n\n| Source | Market value ($m) | Cost (post-tax) |\n|---|---|---|\n| Ordinary shares | 60 | 12% |\n| Bonds | 20 | 5% |\n| Bank loan | 20 | 6% |\n\nWhat is the WACC (in %, to 1 decimal place)?",
+    "answer": [
+      9.4
+    ],
+    "tolerance": 0.05,
+    "unit": "%",
+    "explanation_en": "WACC = (60 x 12% + 20 x 5% + 20 x 6%) / 100 = (7.2 + 1.0 + 1.2) / 100 = 9.4%.",
+    "explanation_fr": "WACC = (60 x 12 % + 20 x 5 % + 20 x 6 %) / 100 = (7,2 + 1,0 + 1,2) / 100 = 9,4 %.",
+    "question_fr": "Le financement d'une société est le suivant, en valeur de marché :\n\n| Source | Valeur de marché (M$) | Coût (après impôt) |\n|---|---|---|\n| Actions ordinaires | 60 | 12 % |\n| Obligations | 20 | 5 % |\n| Emprunt bancaire | 20 | 6 % |\n\nQuel est le WACC (en %, à 1 décimale) ?",
+    "trap": "Faire la moyenne simple des trois coûts (7,67 %)."
+  },
+  {
+    "id": "f2-ch02-015",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Yield to maturity",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "An irredeemable bond pays an annual coupon of 5.5% on a $100 nominal value. Its current market price is $88.\n\nWhat is the yield to maturity (in %, to 2 decimal places)?",
+    "answer": [
+      6.25
+    ],
+    "tolerance": 0.02,
+    "unit": "%",
+    "explanation_en": "YTM = annual interest / market price = 5.50 / 88 = 6.25%. No tax adjustment: the investor receives pre-tax interest.",
+    "explanation_fr": "YTM = intérêt annuel / cours = 5,50 / 88 = 6,25 %. Pas d'ajustement fiscal : l'investisseur reçoit l'intérêt avant impôt.",
+    "question_fr": "Une obligation irrémissible verse un coupon annuel de 5,5 % sur 100 $ de nominal. Son cours actuel est de 88 $.\n\nQuel est le rendement actuariel (yield to maturity, YTM) (en %, à 2 décimales) ?",
+    "trap": "Appliquer (1 - T) comme pour le coût de la dette : le YTM est avant impôt."
+  },
+  {
+    "id": "f2-ch02-016",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Yield to maturity",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A $100 bond pays a 5% coupon and will be redeemed at par in 4 years. It is quoted at $94.\n\nUsing discount rates of 5% and 8% and linear interpolation, what is the yield to maturity (in %, to 1 decimal place)?",
+    "answer": [
+      6.8
+    ],
+    "tolerance": 0.15,
+    "unit": "%",
+    "explanation_en": "Flows: t0 -94; t1-3 +5; t4 +105 (pre-tax). NPV at 5% = +6.00; NPV at 8% = -3.94. YTM = 5% + 6.00/(6.00 + 3.94) x 3% = 6.8%.",
+    "explanation_fr": "Flux : t0 -94 ; t1-3 +5 ; t4 +105 (avant impôt). VAN à 5 % = +6,00 ; VAN à 8 % = -3,94. YTM = 5 % + 6,00/(6,00 + 3,94) x 3 % = 6,8 %.",
+    "question_fr": "Une obligation de 100 $ verse un coupon de 5 % et sera remboursée au pair dans 4 ans. Elle est cotée 94 $.\n\nÀ l'aide des taux de 5 % et 8 % et d'une interpolation linéaire, quel est le rendement actuariel (YTM) (en %, à 1 décimale) ?",
+    "trap": "Confondre YTM (avant impôt) et coût de la dette (après impôt)."
+  },
+  {
+    "id": "f2-ch02-017",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Yield vs cost of debt",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "What is the main difference between the yield to maturity of a bond and the issuer's cost of debt?",
+    "options": [
+      "The YTM ignores the redemption value",
+      "The cost of debt uses interest net of tax, the YTM uses pre-tax interest",
+      "The cost of debt uses nominal value, the YTM uses market value",
+      "The YTM is always lower than the cost of debt"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Both are the IRR of the bond's cash flows. The cost of debt takes the issuer's view and deducts tax relief on interest. The YTM takes the investor's view, with interest received before tax.",
+    "explanation_fr": "Les deux sont le TRI des flux de l'obligation. Le coût de la dette adopte le point de vue de l'émetteur et déduit l'économie d'impôt. Le YTM adopte celui de l'investisseur, qui reçoit l'intérêt avant impôt.",
+    "question_fr": "Quelle est la principale différence entre le rendement actuariel (YTM) d'une obligation et le coût de la dette de l'émetteur ?",
+    "options_fr": [
+      "Le YTM ignore la valeur de remboursement",
+      "Le coût de la dette utilise l'intérêt net d'impôt, le YTM l'intérêt avant impôt",
+      "Le coût de la dette utilise le nominal, le YTM la valeur de marché",
+      "Le YTM est toujours inférieur au coût de la dette"
+    ],
+    "trap": "Croire que le YTM est calculé après impôt."
+  },
+  {
+    "id": "f2-ch02-018",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Using WACC as a discount rate",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE conditions should hold if the WACC is to be used as the discount rate for a new project?",
+    "options": [
+      "The capital structure stays broadly constant",
+      "The project has the same business risk as existing operations",
+      "The project is small relative to the entity (marginal)",
+      "The project is financed entirely by new equity"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "WACC is a valid discount rate only for marginal projects with the same business risk, financed without changing the capital structure. Financing entirely by new equity would change the gearing and weights.",
+    "explanation_fr": "Le WACC n'est un taux valable que pour des projets marginaux, de même risque d'exploitation, financés sans modifier la structure du capital. Un financement 100 % par fonds propres modifierait l'endettement et les pondérations.",
+    "question_fr": "Quelles TROIS conditions doivent être réunies pour utiliser le WACC comme taux d'actualisation d'un nouveau projet ?",
+    "options_fr": [
+      "La structure du capital reste à peu près constante",
+      "Le projet présente le même risque d'exploitation que les activités existantes",
+      "Le projet est modeste par rapport à l'entité (marginal)",
+      "Le projet est financé entièrement par de nouveaux fonds propres"
+    ],
+    "trap": "Cocher le financement 100 % par fonds propres : il modifie la structure du capital."
+  },
+  {
+    "id": "f2-ch02-019",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Weights in WACC",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which statement about the weights used in a WACC calculation is correct?",
+    "options": [
+      "Book values are preferred because they are audited",
+      "Market values are preferred because they reflect current investor required returns",
+      "Nominal values of debt are used for debt and market values for equity",
+      "Equal weights are used for each source of finance"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "WACC weights use market values, because the costs of equity and debt are derived from market prices. Book values (or nominal values) understate equity, which usually trades well above book.",
+    "explanation_fr": "Les pondérations du WACC utilisent les valeurs de marché, car les coûts du capital et de la dette sont dérivés des cours. Les valeurs comptables ou nominales sous-estiment les fonds propres, qui se négocient souvent bien au-dessus.",
+    "question_fr": "Quelle affirmation sur les pondérations utilisées dans le calcul du WACC est exacte ?",
+    "options_fr": [
+      "Les valeurs comptables sont préférées car elles sont auditées",
+      "Les valeurs de marché sont préférées car elles reflètent les rendements actuellement exigés par les investisseurs",
+      "La valeur nominale est utilisée pour la dette et la valeur de marché pour les fonds propres",
+      "Chaque source de financement reçoit le même poids"
+    ],
+    "trap": "Pondérer avec les valeurs comptables du bilan."
+  },
+  {
+    "id": "f2-ch02-020",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cost of equity",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Why is the cost of equity normally higher than the post-tax cost of debt for the same company?",
+    "options": [
+      "Equity holders are paid first on liquidation",
+      "Equity holders bear more risk as residual claimants, and dividends give no tax relief",
+      "Debt holders have voting rights",
+      "Dividends are guaranteed while interest is discretionary"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Shareholders rank last, with variable and uncertain returns, so they demand a higher return. Interest is also tax deductible, which lowers the cost of debt further.",
+    "explanation_fr": "Les actionnaires passent en dernier, avec des revenus variables et incertains : ils exigent un rendement plus élevé. L'intérêt est aussi déductible, ce qui réduit encore le coût de la dette.",
+    "question_fr": "Pourquoi le coût des fonds propres est-il normalement supérieur au coût de la dette après impôt de la même société ?",
+    "options_fr": [
+      "Les actionnaires sont payés en premier en cas de liquidation",
+      "Les actionnaires supportent plus de risque (créanciers résiduels) et les dividendes ne donnent pas d'économie d'impôt",
+      "Les prêteurs ont des droits de vote",
+      "Les dividendes sont garantis alors que les intérêts sont discrétionnaires"
+    ],
+    "trap": "Inverser les rangs de remboursement ou la nature des flux."
+  },
+  {
+    "id": "f2-ch02-021",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cum div and ex div",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "When a share price is quoted cum div, the dividend about to be paid must be deducted from the price before it is used in the dividend valuation model.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The model needs the ex div price, the value after the imminent dividend has been paid. Ex div price = cum div price - dividend about to be paid.",
+    "explanation_fr": "Le modèle exige le cours ex div, valeur après le versement du dividende imminent. Cours ex div = cours cum div - dividende sur le point d'être versé.",
+    "question_fr": "Lorsqu'un cours est coté cum div, le dividende sur le point d'être versé doit être déduit du cours avant de l'utiliser dans le modèle d'évaluation par les dividendes.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "trap": "Utiliser directement le cours cum div."
+  },
+  {
+    "id": "f2-ch02-022",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Retention model for growth",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is an assumption of the growth model g = r x b (r = return on reinvested funds, b = proportion of profit retained)?",
+    "options": [
+      "The company is financed partly by debt",
+      "Retained profits are the only source of new investment and a constant proportion is retained",
+      "The return on new investment falls each year",
+      "The dividend payout ratio changes every year"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The model assumes all-equity financing, retained profit as the sole source of new investment, and a constant retention rate and return.",
+    "explanation_fr": "Le modèle suppose un financement 100 % fonds propres, les bénéfices retenus comme seule source d'investissement, et un taux de rétention et un rendement constants.",
+    "question_fr": "Laquelle des hypothèses suivantes sous-tend le modèle de croissance g = r x b (r = rendement des fonds réinvestis, b = proportion des bénéfices retenue) ?",
+    "options_fr": [
+      "La société est financée en partie par de la dette",
+      "Les bénéfices retenus sont la seule source d'investissement nouveau et une proportion constante est retenue",
+      "Le rendement des nouveaux investissements baisse chaque année",
+      "Le taux de distribution change chaque année"
+    ],
+    "trap": "Oublier l'hypothèse d'absence de dette."
+  },
+  {
+    "id": "f2-ch02-023",
+    "subject": "F2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Cost of capital for small entities",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Compared with a large listed company, the cost of finance for a small unquoted entity is usually:",
+    "options": [
+      "Lower, because it is less complex",
+      "Higher, because its securities are illiquid and the entity is smaller",
+      "The same, because risk is identical",
+      "Impossible to estimate"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Lack of liquidity in the securities and small size make finance more expensive. Obtaining market-based costs is also harder because there is no quoted price.",
+    "explanation_fr": "Le manque de liquidité des titres et la petite taille renchérissent le financement. Obtenir des coûts fondés sur le marché est aussi plus difficile faute de cours coté.",
+    "question_fr": "Par rapport à une grande société cotée, le coût du financement d'une petite entité non cotée est généralement :",
+    "options_fr": [
+      "Plus faible, car l'entité est moins complexe",
+      "Plus élevé, car ses titres sont peu liquides et l'entité est plus petite",
+      "Identique, car le risque est le même",
+      "Impossible à estimer"
+    ],
+    "trap": "Penser que la simplicité réduit le coût du financement."
+  }
+]

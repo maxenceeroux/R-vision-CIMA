@@ -1,5 +1,6 @@
-import type { Card, Section } from '../content/types'
+import type { Card, P2Section } from '../content/types'
 import { mulberry32, shuffle } from './rng'
+import { SUBJECTS, subjectConfig } from './subjects'
 
 export const EXAM_QUESTIONS = 60
 export const EXAM_MINUTES = 90
@@ -9,7 +10,34 @@ export const PASS_SCALED = 100
 export const TARGET_RATIO = 0.75
 
 /** Pondération P2 du blueprint 2026-27 : 12 / 21 / 18 / 9 questions sur 60. */
-export const P2_WEIGHTS: Record<Section, number> = { A: 0.2, B: 0.35, C: 0.3, D: 0.15 }
+export const P2_WEIGHTS: Record<P2Section, number> = { A: 0.2, B: 0.35, C: 0.3, D: 0.15 }
+
+/** Pondération des sections pour l'examen blanc d'une matière ({} si pas d'Objective Test). */
+export function examWeights(subject: string): Record<string, number> {
+  const w = subjectConfig(subject).exam?.weights ?? {}
+  const out: Record<string, number> = {}
+  for (const [k, v] of Object.entries(w)) if (v) out[k] = v
+  return out
+}
+
+/** Nombre de questions et durée (min) de l'Objective Test d'une matière. */
+export function examFormat(subject: string): { questions: number; minutes: number } {
+  const e = subjectConfig(subject).exam ?? SUBJECTS.P2.exam!
+  return { questions: e.questions, minutes: e.minutes }
+}
+
+/** Durée allouée (ms), proportionnelle si le pool a moins de questions que l'examen réel. */
+export function examDurationMs(subject: string, n: number): number {
+  const f = examFormat(subject)
+  return Math.round((f.minutes * 60_000 * n) / f.questions)
+}
+
+/** Tire un examen blanc pour une matière (cartes filtrées sur la matière). */
+export function drawSubjectExam(all: Card[], subject: string, seed = Date.now()): Card[] {
+  const id = subjectConfig(subject).id
+  const pool = all.filter((c) => c.subject === id)
+  return drawExam(pool, examFormat(id).questions, examWeights(id), seed)
+}
 
 /** Estimation NON officielle du score sur 150 (proportionnelle). */
 export function estimateScaled(correct: number, total: number): number {
@@ -41,7 +69,7 @@ export function allocate(n: number, weights: Record<string, number>): Record<str
 export function drawExam(
   pool: Card[],
   n = EXAM_QUESTIONS,
-  weights: Record<Section, number> = P2_WEIGHTS,
+  weights: Record<string, number> = P2_WEIGHTS,
   seed = Date.now(),
 ): Card[] {
   const rand = mulberry32(seed)

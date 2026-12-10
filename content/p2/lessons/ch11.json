@@ -1,0 +1,1437 @@
+{
+  "subject": "P2",
+  "chapter": 11,
+  "section": "D",
+  "title": "Risk and uncertainty in decision-making",
+  "title_fr": "Risque et incertitude dans la décision",
+  "lessons": [
+    {
+      "id": "p2-ch11-l1",
+      "title": "Risk, uncertainty and sensitivity",
+      "title_fr": "Risque, incertitude et sensibilité",
+      "objective_fr": "Distinguer risque et incertitude et calculer la sensibilité de la VAN à chaque variable.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A manager knows a project has a 30% chance of failing. Is this risk or uncertainty?",
+          "question_fr": "Un manager sait qu'un projet a 30 % de chances d'échouer. Est-ce du risque ou de l'incertitude ?",
+          "options": [
+            "Risk: probabilities are known",
+            "Uncertainty: probabilities are unknown",
+            "Neither",
+            "Both mean the same"
+          ],
+          "options_fr": [
+            "Risque : les probabilités sont connues",
+            "Incertitude : probabilités inconnues",
+            "Ni l'un ni l'autre",
+            "Les deux sont identiques"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "If probabilities can be assigned it is risk; if not, uncertainty.",
+          "explanation_fr": "Si l'on peut attribuer des probabilités, c'est du risque ; sinon, de l'incertitude."
+        },
+        {
+          "type": "concept",
+          "title": "Risk vs uncertainty",
+          "title_fr": "Risque et incertitude",
+          "body_md": "- **Risk**: outcomes with probabilities that can be assigned.\n- **Uncertainty**: probabilities cannot be assigned.\n\nSimple responses: add a **risk premium** to the discount rate (subjective), or demand a **short payback** (which can drive short-termism).",
+          "body_fr_md": "- **Risque** : résultats auxquels on peut attribuer des probabilités.\n- **Incertitude** : probabilités impossibles à attribuer.\n\nRéponses simples : ajouter une **prime de risque** au taux d'actualisation (subjectif) ou exiger un **délai de récupération court** (qui favorise le court-termisme).",
+          "key_terms": [
+            {
+              "en": "risk premium",
+              "fr": "prime de risque"
+            },
+            {
+              "en": "payback",
+              "fr": "délai de récupération"
+            }
+          ],
+          "analogy_fr": "Lancer un dé truqué ou non, vous connaissez les chances (risque). Parier sur la météo dans 10 ans : incertitude."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "A risk premium added to the discount rate is an objective, precise adjustment.",
+          "question_fr": "Une prime de risque ajoutée au taux d'actualisation est un ajustement objectif et précis.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It is subjective: managers choose it by judgement.",
+          "explanation_fr": "Elle est subjective : les managers la choisissent à l'appréciation."
+        },
+        {
+          "type": "concept",
+          "title": "Sensitivity analysis",
+          "title_fr": "L'analyse de sensibilité",
+          "body_md": "**Sensitivity %** = NPV ÷ PV of the cash flow affected. It shows the % fall in that estimate that brings NPV to zero.\n\n- Volume: use PV of **contribution**\n- Price: use PV of **revenue**\n\nThe **smallest** % is the most critical variable. Limits: one variable at a time, no probabilities, no decision rule.",
+          "body_fr_md": "**Sensibilité %** = VAN ÷ valeur actuelle du flux concerné. Elle indique la baisse en % de cette estimation qui ramène la VAN à zéro.\n\n- Volume : VA de la **contribution**\n- Prix : VA du **chiffre d'affaires**\n\nLe **plus petit** % désigne la variable la plus critique. Limites : une variable à la fois, pas de probabilités, pas de règle de décision.",
+          "key_terms": [
+            {
+              "en": "sensitivity analysis",
+              "fr": "analyse de sensibilité"
+            },
+            {
+              "en": "critical variable",
+              "fr": "variable critique"
+            }
+          ],
+          "analogy_fr": "Quelle jambe de la table casse la première si on charge le plateau ?"
+        },
+        {
+          "type": "worked",
+          "title": "Sensitivity: watch",
+          "title_fr": "Sensibilité : observez",
+          "context_md": "A project has NPV $24k. PV of revenue is $400k, PV of variable costs $250k, PV of fixed costs $60k and the investment is $66k.",
+          "context_fr_md": "Un projet a une VAN de 24 k$. VA du CA : 400 k$, VA des coûts variables : 250 k$, VA des coûts fixes : 60 k$, investissement : 66 k$.",
+          "rows": [
+            {
+              "label": "Price sensitivity",
+              "label_fr": "Sensibilité au prix",
+              "formula": "24 / 400 x 100",
+              "value": 6,
+              "unit": "%",
+              "explain_fr": "VAN / VA du CA.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Variable cost sensitivity",
+              "label_fr": "Sensibilité au coût variable",
+              "formula": "24 / 250 x 100",
+              "value": 9.6,
+              "unit": "%",
+              "explain_fr": "VAN / VA des coûts variables.",
+              "blank": false,
+              "tolerance": 0.01
+            },
+            {
+              "label": "PV of contribution",
+              "label_fr": "VA de la contribution",
+              "formula": "400 - 250",
+              "value": 150,
+              "unit": "$k",
+              "explain_fr": "CA - coûts variables.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Volume sensitivity",
+              "label_fr": "Sensibilité au volume",
+              "formula": "24 / 150 x 100",
+              "value": 16,
+              "unit": "%",
+              "explain_fr": "Volume : on utilise la contribution.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Most critical variable: smallest %",
+              "label_fr": "Variable la plus critique",
+              "formula": "min(6 ; 9.6 ; 16)",
+              "value": 6,
+              "unit": "%",
+              "explain_fr": "Le prix est le plus critique.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Sensitivity: your turn",
+          "title_fr": "Sensibilité : à vous",
+          "context_md": "A project has NPV $18k. PV of revenue is $300k, PV of variable costs $180k, PV of fixed costs $32k, investment $70k.",
+          "context_fr_md": "Un projet a une VAN de 18 k$. VA du CA 300 k$, coûts variables 180 k$, coûts fixes 32 k$, investissement 70 k$.",
+          "rows": [
+            {
+              "label": "Price sensitivity",
+              "label_fr": "Sensibilité au prix",
+              "formula": "18 / 300 x 100",
+              "value": 6,
+              "unit": "%",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Variable cost sensitivity",
+              "label_fr": "Sensibilité au coût variable",
+              "formula": "18 / 180 x 100",
+              "value": 10,
+              "unit": "%",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PV of contribution",
+              "label_fr": "VA de la contribution",
+              "formula": "300 - 180",
+              "value": 120,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Volume sensitivity",
+              "label_fr": "Sensibilité au volume",
+              "formula": "18 / 120 x 100",
+              "value": 15,
+              "unit": "%",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is a limitation of sensitivity analysis?",
+          "question_fr": "Quelle est une limite de l'analyse de sensibilité ?",
+          "options": [
+            "It changes one variable at a time",
+            "It requires probabilities",
+            "It gives a decision rule",
+            "It ignores NPV"
+          ],
+          "options_fr": [
+            "Elle ne fait varier qu'une variable à la fois",
+            "Elle exige des probabilités",
+            "Elle fournit une règle de décision",
+            "Elle ignore la VAN"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Real variables move together and no probabilities are used.",
+          "explanation_fr": "Les variables réelles bougent ensemble et aucune probabilité n'est utilisée."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Solis Energy. A solar farm has NPV $48k, PV of revenue $800k and PV of contribution $300k.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Solis Energy. Une ferme solaire a une VAN de 48 k$, une VA du CA de 800 k$ et une VA de contribution de 300 k$.",
+          "qtype": "numeric",
+          "question": "By what percentage can the selling price fall before NPV reaches zero?",
+          "question_fr": "De quel pourcentage le prix de vente peut-il baisser avant que la VAN soit nulle ?",
+          "answer": [
+            6
+          ],
+          "tolerance": 0,
+          "unit": "%",
+          "explanation_en": "48 / 800 = 6%.",
+          "explanation_fr": "48 / 800 = 6 %."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Risk = probabilities known; uncertainty = unknown.",
+            "Sensitivity % = NPV / PV of the affected flow.",
+            "Volume uses PV of contribution; price uses PV of revenue.",
+            "Smallest % = most critical variable."
+          ],
+          "bullets_fr": [
+            "Risque = probabilités connues ; incertitude = inconnues.",
+            "Sensibilité % = VAN / VA du flux concerné.",
+            "Volume : VA de la contribution ; prix : VA du CA.",
+            "Plus petit % = variable la plus critique."
+          ],
+          "trap_fr": "Pour le volume, ne pas diviser par le CA mais par la contribution."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "NPV is $30k and PV of contribution $200k. What is the volume sensitivity in %?",
+              "question_fr": "VAN 30 k$, VA de la contribution 200 k$. Sensibilité au volume en % ?",
+              "answer": [
+                15
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "30 / 200 = 15%.",
+              "explanation_fr": "30 / 200 = 15 %."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which variable is the MOST critical?",
+              "question_fr": "Quelle variable est la PLUS critique ?",
+              "options": [
+                "Price: 4%",
+                "Volume: 11%",
+                "Variable cost: 9%",
+                "Investment: 30%"
+              ],
+              "options_fr": [
+                "Prix : 4 %",
+                "Volume : 11 %",
+                "Coût variable : 9 %",
+                "Investissement : 30 %"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The smallest sensitivity margin.",
+              "explanation_fr": "La marge de sensibilité la plus faible."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Sensitivity analysis assigns probabilities to outcomes.",
+              "question_fr": "L'analyse de sensibilité attribue des probabilités aux résultats.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It does not; it is a weakness.",
+              "explanation_fr": "Non, c'est une de ses faiblesses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch11-l2",
+      "title": "Expected value, spread and CV",
+      "title_fr": "Valeur espérée, dispersion et CV",
+      "objective_fr": "Calculer EV, écart-type et coefficient de variation puis comparer des risques.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A bet pays $100 with probability 0.3 and $20 with probability 0.7. What is the expected value?",
+          "question_fr": "Un pari rapporte 100 $ avec la probabilité 0,3 et 20 $ avec 0,7. Quelle est la valeur espérée ?",
+          "answer": [
+            44
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "0.3 x 100 + 0.7 x 20 = 30 + 14 = 44.",
+          "explanation_fr": "0,3 x 100 + 0,7 x 20 = 44."
+        },
+        {
+          "type": "concept",
+          "title": "Expected value",
+          "title_fr": "Valeur espérée",
+          "body_md": "**EV** = sum of (outcome x probability): the long-run average.\n\nGood for repeated decisions and **risk-neutral** managers. Weak for one-off decisions, and it ignores **spread**: two projects can share an EV but differ hugely in risk.",
+          "body_fr_md": "**EV** = somme (résultat x probabilité) : la moyenne à long terme.\n\nAdaptée aux décisions répétées et aux managers **neutres au risque**. Faible pour une décision unique, et elle ignore la **dispersion** : deux projets de même EV peuvent différer fortement en risque.",
+          "key_terms": [
+            {
+              "en": "expected value",
+              "fr": "valeur espérée"
+            },
+            {
+              "en": "risk neutral",
+              "fr": "neutre au risque"
+            }
+          ],
+          "analogy_fr": "Un billet de loterie a une EV faible, mais vous ne le jouez qu'une fois."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "EV tells you how widely outcomes are spread around the average.",
+          "question_fr": "L'EV indique la dispersion des résultats autour de la moyenne.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It is only the average. Spread is measured by standard deviation.",
+          "explanation_fr": "C'est seulement la moyenne. La dispersion se mesure par l'écart-type."
+        },
+        {
+          "type": "concept",
+          "title": "Standard deviation and CV",
+          "title_fr": "Écart-type et CV",
+          "body_md": "**SD** = square root of Σ p x (x - mean)². It measures spread in the same units as the outcome.\n\nWhen means differ, compare with the **coefficient of variation: CV = SD ÷ mean**. The lower CV is less risky per $ of return.",
+          "body_fr_md": "**Écart-type** = racine de Σ p x (x - moyenne)². Il mesure la dispersion dans l'unité du résultat.\n\nQuand les moyennes diffèrent, on compare avec le **coefficient de variation : CV = écart-type ÷ moyenne**. Le CV le plus faible est le moins risqué par $ de rendement.",
+          "key_terms": [
+            {
+              "en": "standard deviation",
+              "fr": "écart-type"
+            },
+            {
+              "en": "coefficient of variation",
+              "fr": "coefficient de variation"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "EV, SD and CV: watch",
+          "title_fr": "EV, écart-type et CV : observez",
+          "context_md": "Project X profit ($k): 200 with p = 0.2, 120 with p = 0.5, 40 with p = 0.3.",
+          "context_fr_md": "Profit du projet X (k$) : 200 avec p = 0,2 ; 120 avec p = 0,5 ; 40 avec p = 0,3.",
+          "rows": [
+            {
+              "label": "EV",
+              "label_fr": "EV",
+              "formula": "0.2 x 200 + 0.5 x 120 + 0.3 x 40",
+              "value": 112,
+              "unit": "$k",
+              "explain_fr": "40 + 60 + 12.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Variance",
+              "label_fr": "Variance",
+              "formula": "0.2 x 88² + 0.5 x 8² + 0.3 x 72²",
+              "value": 3136,
+              "unit": "",
+              "explain_fr": "1 548,8 + 32 + 1 555,2.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Standard deviation",
+              "label_fr": "Écart-type",
+              "formula": "√3,136",
+              "value": 56,
+              "unit": "$k",
+              "explain_fr": "Racine de la variance.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "CV",
+              "label_fr": "CV",
+              "formula": "56 / 112",
+              "value": 0.5,
+              "unit": "",
+              "explain_fr": "Écart-type ÷ moyenne.",
+              "blank": false,
+              "tolerance": 0.001
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "EV, SD and CV: your turn",
+          "title_fr": "EV, écart-type et CV : à vous",
+          "context_md": "Project Y profit ($k): 90 with p = 0.2, 70 with p = 0.6, 50 with p = 0.2.",
+          "context_fr_md": "Profit du projet Y (k$) : 90 avec p = 0,2 ; 70 avec p = 0,6 ; 50 avec p = 0,2.",
+          "rows": [
+            {
+              "label": "EV",
+              "label_fr": "EV",
+              "formula": "0.2 x 90 + 0.6 x 70 + 0.2 x 50",
+              "value": 70,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Variance",
+              "label_fr": "Variance",
+              "formula": "0.2 x 20² + 0.6 x 0 + 0.2 x 20²",
+              "value": 160,
+              "unit": "",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Standard deviation",
+              "label_fr": "Écart-type",
+              "formula": "√160",
+              "value": 12.65,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0.01
+            },
+            {
+              "label": "CV",
+              "label_fr": "CV",
+              "formula": "12.65 / 70",
+              "value": 0.18,
+              "unit": "",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "X has CV 0.50 and Y has CV 0.18. Which is less risky per $ of expected return?",
+          "question_fr": "X a un CV de 0,50 et Y de 0,18. Lequel est le moins risqué par $ de rendement espéré ?",
+          "options": [
+            "Y",
+            "X",
+            "Same",
+            "Cannot tell"
+          ],
+          "options_fr": [
+            "Y",
+            "X",
+            "Identiques",
+            "Impossible à dire"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Lower CV means less risk relative to the mean.",
+          "explanation_fr": "Un CV plus faible signifie moins de risque relatif à la moyenne."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Kite Ltd. Option P has EV $50k and SD $10k. Option Q has EV $200k and SD $30k.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Kite Ltd. L'option P a une EV de 50 k$ et un écart-type de 10 k$. L'option Q a une EV de 200 k$ et un écart-type de 30 k$.",
+          "qtype": "mcq",
+          "question": "Which is less risky relative to its return?",
+          "question_fr": "Laquelle est la moins risquée par rapport à son rendement ?",
+          "options": [
+            "Q: CV 0.15 against P: CV 0.20",
+            "P: CV 0.20 against Q: CV 0.15",
+            "P, because its SD is smaller",
+            "They are equal"
+          ],
+          "options_fr": [
+            "Q : CV 0,15 contre P : CV 0,20",
+            "P : CV 0,20 contre Q : CV 0,15",
+            "P, car son écart-type est plus petit",
+            "Elles sont égales"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "CV(P) = 10/50 = 0.20; CV(Q) = 30/200 = 0.15. Q is less risky per $.",
+          "explanation_fr": "CV(P) = 10/50 = 0,20 ; CV(Q) = 30/200 = 0,15. Q est moins risquée par $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "EV = Σ outcome x probability; ignores spread.",
+            "SD measures spread; CV = SD / mean compares risk when means differ.",
+            "EV suits repeated decisions and risk-neutral managers.",
+            "Lower CV = less risk per $ of return."
+          ],
+          "bullets_fr": [
+            "EV = Σ résultat x probabilité ; ignore la dispersion.",
+            "L'écart-type mesure la dispersion ; CV = écart-type / moyenne compare quand les moyennes diffèrent.",
+            "L'EV convient aux décisions répétées et aux managers neutres au risque.",
+            "CV plus faible = moins de risque par $ de rendement."
+          ],
+          "trap_fr": "Comparer des SD bruts quand les moyennes diffèrent : utiliser le CV."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Outcomes: $10 (p 0.5) and $30 (p 0.5). What is the SD?",
+              "question_fr": "Résultats : 10 $ (p 0,5) et 30 $ (p 0,5). Quel est l'écart-type ?",
+              "answer": [
+                10
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "Mean 20. Variance = 0.5 x 100 + 0.5 x 100 = 100. SD = 10.",
+              "explanation_fr": "Moyenne 20. Variance 100. Écart-type 10."
+            },
+            {
+              "qtype": "numeric",
+              "question": "SD is $40 and mean $160. What is the CV?",
+              "question_fr": "Écart-type 40 $ et moyenne 160 $. Quel est le CV ?",
+              "answer": [
+                0.25
+              ],
+              "tolerance": 0.001,
+              "unit": "",
+              "explanation_en": "40 / 160 = 0.25.",
+              "explanation_fr": "40 / 160 = 0,25."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "EV is the best criterion for a one-off, high-stakes decision.",
+              "question_fr": "L'EV est le meilleur critère pour une décision unique à fort enjeu.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "EV is a long-run average and is weak for one-off decisions.",
+              "explanation_fr": "L'EV est une moyenne à long terme, faible pour une décision unique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch11-l3",
+      "title": "Choosing under uncertainty: criteria and EVPI",
+      "title_fr": "Choisir sous incertitude : critères et EVPI",
+      "objective_fr": "Appliquer maximin, maximax, minimax regret, EV et calculer la valeur de l'information parfaite.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A cautious manager picks the option whose WORST outcome is the best. Which criterion?",
+          "question_fr": "Un manager prudent choisit l'option dont le PIRE résultat est le meilleur. Quel critère ?",
+          "options": [
+            "Maximin",
+            "Maximax",
+            "Minimax regret",
+            "Expected value"
+          ],
+          "options_fr": [
+            "Maximin",
+            "Maximax",
+            "Minimax des regrets",
+            "Valeur espérée"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Maximin = best of the worst outcomes (pessimist, risk averse).",
+          "explanation_fr": "Maximin = meilleur des pires résultats (pessimiste, averse au risque)."
+        },
+        {
+          "type": "concept",
+          "title": "Criteria without probabilities",
+          "title_fr": "Critères sans probabilités",
+          "body_md": "- **Maximin**: choose the best worst case (pessimist)\n- **Maximax**: choose the best best case (optimist, risk seeker)\n- **Minimax regret**: minimise the largest regret\n\n**Regret** = best payoff in that **state** (column) minus the option's payoff. EV with probabilities suits a risk-neutral manager.",
+          "body_fr_md": "- **Maximin** : meilleur des pires cas (pessimiste)\n- **Maximax** : meilleur des meilleurs cas (optimiste, preneur de risque)\n- **Minimax des regrets** : minimiser le plus grand regret\n\n**Regret** = meilleur gain dans cet **état** (colonne) moins le gain de l'option. L'EV avec probabilités convient à un manager neutre au risque.",
+          "key_terms": [
+            {
+              "en": "payoff table",
+              "fr": "matrice des gains"
+            },
+            {
+              "en": "regret",
+              "fr": "regret"
+            }
+          ],
+          "analogy_fr": "Choisir un restaurant : le prudent évite la pire soirée, l'optimiste vise la meilleure, celui qui craint les regrets compare avec ce qu'il aurait pu manger."
+        },
+        {
+          "type": "worked",
+          "title": "Four criteria: watch",
+          "title_fr": "Quatre critères : observez",
+          "context_md": "Profit ($k) for Boom / Normal / Slump (p = 0.25 / 0.5 / 0.25). A: 80, 50, 0. B: 120, 40, -30. C: 60, 55, 45.",
+          "context_fr_md": "Profit (k$) pour Essor / Normal / Récession (p = 0,25 / 0,5 / 0,25). A : 80, 50, 0. B : 120, 40, -30. C : 60, 55, 45.",
+          "rows": [
+            {
+              "label": "Maximin: best worst case",
+              "label_fr": "Maximin : meilleur pire cas",
+              "formula": "max(0 ; -30 ; 45)",
+              "value": 45,
+              "unit": "$k",
+              "explain_fr": "Option C.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Maximax: best best case",
+              "label_fr": "Maximax : meilleur meilleur cas",
+              "formula": "max(80 ; 120 ; 60)",
+              "value": 120,
+              "unit": "$k",
+              "explain_fr": "Option B.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Max regret of A",
+              "label_fr": "Regret max de A",
+              "formula": "max(40 ; 5 ; 45)",
+              "value": 45,
+              "unit": "$k",
+              "explain_fr": "Meilleurs par état : 120, 55, 45.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Max regret of C",
+              "label_fr": "Regret max de C",
+              "formula": "max(60 ; 0 ; 0)",
+              "value": 60,
+              "unit": "$k",
+              "explain_fr": "B : 75, donc minimax regret = A (45).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EV of C",
+              "label_fr": "EV de C",
+              "formula": "0.25 x 60 + 0.5 x 55 + 0.25 x 45",
+              "value": 53.75,
+              "unit": "$k",
+              "explain_fr": "Plus haute EV (A 45, B 42,5).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EV with perfect information",
+              "label_fr": "EV avec information parfaite",
+              "formula": "0.25 x 120 + 0.5 x 55 + 0.25 x 45",
+              "value": 68.75,
+              "unit": "$k",
+              "explain_fr": "Meilleur gain de chaque état x probabilité.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EVPI",
+              "label_fr": "EVPI",
+              "formula": "68.75 - 53.75",
+              "value": 15,
+              "unit": "$k",
+              "explain_fr": "Moins la meilleure EV sans information.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "EV and EVPI: your turn",
+          "title_fr": "EV et EVPI : à vous",
+          "context_md": "Profit ($k) for High / Low demand (p = 0.4 / 0.6). D: 100, 20. E: 60, 50. F: 30, 80.",
+          "context_fr_md": "Profit (k$) pour demande Forte / Faible (p = 0,4 / 0,6). D : 100, 20. E : 60, 50. F : 30, 80.",
+          "rows": [
+            {
+              "label": "EV of D",
+              "label_fr": "EV de D",
+              "formula": "0.4 x 100 + 0.6 x 20",
+              "value": 52,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EV of E",
+              "label_fr": "EV de E",
+              "formula": "0.4 x 60 + 0.6 x 50",
+              "value": 54,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "EV of F",
+              "label_fr": "EV de F",
+              "formula": "0.4 x 30 + 0.6 x 80",
+              "value": 60,
+              "unit": "$k",
+              "explain_fr": "Meilleure EV.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "EV with perfect information",
+              "label_fr": "EV avec information parfaite",
+              "formula": "0.4 x 100 + 0.6 x 80",
+              "value": 88,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "EVPI",
+              "label_fr": "EVPI",
+              "formula": "88 - 60",
+              "value": 28,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Where is regret calculated?",
+          "question_fr": "Où calcule-t-on le regret ?",
+          "options": [
+            "Within each state (column)",
+            "Within each option (row)",
+            "Only for the best option",
+            "On the EV"
+          ],
+          "options_fr": [
+            "Dans chaque état (colonne)",
+            "Dans chaque option (ligne)",
+            "Uniquement pour la meilleure option",
+            "Sur l'EV"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Regret compares an option with the best option in the same state.",
+          "explanation_fr": "Le regret compare une option à la meilleure option du même état."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Nova Retail. An analyst offers a market survey that would reveal the demand state with certainty. The EVPI is $15k and the survey costs $22k.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Nova Retail. Un analyste propose une étude de marché qui révélerait l'état de la demande avec certitude. L'EVPI est de 15 k$ et l'étude coûte 22 k$.",
+          "qtype": "mcq",
+          "question": "Should Nova commission the survey?",
+          "question_fr": "Nova doit-elle commander l'étude ?",
+          "options": [
+            "No: cost exceeds the maximum value of information",
+            "Yes: information is always worth buying",
+            "Yes: the EVPI is positive",
+            "Only if it is imperfect"
+          ],
+          "options_fr": [
+            "Non : le coût dépasse la valeur maximale de l'information",
+            "Oui : l'information vaut toujours le coup",
+            "Oui : l'EVPI est positive",
+            "Seulement si elle est imparfaite"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Never pay more than EVPI for even perfect information; imperfect information is worth less.",
+          "explanation_fr": "Ne jamais payer plus que l'EVPI, même pour une information parfaite ; une information imparfaite vaut moins."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Maximin = pessimist; maximax = optimist; minimax regret = avoid regret.",
+            "Regret is computed per state (column).",
+            "EVPI = EV with perfect information - best EV without.",
+            "Never pay more than EVPI for information."
+          ],
+          "bullets_fr": [
+            "Maximin = pessimiste ; maximax = optimiste ; minimax regret = éviter le regret.",
+            "Le regret se calcule par état (colonne).",
+            "EVPI = EV avec information parfaite - meilleure EV sans information.",
+            "Ne jamais payer plus que l'EVPI."
+          ],
+          "trap_fr": "L'EVPI se calcule contre la MEILLEURE EV sans information, pas contre n'importe quelle option."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "EV with perfect information is $120k; the best EV without information is $104k. What is the EVPI in $k?",
+              "question_fr": "EV avec information parfaite : 120 k$ ; meilleure EV sans information : 104 k$. EVPI en k$ ?",
+              "answer": [
+                16
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "120 - 104 = 16.",
+              "explanation_fr": "120 - 104 = 16."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Payoffs: option X 10, 40; option Y 20, 25 (two states). Which does maximin choose?",
+              "question_fr": "Gains : option X 10, 40 ; option Y 20, 25 (deux états). Quelle option le maximin choisit-il ?",
+              "options": [
+                "Y",
+                "X",
+                "Tie",
+                "Neither"
+              ],
+              "options_fr": [
+                "Y",
+                "X",
+                "Égalité",
+                "Aucune"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Worst cases: X = 10, Y = 20. Y is the best of the worst.",
+              "explanation_fr": "Pires cas : X = 10, Y = 20. Y est le meilleur des pires."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A risk-seeking manager would typically use:",
+              "question_fr": "Un manager preneur de risque utiliserait typiquement :",
+              "options": [
+                "Maximax",
+                "Maximin",
+                "Minimax regret",
+                "Payback only"
+              ],
+              "options_fr": [
+                "Maximax",
+                "Maximin",
+                "Minimax des regrets",
+                "Le délai de récupération seul"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Maximax picks the highest possible payoff.",
+              "explanation_fr": "Le maximax retient le gain maximal possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch11-l4",
+      "title": "Decision trees and conditional probability",
+      "title_fr": "Arbres de décision et probabilités conditionnelles",
+      "objective_fr": "Remonter un arbre de décision et calculer une probabilité conditionnelle avec un tableau.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "In a decision tree, which shape shows a point where the manager chooses?",
+          "question_fr": "Dans un arbre de décision, quelle forme indique un point où le manager choisit ?",
+          "options": [
+            "Square",
+            "Circle",
+            "Triangle",
+            "Diamond"
+          ],
+          "options_fr": [
+            "Carré",
+            "Cercle",
+            "Triangle",
+            "Losange"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Squares = decisions; circles = chance events.",
+          "explanation_fr": "Carrés = décisions ; cercles = événements aléatoires."
+        },
+        {
+          "type": "concept",
+          "title": "Rolling back a tree",
+          "title_fr": "Remonter un arbre",
+          "body_md": "Draw left to right. **Squares** are decisions, **circles** are chance.\n\nSolve right to left (**roll back**):\n\n- at a circle, compute the **EV** of its branches\n- at a square, keep the **best** branch\n\nDeduct the initial cost **once**. Weight branches by the probability of reaching them.",
+          "body_fr_md": "Dessiner de gauche à droite. **Carrés** = décisions, **cercles** = hasard.\n\nRésoudre de droite à gauche (**remontée**) :\n\n- à un cercle, calculer l'**EV** de ses branches\n- à un carré, garder la **meilleure** branche\n\nDéduire le coût initial **une seule fois**. Pondérer par la probabilité d'atteindre chaque branche.",
+          "key_terms": [
+            {
+              "en": "decision tree",
+              "fr": "arbre de décision"
+            },
+            {
+              "en": "roll back",
+              "fr": "remontée de l'arbre"
+            }
+          ],
+          "analogy_fr": "Planifier un trajet : on part de l'arrivée et on remonte pour choisir le bon embranchement."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "At a chance node (circle), the manager keeps the best branch.",
+          "question_fr": "À un noeud aléatoire (cercle), le manager garde la meilleure branche.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "At a circle you compute the expected value; the best branch is kept at a square.",
+          "explanation_fr": "Au cercle on calcule l'EV ; la meilleure branche se choisit au carré."
+        },
+        {
+          "type": "worked",
+          "title": "Decision tree: watch",
+          "title_fr": "Arbre de décision : observez",
+          "context_md": "Build a large plant (cost $300k): high demand (p 0.6) inflow $600k, low (p 0.4) inflow $200k. Or a small plant (cost $100k): high $250k, low $150k.",
+          "context_fr_md": "Grande usine (coût 300 k$) : demande forte (p 0,6) rentrées 600 k$, faible (p 0,4) 200 k$. Ou petite usine (coût 100 k$) : forte 250 k$, faible 150 k$.",
+          "rows": [
+            {
+              "label": "EV inflows, large plant",
+              "label_fr": "EV des rentrées, grande usine",
+              "formula": "0.6 x 600 + 0.4 x 200",
+              "value": 440,
+              "unit": "$k",
+              "explain_fr": "360 + 80.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net, large plant",
+              "label_fr": "Net, grande usine",
+              "formula": "440 - 300",
+              "value": 140,
+              "unit": "$k",
+              "explain_fr": "Coût déduit une fois.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EV inflows, small plant",
+              "label_fr": "EV des rentrées, petite usine",
+              "formula": "0.6 x 250 + 0.4 x 150",
+              "value": 210,
+              "unit": "$k",
+              "explain_fr": "150 + 60.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net, small plant",
+              "label_fr": "Net, petite usine",
+              "formula": "210 - 100",
+              "value": 110,
+              "unit": "$k",
+              "explain_fr": "Choix : grande usine (140 > 110).",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Decision tree: your turn",
+          "title_fr": "Arbre de décision : à vous",
+          "context_md": "Option X (cost $80k): 50% inflow $200k, 50% inflow $60k. Option Y (cost $150k): 70% inflow $260k, 30% inflow $90k.",
+          "context_fr_md": "Option X (coût 80 k$) : 50 % rentrées 200 k$, 50 % rentrées 60 k$. Option Y (coût 150 k$) : 70 % rentrées 260 k$, 30 % rentrées 90 k$.",
+          "rows": [
+            {
+              "label": "EV inflows, X",
+              "label_fr": "EV des rentrées, X",
+              "formula": "0.5 x 200 + 0.5 x 60",
+              "value": 130,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net, X",
+              "label_fr": "Net, X",
+              "formula": "130 - 80",
+              "value": 50,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "EV inflows, Y",
+              "label_fr": "EV des rentrées, Y",
+              "formula": "0.7 x 260 + 0.3 x 90",
+              "value": 209,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Net, Y",
+              "label_fr": "Net, Y",
+              "formula": "209 - 150",
+              "value": 59,
+              "unit": "$k",
+              "explain_fr": "Y est meilleure.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Conditional probability",
+          "title_fr": "Probabilité conditionnelle",
+          "body_md": "**P(A|B)** = P(A and B) ÷ P(B): the chance of A given that B happened.\n\nUse a **contingency table** scaled to 1,000.\n\nExample: of 1,000 customers, 400 are young and 280 of them buy; 180 of the 600 older ones buy. P(buy | young) = 280/400 = 0.70. P(young | buy) = 280/460 = 0.61.",
+          "body_fr_md": "**P(A|B)** = P(A et B) ÷ P(B) : la chance de A sachant que B est arrivé.\n\nUtiliser un **tableau de contingence** ramené à 1 000.\n\nExemple : sur 1 000 clients, 400 sont jeunes et 280 d'entre eux achètent ; 180 des 600 plus âgés achètent. P(achat | jeune) = 280/400 = 0,70. P(jeune | achat) = 280/460 = 0,61.",
+          "key_terms": [
+            {
+              "en": "conditional probability",
+              "fr": "probabilité conditionnelle"
+            },
+            {
+              "en": "contingency table",
+              "fr": "tableau de contingence"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Machine A makes 600 units, 3% defective. Machine B makes 400 units, 5% defective. How many defective units in total?",
+          "question_fr": "La machine A fabrique 600 unités, 3 % défectueuses. La machine B 400 unités, 5 % défectueuses. Combien d'unités défectueuses au total ?",
+          "answer": [
+            38
+          ],
+          "tolerance": 0,
+          "unit": "units",
+          "explanation_en": "18 + 20 = 38.",
+          "explanation_fr": "18 + 20 = 38."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Tempo Components, using the table above (A: 18 defective, B: 20 defective, of 1,000 units).",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Tempo Components, avec le tableau ci-dessus (A : 18 défectueuses, B : 20 défectueuses, sur 1 000 unités).",
+          "qtype": "numeric",
+          "question": "A defective unit is found. What is the probability, in %, that it came from machine A? (round to 1 decimal)",
+          "question_fr": "Une unité défectueuse est trouvée. Quelle probabilité, en %, qu'elle vienne de la machine A ? (1 décimale)",
+          "answer": [
+            47.4
+          ],
+          "tolerance": 0.1,
+          "unit": "%",
+          "explanation_en": "P(A | defective) = 18 / 38 = 0.4737 = 47.4%.",
+          "explanation_fr": "P(A | défectueuse) = 18 / 38 = 0,4737 = 47,4 %."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Decision tree: squares choose, circles are EV; roll back right to left.",
+            "Deduct the initial cost once.",
+            "P(A|B) = P(A and B) / P(B); a table scaled to 1,000 helps.",
+            "Weight by the probability of reaching each branch."
+          ],
+          "bullets_fr": [
+            "Arbre : carrés = choix, cercles = EV ; remontée de droite à gauche.",
+            "Déduire le coût initial une fois.",
+            "P(A|B) = P(A et B) / P(B) ; un tableau ramené à 1 000 aide.",
+            "Pondérer par la probabilité d'atteindre chaque branche."
+          ],
+          "trap_fr": "P(A|B) n'est pas P(B|A) : bien identifier le dénominateur."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Inflows: 40% $500k, 60% $200k. Cost $180k. What is the net EV in $k?",
+              "question_fr": "Rentrées : 40 % 500 k$, 60 % 200 k$. Coût 180 k$. EV nette en k$ ?",
+              "answer": [
+                140
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "0.4 x 500 + 0.6 x 200 = 320. 320 - 180 = 140.",
+              "explanation_fr": "0,4 x 500 + 0,6 x 200 = 320. 320 - 180 = 140."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Roll back means:",
+              "question_fr": "Remonter l'arbre signifie :",
+              "options": [
+                "Solve from the right-hand end to the left",
+                "Solve from left to right",
+                "Ignore probabilities",
+                "Redraw the tree"
+              ],
+              "options_fr": [
+                "Résoudre de la droite vers la gauche",
+                "Résoudre de gauche à droite",
+                "Ignorer les probabilités",
+                "Redessiner l'arbre"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Start at the outcomes and work back to the first decision.",
+              "explanation_fr": "On part des résultats et on remonte jusqu'à la première décision."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Of 200 insured drivers, 50 are young; 10 of them claim. What is P(claim | young)?",
+              "question_fr": "Sur 200 assurés, 50 sont jeunes ; 10 d'entre eux déclarent un sinistre. Quelle est P(sinistre | jeune) ?",
+              "answer": [
+                0.2
+              ],
+              "tolerance": 0.001,
+              "unit": "",
+              "explanation_en": "10 / 50 = 0.2.",
+              "explanation_fr": "10 / 50 = 0,2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch11-l5",
+      "title": "VaR, simulation, stress tests and scenarios",
+      "title_fr": "VaR, simulation, stress tests et scénarios",
+      "objective_fr": "Calculer une VaR et distinguer simulation, stress testing et planification par scénarios.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Value at risk (VaR) answers which question?",
+          "question_fr": "À quelle question la valeur en risque (VaR) répond-elle ?",
+          "options": [
+            "What loss will not be exceeded, with a given confidence, over a period?",
+            "What is the average profit?",
+            "What is the best case?",
+            "What is the payback?"
+          ],
+          "options_fr": [
+            "Quelle perte ne sera pas dépassée, avec un niveau de confiance donné, sur une période ?",
+            "Quel est le profit moyen ?",
+            "Quel est le meilleur cas ?",
+            "Quel est le délai de récupération ?"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "VaR = loss not exceeded at a confidence level over a holding period.",
+          "explanation_fr": "VaR = perte non dépassée à un niveau de confiance sur une période de détention."
+        },
+        {
+          "type": "concept",
+          "title": "Value at risk",
+          "title_fr": "Valeur en risque",
+          "body_md": "Assuming a **normal distribution**:\n\n- **VaR loss** = z x SD\n- **Floor value** = mean - z x SD\n\nz = **1.65** at 95% confidence, **2.33** at 99% (one-tailed). Always check whether the question asks for the **loss** or the **floor value**.",
+          "body_fr_md": "En supposant une **loi normale** :\n\n- **Perte VaR** = z x écart-type\n- **Valeur plancher** = moyenne - z x écart-type\n\nz = **1,65** à 95 % de confiance, **2,33** à 99 % (unilatéral). Vérifier si la question demande la **perte** ou la **valeur plancher**.",
+          "key_terms": [
+            {
+              "en": "value at risk",
+              "fr": "valeur en risque"
+            },
+            {
+              "en": "confidence level",
+              "fr": "niveau de confiance"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "VaR: watch",
+          "title_fr": "VaR : observez",
+          "context_md": "A portfolio has an expected value of $500k and an SD of $80k. Use the 95% confidence level (z = 1.65).",
+          "context_fr_md": "Un portefeuille a une valeur espérée de 500 k$ et un écart-type de 80 k$. Niveau de confiance de 95 % (z = 1,65).",
+          "rows": [
+            {
+              "label": "VaR loss",
+              "label_fr": "Perte VaR",
+              "formula": "1.65 x 80",
+              "value": 132,
+              "unit": "$k",
+              "explain_fr": "z x écart-type.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Floor value",
+              "label_fr": "Valeur plancher",
+              "formula": "500 - 132",
+              "value": 368,
+              "unit": "$k",
+              "explain_fr": "Moyenne moins la perte VaR.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "VaR: your turn",
+          "title_fr": "VaR : à vous",
+          "context_md": "A portfolio has an expected value of $1,200k and an SD of $150k. Use the 99% level (z = 2.33).",
+          "context_fr_md": "Un portefeuille a une valeur espérée de 1 200 k$ et un écart-type de 150 k$. Niveau de 99 % (z = 2,33).",
+          "rows": [
+            {
+              "label": "VaR loss",
+              "label_fr": "Perte VaR",
+              "formula": "2.33 x 150",
+              "value": 349.5,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0.1
+            },
+            {
+              "label": "Floor value",
+              "label_fr": "Valeur plancher",
+              "formula": "1,200 - 349.5",
+              "value": 850.5,
+              "unit": "$k",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Simulation, stress tests, scenarios",
+          "title_fr": "Simulation, stress tests, scénarios",
+          "body_md": "- **Monte Carlo simulation**: probability distributions for many variables, random numbers, many runs, giving a distribution of NPV. Costly, depends on input quality, no decision rule.\n- **Stress testing**: vulnerability to severe hypothetical events (loss of a key customer, a cyberattack).\n- **Scenario planning**: most likely, best and worst futures, each with a plan.",
+          "body_fr_md": "- **Simulation de Monte Carlo** : distributions de probabilité pour plusieurs variables, nombres aléatoires, nombreux tirages, d'où une distribution de VAN. Coûteuse, dépend de la qualité des données, sans règle de décision.\n- **Stress test** : vulnérabilité à des événements sévères hypothétiques (perte d'un client clé, cyberattaque).\n- **Planification par scénarios** : futurs le plus probable, le meilleur et le pire, chacun avec un plan.",
+          "key_terms": [
+            {
+              "en": "Monte Carlo simulation",
+              "fr": "simulation de Monte Carlo"
+            },
+            {
+              "en": "scenario planning",
+              "fr": "planification par scénarios"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which technique tests resilience to a severe, unlikely event such as a cyberattack?",
+          "question_fr": "Quelle technique teste la résistance à un événement sévère et peu probable comme une cyberattaque ?",
+          "options": [
+            "Stress testing",
+            "Sensitivity analysis",
+            "Payback",
+            "EV"
+          ],
+          "options_fr": [
+            "Stress test",
+            "Analyse de sensibilité",
+            "Délai de récupération",
+            "EV"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Stress testing applies extreme hypothetical shocks.",
+          "explanation_fr": "Le stress test applique des chocs extrêmes hypothétiques."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Delta Bank. The risk team states: 'Daily 95% VaR is $2.2m; the SD is $1.0m.'",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Delta Bank. L'équipe risque annonce : « VaR à 95 % de 2,2 M$ par jour ; écart-type de 1,0 M$ ». ",
+          "qtype": "mcq",
+          "question": "Is the 95% VaR figure consistent with z = 1.65?",
+          "question_fr": "La VaR à 95 % est-elle cohérente avec z = 1,65 ?",
+          "options": [
+            "No: it should be about $1.65m",
+            "Yes: 2.2 = 1.65 x 1.0",
+            "Yes: VaR is always 2.2 x SD",
+            "Not enough data"
+          ],
+          "options_fr": [
+            "Non : elle devrait être d'environ 1,65 M$",
+            "Oui : 2,2 = 1,65 x 1,0",
+            "Oui : la VaR vaut toujours 2,2 x SD",
+            "Données insuffisantes"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "VaR loss = 1.65 x SD = 1.65 x 1.0 = $1.65m, not 2.2.",
+          "explanation_fr": "Perte VaR = 1,65 x 1,0 = 1,65 M$, pas 2,2."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "VaR loss = z x SD; floor value = mean - z x SD (95%: 1.65; 99%: 2.33).",
+            "Monte Carlo: many random runs give an NPV distribution; costly, no decision rule.",
+            "Stress testing: severe hypothetical shocks.",
+            "Scenario planning: most likely, best, worst plus a plan for each."
+          ],
+          "bullets_fr": [
+            "Perte VaR = z x écart-type ; plancher = moyenne - z x écart-type (95 % : 1,65 ; 99 % : 2,33).",
+            "Monte Carlo : de nombreux tirages donnent une distribution de VAN ; coûteux, sans règle de décision.",
+            "Stress test : chocs sévères hypothétiques.",
+            "Scénarios : le plus probable, le meilleur, le pire, avec un plan chacun."
+          ],
+          "trap_fr": "Lire si la question demande la perte (z x SD) ou la valeur plancher (moyenne - z x SD)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Mean $300k, SD $40k. What is the 95% VaR loss in $k (z = 1.65)?",
+              "question_fr": "Moyenne 300 k$, écart-type 40 k$. Perte VaR à 95 % en k$ (z = 1,65) ?",
+              "answer": [
+                66
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "1.65 x 40 = 66.",
+              "explanation_fr": "1,65 x 40 = 66."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A limitation of Monte Carlo simulation is:",
+              "question_fr": "Une limite de la simulation de Monte Carlo est :",
+              "options": [
+                "It is costly and depends on input quality",
+                "It handles only one variable",
+                "It uses no probabilities",
+                "It gives a decision rule"
+              ],
+              "options_fr": [
+                "Elle est coûteuse et dépend de la qualité des données",
+                "Elle ne traite qu'une variable",
+                "Elle n'utilise pas de probabilités",
+                "Elle donne une règle de décision"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Garbage in, garbage out; and it produces a distribution, not a decision.",
+              "explanation_fr": "Données médiocres, résultats médiocres ; et elle donne une distribution, pas une décision."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Scenario planning considers best, worst and most likely futures.",
+              "question_fr": "La planification par scénarios considère les futurs meilleur, pire et le plus probable.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Each scenario has an associated plan.",
+              "explanation_fr": "Chaque scénario a un plan associé."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

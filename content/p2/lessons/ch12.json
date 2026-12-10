@@ -1,0 +1,1002 @@
+{
+  "subject": "P2",
+  "chapter": 12,
+  "section": "D",
+  "title": "Risk management",
+  "title_fr": "La gestion des risques",
+  "lessons": [
+    {
+      "id": "p2-ch12-l1",
+      "title": "Risk, appetite and the TARA map",
+      "title_fr": "Risque, appétit et carte TARA",
+      "objective_fr": "Classer les risques et choisir la réponse Accept, Reduce, Transfer ou Avoid.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A risk is very unlikely but would be catastrophic if it happened (e.g. factory fire). Which response is usually best?",
+          "question_fr": "Un risque très improbable mais catastrophique s'il se produit (ex. incendie d'usine). Quelle réponse est généralement la meilleure ?",
+          "options": [
+            "Transfer (insure)",
+            "Accept",
+            "Reduce",
+            "Avoid"
+          ],
+          "options_fr": [
+            "Transférer (assurer)",
+            "Accepter",
+            "Réduire",
+            "Éviter"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Low likelihood, high impact = transfer, typically by insurance.",
+          "explanation_fr": "Faible probabilité, fort impact = transférer, typiquement par l'assurance."
+        },
+        {
+          "type": "concept",
+          "title": "What risk is",
+          "title_fr": "Ce qu'est le risque",
+          "body_md": "**Risk** is the variability of returns. Taking risk is needed to earn higher returns.\n\n- **Downside (pure) risk**: only losses possible\n- **Upside (speculative) risk**: gains or losses\n\nModern risk management balances **conformance** (protect value) and **performance** (exploit opportunities).",
+          "body_fr_md": "Le **risque** est la variabilité des rendements. Il faut en prendre pour espérer plus de rendement.\n\n- **Risque à la baisse (pur)** : seules des pertes sont possibles\n- **Risque à la hausse (spéculatif)** : gains ou pertes\n\nLa gestion moderne équilibre **conformité** (protéger la valeur) et **performance** (saisir les opportunités).",
+          "key_terms": [
+            {
+              "en": "downside risk",
+              "fr": "risque à la baisse"
+            },
+            {
+              "en": "conformance / performance",
+              "fr": "conformité / performance"
+            }
+          ],
+          "analogy_fr": "Traverser la rue : le risque est le prix à payer pour atteindre l'autre côté."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A fire destroying a warehouse is an example of:",
+          "question_fr": "Un incendie détruisant un entrepôt est un exemple de :",
+          "options": [
+            "Downside (pure) risk",
+            "Upside risk",
+            "Speculative risk",
+            "No risk"
+          ],
+          "options_fr": [
+            "Risque à la baisse (pur)",
+            "Risque à la hausse",
+            "Risque spéculatif",
+            "Aucun risque"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Only a loss can result.",
+          "explanation_fr": "Seule une perte est possible."
+        },
+        {
+          "type": "concept",
+          "title": "Risk appetite and the TARA map",
+          "title_fr": "Appétit pour le risque et carte TARA",
+          "body_md": "**Risk appetite** = risk capacity + risk attitude. **Residual risk** = risk left after controls.\n\n**TARA** on a likelihood x impact map:\n\n| | Low impact | High impact |\n|---|---|---|\n| **Low likelihood** | Accept | Transfer |\n| **High likelihood** | Reduce | Avoid |",
+          "body_fr_md": "**Appétit pour le risque** = capacité + attitude face au risque. **Risque résiduel** = risque restant après contrôles.\n\n**TARA** sur une carte probabilité x impact :\n\n| | Impact faible | Impact fort |\n|---|---|---|\n| **Probabilité faible** | Accepter | Transférer |\n| **Probabilité forte** | Réduire | Éviter |",
+          "key_terms": [
+            {
+              "en": "risk appetite",
+              "fr": "appétit pour le risque"
+            },
+            {
+              "en": "residual risk",
+              "fr": "risque résiduel"
+            }
+          ],
+          "analogy_fr": "Parapluie (réduire), assurance voyage (transférer), ne pas partir en zone de guerre (éviter), ignorer une goutte de pluie (accepter)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "High likelihood and low impact. Which TARA response?",
+          "question_fr": "Probabilité forte et impact faible. Quelle réponse TARA ?",
+          "options": [
+            "Reduce",
+            "Avoid",
+            "Transfer",
+            "Accept"
+          ],
+          "options_fr": [
+            "Réduire",
+            "Éviter",
+            "Transférer",
+            "Accepter"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Frequent small losses are cut with controls.",
+          "explanation_fr": "Des petites pertes fréquentes se réduisent par des contrôles."
+        },
+        {
+          "type": "concept",
+          "title": "Business risk categories",
+          "title_fr": "Catégories de risques d'entreprise",
+          "body_md": "- **Strategic**: acquisitions, product launches\n- **Product**: demand, reputation\n- **Operational**: processes, people, systems, external events (commodity price, **contractual inadequacy**, fraud and employee **malfeasance**)\n\nEY view: shareholder value = static NPV of today's business + value of future growth options.",
+          "body_fr_md": "- **Stratégique** : acquisitions, lancements\n- **Produit** : demande, réputation\n- **Opérationnel** : processus, personnes, systèmes, événements externes (prix des matières, **inadéquation contractuelle**, fraude et **malversation** des salariés)\n\nVision EY : valeur actionnariale = VAN statique de l'activité actuelle + valeur des options de croissance futures.",
+          "key_terms": [
+            {
+              "en": "malfeasance",
+              "fr": "malversation"
+            },
+            {
+              "en": "contractual inadequacy",
+              "fr": "inadéquation contractuelle"
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Seafield Foods. Risk register: (1) a supplier delay that happens monthly and costs little; (2) a total plant flood once in 50 years; (3) a plan to launch in a country where bribery is routine and likely.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Seafield Foods. Registre : (1) un retard fournisseur mensuel, peu coûteux ; (2) une inondation totale de l'usine une fois tous les 50 ans ; (3) un lancement dans un pays où la corruption est courante et probable.",
+          "qtype": "mcq",
+          "question": "Which TARA mapping is correct for (1), (2), (3)?",
+          "question_fr": "Quelle correspondance TARA est correcte pour (1), (2), (3) ?",
+          "options": [
+            "Reduce, Transfer, Avoid",
+            "Accept, Avoid, Reduce",
+            "Transfer, Reduce, Accept",
+            "Avoid, Accept, Transfer"
+          ],
+          "options_fr": [
+            "Réduire, Transférer, Éviter",
+            "Accepter, Éviter, Réduire",
+            "Transférer, Réduire, Accepter",
+            "Éviter, Accepter, Transférer"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "(1) high/low = reduce. (2) low/high = insure. (3) high likelihood and severe consequences = avoid.",
+          "explanation_fr": "(1) forte/faible = réduire. (2) faible/forte = assurer. (3) forte probabilité et graves conséquences = éviter."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Risk = variability of returns; pure vs speculative.",
+            "Risk appetite = capacity + attitude; residual risk = after controls.",
+            "TARA: Accept (low/low), Reduce (high/low), Transfer (low/high), Avoid (high/high).",
+            "Sprinklers reduce; insurance transfers."
+          ],
+          "bullets_fr": [
+            "Risque = variabilité des rendements ; pur vs spéculatif.",
+            "Appétit = capacité + attitude ; risque résiduel = après contrôles.",
+            "TARA : Accepter (faible/faible), Réduire (forte/faible), Transférer (faible/forte), Éviter (forte/forte).",
+            "Les sprinklers réduisent ; l'assurance transfère."
+          ],
+          "trap_fr": "Éviter est réservé au couple forte probabilité / fort impact."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Low likelihood and low impact:",
+              "question_fr": "Probabilité faible et impact faible :",
+              "options": [
+                "Accept",
+                "Avoid",
+                "Transfer",
+                "Reduce"
+              ],
+              "options_fr": [
+                "Accepter",
+                "Éviter",
+                "Transférer",
+                "Réduire"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Not worth spending money on.",
+              "explanation_fr": "Ne vaut pas la dépense."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Installing sprinklers is:",
+              "question_fr": "Installer des sprinklers, c'est :",
+              "options": [
+                "Reducing the risk",
+                "Transferring the risk",
+                "Avoiding the risk",
+                "Accepting the risk"
+              ],
+              "options_fr": [
+                "Réduire le risque",
+                "Transférer le risque",
+                "Éviter le risque",
+                "Accepter le risque"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Sprinklers cut the impact of a fire; insurance would transfer it.",
+              "explanation_fr": "Les sprinklers réduisent l'impact ; l'assurance le transférerait."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Risk appetite equals likelihood multiplied by impact.",
+              "question_fr": "L'appétit pour le risque égale probabilité multipliée par impact.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "That is expected loss. Appetite = capacity + attitude.",
+              "explanation_fr": "C'est la perte espérée. Appétit = capacité + attitude."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch12-l2",
+      "title": "Expected loss and the cost of controls",
+      "title_fr": "Perte espérée et coût des contrôles",
+      "objective_fr": "Calculer la perte espérée et le montant maximal à dépenser pour un contrôle.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A risk has a 10% yearly chance of a $200,000 loss. What is the expected annual loss?",
+          "question_fr": "Un risque a 10 % de chances par an d'une perte de 200 000 $. Quelle est la perte annuelle espérée ?",
+          "answer": [
+            20000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "0.10 x 200,000 = 20,000.",
+          "explanation_fr": "0,10 x 200 000 = 20 000."
+        },
+        {
+          "type": "concept",
+          "title": "Expected loss and control value",
+          "title_fr": "Perte espérée et valeur d'un contrôle",
+          "body_md": "**Expected loss = probability x impact.**\n\nA control lowers the probability or the impact. For a risk-neutral firm the **maximum worth paying** for a control equals the **fall in expected loss**. What remains is the **residual risk**, which can be accepted or insured.",
+          "body_fr_md": "**Perte espérée = probabilité x impact.**\n\nUn contrôle réduit la probabilité ou l'impact. Pour une entreprise neutre au risque, le **montant maximal à payer** est égal à la **baisse de perte espérée**. Le reste est le **risque résiduel**, à accepter ou à assurer.",
+          "key_terms": [
+            {
+              "en": "expected loss",
+              "fr": "perte espérée"
+            },
+            {
+              "en": "control",
+              "fr": "contrôle"
+            }
+          ],
+          "analogy_fr": "Une alarme à 100 € par an qui évite 200 € de vols attendus vaut le coup ; à 300 €, non."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A control costs more than the reduction in expected loss it brings. For a risk-neutral firm it is:",
+          "question_fr": "Un contrôle coûte plus que la baisse de perte espérée qu'il apporte. Pour une entreprise neutre au risque, il est :",
+          "options": [
+            "Not worth buying on cost grounds",
+            "Always worth buying",
+            "Free",
+            "Equivalent to insurance"
+          ],
+          "options_fr": [
+            "Pas rentable sur le plan des coûts",
+            "Toujours rentable",
+            "Gratuit",
+            "Équivalent à une assurance"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Cost exceeds benefit.",
+          "explanation_fr": "Le coût dépasse l'avantage."
+        },
+        {
+          "type": "worked",
+          "title": "Control value: watch",
+          "title_fr": "Valeur d'un contrôle : observez",
+          "context_md": "A risk has a 15% yearly chance of a $600,000 loss. A control would cut the chance to 4%.",
+          "context_fr_md": "Un risque a 15 % de chances par an d'une perte de 600 000 $. Un contrôle ramènerait la probabilité à 4 %.",
+          "rows": [
+            {
+              "label": "Expected loss before",
+              "label_fr": "Perte espérée avant",
+              "formula": "15% x 600,000",
+              "value": 90000,
+              "unit": "$",
+              "explain_fr": "Probabilité x impact.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Expected loss after",
+              "label_fr": "Perte espérée après",
+              "formula": "4% x 600,000",
+              "value": 24000,
+              "unit": "$",
+              "explain_fr": "Risque résiduel.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Maximum worth paying",
+              "label_fr": "Maximum à payer",
+              "formula": "90,000 - 24,000",
+              "value": 66000,
+              "unit": "$",
+              "explain_fr": "Baisse de la perte espérée.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Control value: your turn",
+          "title_fr": "Valeur d'un contrôle : à vous",
+          "context_md": "A risk has an 8% yearly chance of a $500,000 loss. A control cuts the chance to 2% and costs $25,000 a year.",
+          "context_fr_md": "Un risque a 8 % de chances par an d'une perte de 500 000 $. Un contrôle ramène la probabilité à 2% et coûte 25 000 $ par an.",
+          "rows": [
+            {
+              "label": "Expected loss before",
+              "label_fr": "Perte espérée avant",
+              "formula": "8% x 500,000",
+              "value": 40000,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Expected loss after",
+              "label_fr": "Perte espérée après",
+              "formula": "2% x 500,000",
+              "value": 10000,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Reduction in expected loss",
+              "label_fr": "Baisse de la perte espérée",
+              "formula": "40,000 - 10,000",
+              "value": 30000,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Net benefit of the control",
+              "label_fr": "Avantage net du contrôle",
+              "formula": "30,000 - 25,000",
+              "value": 5000,
+              "unit": "$",
+              "explain_fr": "Positif : le contrôle vaut le coup.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "The residual risk after a control is always zero.",
+          "question_fr": "Le risque résiduel après un contrôle est toujours nul.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Controls reduce risk; some always remains.",
+          "explanation_fr": "Les contrôles réduisent le risque ; il en reste toujours."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Ridge Logistics. A fraud risk has a 5% yearly chance of a $300,000 loss. A new control system costs $18,000 a year and removes the risk completely.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Ridge Logistics. Un risque de fraude a 5 % de chances par an d'une perte de 300 000 $. Un nouveau système de contrôle coûte 18 000 $ par an et supprime complètement le risque.",
+          "qtype": "numeric",
+          "question": "What is the annual net benefit of the control? ($)",
+          "question_fr": "Quel est l'avantage net annuel du contrôle ? ($)",
+          "answer": [
+            -3000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Expected loss avoided = 0.05 x 300,000 = 15,000. Net = 15,000 - 18,000 = -3,000: not justified on cost alone.",
+          "explanation_fr": "Perte évitée = 0,05 x 300 000 = 15 000. Net = 15 000 - 18 000 = -3 000 : non justifié sur le seul plan des coûts."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Expected loss = probability x impact.",
+            "Max worth paying for a control = fall in expected loss.",
+            "Residual risk remains and may be accepted or insured.",
+            "Compare control cost with the benefit."
+          ],
+          "bullets_fr": [
+            "Perte espérée = probabilité x impact.",
+            "Maximum à payer pour un contrôle = baisse de la perte espérée.",
+            "Le risque résiduel reste ; à accepter ou assurer.",
+            "Comparer le coût du contrôle à son avantage."
+          ],
+          "trap_fr": "Ne pas confondre perte espérée (prob x impact) et appétit pour le risque."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Probability 2%, impact $750,000. What is the expected loss?",
+              "question_fr": "Probabilité 2 %, impact 750 000 $. Perte espérée ?",
+              "answer": [
+                15000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "0.02 x 750,000 = 15,000.",
+              "explanation_fr": "0,02 x 750 000 = 15 000."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Expected loss falls from $90,000 to $35,000. What is the maximum annual cost worth paying?",
+              "question_fr": "La perte espérée passe de 90 000 $ à 35 000 $. Quel coût annuel maximal vaut la peine ?",
+              "answer": [
+                55000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "90,000 - 35,000 = 55,000.",
+              "explanation_fr": "90 000 - 35 000 = 55 000."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A risk map plots likelihood against impact.",
+              "question_fr": "Une cartographie des risques croise probabilité et impact.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "That is the basis of TARA.",
+              "explanation_fr": "C'est la base de TARA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch12-l3",
+      "title": "Ethics as a business risk",
+      "title_fr": "L'éthique comme risque d'entreprise",
+      "objective_fr": "Citer les cinq principes du CIMA et classer les menaces.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which one is NOT one of CIMA's five fundamental principles?",
+          "question_fr": "Lequel n'est PAS l'un des cinq principes fondamentaux du CIMA ?",
+          "options": [
+            "Independence",
+            "Integrity",
+            "Objectivity",
+            "Confidentiality"
+          ],
+          "options_fr": [
+            "Indépendance",
+            "Intégrité",
+            "Objectivité",
+            "Confidentialité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The five: integrity, objectivity, professional competence and due care, confidentiality, professional behaviour.",
+          "explanation_fr": "Les cinq : intégrité, objectivité, compétence professionnelle et diligence, confidentialité, comportement professionnel."
+        },
+        {
+          "type": "concept",
+          "title": "The five principles",
+          "title_fr": "Les cinq principes",
+          "body_md": "1. **Integrity**\n2. **Objectivity**\n3. **Professional competence and due care**\n4. **Confidentiality**\n5. **Professional behaviour**\n\nEthical breaches harm **reputation**, so ethics is also a business risk. CIMA uses a **threats-and-safeguards** approach.",
+          "body_fr_md": "1. **Intégrité**\n2. **Objectivité**\n3. **Compétence professionnelle et diligence**\n4. **Confidentialité**\n5. **Comportement professionnel**\n\nLes manquements nuisent à la **réputation** : l'éthique est aussi un risque d'entreprise. Le CIMA applique une approche **menaces et garanties**.",
+          "key_terms": [
+            {
+              "en": "integrity",
+              "fr": "intégrité"
+            },
+            {
+              "en": "due care",
+              "fr": "diligence"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO are CIMA fundamental principles?",
+          "question_fr": "Quels DEUX sont des principes fondamentaux du CIMA ?",
+          "options": [
+            "Confidentiality",
+            "Profit maximisation",
+            "Objectivity",
+            "Independence"
+          ],
+          "options_fr": [
+            "Confidentialité",
+            "Maximisation du profit",
+            "Objectivité",
+            "Indépendance"
+          ],
+          "answer": [
+            0,
+            2
+          ],
+          "explanation_en": "Independence is not on the list.",
+          "explanation_fr": "L'indépendance n'est pas dans la liste."
+        },
+        {
+          "type": "concept",
+          "title": "Threats and safeguards",
+          "title_fr": "Menaces et garanties",
+          "body_md": "Typical **threats**:\n\n- **Self-interest**: a bonus tied to your own figures\n- **Self-review**: checking your own work\n- **Familiarity**: too close to a colleague or client\n- **Intimidation**: pressure from a boss\n- **Advocacy**: promoting a position too strongly\n\n**Safeguards**: policies, training, second review, whistle-blowing, resigning as a last resort.",
+          "body_fr_md": "**Menaces** typiques :\n\n- **Intérêt personnel** : prime liée à vos propres chiffres\n- **Auto-révision** : contrôler son propre travail\n- **Familiarité** : trop proche d'un collègue ou client\n- **Intimidation** : pression d'un supérieur\n- **Plaidoyer** : défendre trop fortement une position\n\n**Garanties** : politiques, formation, seconde revue, alerte interne, démission en dernier recours.",
+          "key_terms": [
+            {
+              "en": "self-interest threat",
+              "fr": "menace d'intérêt personnel"
+            },
+            {
+              "en": "safeguard",
+              "fr": "garantie"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Your bonus depends on the profit figure you prepare. Which threat?",
+          "question_fr": "Votre prime dépend du profit que vous préparez. Quelle menace ?",
+          "options": [
+            "Self-interest",
+            "Intimidation",
+            "Familiarity",
+            "Advocacy"
+          ],
+          "options_fr": [
+            "Intérêt personnel",
+            "Intimidation",
+            "Familiarité",
+            "Plaidoyer"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Personal gain may bias your judgement.",
+          "explanation_fr": "Un gain personnel peut biaiser votre jugement."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Brook Pharma. Your finance director tells you to delay recording a $2m customer return until after the year-end, otherwise 'your position is at risk'.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Brook Pharma. Votre directeur financier vous demande de reporter l'enregistrement d'un retour client de 2 M$ après la clôture, sinon « votre poste est en danger ».",
+          "qtype": "mcq",
+          "question": "Which threat is this, and which principle is at stake?",
+          "question_fr": "Quelle menace et quel principe sont en jeu ?",
+          "options": [
+            "Intimidation; integrity and objectivity",
+            "Familiarity; confidentiality",
+            "Self-review; competence",
+            "Advocacy; professional behaviour only"
+          ],
+          "options_fr": [
+            "Intimidation ; intégrité et objectivité",
+            "Familiarité ; confidentialité",
+            "Auto-révision ; compétence",
+            "Plaidoyer ; comportement professionnel seulement"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Pressure from a superior is intimidation; misstating results breaches integrity and objectivity.",
+          "explanation_fr": "La pression d'un supérieur est de l'intimidation ; fausser les comptes viole intégrité et objectivité."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Five principles: integrity, objectivity, competence and due care, confidentiality, professional behaviour.",
+            "Independence is NOT one of the five.",
+            "Threats: self-interest, self-review, familiarity, intimidation, advocacy.",
+            "Ethical failure damages reputation: it is a business risk."
+          ],
+          "bullets_fr": [
+            "Cinq principes : intégrité, objectivité, compétence et diligence, confidentialité, comportement professionnel.",
+            "L'indépendance n'en fait PAS partie.",
+            "Menaces : intérêt personnel, auto-révision, familiarité, intimidation, plaidoyer.",
+            "Un manquement éthique nuit à la réputation : c'est un risque d'entreprise."
+          ],
+          "trap_fr": "Bonus sur ses propres chiffres = intérêt personnel ; pression du chef = intimidation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is a fundamental principle?",
+              "question_fr": "Lequel est un principe fondamental ?",
+              "options": [
+                "Professional behaviour",
+                "Independence",
+                "Profitability",
+                "Loyalty to the boss"
+              ],
+              "options_fr": [
+                "Comportement professionnel",
+                "Indépendance",
+                "Rentabilité",
+                "Loyauté envers le chef"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It is the fifth principle.",
+              "explanation_fr": "C'est le cinquième principe."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Reviewing your own earlier work is a:",
+              "question_fr": "Revoir son propre travail est une menace d':",
+              "options": [
+                "Self-review threat",
+                "Intimidation threat",
+                "Advocacy threat",
+                "Familiarity threat"
+              ],
+              "options_fr": [
+                "Auto-révision",
+                "Intimidation",
+                "Plaidoyer",
+                "Familiarité"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "You are unlikely to spot your own errors.",
+              "explanation_fr": "Vous repérez mal vos propres erreurs."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "CIMA uses a threats-and-safeguards approach.",
+              "question_fr": "Le CIMA applique une approche menaces et garanties.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Identify threats, then apply safeguards.",
+              "explanation_fr": "On identifie les menaces puis on applique des garanties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-ch12-l4",
+      "title": "Information systems, risks and Big Data",
+      "title_fr": "Systèmes d'information, risques et Big Data",
+      "objective_fr": "Évaluer un projet de système d'information et connaître les 4 V du Big Data.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "When is information worth producing?",
+          "question_fr": "Quand vaut-il la peine de produire une information ?",
+          "options": [
+            "When its value exceeds its cost",
+            "Whenever it is available",
+            "When it is detailed",
+            "When it is frequent"
+          ],
+          "options_fr": [
+            "Quand sa valeur dépasse son coût",
+            "Dès qu'elle est disponible",
+            "Quand elle est détaillée",
+            "Quand elle est fréquente"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Cost-benefit rule: value must exceed cost.",
+          "explanation_fr": "Règle coût-avantage : la valeur doit dépasser le coût."
+        },
+        {
+          "type": "concept",
+          "title": "Costs, benefits and overload",
+          "title_fr": "Coûts, avantages et surcharge",
+          "body_md": "Costs: **initial** (hardware, software, testing, training) and **running**. Also **hidden costs**: morale, disruption, **information overload**.\n\nReporting too often can raise overload and lower the net benefit.\n\nAppraise a project with **payback** (cost ÷ annual net benefit) or **NPV** (PV of benefits - cost).",
+          "body_fr_md": "Coûts : **initiaux** (matériel, logiciel, tests, formation) et de **fonctionnement**. Aussi des **coûts cachés** : moral, perturbation, **surcharge d'information**.\n\nUn reporting trop fréquent peut aggraver la surcharge et réduire le bénéfice net.\n\nÉvaluer un projet par le **délai de récupération** (coût ÷ avantage net annuel) ou la **VAN** (VA des avantages - coût).",
+          "key_terms": [
+            {
+              "en": "information overload",
+              "fr": "surcharge d'information"
+            },
+            {
+              "en": "hidden costs",
+              "fr": "coûts cachés"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "More frequent reporting always increases the net benefit of information.",
+          "question_fr": "Un reporting plus fréquent augmente toujours le bénéfice net de l'information.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Overload can reduce the value.",
+          "explanation_fr": "La surcharge peut réduire la valeur."
+        },
+        {
+          "type": "worked",
+          "title": "IS appraisal: watch",
+          "title_fr": "Évaluation d'un SI : observez",
+          "context_md": "A system costs $120,000 and gives net benefits of $40,000 a year for 5 years. Discount rate 10% (5-year annuity factor 3.791).",
+          "context_fr_md": "Un système coûte 120 000 $ et rapporte 40 000 $ nets par an pendant 5 ans. Taux 10 % (facteur d'annuité 5 ans : 3,791).",
+          "rows": [
+            {
+              "label": "Payback",
+              "label_fr": "Délai de récupération",
+              "formula": "120,000 / 40,000",
+              "value": 3,
+              "unit": "years",
+              "explain_fr": "Coût ÷ avantage annuel net.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PV of benefits",
+              "label_fr": "VA des avantages",
+              "formula": "40,000 x 3.791",
+              "value": 151640,
+              "unit": "$",
+              "explain_fr": "Avantage annuel x facteur.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NPV",
+              "label_fr": "VAN",
+              "formula": "151,640 - 120,000",
+              "value": 31640,
+              "unit": "$",
+              "explain_fr": "Positive : projet acceptable.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "IS appraisal: your turn",
+          "title_fr": "Évaluation d'un SI : à vous",
+          "context_md": "A system costs $90,000 and gives net benefits of $30,000 a year for 4 years. Discount rate 8% (4-year annuity factor 3.312).",
+          "context_fr_md": "Un système coûte 90 000 $ et rapporte 30 000 $ nets par an pendant 4 ans. Taux 8 % (facteur d'annuité 4 ans : 3,312).",
+          "rows": [
+            {
+              "label": "Payback",
+              "label_fr": "Délai de récupération",
+              "formula": "90,000 / 30,000",
+              "value": 3,
+              "unit": "years",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PV of benefits",
+              "label_fr": "VA des avantages",
+              "formula": "30,000 x 3.312",
+              "value": 99360,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NPV",
+              "label_fr": "VAN",
+              "formula": "99,360 - 90,000",
+              "value": 9360,
+              "unit": "$",
+              "explain_fr": "",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "IS risks and Big Data",
+          "title_fr": "Risques des SI et Big Data",
+          "body_md": "**IS risks**: theft, damage, hacking, **viruses** (trojan, worm, trap door, **logic bomb** = triggered by an event, **time bomb** = triggered by a date), input errors, fraud, data protection (GDPR).\n\n**Big Data's 4 Vs**: **Volume** (quantity), **Velocity** (speed), **Variety** (formats), **Veracity** (truth). Benefits: innovation, advantage, productivity. Risks: skills, security, GDPR.",
+          "body_fr_md": "**Risques des SI** : vol, dommages, piratage, **virus** (cheval de Troie, ver, porte dérobée, **bombe logique** = déclenchée par un événement, **bombe à retardement** = déclenchée par une date), erreurs de saisie, fraude, protection des données (RGPD).\n\n**Les 4 V du Big Data** : **Volume** (quantité), **Vélocité** (vitesse), **Variété** (formats), **Véracité** (fiabilité). Avantages : innovation, avantage concurrentiel, productivité. Risques : compétences, sécurité, RGPD.",
+          "key_terms": [
+            {
+              "en": "logic bomb / time bomb",
+              "fr": "bombe logique / à retardement"
+            },
+            {
+              "en": "veracity",
+              "fr": "véracité"
+            }
+          ],
+          "analogy_fr": "Bombe logique : piège qui se déclenche sur un événement (ex. le départ d'un salarié). Bombe à retardement : sur une date."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A virus that activates on a specific date is a:",
+          "question_fr": "Un virus qui s'active à une date précise est une :",
+          "options": [
+            "Time bomb",
+            "Logic bomb",
+            "Trojan",
+            "Worm"
+          ],
+          "options_fr": [
+            "Bombe à retardement",
+            "Bombe logique",
+            "Cheval de Troie",
+            "Ver"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Date trigger = time bomb. Event trigger = logic bomb.",
+          "explanation_fr": "Déclencheur date = bombe à retardement. Événement = bombe logique."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Alba Retail. Big Data tools will analyse millions of till receipts per hour, from tills, web and mobile, with some records known to contain errors.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Alba Retail. Des outils Big Data analyseront des millions de tickets de caisse par heure, issus des caisses, du web et du mobile, avec des erreurs connues dans certains enregistrements.",
+          "qtype": "mcq",
+          "question": "Which V is the main concern about the known errors?",
+          "question_fr": "Quel V concerne surtout les erreurs connues ?",
+          "options": [
+            "Veracity",
+            "Velocity",
+            "Volume",
+            "Variety"
+          ],
+          "options_fr": [
+            "Véracité",
+            "Vélocité",
+            "Volume",
+            "Variété"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Veracity = trustworthiness of the data.",
+          "explanation_fr": "Véracité = fiabilité des données."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Information is worth it only if its value exceeds its cost; beware overload.",
+            "IS payback = cost / annual net benefit; NPV = PV benefits - cost.",
+            "Logic bomb = event; time bomb = date.",
+            "Big Data 4 Vs: volume, velocity, variety, veracity."
+          ],
+          "bullets_fr": [
+            "L'information ne vaut que si sa valeur dépasse son coût ; attention à la surcharge.",
+            "Délai de récupération = coût / avantage net annuel ; VAN = VA des avantages - coût.",
+            "Bombe logique = événement ; bombe à retardement = date.",
+            "4 V du Big Data : volume, vélocité, variété, véracité."
+          ],
+          "trap_fr": "Vélocité = vitesse du flux de données, pas la quantité (volume)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "A system costs $150,000 and yields net benefits of $50,000 a year. What is the payback in years?",
+              "question_fr": "Un système coûte 150 000 $ et rapporte 50 000 $ nets par an. Délai de récupération en années ?",
+              "answer": [
+                3
+              ],
+              "tolerance": 0,
+              "unit": "years",
+              "explanation_en": "150,000 / 50,000 = 3.",
+              "explanation_fr": "150 000 / 50 000 = 3."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Velocity in Big Data refers to:",
+              "question_fr": "La vélocité dans le Big Data désigne :",
+              "options": [
+                "The speed of data flow",
+                "The quantity of data",
+                "The variety of formats",
+                "The accuracy of data"
+              ],
+              "options_fr": [
+                "La vitesse du flux de données",
+                "La quantité de données",
+                "La variété des formats",
+                "L'exactitude des données"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Volume is quantity; velocity is speed.",
+              "explanation_fr": "Le volume est la quantité ; la vélocité est la vitesse."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "GDPR is a data protection issue linked to Big Data risks.",
+              "question_fr": "Le RGPD est un enjeu de protection des données lié aux risques du Big Data.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Big Data raises data protection compliance risk.",
+              "explanation_fr": "Le Big Data accroît le risque de conformité en protection des données."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

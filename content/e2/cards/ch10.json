@@ -1,0 +1,705 @@
+[
+  {
+    "id": "e2-ch10-001",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Breakdown structures",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A project manager starts planning by dividing a complex project into smaller, manageable pieces in a hierarchy, which then become the framework for estimating time and resources.\nWhich tool is this?",
+    "options": [
+      "Work breakdown structure (WBS)",
+      "Cost breakdown structure (CBS)",
+      "Resource histogram",
+      "Gantt chart"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The WBS breaks complex tasks into manageable pieces, sets out logical sequence and is the starting point for estimating time and resources. The CBS is built later from the WBS, work packages and product breakdown to allocate costs.",
+    "explanation_fr": "Le WBS découpe les tâches complexes et sert de point de départ aux estimations. Le CBS vient ensuite pour allouer les coûts.",
+    "trap": "CBS : il se construit à partir du WBS, il n'en est pas le point de départ.",
+    "question_fr": "Un chef de projet commence la planification en découpant un projet complexe en éléments plus petits et gérables, organisés hiérarchiquement, qui servent ensuite de cadre pour estimer délais et ressources.\nDe quel outil s'agit-il ?",
+    "options_fr": [
+      "Structure de découpage du projet (work breakdown structure, WBS)",
+      "Structure de décomposition des coûts (cost breakdown structure, CBS)",
+      "Histogramme des ressources (resource histogram)",
+      "Diagramme de Gantt"
+    ]
+  },
+  {
+    "id": "e2-ch10-002",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Breakdown structures",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which document describes the deliverables against which a project can be measured and also indicates who is responsible and when the work must be delivered?",
+    "options": [
+      "Statement of work (SOW)",
+      "Project quality plan (PQP)",
+      "Product breakdown structure (PBS)",
+      "Risk register"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The statement of work, prepared after the WBS, describes deliverables, responsibility and timing. The work package specifies the work for each WBS element; the PBS lists the products and equipment needed.",
+    "explanation_fr": "Le SOW décrit livrables, responsable et échéance. Le PBS liste les produits et équipements nécessaires.",
+    "trap": "PBS : liste les produits requis, pas les responsabilités.",
+    "question_fr": "Quel document décrit les livrables par rapport auxquels le projet peut être mesuré, et indique aussi qui est responsable et quand le travail doit être livré ?",
+    "options_fr": [
+      "Énoncé de travail (statement of work, SOW)",
+      "Plan qualité du projet (PQP)",
+      "Structure de décomposition des produits (PBS)",
+      "Registre des risques"
+    ]
+  },
+  {
+    "id": "e2-ch10-003",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Breakdown structures",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "The cost breakdown structure (CBS) allocates numbers and costs to each product so that nothing is left out of the project budget.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. The CBS draws on the WBS, work packages, statement of work and product breakdown, plus the capital and revenue costs identified in the cost-benefit analysis, to create the detailed financial plan.",
+    "explanation_fr": "Vrai. Le CBS s'appuie sur le WBS, les lots de travaux, le SOW et le PBS pour constituer le plan financier détaillé.",
+    "question_fr": "La structure de décomposition des coûts (cost breakdown structure, CBS) affecte des quantités et des coûts à chaque produit afin que rien ne soit oublié dans le budget du projet.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "e2-ch10-004",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Project quality plan",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following would normally be included in a project quality plan (PQP)?\nSelect ALL that apply.",
+    "options": [
+      "Testing strategy",
+      "Monitoring and reporting procedures",
+      "Key standards to be used",
+      "Configuration management arrangements",
+      "The detailed network diagram of all activities"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "A PQP covers risk assessment, project overview, requirements, organisation, monitoring and reporting, key stages, standards, testing, procurement and configuration management. The network diagram belongs to time planning.",
+    "explanation_fr": "Le PQP couvre risques, exigences, organisation, suivi, normes, tests, achats, configuration. Le réseau relève de la planification des délais.",
+    "question_fr": "Lesquels des éléments suivants figurent normalement dans un plan qualité de projet (PQP) ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Stratégie de test",
+      "Procédures de suivi et de reporting",
+      "Normes clés à utiliser",
+      "Dispositif de gestion de configuration",
+      "Le diagramme de réseau détaillé de toutes les activités"
+    ]
+  },
+  {
+    "id": "e2-ch10-005",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Network analysis",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "In a network diagram, how is the earliest event time (EET) of a node calculated where several activities lead into it?",
+    "options": [
+      "Working left to right, take the highest of the possible values",
+      "Working left to right, take the lowest of the possible values",
+      "Working right to left, take the lowest of the possible values",
+      "Working right to left, take the highest of the possible values"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "EETs are calculated forwards (left to right) and the highest value is used at a merge, because all preceding activities must be complete. LETs are calculated backwards and the lowest value is used.",
+    "explanation_fr": "EET : calcul vers l'avant, on prend la plus élevée (toutes les activités précédentes doivent être terminées). LET : vers l'arrière, la plus faible.",
+    "trap": "Inverser les règles EET / LET.",
+    "question_fr": "Dans un diagramme de réseau, comment calcule-t-on la date au plus tôt (earliest event time, EET) d'un nœud dans lequel arrivent plusieurs activités ?",
+    "options_fr": [
+      "De gauche à droite, on retient la valeur la plus élevée",
+      "De gauche à droite, on retient la valeur la plus faible",
+      "De droite à gauche, on retient la valeur la plus faible",
+      "De droite à gauche, on retient la valeur la plus élevée"
+    ]
+  },
+  {
+    "id": "e2-ch10-006",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Network analysis",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Two activities lead into node 5. Activity X (9 weeks) starts from a node with an EET of 5 weeks. Activity Y (7 weeks) starts from a node with an EET of 11 weeks.\nWhat is the EET of node 5 (weeks)?",
+    "answer": [
+      18
+    ],
+    "tolerance": 0,
+    "unit": "weeks",
+    "explanation_en": "Via X: 5 + 9 = 14. Via Y: 11 + 7 = 18. At a merge the highest value is used, so EET = 18 weeks.",
+    "explanation_fr": "Par X : 5 + 9 = 14. Par Y : 11 + 7 = 18. On retient la plus élevée : 18 semaines.",
+    "trap": "Prendre la plus faible (14).",
+    "question_fr": "Deux activités arrivent au nœud 5. L'activité X (9 semaines) part d'un nœud dont l'EET est de 5 semaines. L'activité Y (7 semaines) part d'un nœud dont l'EET est de 11 semaines.\nQuelle est l'EET du nœud 5 (semaines) ?"
+  },
+  {
+    "id": "e2-ch10-007",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Network analysis",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "The final node of a network has a latest event time (LET) of 30 weeks. Two activities start from node 7. Activity P (8 weeks) leads to the final node, and activity Q (5 weeks) also leads to the final node.\nWhat is the LET of node 7 (weeks)?",
+    "answer": [
+      22
+    ],
+    "tolerance": 0,
+    "unit": "weeks",
+    "explanation_en": "Via P: 30 - 8 = 22. Via Q: 30 - 5 = 25. At a node with several outgoing activities the LOWEST value is used, so LET = 22 weeks.",
+    "explanation_fr": "Par P : 30 - 8 = 22. Par Q : 30 - 5 = 25. On retient la plus faible : 22 semaines.",
+    "trap": "Prendre la plus élevée (25).",
+    "question_fr": "Le nœud final d'un réseau a une date au plus tard (latest event time, LET) de 30 semaines. Deux activités partent du nœud 7. L'activité P (8 semaines) mène au nœud final, et l'activité Q (5 semaines) y mène aussi.\nQuelle est la LET du nœud 7 (semaines) ?"
+  },
+  {
+    "id": "e2-ch10-008",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Critical path analysis",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A project has the following activities:\n\n| Activity | Duration (weeks) | Preceding activity |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |\n\nWhat is the minimum duration of the project (weeks)?",
+    "answer": [
+      23
+    ],
+    "tolerance": 0,
+    "unit": "weeks",
+    "explanation_en": "Paths: A-B-D-F = 5+7+6+5 = 23; A-B-E-F = 5+7+3+5 = 20; A-C-E-F = 5+4+3+5 = 17. The longest path (critical path) sets the duration: 23 weeks.",
+    "explanation_fr": "Chemins : A-B-D-F = 23 ; A-B-E-F = 20 ; A-C-E-F = 17. Le plus long (chemin critique) fixe la durée : 23 semaines.",
+    "trap": "Additionner toutes les durées (30) au lieu de suivre le chemin le plus long.",
+    "question_fr": "Un projet comporte les activités suivantes :\n\n| Activité | Durée (semaines) | Activité précédente |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |\n\nQuelle est la durée minimale du projet (semaines) ?"
+  },
+  {
+    "id": "e2-ch10-009",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Critical path analysis",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Using the project data below, which activities are on the critical path?\n\n| Activity | Duration (weeks) | Preceding activity |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |",
+    "options": [
+      "A, B, D, F",
+      "A, B, E, F",
+      "A, C, E, F",
+      "A, C, D, F"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A-B-D-F totals 23 weeks, the longest path. A-B-E-F is 20 weeks and A-C-E-F is 17 weeks. Activities on the critical path have zero float. (A-C-D-F is not a valid path, since D follows B only.)",
+    "explanation_fr": "A-B-D-F totalise 23 semaines, le plus long. A-B-E-F = 20 ; A-C-E-F = 17. Les activités critiques ont une marge nulle.",
+    "trap": "Choisir un chemin qui ne respecte pas les antériorités (D suit B uniquement).",
+    "question_fr": "Avec les données de projet ci-dessous, quelles activités se trouvent sur le chemin critique ?\n\n| Activité | Durée (semaines) | Activité précédente |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |",
+    "options_fr": [
+      "A, B, D, F",
+      "A, B, E, F",
+      "A, C, E, F",
+      "A, C, D, F"
+    ]
+  },
+  {
+    "id": "e2-ch10-010",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Float",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Using the project data below, what is the total float of activity C (weeks)?\n\n| Activity | Duration (weeks) | Preceding activity |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |",
+    "answer": [
+      6
+    ],
+    "tolerance": 0,
+    "unit": "weeks",
+    "explanation_en": "C can start at week 5 (after A) at the earliest. It must finish by week 15 at the latest because E must start by week 15 (E finishes at 18 for F to start at 18). Float = latest finish - earliest start - duration = 15 - 5 - 4 = 6 weeks.",
+    "explanation_fr": "C démarre au plus tôt à la semaine 5. Elle doit finir au plus tard à la semaine 15 (E doit démarrer à 15). Marge = 15 - 5 - 4 = 6 semaines.",
+    "trap": "Donner 3 (marge de E) ou oublier de retirer le démarrage au plus tôt (15 - 4 = 11).",
+    "question_fr": "Avec les données de projet ci-dessous, quelle est la marge totale (total float) de l'activité C (semaines) ?\n\n| Activité | Durée (semaines) | Activité précédente |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |"
+  },
+  {
+    "id": "e2-ch10-011",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Float",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Using the project data below, what is the total float of activity E (weeks)?\n\n| Activity | Duration (weeks) | Preceding activity |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |",
+    "answer": [
+      3
+    ],
+    "tolerance": 0,
+    "unit": "weeks",
+    "explanation_en": "E can start at week 12 at the earliest (after B finishes at 12). Its latest finish is week 18 (F starts at 18). Float = 18 - 12 - 3 = 3 weeks. This equals the gap between the critical path (23) and the longest path through E (A-B-E-F = 20).",
+    "explanation_fr": "E démarre au plus tôt à 12. Sa fin au plus tard est 18. Marge = 18 - 12 - 3 = 3 semaines (= 23 - 20, chemin le plus long passant par E).",
+    "trap": "Donner 6, la marge de C.",
+    "question_fr": "Avec les données de projet ci-dessous, quelle est la marge totale de l'activité E (semaines) ?\n\n| Activité | Durée (semaines) | Activité précédente |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |"
+  },
+  {
+    "id": "e2-ch10-012",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Critical path analysis",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Using the project data below, activity D is shortened from 6 weeks to 1 week.\n\n| Activity | Duration (weeks) | Preceding activity |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |\n\nWhat is the new minimum project duration (weeks)?",
+    "answer": [
+      20
+    ],
+    "tolerance": 0,
+    "unit": "weeks",
+    "explanation_en": "With D = 1, A-B-D-F = 5+7+1+5 = 18, but A-B-E-F = 5+7+3+5 = 20 and now becomes the critical path. Duration = 20 weeks, not 18: the saving is limited by the next-longest path.",
+    "explanation_fr": "Avec D = 1 : A-B-D-F = 18, mais A-B-E-F = 20 devient critique. Durée = 20 semaines : le gain est plafonné par le chemin suivant.",
+    "trap": "Soustraire 5 semaines de 23 (18) sans revérifier les autres chemins.",
+    "question_fr": "Avec les données de projet ci-dessous, l'activité D est raccourcie de 6 semaines à 1 semaine.\n\n| Activité | Durée (semaines) | Activité précédente |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |\n\nQuelle est la nouvelle durée minimale du projet (semaines) ?"
+  },
+  {
+    "id": "e2-ch10-013",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Critical path analysis",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In a project network, activity G is on the critical path and is delayed by two weeks. Activity H, which has a float of five weeks, is delayed by two weeks.\nWhat is the effect on the overall project duration?",
+    "options": [
+      "The project is delayed by two weeks",
+      "The project is delayed by four weeks",
+      "The project is delayed by five weeks",
+      "The project is not delayed"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Any delay on the critical path delays the project one-for-one, so G adds two weeks. H's delay is absorbed by its float and has no effect.",
+    "explanation_fr": "Tout retard sur le chemin critique retarde le projet d'autant. Le retard de H est absorbé par sa marge.",
+    "trap": "Additionner les deux retards (4 semaines).",
+    "question_fr": "Dans le réseau d'un projet, l'activité G est sur le chemin critique et prend deux semaines de retard. L'activité H, qui a une marge de cinq semaines, prend deux semaines de retard.\nQuel est l'effet sur la durée globale du projet ?",
+    "options_fr": [
+      "Le projet a deux semaines de retard",
+      "Le projet a quatre semaines de retard",
+      "Le projet a cinq semaines de retard",
+      "Le projet n'est pas retardé"
+    ]
+  },
+  {
+    "id": "e2-ch10-014",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Critical path analysis",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are limitations of critical path analysis?\nSelect ALL that apply.",
+    "options": [
+      "It may be time consuming to produce and monitor for large projects",
+      "It is difficult to use for non-routine projects with high uncertainty",
+      "It can be overly complex for small, short-term projects",
+      "It cannot show which activities have float",
+      "It cannot identify the minimum completion time"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Time-consuming, difficult with high uncertainty and overly complex for small projects are limitations. Identifying float and the minimum completion time are benefits of CPA.",
+    "explanation_fr": "Longue, difficile en forte incertitude, trop complexe pour les petits projets : ce sont des limites. Marges et durée minimale sont des avantages.",
+    "trap": "Cocher les avantages (marges, durée minimale) comme limites.",
+    "question_fr": "Lesquelles des affirmations suivantes sont des limites de l'analyse du chemin critique (CPA) ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Elle peut être longue à établir et suivre pour de grands projets",
+      "Elle est difficile à utiliser pour des projets non routiniers très incertains",
+      "Elle peut être trop complexe pour de petits projets de courte durée",
+      "Elle ne peut pas montrer quelles activités ont une marge",
+      "Elle ne peut pas identifier la durée minimale d'achèvement"
+    ]
+  },
+  {
+    "id": "e2-ch10-015",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Network analysis",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What is a dummy activity in a network diagram?",
+    "options": [
+      "An activity line that consumes no time or resources, used to show dependency or avoid two activities sharing the same nodes",
+      "A low-priority activity that can be dropped from the project",
+      "An activity that is carried out by an outside contractor",
+      "An activity with a very long duration"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Dummy activities take no time or resources. They make the logic clear where parallel activities would otherwise share the same start and end nodes, or where one activity depends on two others.",
+    "explanation_fr": "Les activités fictives ne consomment ni temps ni ressources ; elles clarifient la logique du réseau.",
+    "question_fr": "Qu'est-ce qu'une activité fictive (dummy activity) dans un diagramme de réseau ?",
+    "options_fr": [
+      "Une ligne d'activité qui ne consomme ni temps ni ressources, servant à montrer une dépendance ou à éviter que deux activités partagent les mêmes nœuds",
+      "Une activité de faible priorité pouvant être abandonnée",
+      "Une activité réalisée par un sous-traitant",
+      "Une activité de très longue durée"
+    ]
+  },
+  {
+    "id": "e2-ch10-016",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Gantt charts",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are advantages of a Gantt chart compared with network analysis?\nSelect ALL that apply.",
+    "options": [
+      "Activities are drawn to scale",
+      "Actual durations can be shown alongside budget",
+      "It is easier to visualise the schedule and allocate resources",
+      "It clearly identifies weak links between phases",
+      "It shows the degree of completion of each phase"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Gantt charts are to scale, show planned against actual, and aid visualisation and resource allocation. Limitations: they do not identify weak links between phases and do not show degrees of completion.",
+    "explanation_fr": "Le Gantt est à l'échelle, compare prévu et réel, aide à visualiser. Limites : ne montre ni maillons faibles ni degré d'achèvement.",
+    "trap": "Cocher les limites (maillons faibles, degré d'achèvement) comme avantages.",
+    "question_fr": "Lesquels des éléments suivants sont des avantages d'un diagramme de Gantt par rapport à l'analyse de réseau ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Les activités sont dessinées à l'échelle",
+      "Les durées réelles peuvent être montrées à côté du budget",
+      "La visualisation du planning et l'affectation des ressources sont plus faciles",
+      "Il identifie clairement les maillons faibles entre phases",
+      "Il montre le degré d'achèvement de chaque phase"
+    ]
+  },
+  {
+    "id": "e2-ch10-017",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Milestones and control gates",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "At the end of a major project stage, the steering committee reviews whether pre-defined performance standards have been met and decides whether the project may proceed or must be terminated.\nWhat is this review point called?",
+    "options": [
+      "Control gate",
+      "Dummy activity",
+      "Work package",
+      "Resource histogram"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Control gates are significant milestones that can only be passed if progress meets pre-defined standards; if criteria are not met, the project should not continue without changes to the plan.",
+    "explanation_fr": "Un control gate est un jalon important qui n'est franchi que si les critères sont remplis ; sinon le projet ne continue pas sans révision du plan.",
+    "question_fr": "À la fin d'une étape majeure du projet, le comité de pilotage examine si des normes de performance prédéfinies sont atteintes et décide si le projet peut continuer ou doit être arrêté.\nComment appelle-t-on ce point de revue ?",
+    "options_fr": [
+      "Point de passage de contrôle (control gate)",
+      "Activité fictive",
+      "Lot de travaux (work package)",
+      "Histogramme de ressources"
+    ]
+  },
+  {
+    "id": "e2-ch10-018",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Resource histograms",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "The resource requirement for a project shown on a histogram is: Month 1: 300, Month 2: 450, Month 3: 520, Month 4: 610, Month 5: 380, Month 6: 290 (all $000).\nWhat is the average monthly requirement ($000)?",
+    "answer": [
+      425
+    ],
+    "tolerance": 0,
+    "unit": "$000",
+    "explanation_en": "Total = 300 + 450 + 520 + 610 + 380 + 290 = 2,550. Average = 2,550 / 6 = 425. The peak of 610 in month 4 compared with the average shows where reallocation could smooth the flow.",
+    "explanation_fr": "Total = 2 550 ; moyenne = 2 550 / 6 = 425 k$. Le pic de 610 au mois 4 montre où lisser les ressources.",
+    "trap": "Donner le total (2 550) ou le pic (610).",
+    "question_fr": "L'histogramme des ressources d'un projet indique les besoins suivants, en $000 : mois 1 : 300, mois 2 : 450, mois 3 : 520, mois 4 : 610, mois 5 : 380, mois 6 : 290.\nQuel est le besoin mensuel moyen ($000) ?"
+  },
+  {
+    "id": "e2-ch10-019",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Project management software",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are advantages of using project management software?\nSelect ALL that apply.",
+    "options": [
+      "What-if analysis of different scenarios",
+      "Ability to handle complexity in large projects",
+      "Automatic comparison of actual progress to plan",
+      "Elimination of the need for a project manager",
+      "Guaranteed accuracy of the time estimates entered"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Software supports what-if analysis, complexity, planning, monitoring and reporting. It does not replace project leadership or correct poor estimates fed into it.",
+    "explanation_fr": "Le logiciel permet les simulations, gère la complexité, compare réel et plan, mais ne remplace pas le chef de projet ni ne corrige de mauvaises estimations.",
+    "question_fr": "Lesquels des éléments suivants sont des avantages de l'utilisation d'un logiciel de gestion de projet ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Analyse « et si » de différents scénarios",
+      "Capacité à gérer la complexité des grands projets",
+      "Comparaison automatique de l'avancement réel au plan",
+      "Suppression du besoin d'un chef de projet",
+      "Exactitude garantie des estimations de temps saisies"
+    ]
+  },
+  {
+    "id": "e2-ch10-020",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Risk and uncertainty",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which statement correctly distinguishes risk from uncertainty in project management?",
+    "options": [
+      "Risk can be quantified because the probabilities of outcomes are known; uncertainty cannot",
+      "Uncertainty can be quantified; risk cannot",
+      "Both are quantifiable but only risk can be insured",
+      "Risk concerns time only; uncertainty concerns cost only"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "With risk, outcomes and their probabilities are known; with uncertainty, probabilities cannot be assigned so contingency planning is used instead of control of probability.",
+    "explanation_fr": "Pour le risque, les probabilités sont connues ; pour l'incertitude, non : on recourt à des plans de contingence.",
+    "question_fr": "Quelle affirmation distingue correctement le risque de l'incertitude en gestion de projet ?",
+    "options_fr": [
+      "Le risque est quantifiable car les probabilités des résultats sont connues ; l'incertitude ne l'est pas",
+      "L'incertitude est quantifiable ; le risque ne l'est pas",
+      "Les deux sont quantifiables mais seul le risque est assurable",
+      "Le risque ne concerne que le délai ; l'incertitude que le coût"
+    ]
+  },
+  {
+    "id": "e2-ch10-021",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Managing risk",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A project risk has a high likelihood of occurring but only a low impact on the project if it does.\nUsing the TARA approach, how should it be managed?",
+    "options": [
+      "Reduce",
+      "Accept",
+      "Transfer",
+      "Avoid"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "TARA: Transfer low likelihood / high impact; Avoid high likelihood / high impact; Reduce high likelihood / low impact; Accept low likelihood / low impact.",
+    "explanation_fr": "TARA : transférer (faible probabilité, fort impact), éviter (forte, fort), réduire (forte, faible), accepter (faible, faible).",
+    "trap": "Accept : réservé aux risques à faible probabilité ET faible impact.",
+    "question_fr": "Un risque de projet a une forte probabilité de survenir mais un faible impact s'il se réalise.\nSelon l'approche TARA, comment faut-il le gérer ?",
+    "options_fr": [
+      "Réduire (reduce)",
+      "Accepter (accept)",
+      "Transférer (transfer)",
+      "Éviter (avoid)"
+    ]
+  },
+  {
+    "id": "e2-ch10-022",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Managing risk",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A project risk has a low likelihood of occurring but would have a very high impact. The project manager buys insurance against it.\nWhich response is this?",
+    "options": [
+      "Transfer",
+      "Reduce",
+      "Accept",
+      "Avoid"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Low likelihood and high impact risks are transferred, for example by insuring or subcontracting to a specialist. Avoidance (abandoning the project) is for high likelihood and high impact.",
+    "explanation_fr": "Faible probabilité et fort impact : on transfère (assurance, sous-traitance). L'évitement concerne forte probabilité et fort impact.",
+    "question_fr": "Un risque de projet a une faible probabilité de survenir mais aurait un impact très élevé. Le chef de projet souscrit une assurance.\nQuelle réponse au risque est-ce ?",
+    "options_fr": [
+      "Transférer (transfer)",
+      "Réduire (reduce)",
+      "Accepter (accept)",
+      "Éviter (avoid)"
+    ]
+  },
+  {
+    "id": "e2-ch10-023",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "PERT",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A project activity has an optimistic time of 4 days, a most likely time of 7 days and a pessimistic time of 16 days.\nWhat is the PERT expected time (days)?",
+    "answer": [
+      8
+    ],
+    "tolerance": 0,
+    "unit": "days",
+    "explanation_en": "Expected time = (o + 4m + p) / 6 = (4 + 28 + 16) / 6 = 48 / 6 = 8 days.",
+    "explanation_fr": "Durée espérée = (o + 4m + p) / 6 = (4 + 28 + 16) / 6 = 8 jours.",
+    "trap": "Faire la moyenne simple des trois : (4+7+16)/3 = 9 jours.",
+    "question_fr": "Une activité de projet a une durée optimiste de 4 jours, une durée la plus probable de 7 jours et une durée pessimiste de 16 jours.\nQuelle est la durée espérée selon la méthode PERT (jours) ?"
+  },
+  {
+    "id": "e2-ch10-024",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "PERT",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A project activity has an optimistic time of 2 weeks, a most likely time of 5 weeks and a pessimistic time of 14 weeks.\nUsing PERT, what is the variance of the activity time (weeks squared), where variance = ((p - o) / 6) squared?",
+    "answer": [
+      4
+    ],
+    "tolerance": 0,
+    "unit": "weeks squared",
+    "explanation_en": "Range = 14 - 2 = 12. Standard deviation = 12 / 6 = 2 weeks. Variance = 2 squared = 4. (Expected time = (2 + 20 + 14) / 6 = 6 weeks.)",
+    "explanation_fr": "Étendue = 12 ; écart-type = 12 / 6 = 2 semaines ; variance = 4. (Durée espérée = 6 semaines.)",
+    "trap": "Donner l'écart-type (2) sans l'élever au carré.",
+    "question_fr": "Une activité de projet a une durée optimiste de 2 semaines, une durée la plus probable de 5 semaines et une durée pessimiste de 14 semaines.\nSelon PERT, quelle est la variance de la durée de l'activité (semaines au carré), où variance = ((p - o) / 6) au carré ?"
+  },
+  {
+    "id": "e2-ch10-025",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Time risk techniques",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A project manager adds artificial slack to the estimates of risky activities to protect the completion date.\nWhat is this technique called, and what is its main drawback?",
+    "options": [
+      "Buffering: it builds up slack and may lead to complacency",
+      "Scenario planning: it ignores alternative outcomes",
+      "PERT: it requires three estimates",
+      "Benchmarking: it uses external data"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Buffering pads original estimates. It is simplistic and not encouraged, as it builds slack into the programme and can cause complacency. Scenario planning tests alternative sets of circumstances instead.",
+    "explanation_fr": "Le buffering ajoute du jeu aux estimations ; il est déconseillé car il accumule des marges et favorise la complaisance.",
+    "question_fr": "Un chef de projet ajoute une marge artificielle aux estimations des activités risquées pour protéger la date d'achèvement.\nComment s'appelle cette technique et quel est son principal inconvénient ?",
+    "options_fr": [
+      "Tampon (buffering) : il accumule des marges et peut entraîner de la complaisance",
+      "Planification par scénarios : elle ignore les autres issues",
+      "PERT : il exige trois estimations",
+      "Étalonnage (benchmarking) : il utilise des données externes"
+    ]
+  },
+  {
+    "id": "e2-ch10-026",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Project methodologies",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following best describes PRINCE2?",
+    "options": [
+      "A process-based, tailorable method with a clear structure of roles, plans, controls and documentation",
+      "A set of nine knowledge areas published by the US Project Management Institute",
+      "A software package for drawing network diagrams",
+      "A methodology suitable only for very small projects"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "PRINCE2 is a process-based, scalable approach with defined roles, plans, controls, products, quality, risk and change control. The nine knowledge areas describe PMBOK, which is not strictly a methodology.",
+    "explanation_fr": "PRINCE2 est une approche par processus, modulable. Les neuf domaines de connaissances décrivent le PMBOK.",
+    "trap": "Confondre PRINCE2 et PMBOK (neuf domaines de connaissances).",
+    "question_fr": "Laquelle des propositions suivantes décrit le mieux PRINCE2 ?",
+    "options_fr": [
+      "Une méthode fondée sur les processus, adaptable, avec une structure claire de rôles, plans, contrôles et documentation",
+      "Un ensemble de neuf domaines de connaissances publié par le Project Management Institute américain",
+      "Un logiciel de tracé de diagrammes de réseau",
+      "Une méthodologie réservée aux très petits projets"
+    ]
+  },
+  {
+    "id": "e2-ch10-027",
+    "subject": "E2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Why projects fail",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are recognised reasons why projects fail even where a methodology and software are used?\nSelect ALL that apply.",
+    "options": [
+      "Poor leadership by the project manager",
+      "Emphasis on maintaining the plan rather than managing the project",
+      "Adding people late to a project that is already behind",
+      "Poor or subjective estimates",
+      "Having a detailed work breakdown structure"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Poor leadership, plan-maintenance focus, late staffing (which can make a project later), and poor estimates are listed reasons. A WBS is a planning tool, though work breakdown that does not match how people work can also cause failure.",
+    "explanation_fr": "Mauvais leadership, focalisation sur le plan, renfort tardif et estimations médiocres figurent parmi les causes. Le WBS est un outil, pas une cause d'échec.",
+    "trap": "Penser qu'ajouter du personnel tardivement accélère toujours le projet.",
+    "question_fr": "Lesquelles des raisons suivantes expliquent l'échec de projets même quand une méthodologie et un logiciel sont utilisés ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Mauvais leadership du chef de projet",
+      "Priorité donnée à la tenue du plan plutôt qu'au pilotage du projet",
+      "Ajout tardif de personnes à un projet déjà en retard",
+      "Estimations médiocres ou subjectives",
+      "Disposer d'un WBS détaillé"
+    ]
+  }
+]

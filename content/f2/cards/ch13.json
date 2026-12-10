@@ -1,0 +1,537 @@
+[
+  {
+    "id": "f2-ch13-001",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "On 1 January 20X8 Argo Co paid $450,000 for 30% of the ordinary shares of Bela Co and obtained significant influence. At that date the fair value of Bela's identifiable net assets was $1,200,000.\n\nWhat goodwill is implicit in the carrying amount of the investment in the associate (in $)?",
+    "answer": [
+      90000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Share of net assets = 30% x 1,200,000 = 360,000. Implicit goodwill = 450,000 - 360,000 = 90,000. It is not shown separately: it stays within the investment carrying amount.",
+    "explanation_fr": "Quote-part de l'actif net = 360 000. Goodwill implicite = 450 000 - 360 000 = 90 000, non présenté séparément : il reste dans la valeur de la participation.",
+    "question_fr": "Le 1er janvier 20X8, Argo Co a payé 450 000 $ pour 30 % des actions ordinaires de Bela Co et a obtenu une influence notable. À cette date, la juste valeur des actifs nets identifiables de Bela était de 1 200 000 $.\n\nQuel goodwill est implicite dans la valeur comptable de la participation dans l'entreprise associée (en $) ?",
+    "trap": "Calculer le goodwill sur 100 % de l'actif net ou le présenter séparément."
+  },
+  {
+    "id": "f2-ch13-002",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Continuing the Argo Co / Bela Co data (cost $450,000 for 30%): during the year ended 31 December 20X8 Bela reported a profit after tax of $400,000 and paid dividends of $120,000. There are no impairments or intra-group transactions.\n\nWhat is the carrying amount of the investment in the associate at 31 December 20X8 (in $)?",
+    "answer": [
+      534000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Cost 450,000 + share of profit 30% x 400,000 (120,000) - dividend received 30% x 120,000 (36,000) = 534,000.",
+    "explanation_fr": "Coût 450 000 + quote-part du résultat 120 000 - dividende reçu 36 000 = 534 000.",
+    "question_fr": "Suite des données Argo Co / Bela Co (coût 450 000 $ pour 30 %) : pour l'exercice clos le 31 décembre 20X8, Bela a dégagé un résultat net de 400 000 $ et versé 120 000 $ de dividendes. Pas de dépréciation ni d'opération intragroupe.\n\nQuelle est la valeur comptable de la participation dans l'entreprise associée au 31 décembre 20X8 (en $) ?",
+    "trap": "Déduire la totalité du dividende (120 000) au lieu de la quote-part de 30 %."
+  },
+  {
+    "id": "f2-ch13-003",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Share of profit",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Cygnus Co acquired 25% of Dwyer Co on 1 April 20X9 and has significant influence from that date. Dwyer's profit after tax for the year ended 31 December 20X9 is $500,000, earned evenly.\n\nWhat share of the associate's profit is included in Cygnus's consolidated statement of profit or loss (in $)?",
+    "answer": [
+      93750
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Post-acquisition profit = 500,000 x 9/12 = 375,000. Share = 25% x 375,000 = 93,750, shown as one line after tax.",
+    "explanation_fr": "Résultat post-acquisition = 375 000. Quote-part = 25 % x 375 000 = 93 750, sur une seule ligne après impôt.",
+    "question_fr": "Cygnus Co a acquis 25 % de Dwyer Co le 1er avril 20X9 et exerce une influence notable depuis cette date. Le résultat net de Dwyer pour l'exercice clos le 31 décembre 20X9 est de 500 000 $, réalisé régulièrement.\n\nQuelle quote-part du résultat de l'entreprise associée figure dans le compte de résultat consolidé de Cygnus (en $) ?",
+    "trap": "Prendre 12 mois (125 000)."
+  },
+  {
+    "id": "f2-ch13-004",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Unrealised profit",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Eden Co owns 25% of Fiar Co. During the year Fiar sold goods to Eden for $200,000 at a profit margin of 30% on selling price. At the year end Eden still holds 40% of these goods.\n\nWhat adjustment is made for unrealised profit, being Eden's share (in $)?",
+    "answer": [
+      6000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Profit in goods still held = 200,000 x 40% x 30% = 24,000. Eden's share = 25% x 24,000 = 6,000. Dr Share of profit of associate, Cr Group inventory.",
+    "explanation_fr": "Profit dans les marchandises restantes = 24 000. Quote-part d'Eden = 25 % x 24 000 = 6 000. Dr Quote-part de résultat de l'associée, Cr Stocks du groupe.",
+    "question_fr": "Eden Co détient 25 % de Fiar Co. Dans l'exercice, Fiar a vendu à Eden des marchandises pour 200 000 $ avec une marge de 30 % du prix de vente. À la clôture, Eden détient encore 40 % de ces marchandises.\n\nQuel ajustement de profit non réalisé, correspondant à la quote-part d'Eden, est effectué (en $) ?",
+    "trap": "Éliminer 100 % du profit non réalisé (24 000) : seule la quote-part de l'investisseur est éliminée."
+  },
+  {
+    "id": "f2-ch13-005",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Unrealised profit",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Garo Co owns 35% of Hale Co. Garo sold goods costing $100,000 to Hale for $150,000. At the year end Hale still holds half of these goods.\n\nBy how much is the carrying amount of the investment in the associate reduced for unrealised profit (in $)?",
+    "answer": [
+      8750
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Profit on the sale = 50,000. Half still held = 25,000. Garo's share = 35% x 25,000 = 8,750. Dr Retained earnings (Garo's profit), Cr Investment in associate.",
+    "explanation_fr": "Profit de la vente = 50 000. Moitié restante = 25 000. Quote-part de Garo = 35 % x 25 000 = 8 750. Dr Réserves, Cr Participation dans l'associée.",
+    "question_fr": "Garo Co détient 35 % de Hale Co. Garo a vendu à Hale des marchandises coûtant 100 000 $ pour 150 000 $. À la clôture, Hale détient encore la moitié de ces marchandises.\n\nDe combien la valeur comptable de la participation dans l'associée est-elle réduite au titre du profit non réalisé (en $) ?",
+    "trap": "Éliminer 25 000 ou imputer aux stocks (l'associée détient le stock, pas le groupe)."
+  },
+  {
+    "id": "f2-ch13-006",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Hydra Co paid $600,000 for 40% of Ibis Co. At the year end: Hydra's share of Ibis's post-acquisition profit is $160,000; Hydra received dividends of $50,000; the unrealised profit adjustment on goods Hydra sold to Ibis is $12,000; the investment is impaired by $30,000.\n\nWhat is the carrying amount of the investment in Ibis at the year end (in $)?",
+    "answer": [
+      668000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "600,000 + 160,000 - 50,000 dividends - 12,000 unrealised profit - 30,000 impairment = 668,000.",
+    "explanation_fr": "600 000 + 160 000 - 50 000 - 12 000 - 30 000 = 668 000.",
+    "question_fr": "Hydra Co a payé 600 000 $ pour 40 % d'Ibis Co. À la clôture : la quote-part d'Hydra dans le résultat post-acquisition d'Ibis est de 160 000 $ ; Hydra a reçu 50 000 $ de dividendes ; l'ajustement de profit non réalisé sur des marchandises vendues par Hydra à Ibis est de 12 000 $ ; la participation est dépréciée de 30 000 $.\n\nQuelle est la valeur comptable de la participation dans Ibis à la clôture (en $) ?",
+    "trap": "Ajouter les dividendes à la participation (ils la réduisent)."
+  },
+  {
+    "id": "f2-ch13-007",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Share of profit",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Jove Co owns 30% of Kite Co. Kite's profit after tax for the year is $300,000. Goods sold by Kite to Jove contain unrealised profit of $24,000 (total) in Jove's closing inventory. The investment suffered an impairment loss of $10,000 in the year.\n\nWhat single-line 'share of profit of associate' is reported in the consolidated statement of profit or loss (in $)?",
+    "answer": [
+      72800
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "30% x 300,000 = 90,000. Less Jove's share of unrealised profit 30% x 24,000 = 7,200. Less impairment 10,000. Share of profit = 72,800.",
+    "explanation_fr": "30 % x 300 000 = 90 000. Moins quote-part du PUP 30 % x 24 000 = 7 200. Moins dépréciation 10 000. Total = 72 800.",
+    "question_fr": "Jove Co détient 30 % de Kite Co. Le résultat net de Kite est de 300 000 $. Les marchandises vendues par Kite à Jove contiennent 24 000 $ (total) de profit non réalisé dans les stocks de clôture de Jove. La participation a subi une dépréciation de 10 000 $ sur l'exercice.\n\nQuelle « quote-part du résultat de l'entreprise associée » est présentée sur une seule ligne du compte de résultat consolidé (en $) ?",
+    "trap": "Retrancher 100 % du PUP (24 000) au lieu de la quote-part de 30 %."
+  },
+  {
+    "id": "f2-ch13-008",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Joint operations",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Lux Co and Mon Co have a joint arrangement structured as a joint operation. Lux is entitled to 40% of the assets and bears 40% of the expenses. For the year the arrangement had revenue of $500,000 and expenses of $380,000.\n\nWhat expenses does Lux recognise in respect of the arrangement (in $)?",
+    "answer": [
+      152000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "In a joint operation each party recognises its own share of assets, liabilities, revenue and expenses line by line: 40% x 380,000 = 152,000 (and revenue 40% x 500,000 = 200,000).",
+    "explanation_fr": "Dans une activité conjointe, chaque partie comptabilise sa quote-part des actifs, passifs, produits et charges : 40 % x 380 000 = 152 000 (produits 200 000).",
+    "question_fr": "Lux Co et Mon Co ont un accord conjoint structuré en activité conjointe (joint operation). Lux a droit à 40 % des actifs et supporte 40 % des charges. Sur l'exercice, l'accord a généré 500 000 $ de produits et 380 000 $ de charges.\n\nQuelles charges Lux comptabilise-t-elle au titre de l'accord (en $) ?",
+    "trap": "Appliquer la mise en équivalence à une activité conjointe."
+  },
+  {
+    "id": "f2-ch13-009",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Joint ventures",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Nero Co paid $500,000 for a 50% interest in a joint venture (a separate vehicle giving Nero rights to net assets). In the first year the joint venture made a profit after tax of $240,000 and paid dividends of $60,000.\n\nWhat is the carrying amount of Nero's investment at the end of the first year (in $)?",
+    "answer": [
+      590000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Equity method: 500,000 + 50% x 240,000 (120,000) - 50% x 60,000 (30,000) = 590,000.",
+    "explanation_fr": "Mise en équivalence : 500 000 + 120 000 - 30 000 = 590 000.",
+    "question_fr": "Nero Co a payé 500 000 $ pour 50 % d'une coentreprise (joint venture), véhicule distinct lui donnant des droits sur l'actif net. La première année, la coentreprise a réalisé un résultat net de 240 000 $ et versé 60 000 $ de dividendes.\n\nQuelle est la valeur comptable de la participation de Nero à la fin de la première année (en $) ?",
+    "trap": "Intégrer la coentreprise ligne à ligne ou oublier de déduire le dividende reçu."
+  },
+  {
+    "id": "f2-ch13-010",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Significant influence",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Above what percentage of voting power is significant influence presumed under IAS 28, in the absence of evidence to the contrary?",
+    "options": [
+      "20%",
+      "10%",
+      "30%",
+      "50%"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "20 %",
+      "10 %",
+      "30 %",
+      "50 %"
+    ],
+    "explanation_en": "Holding 20% or more of the voting power presumes significant influence; below 20% it is presumed not to exist. Above 50% control is usually presumed.",
+    "explanation_fr": "Détenir 20 % ou plus des droits de vote fait présumer l'influence notable ; en dessous, la présomption inverse. Au-delà de 50 %, le contrôle est généralement présumé.",
+    "question_fr": "À partir de quel pourcentage de droits de vote l'influence notable est-elle présumée selon IAS 28, sauf preuve contraire ?"
+  },
+  {
+    "id": "f2-ch13-011",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "How is an associate presented in the consolidated statement of financial position?",
+    "options": [
+      "With its assets and liabilities added line by line",
+      "At the parent's cost, unchanged",
+      "At fair value through profit or loss",
+      "As a single line, 'investment in associate', within non-current assets"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Avec ses actifs et passifs additionnés ligne à ligne",
+      "Au coût d'acquisition de la mère, sans modification",
+      "À la juste valeur par le résultat",
+      "Sur une seule ligne, « participation dans une entreprise associée », en actifs non courants"
+    ],
+    "explanation_en": "The equity method is a one-line consolidation: cost adjusted for the investor's share of post-acquisition changes in net assets.",
+    "explanation_fr": "La mise en équivalence est une consolidation sur une ligne : coût ajusté de la quote-part des variations de l'actif net post-acquisition.",
+    "question_fr": "Comment une entreprise associée est-elle présentée à l'état consolidé de la situation financière ?",
+    "trap": "Consolider ligne à ligne (réservé aux filiales)."
+  },
+  {
+    "id": "f2-ch13-012",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Dividends",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A parent receives a dividend from an associate. How is this reflected in the consolidated accounts?",
+    "options": [
+      "It is recognised as dividend income in profit or loss",
+      "It increases the investment in associate",
+      "It reduces the carrying amount of the investment and is not recognised as income",
+      "It is recognised in other comprehensive income"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Il est comptabilisé en produit de dividendes au résultat",
+      "Il augmente la participation",
+      "Il réduit la valeur comptable de la participation et n'est pas comptabilisé en produit",
+      "Il est comptabilisé en OCI"
+    ],
+    "explanation_en": "Profit share is already recognised as earned. The dividend is only a receipt of that profit, so Dr Cash, Cr Investment in associate.",
+    "explanation_fr": "La quote-part de résultat est déjà comptabilisée. Le dividende n'en est que l'encaissement : Dr Trésorerie, Cr Participation.",
+    "question_fr": "Une mère reçoit un dividende d'une entreprise associée. Comment est-il reflété dans les comptes consolidés ?"
+  },
+  {
+    "id": "f2-ch13-013",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Joint arrangements",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which feature indicates that a joint arrangement is a joint operation rather than a joint venture?",
+    "options": [
+      "The arrangement is conducted through a separate legal entity with no further rights",
+      "The parties have rights to the assets and obligations for the liabilities of the arrangement",
+      "The parties have rights only to the net assets",
+      "One party has the final say on decisions"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "L'accord est conduit via une entité juridique distincte sans autre droit",
+      "Les parties ont des droits sur les actifs et des obligations au titre des passifs de l'accord",
+      "Les parties n'ont de droits que sur l'actif net",
+      "Une partie a le dernier mot sur les décisions"
+    ],
+    "explanation_en": "Classification depends on rights and obligations, not just legal form. Rights to net assets means a joint venture (equity method). Rights to assets and obligations for liabilities means a joint operation.",
+    "explanation_fr": "Le classement dépend des droits et obligations, pas seulement de la forme juridique. Droits sur l'actif net : coentreprise (mise en équivalence). Droits sur les actifs et obligations sur les passifs : activité conjointe.",
+    "question_fr": "Quelle caractéristique indique qu'un accord conjoint est une activité conjointe plutôt qu'une coentreprise ?",
+    "trap": "Conclure d'après la forme juridique seule."
+  },
+  {
+    "id": "f2-ch13-014",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Joint control",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What defines joint control under IFRS 11?",
+    "options": [
+      "Contractually agreed sharing of control, with decisions on relevant activities requiring unanimous consent",
+      "Holding exactly 50% of the voting rights",
+      "Each party holding at least 20% of the shares",
+      "A majority vote among the parties"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Un partage contractuel du contrôle, les décisions sur les activités pertinentes exigeant l'unanimité",
+      "Détenir exactement 50 % des droits de vote",
+      "Chaque partie détenant au moins 20 % des actions",
+      "Une décision à la majorité entre les parties"
+    ],
+    "explanation_en": "Joint control needs unanimous consent of the parties sharing control. A percentage alone is not the test.",
+    "explanation_fr": "Le contrôle conjoint exige le consentement unanime des parties qui partagent le contrôle. Un pourcentage seul n'est pas le critère.",
+    "question_fr": "Qu'est-ce qui définit le contrôle conjoint selon IFRS 11 ?"
+  },
+  {
+    "id": "f2-ch13-015",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "An associate has made losses and the investor's share of those losses exceeds the carrying amount of its investment. What does the investor do?",
+    "options": [
+      "Continues recognising losses, creating a negative investment",
+      "Recognises the excess losses as an expense in profit or loss, outside the equity method",
+      "Reverses previously recognised profits",
+      "Stops recognising further losses once the investment is reduced to nil, unless it has obligations to fund the associate"
+    ],
+    "answer": [
+      3
+    ],
+    "options_fr": [
+      "Continue de constater les pertes, créant une participation négative",
+      "Comptabilise l'excédent en charge hors mise en équivalence",
+      "Reprend les profits précédemment constatés",
+      "Cesse de constater des pertes une fois la participation ramenée à zéro, sauf obligation de financer l'associée"
+    ],
+    "explanation_en": "Under IAS 28 the carrying amount cannot go below zero unless the investor has a legal or constructive obligation or has made payments on behalf of the associate.",
+    "explanation_fr": "Selon IAS 28 la valeur ne devient pas négative sauf obligation légale ou implicite ou paiements pour le compte de l'associée.",
+    "question_fr": "Une entreprise associée a subi des pertes et la quote-part de l'investisseur dépasse la valeur comptable de sa participation. Que fait l'investisseur ?"
+  },
+  {
+    "id": "f2-ch13-016",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Impairment",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "How is impairment of an investment in an associate tested under IAS 28?",
+    "options": [
+      "Only the implicit goodwill is tested, annually",
+      "The investment is tested annually, whatever the indicators",
+      "The whole carrying amount (including implicit goodwill) is tested as a single asset under IAS 36 when there is an indication of impairment",
+      "Impairment is not tested under the equity method"
+    ],
+    "answer": [
+      2
+    ],
+    "options_fr": [
+      "Seul le goodwill implicite est testé, chaque année",
+      "La participation est testée chaque année quels que soient les indices",
+      "La valeur comptable entière (y compris le goodwill implicite) est testée comme un seul actif selon IAS 36 en cas d'indice de dépréciation",
+      "Aucun test sous la mise en équivalence"
+    ],
+    "explanation_en": "Goodwill inside an equity-accounted investment is not recognised separately, so it is not tested separately; the entire investment is tested on indication, and a loss can be reversed.",
+    "explanation_fr": "Le goodwill inclus n'est pas isolé, donc pas testé séparément ; l'ensemble est testé en cas d'indice, et la perte peut être reprise.",
+    "question_fr": "Comment la dépréciation d'une participation dans une entreprise associée est-elle testée selon IAS 28 ?"
+  },
+  {
+    "id": "f2-ch13-017",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Associates versus investments",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A parent holds 15% of a company's shares with no board representation or other influence. How is the holding classified?",
+    "options": [
+      "An associate under IAS 28",
+      "A financial asset under IFRS 9",
+      "A subsidiary under IFRS 10",
+      "A joint venture under IFRS 11"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Une entreprise associée selon IAS 28",
+      "Un actif financier selon IFRS 9",
+      "Une filiale selon IFRS 10",
+      "Une coentreprise selon IFRS 11"
+    ],
+    "explanation_en": "Without significant influence (below 20% and no other indicators) the holding is a financial asset at fair value under IFRS 9.",
+    "explanation_fr": "Sans influence notable (moins de 20 % et aucun autre indice), la participation est un actif financier à la juste valeur (IFRS 9).",
+    "question_fr": "Une mère détient 15 % des actions d'une société, sans siège au conseil ni autre influence. Comment cette participation est-elle classée ?"
+  },
+  {
+    "id": "f2-ch13-018",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Significant influence",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are indicators of significant influence under IAS 28? Select ALL that apply.",
+    "options": [
+      "Representation on the board of directors",
+      "Material transactions between the investor and the investee",
+      "Provision of essential technical information",
+      "Holding 8% of the voting rights with no other involvement"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Représentation au conseil d'administration",
+      "Opérations significatives entre l'investisseur et l'entité détenue",
+      "Fourniture d'informations techniques essentielles",
+      "Détenir 8 % des droits de vote sans autre implication"
+    ],
+    "explanation_en": "Board representation, participation in policy decisions, material transactions, interchange of managers and technical dependency all point to significant influence. A small passive holding does not.",
+    "explanation_fr": "Représentation au conseil, participation aux décisions, opérations significatives, échange de dirigeants et dépendance technique indiquent une influence notable. Une petite participation passive non.",
+    "question_fr": "Lesquels des éléments suivants sont des indicateurs d'influence notable selon IAS 28 ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch13-019",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "Which of the following are adjustments made in the carrying amount of an investment in an associate? Select ALL that apply.",
+    "options": [
+      "Share of the associate's post-acquisition profit",
+      "Dividends received from the associate",
+      "Share of unrealised profit when the investor sells goods to the associate",
+      "Adding the associate's receivables line by line"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "options_fr": [
+      "Quote-part du résultat post-acquisition de l'associée",
+      "Dividendes reçus de l'associée",
+      "Quote-part du profit non réalisé lorsque l'investisseur vend à l'associée",
+      "Ajout des créances de l'associée ligne à ligne"
+    ],
+    "explanation_en": "The equity method adjusts cost for post-acquisition profit, dividends, URP and impairment. Line-by-line addition is full consolidation, not used for associates.",
+    "explanation_fr": "La mise en équivalence ajuste le coût du résultat post-acquisition, des dividendes, du PUP et des dépréciations. L'addition ligne à ligne est la consolidation intégrale.",
+    "question_fr": "Lesquels des éléments suivants sont des ajustements de la valeur comptable d'une participation dans une entreprise associée ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch13-020",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Joint arrangements",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are correct about accounting for joint arrangements? Select ALL that apply.",
+    "options": [
+      "A joint venturer uses the equity method for its interest in a joint venture",
+      "A joint operator recognises its share of the assets, liabilities, revenue and expenses",
+      "A joint venture is always consolidated line by line",
+      "A joint arrangement needs unanimous consent on relevant activities"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "options_fr": [
+      "Un coentrepreneur applique la mise en équivalence à sa participation dans une coentreprise",
+      "Un coparticipant comptabilise sa quote-part des actifs, passifs, produits et charges",
+      "Une coentreprise est toujours consolidée ligne à ligne",
+      "Un accord conjoint exige l'unanimité sur les activités pertinentes"
+    ],
+    "explanation_en": "Joint ventures: equity method. Joint operations: own share of each line. Both rest on joint control (unanimous consent).",
+    "explanation_fr": "Coentreprise : mise en équivalence. Activité conjointe : quote-part de chaque ligne. Les deux reposent sur le contrôle conjoint.",
+    "question_fr": "Lesquelles des affirmations suivantes sur la comptabilisation des accords conjoints sont correctes ? Sélectionnez TOUTES les réponses applicables."
+  },
+  {
+    "id": "f2-ch13-021",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "An associate's individual assets and liabilities are added line by line to those of the group.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "Associates are equity accounted: one line in the statement of financial position and one line in profit or loss. Line-by-line consolidation is for subsidiaries.",
+    "explanation_fr": "Les associées sont mises en équivalence : une ligne au bilan, une au résultat. La consolidation ligne à ligne vaut pour les filiales.",
+    "question_fr": "Les actifs et passifs individuels d'une entreprise associée sont additionnés ligne à ligne à ceux du groupe."
+  },
+  {
+    "id": "f2-ch13-022",
+    "subject": "F2",
+    "chapter": 13,
+    "section": "C",
+    "topic": "Equity method",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Significant influence is presumed when the investor holds 20% or more of the voting power, but can be rebutted by evidence.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ],
+    "explanation_en": "20% is a rebuttable presumption. Evidence such as no board seat and a contractual block may rebut it; conversely, influence can exist below 20%.",
+    "explanation_fr": "20 % est une présomption réfutable. Inversement, une influence peut exister sous 20 %.",
+    "question_fr": "L'influence notable est présumée lorsque l'investisseur détient 20 % ou plus des droits de vote, mais la présomption peut être renversée par des éléments probants."
+  }
+]

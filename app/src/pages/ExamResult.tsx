@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { CARD_BY_ID } from '../content/load'
-import { P2_SECTION_LABELS, SECTIONS, type Card, type QuestionLang } from '../content/types'
+import { ALL_SECTIONS, type Card, type QuestionLang } from '../content/types'
+import { sectionLabel } from '../lib/subjects'
 import { checkAnswer, type Response } from '../lib/scoring'
 import { PASS_SCALED, TARGET_RATIO, estimateScaled } from '../lib/exam'
 import { loadExamDetail, useData, useSettings } from '../state/store'
@@ -31,7 +32,7 @@ export default function ExamResult() {
 
   return (
     <div className="space-y-5">
-      <PageHeader back="/examen" title="Résultat" subtitle={new Date(exam.created_at).toLocaleString('fr-FR')} />
+      <PageHeader back="/examen" title="Résultat" subtitle={`${exam.subject} · ${new Date(exam.created_at).toLocaleString('fr-FR')}`} />
       <Panel className="text-center">
         <p className={`text-5xl font-black tabular-nums ${pass ? 'text-ok' : 'text-bad'}`}>{Math.round(pct * 100)}%</p>
         <p className="mt-1 font-semibold">
@@ -53,14 +54,14 @@ export default function ExamResult() {
       <Panel>
         <h2 className="mb-4 font-semibold">Score par section</h2>
         <ul className="space-y-4">
-          {SECTIONS.filter((s) => exam.by_section[s]).map((s) => {
+          {ALL_SECTIONS.filter((s) => exam.by_section[s]).map((s) => {
             const sc = exam.by_section[s]
             const r = sc.total ? sc.correct / sc.total : 0
             return (
               <li key={s}>
                 <div className="mb-1.5 flex items-baseline justify-between gap-2 text-sm">
                   <span>
-                    <strong>{s}</strong> <span className="text-muted">{P2_SECTION_LABELS[s]}</span>
+                    <strong>{s}</strong> <span className="text-muted">{sectionLabel(exam.subject, s)}</span>
                   </span>
                   <span className="shrink-0 font-semibold tabular-nums">
                     {sc.correct}/{sc.total} · {r >= TARGET_RATIO ? 'proficient' : 'not proficient'}
