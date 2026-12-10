@@ -1,0 +1,532 @@
+[
+  {
+    "id": "p2-ch09-001",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Flexed budgets",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Budget for 10,000 units of Division F:\n\n| Cost | $ |\n|---|---|\n| Direct materials (variable) | 40,000 |\n| Direct labour (variable) | 60,000 |\n| Production overheads (semi-variable) | 50,000 |\n| Administration (fixed) | 20,000 |\n| Total | 170,000 |\n\nAt 8,000 units, production overheads were forecast at $44,000. Actual output was 9,000 units.\nWhat is the total flexed budget cost for 9,000 units ($)?",
+    "answer": [
+      157000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Materials 4 × 9,000 = 36,000; labour 6 × 9,000 = 54,000. Overheads: variable rate = 6,000 / 2,000 = $3 per unit, fixed = 50,000 – 30,000 = 20,000, so 20,000 + 27,000 = 47,000. Admin 20,000. Total = $157,000.",
+    "explanation_fr": "Matières 36 000 ; main-d'œuvre 54 000 ; frais : 3 $/u variable + 20 000 fixes = 47 000 ; administration 20 000. Total = 157 000 $.",
+    "trap": "Flexer tous les coûts à 90 % (153 000 $) : les frais fixes ne varient pas."
+  },
+  {
+    "id": "p2-ch09-002",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Flexed budgets",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Budget for 10,000 units of Division F:\n\n| Cost | $ |\n|---|---|\n| Direct materials (variable) | 40,000 |\n| Direct labour (variable) | 60,000 |\n| Production overheads (semi-variable) | 50,000 |\n| Administration (fixed) | 20,000 |\n| Total | 170,000 |\n\nAt 8,000 units, production overheads were forecast at $44,000. Actual output was 9,000 units.\nActual total cost was $161,500. What is the total cost variance when performance is properly measured against the flexed budget?",
+    "options": [
+      "$4,500 adverse",
+      "$8,500 favourable",
+      "$4,500 favourable",
+      "$13,000 adverse"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Flexed budget = $157,000 (see variable/fixed split). Actual $161,500 exceeds it by $4,500, an adverse variance. Comparing with the fixed budget ($170,000) gives a misleading $8,500 favourable variance.",
+    "explanation_fr": "Budget flexé = 157 000 $ ; réel 161 500 $ → écart défavorable de 4 500 $. Le budget fixe (170 000 $) donnerait un faux écart favorable de 8 500 $.",
+    "trap": "8 500 $ favorable = comparaison avec le budget fixe : on oublie que l'activité a baissé."
+  },
+  {
+    "id": "p2-ch09-003",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Flexed budgets",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A department's overheads were $33,600 at 6,000 units and $46,000 at 10,000 units. Cost behaviour is linear in this range.\nWhat is the flexed overhead allowance for 8,500 units ($)?",
+    "answer": [
+      41350
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "High-low: variable cost = (46,000 – 33,600) / (10,000 – 6,000) = $3.10 per unit. Fixed = 46,000 – 31,000 = $15,000. At 8,500: 15,000 + 3.10 × 8,500 = $41,350.",
+    "explanation_fr": "Méthode des extrêmes : variable = 12 400 / 4 000 = 3,10 $/u ; fixe = 15 000 $. À 8 500 u : 15 000 + 26 350 = 41 350 $.",
+    "trap": "Proportionnaliser tout le coût : 46 000 × 0,85 = 39 100 $."
+  },
+  {
+    "id": "p2-ch09-004",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Flexed budgets",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A fixed (original) budget is more useful than a flexible budget for control, because it does not change when activity changes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. A fixed budget is mainly a planning tool. For control, actual results should be compared with a budget flexed to the actual activity level, so that like is compared with like.",
+    "explanation_fr": "Faux. Le budget fixe sert surtout à planifier. Pour contrôler, on compare le réel au budget flexé au niveau d'activité réel."
+  },
+  {
+    "id": "p2-ch09-005",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Controllable costs",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which cost is most likely to be controllable by a factory production manager?",
+    "options": [
+      "Raw material usage in production",
+      "Share of group head-office rent",
+      "Corporate insurance premium set by head office",
+      "Group audit fee"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Material usage results from production decisions within the manager's authority. Apportioned head-office costs and centrally negotiated contracts are outside his or her control.",
+    "explanation_fr": "La consommation de matières dépend des décisions de production du manager. Les frais de siège répartis et contrats centraux lui échappent."
+  },
+  {
+    "id": "p2-ch09-006",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Shortcomings of financial measures",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are shortcomings of relying only on financial performance indicators?\nSelect ALL that apply.",
+    "options": [
+      "They report what has already happened (backward-looking)",
+      "They give little indication of future performance",
+      "They can be manipulated through accounting policy choices",
+      "They may encourage short-term decisions",
+      "They cannot be expressed in monetary terms"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Financial indicators are historical, say little about the future, are open to manipulation and can drive short-termism. Being monetary is their nature, not a weakness.",
+    "explanation_fr": "Les indicateurs financiers sont rétrospectifs, peu prédictifs, manipulables et poussent au court-termisme. Être monétaires est leur nature, pas un défaut.",
+    "trap": "Cocher 'non exprimables en monnaie' : cela décrit les indicateurs non financiers."
+  },
+  {
+    "id": "p2-ch09-007",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Non-financial performance indicators",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which is the main advantage of non-financial performance indicators (NFPIs) over financial measures?",
+    "options": [
+      "They are often more timely and give an early signal of future performance",
+      "They are always objective and quantitative",
+      "They require no data collection",
+      "They replace the need for budgets"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "NFPIs such as customer satisfaction or staff turnover can be reported quickly and are forward-looking: they point to future results before profit is affected. Some are qualitative and need surveys.",
+    "explanation_fr": "Les indicateurs non financiers sont plus rapides et prospectifs : ils annoncent les résultats futurs avant l'impact sur le profit. Certains sont qualitatifs.",
+    "trap": "'Toujours objectifs' : beaucoup reposent sur des enquêtes, donc sur un jugement."
+  },
+  {
+    "id": "p2-ch09-008",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Non-financial performance indicators",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A hotel chain cut costs by replacing experienced reception staff with short-term temporary workers. ROCE rose this year.\nWhich NFPI would best warn of future damage to performance?",
+    "options": [
+      "Staff turnover and customer satisfaction scores",
+      "Gross profit margin",
+      "Asset turnover",
+      "Current ratio"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Higher staff turnover and falling satisfaction show a decline in service quality that current ROCE does not capture; the financial impact comes later.",
+    "explanation_fr": "Rotation du personnel et satisfaction client révèlent la baisse de qualité de service que le ROCE actuel ne montre pas ; l'impact financier viendra plus tard."
+  },
+  {
+    "id": "p2-ch09-009",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Value for money (3Es)",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A city council compares the price it paid per tonne of road salt with the budgeted price for the same grade.\nWhich of the 3Es does this measure?",
+    "options": [
+      "Economy",
+      "Efficiency",
+      "Effectiveness",
+      "Equity"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Economy concerns inputs: obtaining resources of the required quality at the lowest cost.",
+    "explanation_fr": "L'économie porte sur les intrants : acheter les ressources de qualité requise au moindre coût.",
+    "trap": "Efficience = rapport sorties / entrées, pas le prix des intrants."
+  },
+  {
+    "id": "p2-ch09-010",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Value for money (3Es)",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A public clinic measures the number of patients seen per nurse per day.\nWhich of the 3Es does this measure?",
+    "options": [
+      "Efficiency",
+      "Economy",
+      "Effectiveness",
+      "Externality"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Efficiency links outputs (patients seen) to inputs (nurse time): maximum output from the resources used.",
+    "explanation_fr": "L'efficience relie les sorties (patients vus) aux entrées (temps infirmier).",
+    "trap": "Effectiveness : il faudrait mesurer l'atteinte d'un objectif (ex. taux de guérison, délai d'attente cible)."
+  },
+  {
+    "id": "p2-ch09-011",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Value for money (3Es)",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A government-funded training college reports the percentage of graduates in employment six months after finishing, compared with its target of 80%.\nWhich of the 3Es does this measure?",
+    "options": [
+      "Effectiveness",
+      "Efficiency",
+      "Economy",
+      "Equity"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Effectiveness links outputs with objectives: it shows to what extent the college achieves its aim of getting students into work.",
+    "explanation_fr": "L'efficacité relie les résultats aux objectifs : dans quelle mesure l'école atteint son but d'insertion professionnelle."
+  },
+  {
+    "id": "p2-ch09-012",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Value for money (3Es)",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following actions by a charity are consistent with improving value for money?\nSelect ALL that apply.",
+    "options": [
+      "Buying the same quality of blankets from a cheaper supplier",
+      "Serving more meals with the same volunteers and budget",
+      "Better meeting its housing objectives at the same cost",
+      "Cutting costs by lowering service below the level its objectives require",
+      "Spending all of this year's grant so next year's grant is not reduced"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "The first three improve economy, efficiency and effectiveness respectively. Cutting quality below objectives harms effectiveness, and spending to protect a budget wastes resources.",
+    "explanation_fr": "Les trois premiers améliorent économie, efficience et efficacité. Baisser la qualité sous les objectifs nuit à l'efficacité ; dépenser pour protéger le budget est du gaspillage.",
+    "trap": "Réduire les coûts au détriment des objectifs : économie apparente, mais efficacité dégradée."
+  },
+  {
+    "id": "p2-ch09-013",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Not-for-profit organisations",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A key difficulty in assessing not-for-profit organisations is that their outputs are often hard to measure in monetary terms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. Objectives are varied and outputs (e.g. education, health) are rarely valued in money, so measures such as ROCE are often inappropriate.",
+    "explanation_fr": "Vrai. Les objectifs sont variés et les résultats (éducation, santé) rarement valorisables en argent : le ROCE est souvent inadapté."
+  },
+  {
+    "id": "p2-ch09-014",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Benchmarking",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A pizza delivery chain compares its order-handling process with that of an online bookseller, which is not a competitor.\nWhich type of benchmarking is this?",
+    "options": [
+      "Functional benchmarking",
+      "Competitive benchmarking",
+      "Internal benchmarking",
+      "Customer benchmarking"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Functional benchmarking compares a similar function (here, order handling) with an organisation outside the industry that is not a direct competitor.",
+    "explanation_fr": "Benchmarking fonctionnel : comparaison d'une même fonction (traitement des commandes) avec une entreprise non concurrente.",
+    "trap": "Competitive : exigerait un concurrent direct."
+  },
+  {
+    "id": "p2-ch09-015",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Benchmarking",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An electronics manufacturer buys a rival's new tablet and dismantles it to study its design and costs.\nWhich type of benchmarking does this illustrate?",
+    "options": [
+      "Competitive benchmarking (reverse engineering)",
+      "Internal benchmarking",
+      "Functional benchmarking",
+      "Strategic benchmarking"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Dismantling a competitor's product to learn from it is reverse engineering, a form of competitive benchmarking.",
+    "explanation_fr": "Démonter le produit d'un concurrent (rétro-ingénierie) relève du benchmarking concurrentiel."
+  },
+  {
+    "id": "p2-ch09-016",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Benchmarking",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Several regional bus operators agree that their trade association will collect their performance data and return industry averages to each member, to support decisions on strategic change.\nWhich type of benchmarking is this, as described in the P2 syllabus material?",
+    "options": [
+      "Strategic benchmarking",
+      "Functional benchmarking",
+      "Internal benchmarking",
+      "Customer benchmarking"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Strategic benchmarking is a collaborative form of competitive benchmarking, often run by an independent third party, aimed at strategic action and organisational change.",
+    "explanation_fr": "Benchmarking stratégique : forme collaborative du benchmarking concurrentiel, souvent pilotée par un tiers (association), visant des décisions stratégiques.",
+    "trap": "Internal : les données viennent d'autres entreprises, pas d'autres unités du même groupe."
+  },
+  {
+    "id": "p2-ch09-017",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Benchmarking",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A mobile network compares its average time to resolve complaints with the resolution time its customers say they expect.\nWhich type of benchmarking is this?",
+    "options": [
+      "Customer benchmarking",
+      "Internal benchmarking",
+      "Competitive benchmarking",
+      "Functional benchmarking"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Customer benchmarking compares the organisation's performance with the performance its customers expect.",
+    "explanation_fr": "Benchmarking client : on compare la performance réelle à celle attendue par les clients."
+  },
+  {
+    "id": "p2-ch09-018",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Benchmarking",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are recognised reasons for an organisation to undertake benchmarking?\nSelect ALL that apply.",
+    "options": [
+      "To receive an 'alarm call' about the need to change",
+      "To learn from others and improve performance",
+      "To gain a competitive edge",
+      "To improve services in the public sector",
+      "To obtain guaranteed, complete data on competitors' costs"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Benchmarking signals the need for change, spreads best practice and supports competitive advantage or better public services. Competitor data is often hard to obtain and rarely complete.",
+    "explanation_fr": "Le benchmarking alerte sur le besoin de changer, diffuse les bonnes pratiques, donne un avantage concurrentiel ou améliore le service public. Les données concurrentes sont rarement complètes.",
+    "trap": "Les concurrents fournissent rarement leurs données de coûts : c'est une limite du benchmarking."
+  },
+  {
+    "id": "p2-ch09-019",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Balanced scorecard",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which list gives the four perspectives of Kaplan and Norton's balanced scorecard?",
+    "options": [
+      "Financial; customer; internal business process; learning and growth",
+      "Financial; customer; competitor; environmental",
+      "Economy; efficiency; effectiveness; equity",
+      "Profitability; liquidity; gearing; investor"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The balanced scorecard combines financial measures of past performance with three non-financial perspectives that drive future performance: customer, internal business process, and learning and growth.",
+    "explanation_fr": "Quatre axes : financier, client, processus internes, apprentissage et croissance.",
+    "trap": "Les 3E relèvent de la valeur pour l'argent (secteur non marchand), pas du tableau de bord prospectif."
+  },
+  {
+    "id": "p2-ch09-020",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Balanced scorecard",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A furniture retailer measures the percentage of orders delivered on the promised date.\nUnder which balanced scorecard perspective does this measure most naturally fall?",
+    "options": [
+      "Customer",
+      "Financial",
+      "Learning and growth",
+      "Internal business process"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "On-time delivery is a measure of how customers see the company, so it belongs to the customer perspective.",
+    "explanation_fr": "La livraison à temps mesure la façon dont le client perçoit l'entreprise : axe client.",
+    "trap": "Processus internes : plausible, mais le Study Text classe la ponctualité des livraisons dans l'axe client."
+  },
+  {
+    "id": "p2-ch09-021",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Balanced scorecard",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A bakery tracks the cycle time from mixing dough to packed loaves, and the unit cost per loaf.\nWhich balanced scorecard perspective do these measures belong to?",
+    "options": [
+      "Internal business process",
+      "Customer",
+      "Financial",
+      "Learning and growth"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Cycle time and unit cost measure how well internal operations work, so they belong to the internal business process perspective.",
+    "explanation_fr": "Temps de cycle et coût unitaire mesurent l'efficacité des opérations : axe processus internes."
+  },
+  {
+    "id": "p2-ch09-022",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Balanced scorecard",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In the financial perspective of the balanced scorecard, goals are set for survival, success and prosperity.\nWhich measures relate to SURVIVAL?",
+    "options": [
+      "Cash flow and gearing",
+      "Sales growth and operating income",
+      "Market share and ROI",
+      "Employee satisfaction and retention"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Survival is measured by cash flow and gearing; success by sales growth and operating income; prosperity by growth in market share and ROI.",
+    "explanation_fr": "Survie : trésorerie et endettement ; succès : croissance des ventes et résultat d'exploitation ; prospérité : part de marché et ROI.",
+    "trap": "Market share et ROI relèvent de la prospérité."
+  },
+  {
+    "id": "p2-ch09-023",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Balanced scorecard",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Kaplan and Norton argue that financial measures should be dropped from the scorecard, since improving quality and customer satisfaction will look after the financial results.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. They keep financial measures, because operational improvements must in the end be converted into financial results. The scorecard balances financial and non-financial measures.",
+    "explanation_fr": "Faux. Kaplan et Norton conservent les mesures financières : les progrès opérationnels doivent in fine se traduire financièrement."
+  },
+  {
+    "id": "p2-ch09-024",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Non-financial performance indicators",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "A gym started the year with 1,200 members. During the year 150 of these members left and 300 new members joined.\nWhat is the customer retention rate (%, to 1 decimal place)?",
+    "answer": [
+      87.5
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Retention = members kept from the opening base / opening members = (1,200 – 150) / 1,200 = 87.5%. New joiners measure acquisition, not retention.",
+    "explanation_fr": "Fidélisation = (1 200 – 150) / 1 200 = 87,5 %. Les nouveaux membres mesurent l'acquisition, pas la fidélisation.",
+    "trap": "Inclure les nouveaux membres : 1 350 / 1 200 = 112,5 %."
+  },
+  {
+    "id": "p2-ch09-025",
+    "subject": "P2",
+    "chapter": 9,
+    "section": "C",
+    "topic": "Value for money (3Es)",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A hospital ward has 30 beds. In a 31-day month, 837 bed-days were occupied.\nWhat is the bed occupancy rate (%), an efficiency measure?",
+    "answer": [
+      90
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Available bed-days = 30 × 31 = 930. Occupancy = 837 / 930 = 90%.",
+    "explanation_fr": "Lits-jours disponibles = 30 × 31 = 930. Taux d'occupation = 837 / 930 = 90 %.",
+    "trap": "Diviser par 30 seulement : 27,9 lits occupés en moyenne, sans le convertir en %."
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "id": "p2-ch06-001",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Payback",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "A project costs $90,000 at T0. Cash inflows arise evenly through each year:\n\n| Year | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $ | 22,000 | 28,000 | 32,000 | 40,000 | 30,000 |\n\nWhat is the payback period (in years, to one decimal place)?",
+    "answer": [
+      3.2
+    ],
+    "tolerance": 0.05,
+    "unit": "years",
+    "explanation_en": "Cumulative inflows: 22,000; 50,000; 82,000 after year 3. Still needed: 8,000 out of year 4's 40,000 = 0.2 year. Payback = 3.2 years.",
+    "explanation_fr": "Cumul après 3 ans : 82 000 $. Reste 8 000 $ sur les 40 000 $ de l'année 4, soit 0,2 an. Délai = 3.2 ans."
+  },
+  {
+    "id": "p2-ch06-002",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Payback",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A project costs $60,000 at T0 and generates $25,000 a year for 4 years, arising evenly through each year. The cost of capital is 10%.\n\nWhat is the discounted payback period (in years, to two decimal places)?",
+    "answer": [
+      2.89
+    ],
+    "tolerance": 0.02,
+    "unit": "years",
+    "explanation_en": "PVs: 25,000 x 0.909 = 22,725; x 0.826 = 20,650; x 0.751 = 18,775. Cumulative after year 2 = 43,375. Remaining 16,625 / 18,775 = 0.89. Discounted payback = 2.89 years.",
+    "explanation_fr": "Cumul actualisé après 2 ans : 43,375 $. Reste 16,625 $ / 18,775 $ = 0.89. Délai actualisé = 2.89 ans.",
+    "trap": "2,4 ans : délai non actualisé (60 000 / 25 000)."
+  },
+  {
+    "id": "p2-ch06-003",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Payback",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A machine costs $130,000 and will generate net cash inflows of $40,000 a year, arising evenly. What is its payback period?",
+    "options": [
+      "3.03 years",
+      "3.5 years",
+      "3.25 years",
+      "3.75 years"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Constant inflows: payback = 130,000 / 40,000 = 3.25 years, i.e. 3 years and 3 months.",
+    "explanation_fr": "Flux constants : délai = 130 000 / 40 000 = 3,25 ans (3 ans et 3 mois).",
+    "trap": "3,03 ans : confondre 3 mois avec 0,03 an (3 mois = 0,25 an)."
+  },
+  {
+    "id": "p2-ch06-004",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Accounting rate of return",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A project costs $160,000 and has a residual value of $20,000 after 5 years. Total net cash inflows over the 5 years are $230,000. Depreciation is straight line.\n\nWhat is the ARR based on the AVERAGE investment?",
+    "options": [
+      "11.3%",
+      "20.0%",
+      "22.5%",
+      "51.1%"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Total depreciation = 160,000 - 20,000 = 140,000. Average profit = (230,000 - 140,000) / 5 = 18,000. Average investment = (160,000 + 20,000) / 2 = 90,000. ARR = 18,000 / 90,000 = 20%.",
+    "explanation_fr": "Bénéfice moyen = (230 000 - 140 000) / 5 = 18 000 $. Investissement moyen = (160 000 + 20 000) / 2 = 90 000 $. TRC = 20 %.",
+    "trap": "22,5 % : oublier la valeur résiduelle dans l'investissement moyen ; 51,1 % : oublier l'amortissement."
+  },
+  {
+    "id": "p2-ch06-005",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Accounting rate of return",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Equipment costs $80,000, has a 4-year life and a residual value of $8,000. It generates net cash inflows of $30,000 a year. Depreciation is straight line.\n\nWhat is the ARR based on the INITIAL investment (in %)?",
+    "answer": [
+      15
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "Depreciation = (80,000 - 8,000) / 4 = 18,000 a year. Average profit = 30,000 - 18,000 = 12,000. ARR = 12,000 / 80,000 = 15%.",
+    "explanation_fr": "Amortissement = 18 000 $/an. Bénéfice moyen = 12 000 $. TRC sur investissement initial = 12 000 / 80 000 = 15 %.",
+    "trap": "37,5 % : utiliser les flux de trésorerie (30 000 $) au lieu du bénéfice après amortissement."
+  },
+  {
+    "id": "p2-ch06-006",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Payback",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are DISADVANTAGES of the (non-discounted) payback method? Select ALL that apply.",
+    "options": [
+      "It is easy to understand",
+      "It ignores cash flows after the payback period",
+      "It ignores the time value of money",
+      "It focuses on liquidity"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation_en": "Simple payback ignores the time value of money and ignores cash flows after the payback date. It is simple, focuses on liquidity and favours quick returns, which reduces risk; these are advantages.",
+    "explanation_fr": "Inconvénients : ignore la valeur temps et les flux après le délai de récupération. Simplicité et focus sur la liquidité sont des avantages."
+  },
+  {
+    "id": "p2-ch06-007",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Accounting rate of return",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a weakness of the accounting rate of return (ARR)?",
+    "options": [
+      "It is expressed as a percentage",
+      "It is consistent with ROCE used to assess managers",
+      "It considers the whole life of the project",
+      "It is based on profits rather than cash flows and ignores timing"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "ARR uses accounting profits (affected by depreciation policy) rather than cash flows and ignores the timing of returns. It is a percentage, widely understood and consistent with ROCE, which are strengths.",
+    "explanation_fr": "Le TRC utilise des bénéfices comptables (dépendants de l'amortissement) et ignore le calendrier des flux."
+  },
+  {
+    "id": "p2-ch06-008",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Taxation",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "An asset is bought for $240,000 at T0. Tax depreciation is 25% a year on a reducing balance basis, with the first claim in year 1.\n\nWhat is the tax depreciation claimed in year 3 (in $)?",
+    "answer": [
+      33750
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Year 1: 25% x 240,000 = 60,000 (WDV 180,000). Year 2: 25% x 180,000 = 45,000 (WDV 135,000). Year 3: 25% x 135,000 = 33,750.",
+    "explanation_fr": "Année 1 : 60 000 $ ; année 2 : 45 000 $ ; année 3 : 25 % x 135 000 = 33,750 $.",
+    "trap": "60 000 $ : appliquer 25 % au coût initial chaque année (amortissement linéaire)."
+  },
+  {
+    "id": "p2-ch06-009",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Taxation",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "An asset bought at T0 for $100,000 is sold at the end of year 3 for $30,000. Tax depreciation is 25% reducing balance from year 1. No 25% claim is made in the year of disposal; instead a balancing adjustment is made.\n\nWhat is the balancing adjustment in year 3?",
+    "options": [
+      "Balancing allowance $26,250",
+      "Balancing allowance $12,187.50",
+      "Balancing charge $26,250",
+      "Balancing allowance $70,000"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "WDV after years 1 and 2 = 100,000 x 0.75^2 = 56,250. Proceeds 30,000 < WDV, so there is a balancing allowance of 26,250. Check: total relief = 25,000 + 18,750 + 26,250 = 70,000 = cost - proceeds.",
+    "explanation_fr": "VNC fiscale après 2 ans = 56,250 $. Prix de cession 30 000 $ < VNC : déduction complémentaire de 26,250 $. Total des déductions = coût - prix de cession = 70 000 $.",
+    "trap": "12 187,50 $ : prendre aussi la déduction de 25 % de l'année de cession."
+  },
+  {
+    "id": "p2-ch06-010",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Taxation",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Tax depreciation on a new asset is $40,000 in year 1 and $30,000 in year 2. Corporation tax is 30%, payable half in the year profits arise and half in the following year.\n\nWhat is the total cash benefit (in $) from tax depreciation received in year 2?",
+    "answer": [
+      10500
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Tax saved: year 1 = 30% x 40,000 = 12,000; year 2 = 30% x 30,000 = 9,000. Cash in year 2 = second half of year 1 saving (6,000) + first half of year 2 saving (4,500) = 10,500.",
+    "explanation_fr": "Économies : 12 000 $ (an 1) et 9 000 $ (an 2). Encaissé en année 2 = 6 000 (2e moitié de l'an 1) + 4 500 (1re moitié de l'an 2) = 10 500 $.",
+    "trap": "9 000 $ : oublier le décalage de moitié et affecter toute l'économie à l'année où naît la déduction."
+  },
+  {
+    "id": "p2-ch06-011",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Taxation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A 3-year project generates taxable net cash inflows of $100,000 in each of years 1 to 3. Tax is 25%, paid half in the year profits arise and half in the following year.\n\nWhat tax cash flow arises in year 4?",
+    "options": [
+      "Nil, because the project ended in year 3",
+      "$25,000 outflow",
+      "$12,500 outflow",
+      "$12,500 inflow"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Tax on year 3 profit = 25% x 100,000 = 25,000; half is paid in year 3 and half (12,500) in year 4, after the project has ended.",
+    "explanation_fr": "Impôt de l'année 3 = 25 000 $ ; la moitié (12 500 $) est payée en année 4, après la fin du projet.",
+    "trap": "« Nil » : oublier que l'impôt décalé déborde d'une année après la fin du projet."
+  },
+  {
+    "id": "p2-ch06-012",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Taxation",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Fenwick Co may buy a machine for $80,000 at T0. It will generate pre-tax net cash inflows of $45,000 a year for 3 years and will be sold for $20,000 at the end of year 3.\n- Tax depreciation: 25% reducing balance from year 1, balancing allowance in year 3 (no 25% claim in year 3).\n- Tax rate 30%, paid half in the year profits arise and half the following year.\n- Cost of capital 10%.\n\nWhat is the NPV (in $)?",
+    "answer": [
+      28985
+    ],
+    "tolerance": 40,
+    "unit": "$",
+    "explanation_en": "Tax depreciation: 20,000; 15,000; balancing allowance 45,000 - 20,000 = 25,000. Tax savings 6,000; 4,500; 7,500 (split 50/50). Tax on inflows 13,500 a year (split 50/50). Net flows T0-T4: -80,000; 41,250; 36,750; 57,500; -3,000. NPV at 10% = 28,985.",
+    "explanation_fr": "Déductions : 20 000 ; 15 000 ; complémentaire 25 000. Économies d'impôt 6 000 ; 4 500 ; 7 500, impôt 13 500/an, chacun réparti 50/50 sur deux années. Flux T0-T4 : -80,000 ; 41,250 ; 36,750 ; 57,500 ; -3,000. VAN = 28,985 $.",
+    "trap": "Oublier le flux de l'année 4 (solde d'impôt et d'économie fiscale décalés)."
+  },
+  {
+    "id": "p2-ch06-013",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Taxation",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "In CIMA investment appraisal questions, a tax loss made by a project in one year is usually assumed to reduce the tax paid on profits elsewhere in the company, so it is treated as a cash inflow.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The standard assumption is that the group has enough taxable profits elsewhere to absorb the loss and to use tax depreciation in full.",
+    "explanation_fr": "Hypothèse standard : l'entreprise a assez de bénéfices imposables ailleurs pour absorber la perte, qui devient une économie d'impôt."
+  },
+  {
+    "id": "p2-ch06-014",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Working capital",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A 3-year project needs working capital equal to 10% of the following year's sales, invested at the start of each year. Sales will be $300,000 in year 1 and $360,000 in years 2 and 3.\n\nWhat working capital cash flow arises at the end of year 1 (T1)?",
+    "options": [
+      "$6,000 outflow",
+      "$36,000 outflow",
+      "$30,000 inflow",
+      "Nil"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Requirement at T0 = 10% x 300,000 = 30,000. At T1 = 10% x 360,000 = 36,000. Only the increase is a cash flow: 6,000 outflow at T1. The 36,000 is released at T3.",
+    "explanation_fr": "BFR en T0 = 30 000 $ ; en T1 = 36 000 $. Seule la variation est un flux : sortie de 6 000 $ en T1. Les 36 000 $ sont récupérés en T3.",
+    "trap": "36 000 $ : prendre le niveau de BFR au lieu de sa variation."
+  },
+  {
+    "id": "p2-ch06-015",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Working capital",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Investment in working capital attracts tax depreciation and must be included in the tax computation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Working capital is not a tax-deductible expense: it is included as a cash outflow when invested and an inflow when released, but ignored for tax.",
+    "explanation_fr": "Le BFR ne donne droit à aucune déduction fiscale : il est pris en flux (investi puis récupéré) mais ignoré dans le calcul de l'impôt."
+  },
+  {
+    "id": "p2-ch06-016",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Inflation",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company's money cost of capital is 15.5% and general inflation is expected to be 5% a year. What is the real cost of capital?",
+    "options": [
+      "10.5%",
+      "10.0%",
+      "21.3%",
+      "9.5%"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "1 + r = (1 + m) / (1 + i) = 1.155 / 1.05 = 1.10, so the real rate is 10%.",
+    "explanation_fr": "1 + r = 1,155 / 1,05 = 1,10 : taux réel = 10 %.",
+    "trap": "10,5 % : soustraire simplement l'inflation au taux nominal."
+  },
+  {
+    "id": "p2-ch06-017",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Inflation",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "The real cost of capital is 6% and general inflation is 3% a year. What is the money (nominal) cost of capital (in %, to two decimal places)?",
+    "answer": [
+      9.18
+    ],
+    "tolerance": 0.01,
+    "unit": "%",
+    "explanation_en": "1 + m = (1 + r)(1 + i) = 1.06 x 1.03 = 1.0918. m = 9.18%.",
+    "explanation_fr": "1 + m = 1,06 x 1,03 = 1.0918 : taux nominal = 9.18 %.",
+    "trap": "9 % : additionner les taux au lieu de les multiplier (relation de Fisher)."
+  },
+  {
+    "id": "p2-ch06-018",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Inflation",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Sales of a new product are estimated at $200,000 a year in current (T0) prices. Selling prices are expected to rise by 4% a year. What are year 3 sales in money terms?",
+    "options": [
+      "$224,000",
+      "$216,320",
+      "$224,973",
+      "$233,972"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Year 3 money cash flow = 200,000 x 1.04^3 = 224,973.",
+    "explanation_fr": "Flux nominal de l'année 3 = 200 000 x 1,04^3 = 224,973 $.",
+    "trap": "224 000 $ : inflation simple (3 x 4 %) au lieu de composée."
+  },
+  {
+    "id": "p2-ch06-019",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Inflation",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "In current prices, a project earns revenue of $50,000 and incurs costs of $20,000 a year. Revenue will inflate at 5% a year and costs at 8% a year. General inflation is 3%.\n\nWhat is the net cash flow in year 2 in money terms (in $)?",
+    "answer": [
+      31797
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Inflate each item at its specific rate: revenue 50,000 x 1.05^2 = 55,125; costs 20,000 x 1.08^2 = 23,328. Net = 31,797. General inflation only matters for the discount rate.",
+    "explanation_fr": "Inflater chaque poste à son taux spécifique : 55 125 - 23 328 = 31,797 $. L'inflation générale ne sert qu'au taux d'actualisation.",
+    "trap": "31 827 $ : inflater le flux net (30 000 $) au taux général de 3 %."
+  },
+  {
+    "id": "p2-ch06-020",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Inflation",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "A money cash flow of $120,000 arises at the end of year 2. The real cost of capital is 5% and general inflation is 4%. What is its present value?",
+    "options": [
+      "$108,844",
+      "$101,002",
+      "$117,636",
+      "$100,632"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Money rate = 1.05 x 1.04 - 1 = 9.2%. PV = 120,000 / 1.092^2 = 100,632. A money cash flow must be discounted at the money rate.",
+    "explanation_fr": "Taux nominal = 9,2 %. VA = 120 000 / 1,092^2 = 100,632 $. Un flux nominal s'actualise au taux nominal.",
+    "trap": "108,844 $ : actualiser un flux nominal au taux réel."
+  },
+  {
+    "id": "p2-ch06-021",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Inflation",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "When a perpetuity is stated in current prices and will grow with general inflation, it is easiest to value it by discounting the current-price amount at the real cost of capital.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "With one general inflation rate, the real method gives the same NPV as the money method, and for a perpetuity it is the only practical method: PV = current cash flow / real rate.",
+    "explanation_fr": "Avec une seule inflation, la méthode réelle donne la même VAN ; pour une perpétuité c'est la seule méthode pratique : VA = flux courant / taux réel."
+  },
+  {
+    "id": "p2-ch06-022",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Tax and inflation",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "A project appraisal includes both tax and inflation, and is discounted at the money cost of capital. Which of the following statements are correct? Select ALL that apply.",
+    "options": [
+      "Tax depreciation should not be inflated",
+      "Tax depreciation should be inflated at the general rate",
+      "Revenues and costs should be inflated before calculating the tax on them",
+      "Money cash flows should be discounted at the real cost of capital"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation_en": "Tax depreciation is based on the historical cost of the asset, so it is not inflated. Revenues and costs are inflated at their specific rates before tax is computed. Money cash flows go with the money rate; the real rate is used only when all flows are in current terms and inflate at the general rate.",
+    "explanation_fr": "Les déductions fiscales reposent sur le coût historique : on ne les inflate pas. On inflate chaque flux à son taux spécifique avant de calculer l'impôt, puis on actualise au taux nominal."
+  },
+  {
+    "id": "p2-ch06-023",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Asset replacement",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A machine costs $60,000. If replaced every 3 years, its running costs are $8,000, $10,000 and $12,000 in years 1 to 3 and it is sold for $15,000 at the end of year 3. The cost of capital is 10%.\n\nWhat is the equivalent annual cost (EAC) of a 3-year replacement cycle (in $)?",
+    "answer": [
+      29477
+    ],
+    "tolerance": 15,
+    "unit": "$",
+    "explanation_en": "PV of costs = 60,000 + 8,000 x 0.909 + 10,000 x 0.826 + (12,000 - 15,000) x 0.751 = 73,279. EAC = 73,279 / 2.486 (3-year annuity factor) = 29,477.",
+    "explanation_fr": "VA des coûts = 73,279 $. Coût annuel équivalent = 73,279 / 2,486 = 29,477 $.",
+    "trap": "Diviser la VA par 3 (nombre d'années) au lieu du facteur d'annuité."
+  },
+  {
+    "id": "p2-ch06-024",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Asset replacement",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Using the machine above (cost $60,000, cost of capital 10%), a 2-year cycle gives running costs of $8,000 and $10,000 and resale proceeds of $28,000 at the end of year 2. The EAC of a 3-year cycle is $29,477.\n\nWhich cycle should be chosen?",
+    "options": [
+      "2-year cycle, EAC $30,204",
+      "3-year cycle, EAC $29,477",
+      "2-year cycle, because its total PV of costs ($52,404) is lower",
+      "3-year cycle, because the machine is kept longer"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "PV of 2-year cycle = 60,000 + 8,000 x 0.909 + (10,000 - 28,000) x 0.826 = 52,404. EAC = 52,404 / 1.735 = 30,204. Choose the cycle with the LOWEST EAC: 3 years.",
+    "explanation_fr": "EAC sur 2 ans = 30,204 $ contre 29,477 $ sur 3 ans. On retient le cycle au coût annuel équivalent le plus faible.",
+    "trap": "Comparer les VA totales de cycles de durées différentes : il faut les ramener en coût annuel équivalent."
+  },
+  {
+    "id": "p2-ch06-025",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Inflation",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Cash flows that have been increased to include expected inflation are described as:",
+    "options": [
+      "Money (nominal) cash flows",
+      "Real cash flows",
+      "Current cash flows",
+      "Discounted cash flows"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Inflated cash flows are money (nominal) cash flows and are discounted at the money cost of capital. Cash flows in today's prices are real (current) cash flows.",
+    "explanation_fr": "Les flux incluant l'inflation sont des flux nominaux (money), actualisés au taux nominal ; les flux en prix d'aujourd'hui sont réels."
+  },
+  {
+    "id": "p2-ch06-026",
+    "subject": "P2",
+    "chapter": 6,
+    "section": "B",
+    "topic": "Taxation",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "An asset is bought for $150,000 and sold at the end of its life for $30,000. Corporation tax is 28%, and all tax depreciation is eventually claimed, including any balancing adjustment.\n\nWhat is the total tax saved over the asset's life (in $), ignoring timing?",
+    "answer": [
+      33600
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Total tax depreciation over the life always equals cost minus disposal proceeds: 150,000 - 30,000 = 120,000. Tax saved = 28% x 120,000 = 33,600.",
+    "explanation_fr": "Total des déductions = coût - prix de cession = 120 000 $. Économie d'impôt totale = 28 % x 120 000 = 33 600 $.",
+    "trap": "42 000 $ : appliquer 28 % au coût total sans déduire le prix de cession."
+  }
+]

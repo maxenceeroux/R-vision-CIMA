@@ -1,0 +1,522 @@
+[
+  {
+    "id": "p2-ch01-001",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Halvard Ltd makes two products. Set-up costs of $112,000 are driven by the number of set-ups.\n\n| | Product X | Product Y |\n|---|---|---|\n| Annual output (units) | 40,000 | 18,000 |\n| Batch size (units) | 500 | 150 |\n| Set-ups per batch | 2 | 4 |\n\nWhat is the set-up cost per unit of Product Y under ABC (to 2 d.p.)?",
+    "options": [
+      "$0.70",
+      "$1.93",
+      "$3.73",
+      "$4.67"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Batches: X = 40,000/500 = 80, Y = 18,000/150 = 120. Set-ups: X = 160, Y = 480, total 640. Rate = $112,000/640 = $175 per set-up. Y = 480 x $175 = $84,000 / 18,000 units = $4.67.",
+    "explanation_fr": "Lots : X = 80, Y = 120. Réglages : X = 160, Y = 480, total 640. Taux = 112 000 / 640 = 175 $ par réglage. Y = 480 x 175 = 84 000 $ / 18 000 = 4,67 $ par unité.",
+    "trap": "3,73 $ : on répartit par nombre de lots (200) au lieu du nombre de réglages. 1,93 $ : absorption au volume (112 000 / 58 000), exactement ce que l'ABC corrige."
+  },
+  {
+    "id": "p2-ch01-002",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "ABC cost hierarchy",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Corvel Co uses the activity-based cost hierarchy to report tiered contribution. Data for the year:\n\n| Item | $ |\n|---|---|\n| Revenue | 4,200,000 |\n| Machine power, varies with machine hours | 260,000 |\n| Processing purchase orders | 510,000 |\n| Machine set-ups for each production run | 340,000 |\n| Engineering changes and design for specific products | 290,000 |\n| Factory rent, security and rates | 620,000 |\n\nWhat is the contribution after deducting unit-level, batch-level and product-sustaining costs (before facility-sustaining costs)?",
+    "answer": [
+      2800000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Unit-level: power $260,000. Batch-level: purchase orders + set-ups = $850,000. Product-sustaining: $290,000. Contribution = 4,200,000 - 260,000 - 850,000 - 290,000 = $2,800,000. Facility-sustaining rent of $620,000 is deducted afterwards, giving profit of $2,180,000.",
+    "explanation_fr": "Niveau unité : 260 000. Niveau lot : 510 000 + 340 000 = 850 000. Niveau produit : 290 000. Contribution = 4 200 000 - 1 400 000 = 2 800 000 $. Les coûts de structure (620 000) viennent ensuite (profit 2 180 000).",
+    "trap": "2 180 000 $ : on a aussi déduit les coûts de structure (facility-sustaining), alors qu'ils se déduisent après la contribution."
+  },
+  {
+    "id": "p2-ch01-003",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "ABC cost hierarchy",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A cosmetics manufacturer pays a design agency to update the packaging artwork of one of its face creams. The cost does not depend on how many units or batches of the cream are made. In the ABC cost hierarchy this is:",
+    "options": [
+      "A unit-level cost",
+      "A batch-level cost",
+      "A product-sustaining cost",
+      "A facility-sustaining cost"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "The cost supports one specific product but is independent of the number of units and batches produced, so it is product-sustaining. Facility-sustaining costs cannot be linked to any product line at all.",
+    "explanation_fr": "Le coût concerne un produit précis mais ne dépend ni du nombre d'unités ni du nombre de lots : c'est un coût de soutien au produit (product-sustaining).",
+    "trap": "Facility-sustaining : tentant car le coût est fixe, mais il est rattachable à un produit identifié."
+  },
+  {
+    "id": "p2-ch01-004",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "ABC cost hierarchy",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following costs would normally be classified as batch-level costs in an ABC hierarchy? Select ALL that apply.",
+    "options": [
+      "Recalibrating a filling machine each time the flavour of drink changes",
+      "Raw materials used in each bottle",
+      "Processing a purchase order for a delivery of glass",
+      "Insurance of the factory building",
+      "First-item inspection at the start of each production run"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation_en": "Batch-level costs are incurred each time a batch (run, order, set-up) occurs, whatever the number of units in it: recalibration at changeover, purchase order processing and first-item inspection. Materials are unit-level; building insurance is facility-sustaining.",
+    "explanation_fr": "Les coûts de lot surviennent à chaque lot (réglage, commande, inspection de première pièce), quel que soit le nombre d'unités. Matières = niveau unité ; assurance de l'usine = niveau structure.",
+    "trap": "Oublier la commande d'achat : elle varie avec le nombre de commandes, pas avec les unités commandées."
+  },
+  {
+    "id": "p2-ch01-005",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A firm switches from a labour-hour absorption rate to ABC. Its overheads are mainly set-ups and material handling, and it makes both high-volume standard products and low-volume specialised products. What is the most likely effect on reported unit costs?",
+    "options": [
+      "High-volume products will show higher costs; low-volume products lower costs",
+      "High-volume products will show lower costs; low-volume products higher costs",
+      "All unit costs will fall because ABC excludes fixed overheads",
+      "Unit costs will be unchanged because total overheads are the same"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Volume-based absorption spreads batch and support costs in proportion to volume, so high-volume products absorb too much and low-volume, complex products too little. ABC traces these costs to the activities consumed, so high-volume costs fall and low-volume costs rise.",
+    "explanation_fr": "L'absorption au volume sur-coûte les produits à fort volume et sous-coûte les petites séries complexes. L'ABC corrige : coût des gros volumes en baisse, coût des petites séries en hausse.",
+    "trap": "Option D : le total des frais ne change pas, mais leur répartition entre produits change."
+  },
+  {
+    "id": "p2-ch01-006",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which THREE of the following statements about activity-based costing are correct?",
+    "options": [
+      "ABC can analyse costs by cost objects other than products, such as customers or channels",
+      "ABC assumes that products consume all activities in proportion to their production volumes",
+      "ABC can be costly and time-consuming to implement",
+      "ABC gives an indication of long-run variable product cost useful for strategic decisions",
+      "ABC produces forward-looking information that needs no adjustment for future decisions"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "ABC is flexible on cost objects, is expensive to set up, and approximates long-run variable cost. The volume-proportional assumption belongs to traditional costing. ABC data are historical, so they must be adjusted before being used for future decisions.",
+    "explanation_fr": "Vrai : objets de coût variés, mise en place coûteuse, approximation du coût variable de long terme. Faux : l'hypothèse de consommation proportionnelle au volume (c'est le système traditionnel) et le caractère prévisionnel (l'ABC est historique).",
+    "trap": "Option E : l'ABC produit des coûts historiques, à retraiter pour les décisions futures."
+  },
+  {
+    "id": "p2-ch01-007",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false? Because it is based on activities rather than volume, ABC information is forward-looking and externally orientated, so it can be used directly for strategic decisions without adjustment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. A limitation of ABC is that its information is historical and internally orientated. It is a good starting point for long-term decisions, but future outlay costs must be estimated.",
+    "explanation_fr": "Faux. L'information ABC est historique et tournée vers l'interne. C'est une bonne base de départ, mais il faut estimer les coûts futurs pour une décision stratégique."
+  },
+  {
+    "id": "p2-ch01-008",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false? If a product is discontinued, all of the activity-based overheads charged to it under ABC will be saved.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. ABC costs are not relevant for every decision. Some costs, such as building occupancy (facility-sustaining) costs, remain when a product is dropped.",
+    "explanation_fr": "Faux. Tous les coûts ABC ne disparaissent pas : les coûts de structure (loyer, occupation des locaux) restent si le produit est abandonné."
+  },
+  {
+    "id": "p2-ch01-009",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following best describes activity-based management (ABM)?",
+    "options": [
+      "A method of absorbing overheads using several volume-based rates",
+      "Using activity-based cost information for purposes such as cost reduction, cost modelling and customer profitability analysis",
+      "A pricing method that adds a mark-up to activity-based product costs",
+      "A system that replaces budgets with rolling forecasts of activity volumes"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "ABM is a management system that uses ABC information for cost management: cost reduction, cost modelling and customer profitability analysis, including separating value-added from non-value-added activities.",
+    "explanation_fr": "L'ABM utilise l'information ABC pour gérer les coûts : réduction des coûts, modélisation, rentabilité client, distinction activités à valeur ajoutée / sans valeur ajoutée."
+  },
+  {
+    "id": "p2-ch01-010",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is NOT one of the basic information outputs of an ABM system?",
+    "options": [
+      "The cost of non-value-added activities",
+      "Activity-based performance measures such as cycle time and quality",
+      "Cost driver information",
+      "Standard cost variances analysed by department"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The five ABM outputs are: cost of activities and processes, cost of non-value-added activities, activity-based performance measures, accurate product/service costs, and cost driver information. Departmental standard cost variances belong to traditional standard costing.",
+    "explanation_fr": "Les cinq sorties de l'ABM : coût des activités, coût des activités sans valeur ajoutée, mesures de performance par activité, coût exact des produits, inducteurs de coûts. Les écarts standards par service relèvent du système traditionnel."
+  },
+  {
+    "id": "p2-ch01-011",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Research by Friedman and Lyne into why ABC/ABM was abandoned in some companies identified several reasons. Which of the following was one of them?",
+    "options": [
+      "General ledger data were too poor to give reliable activity costs",
+      "ABC produced costs that were too accurate for managers to use",
+      "Production staff refused to identify cost drivers",
+      "Regulators prohibited the use of ABC for external reporting"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Reasons found include: the system was built for a single project that was not taken up, opposition from the finance department, and general ledger information too poor to produce reliable ABC data.",
+    "explanation_fr": "Causes d'abandon : système conçu pour un projet unique non poursuivi, opposition de la direction financière, données du grand livre trop pauvres pour un ABC fiable."
+  },
+  {
+    "id": "p2-ch01-012",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Direct product profitability",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A cash-and-carry wholesaler has 60,000 m3 of storage, of which 200 m3 is refrigerated. General storage costs are $150,000 a year, spread over all space. Refrigeration adds $8,000 a year, which only chilled goods use.\n\nA chilled pizza occupies 0.02 m3, is bought for $1.10 and sold for $3.50. Assuming the storage costs above are the only direct product costs, what is the direct product profit per pizza (to 2 d.p.)?",
+    "answer": [
+      1.55
+    ],
+    "tolerance": 0.005,
+    "unit": "$",
+    "explanation_en": "General space cost = $150,000/60,000 = $2.50 per m3 x 0.02 = $0.05. Refrigeration = $8,000/200 = $40 per m3 x 0.02 = $0.80. DPP = 3.50 - 1.10 - 0.05 - 0.80 = $1.55.",
+    "explanation_fr": "Espace général : 150 000 / 60 000 = 2,50 $/m3 x 0,02 = 0,05 $. Froid : 8 000 / 200 = 40 $/m3 x 0,02 = 0,80 $. DPP = 3,50 - 1,10 - 0,05 - 0,80 = 1,55 $.",
+    "trap": "2,35 $ : on répartit le coût du froid sur les 60 000 m3 (coût quasi nul) au lieu des seuls 200 m3 réfrigérés."
+  },
+  {
+    "id": "p2-ch01-013",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Direct product profitability",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Why is direct product profit (DPP) a better measure than gross margin for a supermarket's product decisions?",
+    "options": [
+      "DPP excludes the bought-in price, which the retailer cannot control",
+      "DPP also deducts the retailer's own costs, such as warehousing, transport and store costs, attributed to each product",
+      "DPP is based on labour hours, which drive most retail costs",
+      "DPP includes a share of head-office profit targets"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Gross margin = selling price - bought-in price, so it ignores the costs the retailer itself generates. DPP also deducts direct product costs (warehouse, transport, store) attributed using measures such as space or handling, giving a net profit per product.",
+    "explanation_fr": "La marge brute ignore les coûts propres du distributeur. Le DPP déduit aussi les coûts directs produits (entrepôt, transport, magasin) répartis selon l'espace, la manutention, etc."
+  },
+  {
+    "id": "p2-ch01-014",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Direct product profitability",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "In a DPP analysis a retailer calculates inventory financing cost as purchase cost x cost of capital per day x days held. A bottle of olive oil costs $12.00, the cost of capital is 0.05% per day and the bottle is held for 20 days on average. What is the inventory financing cost per bottle?",
+    "answer": [
+      0.12
+    ],
+    "tolerance": 0.001,
+    "unit": "$",
+    "explanation_en": "Financing cost = $12.00 x 0.0005 x 20 = $0.12 per bottle.",
+    "explanation_fr": "Coût de financement du stock = 12,00 x 0,0005 x 20 = 0,12 $ par bouteille.",
+    "trap": "1,20 $ : erreur de conversion du pourcentage (0,5 % au lieu de 0,05 %)."
+  },
+  {
+    "id": "p2-ch01-015",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Customer profitability analysis",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Brightwell, a tax adviser, moves to ABC. Annual activity costs and drivers:\n\n| Activity | Cost $ | Total driver |\n|---|---|---|\n| Advisory work | 630,000 | 21,000 hours |\n| Chasing missing documents | 36,000 | 300 requests |\n| Payment reminders | 12,000 | 480 reminders |\n| Client meetings | 54,000 | 270 meetings |\n| Travel | 27,000 | 9,000 km |\n\nClient Q uses 400 hours, 7 requests, 9 reminders, 5 meetings and 800 km. What is the total cost of serving client Q under ABC?",
+    "answer": [
+      16465
+    ],
+    "tolerance": 1,
+    "unit": "$",
+    "explanation_en": "Rates: $30/hour, $120/request, $25/reminder, $200/meeting, $3/km. Q = 12,000 + 840 + 225 + 1,000 + 2,400 = $16,465.",
+    "explanation_fr": "Taux : 30 $/h, 120 $/relance documents, 25 $/rappel, 200 $/réunion, 3 $/km. Q = 12 000 + 840 + 225 + 1 000 + 2 400 = 16 465 $."
+  },
+  {
+    "id": "p2-ch01-016",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Customer profitability analysis",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Using the Brightwell data (total costs $759,000; 21,000 advisory hours), the firm previously charged all costs on advisory hours and set fees at cost plus 25%. Client Q's ABC cost is $16,465 for 400 hours. What is the effect on Q's fee of moving to ABC?",
+    "options": [
+      "Increase of $2,509.82",
+      "Increase of $2,007.86",
+      "Decrease of $2,509.82",
+      "Increase of $5,581.25"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Old rate = 759,000/21,000 = $36.143/hour x 400 = $14,457.14. Difference in cost = 16,465 - 14,457.14 = $2,007.86. With a 25% mark-up the fee rises by 2,007.86 x 1.25 = $2,509.82.",
+    "explanation_fr": "Ancien taux = 759 000 / 21 000 = 36,143 $/h x 400 = 14 457,14 $. Écart de coût = 2 007,86 $. Avec la marge de 25 %, les honoraires augmentent de 2 509,82 $.",
+    "trap": "2 007,86 $ : on oublie d'appliquer la marge de 25 % à l'écart de coût. 5 581,25 $ : on compare avec 30 $/h (taux de la seule activité conseil) au lieu du taux global."
+  },
+  {
+    "id": "p2-ch01-017",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Customer profitability analysis",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "When a manufacturer applies customer profitability analysis, which customers are most often found to be unprofitable?",
+    "options": [
+      "Large customers placing regular, predictable orders",
+      "Customers buying the highest-margin products",
+      "Small-volume customers placing frequent small or rush orders",
+      "Customers located close to the factory"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Small-order customers drive high batch, order-processing, delivery and disruption costs relative to their revenue. Rush orders and after-sales support also raise the cost to serve.",
+    "explanation_fr": "Les petits clients à commandes fréquentes ou urgentes génèrent des coûts de lot, de traitement de commande et de livraison élevés par rapport à leur chiffre d'affaires."
+  },
+  {
+    "id": "p2-ch01-018",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Distribution channel profitability",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Novella sells headphones at $60 (production cost $22). It sells 500,000 units online and 500,000 units through retailers each year.\n\nOnline: platform staff $1,400,000; 3% of online sales are never paid (fraud); packing and delivery $1.50 per unit.\nRetail: discount to retailers $4 per unit; order processing $900,000; bulk shipping $0.60 per unit.\n\nWhich statement is correct?",
+    "options": [
+      "Online is more profitable by $150,000",
+      "Online is more profitable by $1,050,000",
+      "Retail is more profitable by $150,000",
+      "Retail is more profitable by $1,850,000"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Online = 30,000,000 - 900,000 fraud - 11,000,000 - 1,400,000 - 750,000 = $15,950,000. Retail = 30,000,000 - 2,000,000 discount - 11,000,000 - 900,000 - 300,000 = $15,800,000. Online is ahead by $150,000.",
+    "explanation_fr": "En ligne = 30 M - 0,9 M fraude - 11 M - 1,4 M - 0,75 M = 15,95 M$. Distributeurs = 30 M - 2 M remise - 11 M - 0,9 M - 0,3 M = 15,8 M$. Le canal en ligne gagne de 150 000 $.",
+    "trap": "1 050 000 $ : on oublie la fraude. « Retail de 150 000 $ » : on oublie le transport en vrac de 0,60 $."
+  },
+  {
+    "id": "p2-ch01-019",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Distribution channel profitability",
+    "type": "multi",
+    "difficulty": 1,
+    "question": "Which of the following are INDIRECT distribution channels? Select ALL that apply.",
+    "options": [
+      "Wholesalers",
+      "The company's own website",
+      "Agents",
+      "An in-house telephone sales team",
+      "Resellers"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation_en": "Indirect channels use intermediaries: retailers, wholesalers, resellers, agents. Direct channels are the company's own sales teams, telephone, shops and internet.",
+    "explanation_fr": "Canaux indirects = intermédiaires (détaillants, grossistes, revendeurs, agents). Canaux directs = force de vente, téléphone, boutiques, internet de l'entreprise."
+  },
+  {
+    "id": "p2-ch01-020",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A firm makes K and L. Overheads: machining $240,000 (driver: machine hours) and inspection $90,000 (driver: number of inspections).\n\n| | K | L |\n|---|---|---|\n| Units | 10,000 | 4,000 |\n| Machine hours per unit | 2.0 | 1.5 |\n| Inspections | 150 | 300 |\n\nWhat is the overhead cost per unit of L under ABC (to 2 d.p.)?",
+    "answer": [
+      28.85
+    ],
+    "tolerance": 0.01,
+    "unit": "$",
+    "explanation_en": "Machine hours: K 20,000, L 6,000, total 26,000; rate = $9.2308. Inspection rate = $90,000/450 = $200. L = 6,000 x 9.2308 + 300 x 200 = 55,385 + 60,000 = $115,385 / 4,000 = $28.85.",
+    "explanation_fr": "Heures machine : 26 000 au total, taux 9,2308 $. Inspection : 90 000 / 450 = 200 $. L = 55 385 + 60 000 = 115 385 $ / 4 000 = 28,85 $.",
+    "trap": "19,04 $ : tout absorbé en heures machine (330 000 / 26 000 x 1,5). L'ABC charge à L les deux tiers des inspections."
+  },
+  {
+    "id": "p2-ch01-021",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "CGMA cost transformation model",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following is NOT one of the changes recommended by the CGMA cost transformation model?",
+    "options": [
+      "Engendering a cost-conscious culture",
+      "Connecting products with profitability",
+      "Understanding cost drivers",
+      "Maximising production volumes to spread fixed costs"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The six changes are: a cost-conscious culture, managing the risks of that culture, connecting products with profitability, generating value from new products, incorporating sustainability, and understanding cost drivers. Volume maximisation is not one of them.",
+    "explanation_fr": "Les six changements : culture de maîtrise des coûts, gestion des risques associés, lien produits/rentabilité, valeur des nouveaux produits, durabilité, compréhension des inducteurs. Maximiser les volumes n'en fait pas partie."
+  },
+  {
+    "id": "p2-ch01-022",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "In which situation will ABC give the greatest improvement in product cost accuracy over traditional absorption costing?",
+    "options": [
+      "A single product made in large volumes on one line",
+      "Overheads are small compared with direct costs",
+      "A diverse product range with significant non-volume-related overheads",
+      "Most overheads vary directly with labour hours"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "ABC adds most value when overheads are significant, driven by non-volume activities (set-ups, handling, ordering), and products differ in how they use those activities.",
+    "explanation_fr": "L'ABC apporte le plus quand les frais indirects sont importants, liés à des activités hors volume, et que les produits sont diversifiés."
+  },
+  {
+    "id": "p2-ch01-023",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What is the most important criterion when choosing a cost driver for an activity cost pool?",
+    "options": [
+      "It is easy to measure from existing payroll data",
+      "It has a cause-and-effect relationship with the cost of the activity",
+      "It produces the lowest cost for the main product",
+      "It is the same driver used for all other cost pools"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A cost driver must explain changes in the activity cost (cause and effect) and measure how much of the activity each product consumes.",
+    "explanation_fr": "Un inducteur doit expliquer la variation du coût de l'activité (lien de causalité) et mesurer la consommation de chaque produit."
+  },
+  {
+    "id": "p2-ch01-024",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An ABM review finds that 30% of staff time in a customer service unit is spent handling complaints about late deliveries. What is the most appropriate ABM response?",
+    "options": [
+      "Classify complaint handling as value-added because customers need it",
+      "Remove the complaint-handling team immediately",
+      "Treat it as non-value-added and remove its cause by fixing delivery reliability",
+      "Charge the complaint-handling cost to facility-sustaining costs"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Complaint handling is non-value-added, but it cannot be removed until its cause is removed. ABM focuses on fixing the process inadequacy (late deliveries) so the activity disappears.",
+    "explanation_fr": "Le traitement des réclamations est sans valeur ajoutée, mais on ne peut le supprimer qu'en traitant sa cause (retards de livraison).",
+    "trap": "Supprimer l'équipe tout de suite : les réclamations continueraient d'arriver."
+  },
+  {
+    "id": "p2-ch01-025",
+    "subject": "P2",
+    "chapter": 1,
+    "section": "A",
+    "topic": "Activity-based costing",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "True or false? Kaplan argued that for strategic product cost analysis the time period is long enough to treat virtually all costs as variable.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. This is the basis for claiming ABC approximates long-run variable cost, which is relevant for strategic decisions such as product mix and pricing.",
+    "explanation_fr": "Vrai. C'est pourquoi l'ABC est présenté comme une estimation du coût variable de long terme, utile aux décisions stratégiques."
+  }
+]

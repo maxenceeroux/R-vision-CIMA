@@ -1,0 +1,528 @@
+[
+  {
+    "id": "p2-ch10-001",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Larkspur Group has two profit centres. Division P supplies a component to Division Q. Head office raises the transfer price from $40 to $46 per unit. Both divisions are in the same country and no external sales or purchases are affected.\n\nWhat is the effect on Larkspur Group's total profit?",
+    "options": [
+      "It rises by $6 per unit transferred",
+      "It falls by $6 per unit transferred",
+      "It is unchanged",
+      "It rises by $12 per unit transferred"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "The transfer is an internal sale for P and an internal cost for Q. Raising the price moves $6 of profit per unit from Q to P, but the two entries cancel out on consolidation, so group profit is unchanged (as long as decisions and tax are unaffected).",
+    "explanation_fr": "Le prix de cession est un produit pour P et une charge pour Q : les deux s'annulent en consolidation. Le profit du groupe ne change pas (tant que les décisions et l'impôt ne changent pas).",
+    "trap": "Choisir 'rises by $6' en regardant seulement la division vendeuse."
+  },
+  {
+    "id": "p2-ch10-002",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Division Ash sells a part on a perfectly competitive external market at $52 per unit. External sales incur a packaging and freight cost of $3 per unit, which is not incurred on internal transfers. Ash's variable production cost is $30 per unit.\n\nWhat is the minimum transfer price per unit that Ash should accept for internal transfers to Division Birch?",
+    "answer": [
+      49
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "With a perfect external market, the opportunity cost of an internal sale is the external contribution forgone. Minimum TP = market price less savings on internal sale = $52 - $3 = $49 (equivalently $30 VC + $19 lost contribution).",
+    "explanation_fr": "Marché parfait : prix minimum = prix du marché moins les coûts évités en interne = 52 - 3 = 49 $ (ou 30 $ de coût variable + 19 $ de marge perdue).",
+    "trap": "Répondre 52 $ en oubliant les frais d'emballage économisés, ou 30 $ (coût variable) alors qu'il n'y a pas de capacité libre."
+  },
+  {
+    "id": "p2-ch10-003",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Division Cedar has plenty of spare capacity. Its component has a variable cost of $17 per unit and absorbs fixed overhead of $8 per unit. The fixed overheads will not change if extra units are made.\n\nWhat is the minimum transfer price per unit Cedar should accept for an extra internal order?",
+    "answer": [
+      17
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "With spare capacity there is no lost contribution, so opportunity cost is zero. Minimum TP = marginal (variable) cost + 0 = $17. Fixed overhead is not incremental.",
+    "explanation_fr": "Avec capacité disponible, aucune marge n'est sacrifiée : prix minimum = coût marginal = 17 $. Les frais fixes absorbés ne sont pas des coûts différentiels.",
+    "trap": "Répondre 25 $ (coût complet) en ajoutant les frais fixes absorbés."
+  },
+  {
+    "id": "p2-ch10-004",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Division Elm works at full capacity selling a valve externally at $44 per unit. Each external sale incurs a variable delivery cost of $2. The variable production cost of the valve is $24. Division Fir has asked to buy valves internally, which would replace external sales one for one; no delivery cost arises on internal transfers.\n\nWhat is the minimum transfer price per valve that Elm should accept?",
+    "answer": [
+      42
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Minimum TP = marginal cost + lost contribution. Lost contribution on an external sale = $44 - $24 - $2 = $18. Minimum TP = $24 + $18 = $42 (i.e. market price less the $2 saved).",
+    "explanation_fr": "Pas de capacité libre : prix minimum = coût marginal + marge perdue = 24 + (44 - 24 - 2) = 42 $.",
+    "trap": "Répondre 44 $ (oubli de la livraison économisée) ou 24 $ (oubli de la marge perdue)."
+  },
+  {
+    "id": "p2-ch10-005",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Division Hazel makes a finished product that sells for $130. To make it, Hazel needs one sub-assembly, which it can buy from an outside supplier for $55 or from Division Ivy. After obtaining the sub-assembly Hazel incurs further variable costs of $68 per unit.\n\nWhat is the maximum transfer price per sub-assembly that Hazel should be willing to pay Ivy?",
+    "answer": [
+      55
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Maximum TP = lower of (i) external purchase price $55 and (ii) net marginal revenue = $130 - $68 = $62. Maximum = $55: above this Hazel would rather buy outside.",
+    "explanation_fr": "Prix maximum = le plus bas entre le prix d'achat externe (55 $) et le revenu marginal net (130 - 68 = 62 $) = 55 $.",
+    "trap": "Répondre 62 $ en oubliant qu'un fournisseur externe vend moins cher."
+  },
+  {
+    "id": "p2-ch10-006",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Division Juniper can buy a casing from an outside supplier at $48 or from Division Kale. Juniper converts each casing into a finished unit at a further variable cost of $50 and sells it for $90.\n\nWhat is the maximum transfer price Juniper should accept for a casing from Kale?",
+    "options": [
+      "$48",
+      "$40",
+      "$90",
+      "$42"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Maximum TP = lower of external price ($48) and net marginal revenue ($90 - $50 = $40). Above $40 Juniper loses money on every unit, whatever the source, so the ceiling is $40.",
+    "explanation_fr": "Prix maximum = min(48 $ ; 90 - 50 = 40 $) = 40 $. Au-delà, chaque unité vendue fait perdre de l'argent à Juniper.",
+    "trap": "Prendre automatiquement le prix externe (48 $) sans vérifier le revenu marginal net."
+  },
+  {
+    "id": "p2-ch10-007",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Division Laurel has a shortage of machine hours. Every hour is currently used on an external product earning a contribution of $12 per machine hour. Division Maple wants a component that needs 2 machine hours and has a variable cost of $18.\n\nWhat is the minimum transfer price per component Laurel should accept?",
+    "answer": [
+      42
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "With a scarce resource, minimum TP = marginal cost + shadow price of the resource used. Opportunity cost = 2 hours x $12 = $24. Minimum TP = $18 + $24 = $42.",
+    "explanation_fr": "Ressource rare : prix minimum = coût marginal + prix fictif (shadow price) de la ressource = 18 + 2 x 12 = 42 $.",
+    "trap": "Ajouter seulement 12 $ (une heure) au lieu de 2 heures x 12 $."
+  },
+  {
+    "id": "p2-ch10-008",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Under which transfer pricing method is the supplying division credited with one price while the receiving division is charged a different, lower price, with the difference held in a group adjustment account?",
+    "options": [
+      "Two-part tariff",
+      "Negotiated transfer price",
+      "Full cost plus",
+      "Dual pricing"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Dual pricing records two different prices: typically market price (or cost plus) for the seller and marginal cost for the buyer. Both divisions are motivated, but the divisional profits add up to more than group profit, which needs a consolidation adjustment.",
+    "explanation_fr": "Le prix double (dual pricing) enregistre deux prix : un prix élevé pour le vendeur et un prix bas (coût marginal) pour l'acheteur. L'écart est éliminé au niveau du groupe.",
+    "trap": "Confondre avec le tarif en deux parties, qui utilise un seul prix unitaire plus un forfait."
+  },
+  {
+    "id": "p2-ch10-009",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following best describes a two-part tariff transfer price?",
+    "options": [
+      "Marginal cost per unit plus a fixed fee per period",
+      "Market price per unit less a volume discount",
+      "Full cost per unit plus a percentage mark-up",
+      "Two different prices recorded by the seller and the buyer"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A two-part tariff charges transfers at marginal cost per unit, plus a fixed periodic fee to the buying division. The fee lets the seller cover fixed costs and earn a profit, while the buyer faces marginal cost when deciding volume.",
+    "explanation_fr": "Tarif en deux parties : coût marginal par unité + forfait périodique fixe. Le vendeur couvre ses frais fixes et l'acheteur décide sur la base du coût marginal.",
+    "trap": "Choisir 'two different prices' : c'est le dual pricing."
+  },
+  {
+    "id": "p2-ch10-010",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "multi",
+    "difficulty": 1,
+    "question": "Which of the following are recognised objectives of a transfer pricing system? Select ALL that apply.",
+    "options": [
+      "Goal congruence",
+      "Fair performance measurement of divisions",
+      "Preserving divisional autonomy",
+      "Maximising the profit of the supplying division",
+      "Minimising the group's overall tax liability"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation_en": "A good transfer price should promote goal congruence, allow fair performance evaluation, preserve divisional autonomy and, for groups trading internationally, help keep the group tax charge low within the law. Maximising the selling division's own profit is not an objective in itself.",
+    "explanation_fr": "Objectifs : convergence des buts, mesure équitable de la performance, autonomie des divisions, réduction légale de l'impôt du groupe. Maximiser le profit d'une seule division n'est pas un objectif."
+  },
+  {
+    "id": "p2-ch10-011",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A supplying division transfers goods at actual cost plus 20%. Which problem is this method most likely to cause?",
+    "options": [
+      "The buying division will have no incentive to control its own costs",
+      "The supplying division has little incentive to control its costs",
+      "It always produces a price below marginal cost",
+      "It cannot be used when there is an external market"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "With actual cost plus, inefficiencies are passed on to the buyer, and the mark-up even rewards higher costs. Standard cost plus is better: the seller keeps any savings below standard and the buyer can challenge the standard when it is set.",
+    "explanation_fr": "Coût réel majoré : les inefficacités du vendeur sont transférées à l'acheteur, et la marge récompense même la hausse des coûts. Mieux vaut un coût standard."
+  },
+  {
+    "id": "p2-ch10-012",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Where the supplying division has spare capacity, a transfer price based on full cost plus a mark-up can lead the buying division to reject an order that would increase group profit.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "With spare capacity the group's relevant cost is only marginal cost. A full-cost-plus price may exceed what the buyer can afford, so the buyer refuses work that would have added contribution to the group: a dysfunctional decision.",
+    "explanation_fr": "Vrai. Avec capacité libre, le coût pertinent pour le groupe est le coût marginal. Un prix coût complet majoré peut pousser l'acheteur à refuser une commande rentable pour le groupe."
+  },
+  {
+    "id": "p2-ch10-013",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Division N makes a part at a variable cost of $11 and transfers it to Division O at $26. Division O incurs a further variable cost of $20 and sells the final product for $42. Division N has spare capacity and fixed costs are unaffected.\n\nWhich statement is correct?",
+    "options": [
+      "Both divisions and the group benefit, so the price is goal congruent",
+      "The group should not make the product because it is loss-making",
+      "Division O will reject the order although the group would gain $11 per unit",
+      "Division N will refuse to supply because $26 is below its full cost"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "For the group, contribution = $42 - $11 - $20 = $11 per unit, so the sale is worthwhile. Division O sees a cost of $26 + $20 = $46 > $42 and will refuse. The transfer price is not goal congruent.",
+    "explanation_fr": "Pour le groupe : 42 - 11 - 20 = 11 $ de marge, donc à faire. Pour O : 26 + 20 = 46 $ > 42 $, donc refus. Le prix de cession n'est pas congruent."
+  },
+  {
+    "id": "p2-ch10-014",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Fernway Group has a subsidiary in Lowland (tax rate 15%) that sells 10,000 units a year to a subsidiary in Highland (tax rate 35%). The group raises the transfer price from $50 to $60 per unit. Assume the tax authorities accept the new price and nothing else changes.\n\nBy how much does the group's total annual tax charge fall?",
+    "answer": [
+      20000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Profit moved from Highland to Lowland = 10,000 x $10 = $100,000. Tax saved in Highland = $35,000; extra tax in Lowland = $15,000. Net saving = $100,000 x (35% - 15%) = $20,000.",
+    "explanation_fr": "Profit transféré = 10 000 x 10 = 100 000 $. Économie = 100 000 x (35 % - 15 %) = 20 000 $.",
+    "trap": "Répondre 35 000 $ en oubliant l'impôt supplémentaire payé dans le pays à faible taux."
+  },
+  {
+    "id": "p2-ch10-015",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A multinational ships goods from its home factory to a subsidiary in a country that charges import duty on the declared value of goods. Corporate tax rates are the same in both countries.\n\nHow should the group set the transfer price to reduce total costs, ignoring any tax authority challenge?",
+    "options": [
+      "Set a low transfer price",
+      "Set a high transfer price",
+      "Set the price at full cost plus 50%",
+      "The transfer price makes no difference"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Import duty is charged on the transfer value, so a lower transfer price reduces the duty. Because the tax rates are equal, moving profit between countries has no tax effect.",
+    "explanation_fr": "Les droits de douane sont calculés sur la valeur déclarée : un prix de cession bas les réduit. Les taux d'impôt étant égaux, le déplacement de profit n'a pas d'effet fiscal."
+  },
+  {
+    "id": "p2-ch10-016",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Tax authorities often require multinationals to set cross-border transfer prices on an 'arm's length' basis. What does this mean?",
+    "options": [
+      "The price is set by the buying division's manager alone",
+      "The price equals the supplying division's marginal cost",
+      "The price is agreed by head office and the tax authority each year",
+      "The price that independent parties would agree for a similar transaction"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Arm's length means the price that unrelated parties would agree in a similar transaction, i.e. a market-based price. It limits profit shifting to low-tax countries.",
+    "explanation_fr": "Prix de pleine concurrence (arm's length) : le prix que deux parties indépendantes fixeraient pour une transaction comparable, c'est-à-dire un prix de marché."
+  },
+  {
+    "id": "p2-ch10-017",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The government of Rovania has placed strict limits on the dividends that local companies may pay to foreign parent companies. A multinational with a profitable Rovanian subsidiary wants to move cash out of the country.\n\nWhich transfer pricing action would achieve this, if not prevented by arm's length rules?",
+    "options": [
+      "Charge low prices for goods sold to the Rovanian subsidiary",
+      "Charge high prices for goods sold to the Rovanian subsidiary",
+      "Pay high prices for goods bought from the Rovanian subsidiary",
+      "Stop all trading with the Rovanian subsidiary"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "By charging the Rovanian subsidiary high prices for goods or services supplied by other group companies, cash flows out of Rovania as payments for purchases rather than as dividends.",
+    "explanation_fr": "Facturer des prix de cession élevés à la filiale de Rovania pour les biens qu'elle achète au groupe : l'argent sort sous forme de paiements, pas de dividendes."
+  },
+  {
+    "id": "p2-ch10-018",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following features would make a country attractive as a 'tax haven' for a multinational group? Select ALL that apply.",
+    "options": [
+      "A low rate of tax on company profits",
+      "A high withholding tax on dividends paid abroad",
+      "No exchange controls",
+      "A stable economy and well-developed legal system"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Tax havens typically offer a low tax rate on profits, no exchange controls, a stable economy, tax treaties, good communications and a sound legal framework. A high withholding tax on dividends would deter, not attract, foreign holding companies.",
+    "explanation_fr": "Paradis fiscal : impôt faible, pas de contrôle des changes, économie stable, traités fiscaux, cadre juridique solide. Une retenue à la source élevée sur les dividendes serait dissuasive."
+  },
+  {
+    "id": "p2-ch10-019",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Using transfer prices to move profits to a low-tax country is tax evasion and is therefore illegal.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. Tax avoidance works within the letter of the law and is legal, although it may be seen as unethical or aggressive. Tax evasion is illegal. Arm's length rules aim to limit avoidance.",
+    "explanation_fr": "Faux. C'est de l'optimisation (tax avoidance), légale mais parfois jugée contraire à l'éthique. La fraude (tax evasion) est illégale."
+  },
+  {
+    "id": "p2-ch10-020",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "According to the product life cycle view of transfer pricing, which basis is most suitable when a product is in its introduction stage?",
+    "options": [
+      "Cost plus a fixed fee or a share of profit",
+      "The market price of identical products",
+      "The price of the closest substitute product",
+      "Marginal cost only"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "In the introduction stage there is usually no comparable market product, so a cost-based price (cost plus a fixed fee or a profit share) is used. In growth, a price linked to the closest substitute is used; in maturity, the price of identical products.",
+    "explanation_fr": "Phase de lancement : pas de produit comparable, donc coût + forfait ou partage du profit. Croissance : prix du substitut le plus proche. Maturité : prix des produits identiques."
+  },
+  {
+    "id": "p2-ch10-021",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Division Quince sells all its output of 5,000 units to Division Rowan at a transfer price of $30 per unit. Quince's variable cost is $18 per unit and its fixed costs are $40,000 per period.\n\nWhat is Quince's profit for the period?",
+    "answer": [
+      20000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Contribution = 5,000 x ($30 - $18) = $60,000. Profit = $60,000 - $40,000 = $20,000.",
+    "explanation_fr": "Marge = 5 000 x (30 - 18) = 60 000 $. Profit = 60 000 - 40 000 = 20 000 $."
+  },
+  {
+    "id": "p2-ch10-022",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Division Sorrel can sell all its output externally at market price. Head office sets the internal transfer price at the full market price. The market for Sorrel's product is perfectly competitive.\n\nWhich statement is correct?",
+    "options": [
+      "The buying division will always prefer to buy externally",
+      "The price will understate the selling division's performance",
+      "The price encourages goal-congruent decisions by both divisions",
+      "The price should be reduced to variable cost to be fair"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "In a perfect market, market price (less any savings on internal sales) equals marginal cost plus opportunity cost. Neither division gains by trading outside rather than inside, so decisions are goal congruent and performance is fairly measured.",
+    "explanation_fr": "Marché parfait : prix du marché = coût marginal + coût d'opportunité. Aucune division n'a intérêt à traiter à l'extérieur : les décisions sont congruentes et la mesure de performance juste."
+  },
+  {
+    "id": "p2-ch10-023",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Division Tansy can make 10,000 units a period. External demand is 7,000 units at $50 each; variable cost is $30 per unit. Division Umber wants 5,000 units in one order (all or nothing).\n\nWhat is the minimum average transfer price per unit Tansy should accept for the whole order?",
+    "answer": [
+      38.0
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "3,000 units use spare capacity (cost $30 each). The other 2,000 units displace external sales, losing $20 contribution each. Total minimum = 5,000 x $30 + 2,000 x $20 = $190,000. Average = $190,000 / 5,000 = $38.",
+    "explanation_fr": "3 000 unités sur capacité libre (30 $), 2 000 unités prises sur les ventes externes (30 + 20 $). Total = 150 000 + 40 000 = 190 000 $, soit 38 $ par unité.",
+    "trap": "Répondre 30 $ (tout en capacité libre) ou 50 $ (tout au prix du marché)."
+  },
+  {
+    "id": "p2-ch10-024",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Basing transfer prices on standard cost rather than actual cost gives the supplying division an incentive to control its costs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. With standard cost, any saving below standard stays in the supplying division's profit, and overspends are not passed on to the buyer.",
+    "explanation_fr": "Vrai. Avec un coût standard, les économies restent au vendeur et les dépassements ne sont pas refacturés à l'acheteur."
+  },
+  {
+    "id": "p2-ch10-025",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Head office of a divisionalised company imposes transfer prices on divisions to make sure that internal trading is always in the group's interest. Which objective of transfer pricing is most likely to be damaged?",
+    "options": [
+      "Goal congruence",
+      "Minimising group tax",
+      "Recording the movement of goods",
+      "Divisional autonomy"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Imposed prices may secure goal congruence but reduce the freedom of divisional managers to make their own decisions, which can lower motivation. This is the classic conflict between goal congruence and autonomy.",
+    "explanation_fr": "Des prix imposés par le siège peuvent assurer la congruence mais réduisent l'autonomie des managers de division, et donc leur motivation."
+  },
+  {
+    "id": "p2-ch10-026",
+    "subject": "P2",
+    "chapter": 10,
+    "section": "C",
+    "topic": "Transfer pricing",
+    "type": "multi",
+    "difficulty": 3,
+    "question": "A group's supplying division sells an intermediate product in a perfectly competitive market and has no spare capacity. Internal transfers save $2 per unit in selling costs. Which of the following statements are correct? Select ALL that apply.",
+    "options": [
+      "The optimal transfer price is market price less $2",
+      "The optimal transfer price is the variable production cost",
+      "The buyer should buy internally only if its net marginal revenue is at least the transfer price",
+      "The selling division should be forced to supply internally at any price"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation_en": "The optimal transfer price is market price less the $2 saving, which equals marginal cost plus lost contribution. At that price, the buyer should buy internally only if its net marginal revenue covers it. Variable cost alone ignores lost external contribution.",
+    "explanation_fr": "Prix optimal = prix du marché - 2 $ = coût marginal + marge perdue. L'acheteur achète en interne si son revenu marginal net couvre ce prix. Le coût variable seul ignore la marge perdue."
+  }
+]

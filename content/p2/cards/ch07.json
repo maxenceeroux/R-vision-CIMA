@@ -1,0 +1,534 @@
+[
+  {
+    "id": "p2-ch07-001",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Price elasticity of demand",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Kestrel Ltd raised the price of its desk lamp from $8.00 to $10.00. Monthly sales fell from 5,000 units to 4,000 units.\nWhat is the price elasticity of demand (ignoring the sign) and how is demand described?",
+    "options": [
+      "0.80 – inelastic",
+      "1.25 – elastic",
+      "0.80 – elastic",
+      "1.25 – inelastic"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "% change in quantity = 1,000 / 5,000 = 20%. % change in price = 2 / 8 = 25%. PED = 20% / 25% = 0.80. Below 1, so demand is inelastic.",
+    "explanation_fr": "Variation de la quantité = 20 %, variation du prix = 25 %. PED = 20/25 = 0,80 < 1 : demande inélastique.",
+    "trap": "1,25 = prix / quantité inversés (on divise la variation du prix par celle de la quantité)."
+  },
+  {
+    "id": "p2-ch07-002",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Price elasticity of demand",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Demand for a product is price inelastic. Which action will increase total revenue?",
+    "options": [
+      "Increase the selling price",
+      "Reduce the selling price",
+      "Keep the price unchanged and increase advertising",
+      "Any price change, as revenue rises whichever way the price moves"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "With inelastic demand (PED < 1) the % fall in volume is smaller than the % rise in price, so a price increase raises total revenue.",
+    "explanation_fr": "Demande inélastique : la baisse de volume (en %) est plus faible que la hausse de prix, donc le chiffre d'affaires augmente si on monte le prix.",
+    "trap": "Confondre avec la demande élastique, où c'est la baisse de prix qui augmente le CA."
+  },
+  {
+    "id": "p2-ch07-003",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Price elasticity of demand",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "On a straight-line (linear) demand curve, the price elasticity of demand is the same at every point on the line.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. The slope is constant but elasticity is a ratio of % changes, so it changes along the line: demand is more elastic at high prices and less elastic at low prices.",
+    "explanation_fr": "Faux. La pente est constante mais l'élasticité (ratio de variations en %) varie le long de la droite : plus élastique en haut, moins élastique en bas.",
+    "trap": "Confondre pente constante et élasticité constante."
+  },
+  {
+    "id": "p2-ch07-004",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Factors affecting elasticity",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following would tend to make demand for a product MORE price INELASTIC?\nSelect ALL that apply.",
+    "options": [
+      "There are few close substitutes for the product",
+      "The market is defined broadly (e.g. 'bottled drinks' rather than one brand of water)",
+      "Consumers have full, instant information on competitors' prices",
+      "The product is heavily differentiated with strong brand loyalty",
+      "Many near-identical rival products are available"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "Few substitutes, a broadly defined market and strong differentiation/brand loyalty all reduce customers' response to price. Full price information and many identical rivals make customers switch easily, so demand becomes more elastic.",
+    "explanation_fr": "Peu de substituts, marché défini largement et forte différenciation rendent la demande inélastique. Information parfaite et produits identiques la rendent élastique.",
+    "trap": "Penser que l'information des consommateurs rend la demande inélastique : c'est l'inverse."
+  },
+  {
+    "id": "p2-ch07-005",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Profit-maximising price",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Heron Co sells 2,000 units a month at a price of $50. Research shows that each $2 increase in price reduces demand by 100 units (and each $2 decrease raises demand by 100 units). Variable cost is $30 per unit.\nWhat is the profit-maximising selling price per unit ($)?",
+    "answer": [
+      60
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "b = 2 / 100 = 0.02. a = 50 + 0.02 × 2,000 = 90, so P = 90 – 0.02Q. MR = 90 – 0.04Q. Set MR = MC: 90 – 0.04Q = 30, Q = 1,500. P = 90 – 0.02 × 1,500 = $60.",
+    "explanation_fr": "b = 2/100 = 0,02 ; a = 50 + 0,02 × 2 000 = 90. RM = 90 – 0,04Q = 30 → Q = 1 500 ; P = 90 – 30 = 60 $.",
+    "trap": "Oublier le facteur 2 dans RM (RM = a – bQ) donne Q = 3 000 et P = 30 $, soit le coût variable : aucune marge."
+  },
+  {
+    "id": "p2-ch07-006",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Profit-maximising price",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Maximum demand for product Z is 40,000 units a year (at a price of zero). Demand falls by 800 units for every $1 increase in price. Marginal cost is constant at $18 per unit.\nWhat is the profit-maximising quantity?",
+    "options": [
+      "12,800 units",
+      "25,600 units",
+      "6,400 units",
+      "20,000 units"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "b = 1 / 800 = 0.00125, a = 40,000 / 800 = $50. MR = 50 – 0.0025Q = 18, so Q = 12,800 units (price $34).",
+    "explanation_fr": "b = 1/800 = 0,00125 ; a = 40 000/800 = 50 $. RM = 50 – 0,0025Q = 18 → Q = 12 800 unités (prix 34 $).",
+    "trap": "25 600 = on a posé P = CM au lieu de RM = CM (oubli du 2b). 20 000 = quantité qui maximise le CA (RM = 0), pas le profit."
+  },
+  {
+    "id": "p2-ch07-007",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Profit-maximising price",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Plover Ltd faces the demand function P = 150 – 0.01Q, where P is price in $ and Q is annual units. Variable cost is $40 per unit and annual fixed costs are $180,000.\nWhat is the maximum annual profit ($)?",
+    "answer": [
+      122500
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "MR = 150 – 0.02Q. MR = MC: 150 – 0.02Q = 40, Q = 5,500. P = 150 – 55 = $95. Contribution = (95 – 40) × 5,500 = $302,500. Profit = 302,500 – 180,000 = $122,500.",
+    "explanation_fr": "RM = 150 – 0,02Q = 40 → Q = 5 500 ; P = 95 $. Marge = 55 × 5 500 = 302 500 $ ; profit = 302 500 – 180 000 = 122 500 $.",
+    "trap": "S'arrêter à la marge sur coûts variables (302 500 $) sans déduire les coûts fixes."
+  },
+  {
+    "id": "p2-ch07-008",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Profit-maximising price",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The demand function for a product is P = 200 – 0.04Q.\nWhich is the marginal revenue function?",
+    "options": [
+      "MR = 200 – 0.08Q",
+      "MR = 200 – 0.02Q",
+      "MR = 400 – 0.08Q",
+      "MR = 100 – 0.04Q"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "For P = a – bQ, MR = a – 2bQ. Here a = 200 and b = 0.04, so MR = 200 – 0.08Q.",
+    "explanation_fr": "Si P = a – bQ, alors RM = a – 2bQ : même ordonnée à l'origine, pente doublée → RM = 200 – 0,08Q.",
+    "trap": "Diviser la pente par 2 au lieu de la multiplier (0,02)."
+  },
+  {
+    "id": "p2-ch07-009",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Profit-maximising price",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "In the profit-maximisation model, profit is highest at the output where marginal revenue equals marginal cost.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. While MR > MC each extra unit adds profit; once MC > MR each extra unit reduces profit. The optimum is MR = MC.",
+    "explanation_fr": "Vrai. Tant que RM > CM, chaque unité supplémentaire ajoute du profit ; l'optimum est atteint quand RM = CM."
+  },
+  {
+    "id": "p2-ch07-010",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Limitations of the profit-maximisation model",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are limitations of using the MR = MC model to set prices in practice?\nSelect ALL that apply.",
+    "options": [
+      "The demand curve is hard to estimate reliably",
+      "Most organisations aim for a target profit rather than the maximum profit",
+      "Marginal cost per unit may change with volume (e.g. bulk discounts, overtime)",
+      "Demand also depends on quality, advertising and competitors, not just price",
+      "The model ignores variable costs"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "The model needs a known demand curve, assumes profit maximisation is the goal, assumes constant MC and treats price as the only driver of demand. It does not ignore variable costs: MC is the variable cost per unit.",
+    "explanation_fr": "Courbe de demande difficile à estimer, objectif de profit cible, CM non constant, demande influencée par d'autres facteurs. Le modèle n'ignore pas les coûts variables : CM = coût variable unitaire.",
+    "trap": "Cocher 'ignore les coûts variables' : faux, c'est précisément le CM utilisé."
+  },
+  {
+    "id": "p2-ch07-011",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Cost-plus pricing",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "A product has a variable cost of $24 per unit and absorbs fixed overheads of $16 per unit. The company sets prices at full cost plus a 25% mark-up.\nWhat is the selling price per unit ($)?",
+    "answer": [
+      50
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Full cost = 24 + 16 = $40. Price = 40 × 1.25 = $50.",
+    "explanation_fr": "Coût complet = 24 + 16 = 40 $. Prix = 40 × 1,25 = 50 $.",
+    "trap": "Appliquer la marge au seul coût variable (24 × 1,25 = 30 $)."
+  },
+  {
+    "id": "p2-ch07-012",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Marginal cost-plus pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Unit cost data for a garden bench:\n\n| Item | $ |\n|---|---|\n| Direct material | 14 |\n| Direct labour (2 hrs @ $15) | 30 |\n| Variable overhead | 6 |\n| Fixed overhead absorbed | 20 |\n\nThe company prices at marginal cost plus 60%. What is the selling price?",
+    "options": [
+      "$80.00",
+      "$112.00",
+      "$70.40",
+      "$50.00"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Marginal (variable) cost = 14 + 30 + 6 = $50. Price = 50 × 1.6 = $80. Fixed overhead is excluded from the cost base.",
+    "explanation_fr": "Coût marginal = 14 + 30 + 6 = 50 $. Prix = 50 × 1,6 = 80 $. Les frais fixes absorbés sont exclus.",
+    "trap": "112 $ = marge appliquée au coût complet (70 $). 70,40 $ = oubli des frais variables."
+  },
+  {
+    "id": "p2-ch07-013",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Cost-plus pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A component has a full cost of $72. The company wants a profit MARGIN of 20% on the selling price.\nWhat price should be charged?",
+    "options": [
+      "$90.00",
+      "$86.40",
+      "$57.60",
+      "$96.00"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A 20% margin means cost = 80% of price. Price = 72 / 0.80 = $90 (profit $18 = 20% of $90).",
+    "explanation_fr": "Marge de 20 % sur le prix : coût = 80 % du prix. Prix = 72 / 0,8 = 90 $.",
+    "trap": "86,40 $ = majoration (mark-up) de 20 % sur le coût, pas une marge sur le prix."
+  },
+  {
+    "id": "p2-ch07-014",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Marginal cost-plus pricing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is an advantage of marginal cost-plus pricing compared with total cost-plus pricing?",
+    "options": [
+      "It is useful for pricing one-off contracts when there is spare capacity",
+      "It guarantees that all fixed costs are recovered",
+      "It avoids the need to estimate any costs",
+      "It takes full account of customers' price sensitivity"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Knowing marginal cost shows the minimum acceptable price, so it helps price special orders and use spare capacity. It does not ensure fixed costs are covered, and like all cost-plus methods it ignores demand.",
+    "explanation_fr": "Le coût marginal donne le prix plancher : utile pour les commandes ponctuelles et la capacité inutilisée. Il ne garantit pas la couverture des coûts fixes et ignore la demande.",
+    "trap": "La couverture des coûts fixes est l'avantage du coût complet, pas du coût marginal."
+  },
+  {
+    "id": "p2-ch07-015",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Market skimming",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Lumen Tech is launching an innovative smart-glasses product protected by patents. In which situation is market skimming most appropriate?",
+    "options": [
+      "The product is new and different, early buyers are willing to pay a high price and barriers to entry are high",
+      "Demand is highly elastic and there are large economies of scale",
+      "The company wants to deter competitors by winning market share quickly",
+      "The product is a commodity with many identical rivals"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Skimming sets a high initial price to capture early adopters with inelastic demand. It works for new, differentiated products where barriers to entry stop rivals undercutting quickly.",
+    "explanation_fr": "L'écrémage fixe un prix de lancement élevé pour les premiers acheteurs peu sensibles au prix ; il exige un produit nouveau et des barrières à l'entrée.",
+    "trap": "Élasticité forte, économies d'échelle et dissuasion des entrants plaident pour la pénétration, pas l'écrémage."
+  },
+  {
+    "id": "p2-ch07-016",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Penetration pricing",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following circumstances favour a penetration pricing policy?\nSelect ALL that apply.",
+    "options": [
+      "Significant economies of scale from high volumes",
+      "Demand is highly price elastic",
+      "The company wants to discourage new entrants",
+      "Demand is price inelastic",
+      "The product life cycle is expected to be very short"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "A low entry price wins volume and share fast. It pays when unit costs fall with volume, customers respond strongly to price and the firm wants to make the market unattractive to entrants.",
+    "explanation_fr": "Prix bas de lancement pour gagner vite du volume : utile avec économies d'échelle, demande élastique et volonté de dissuader les entrants.",
+    "trap": "Cycle de vie court et demande inélastique plaident pour l'écrémage (récupérer vite l'investissement)."
+  },
+  {
+    "id": "p2-ch07-017",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Price discrimination",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A climbing centre charges 40% less for sessions booked between 10:00 and 15:00 on weekdays.\nOn what basis is this price discrimination?",
+    "options": [
+      "Time",
+      "Type of customer",
+      "Geographical location",
+      "Product content"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The same service is sold at different prices according to when it is used (off-peak), which is time-based discrimination. It helps fill capacity when fixed costs are high.",
+    "explanation_fr": "Même service vendu à des prix différents selon le moment (heures creuses) : discrimination temporelle, utile quand les coûts fixes sont élevés.",
+    "trap": "'Type de client' : le tarif ne dépend pas de qui est le client (étudiant, senior) mais du créneau."
+  },
+  {
+    "id": "p2-ch07-018",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Price discrimination",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which condition is ESSENTIAL for price discrimination to be successful?",
+    "options": [
+      "Customers in the low-price segment cannot resell to customers in the high-price segment",
+      "Demand has the same price elasticity in every segment",
+      "The product has no competitors at all",
+      "Variable cost per unit is different in each segment"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Segments must be kept separate; otherwise buyers arbitrage by buying cheap and reselling. Segments should also have DIFFERENT elasticities, otherwise there is no gain from charging different prices.",
+    "explanation_fr": "Les segments doivent être étanches (pas de revente du segment bon marché vers le segment cher) et avoir des élasticités différentes.",
+    "trap": "Même élasticité partout : dans ce cas, discriminer n'apporte rien."
+  },
+  {
+    "id": "p2-ch07-019",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Loss leader pricing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A coffee-machine maker sells its machine below cost but only its own high-margin coffee pods fit the machine.\nWhich pricing strategy is this?",
+    "options": [
+      "Loss leader pricing",
+      "Premium pricing",
+      "Market skimming",
+      "Discount pricing"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The main product is priced low to win the customer, and profit is earned on the high-priced related items that only the supplier provides.",
+    "explanation_fr": "Produit principal vendu à perte pour capter le client ; le profit vient des consommables captifs vendus cher.",
+    "trap": "Discount pricing = prix bas durable sur toute l'offre (modèle low-cost), sans produit captif."
+  },
+  {
+    "id": "p2-ch07-020",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Premium pricing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement best describes premium pricing?",
+    "options": [
+      "Pricing permanently above competitors, supported by brand, quality or image",
+      "Setting a high price at launch and lowering it over time",
+      "Selling a package of products for one price",
+      "Charging different prices to different market segments"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Premium pricing is a permanent price above competitors, justified by perceived quality or brand. Skimming is a temporary high launch price.",
+    "explanation_fr": "Prix premium = prix durablement supérieur à la concurrence, justifié par la marque ou la qualité. L'écrémage, lui, est temporaire.",
+    "trap": "Confondre premium (permanent) et écrémage (temporaire, prix baisse ensuite)."
+  },
+  {
+    "id": "p2-ch07-021",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Product bundling",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A software house sells two apps, X and Y, to two customers. Maximum prices each customer would pay:\n\n| Customer | X ($) | Y ($) |\n|---|---|---|\n| P | 700 | 300 |\n| Q | 400 | 600 |\n\nSold separately, it sets the single price for each app that maximises revenue. Alternatively it sells X and Y only as a bundle at the highest price both customers accept.\nBy how much does bundling increase total revenue ($)?",
+    "answer": [
+      600
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Separately: X at $400 to both = $800 (better than $700 to P only); Y at $300 to both = $600 (equal to $600 to Q only). Total = $1,400. Bundle: both value X + Y at $1,000, so bundle at $1,000 × 2 = $2,000. Gain = $600.",
+    "explanation_fr": "Séparément : X à 400 $ × 2 = 800 $, Y à 300 $ × 2 = 600 $, total 1 400 $. Lot : chaque client valorise X + Y à 1 000 $ → 2 000 $. Gain = 600 $.",
+    "trap": "Prendre le prix maximal de chaque app (700 + 600) en supposant que les deux clients achètent."
+  },
+  {
+    "id": "p2-ch07-022",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Product life cycle",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "During which stage of the product life cycle is the original supplier usually most profitable, as volumes rise and unit costs fall through economies of scale?",
+    "options": [
+      "Growth",
+      "Introduction",
+      "Maturity",
+      "Decline"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "In growth, demand rises fast, unit costs fall and share can be won without taking it from rivals; it is usually the most profitable stage for the initial supplier. In maturity, profits are generally lower.",
+    "explanation_fr": "En croissance, la demande monte, les coûts unitaires baissent et la part de marché se gagne sans la prendre aux concurrents : phase la plus rentable en général.",
+    "trap": "Maturité : volumes maximaux, mais prix sous pression et profits généralement plus faibles."
+  },
+  {
+    "id": "p2-ch07-023",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Product life cycle",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A product has reached the maturity stage of its life cycle. Which pricing approach is most typical?",
+    "options": [
+      "Differentiate the product to reduce price elasticity and defend market share",
+      "Set a high skimming price to target early adopters",
+      "Stop pricing decisions as sales have not started",
+      "Raise prices sharply because demand is growing rapidly"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "At maturity sales flatten and share must be taken from competitors, so firms differentiate and look for new users to keep elasticity low.",
+    "explanation_fr": "En maturité, les ventes plafonnent : on différencie le produit pour réduire l'élasticité et défendre sa part de marché.",
+    "trap": "L'écrémage relève de l'introduction, pas de la maturité."
+  },
+  {
+    "id": "p2-ch07-024",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Discount pricing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Discount pricing, as used by low-cost airlines, is a short-term tactic used only to clear perishable stock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. Discount pricing is a long-term strategy based on low cost, high volume and low margins. Short-term discounts (e.g. for perishables) are a separate tactic.",
+    "explanation_fr": "Faux. Le discount est une stratégie durable (coûts bas, gros volumes, faibles marges). Les remises ponctuelles sont une tactique distincte."
+  },
+  {
+    "id": "p2-ch07-025",
+    "subject": "P2",
+    "chapter": 7,
+    "section": "B",
+    "topic": "Price elasticity of demand",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Weekly sales of a product are 10,000 units at $20 each. Its price elasticity of demand is 1.5. The company cuts the price by 10%.\nWhat will weekly total revenue be after the price cut ($)?",
+    "answer": [
+      207000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "% rise in volume = 1.5 × 10% = 15%, so sales = 11,500 units. New price = $18. Revenue = 11,500 × 18 = $207,000 (up from $200,000, as demand is elastic).",
+    "explanation_fr": "Hausse des volumes = 1,5 × 10 % = 15 % → 11 500 unités. Prix = 18 $. CA = 11 500 × 18 = 207 000 $.",
+    "trap": "Garder l'ancien prix (11 500 × 20 = 230 000 $)."
+  }
+]

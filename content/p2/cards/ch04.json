@@ -1,0 +1,532 @@
+[
+  {
+    "id": "p2-ch04-001",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Harlow Co paid an engineering firm $32,000 last month for a feasibility study on a new warehouse. If the project goes ahead, the same firm will supervise construction for a fixed fee of $14,000 per year.\n\nWhat is the relevant cost of the engineering firm's services for year 1 of the project?",
+    "options": [
+      "$0",
+      "$14,000",
+      "$32,000",
+      "$46,000"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The $32,000 study is a sunk cost: it has been paid whatever the decision. Only the future, incremental supervision fee of $14,000 arises because the project goes ahead.",
+    "explanation_fr": "L'étude de 32 000 $ est un coût irrécupérable (sunk). Seuls les honoraires futurs de 14 000 $, engagés uniquement si le projet est lancé, sont pertinents.",
+    "trap": "46 000 $ : additionner le coût passé de l'étude au coût futur."
+  },
+  {
+    "id": "p2-ch04-002",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A contract needs 500 kg of material K. Exactly 500 kg are in inventory, bought at $6.00/kg. The current purchase price is $8.40/kg and the scrap value is $2.50/kg. Material K is used regularly in the company's other products.\n\nWhat is the relevant cost of material K for the contract?",
+    "options": [
+      "$1,250",
+      "$3,000",
+      "$4,200",
+      "$1,200"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Material in regular use will have to be replaced, so its relevant cost is the replacement cost: 500 x $8.40 = $4,200. Historical cost is sunk; scrap value is irrelevant because the company would not scrap a material it uses.",
+    "explanation_fr": "Une matière utilisée régulièrement doit être rachetée : coût pertinent = coût de remplacement, 500 x 8.40 = 4,200 $. Le coût historique est irrécupérable.",
+    "trap": "Prendre le coût historique (3 000 $) parce que c'est le prix réellement payé."
+  },
+  {
+    "id": "p2-ch04-003",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Jory Co holds 800 kg of an obsolete chemical, bought two years ago for $7.00/kg. It is not used regularly. If not used on a new order, it could either be sold for $1.90/kg, or used on another job in place of a material that would cost $2.60/kg to buy.\n\nWhat is the relevant cost (in $) of using all 800 kg on the new order?",
+    "answer": [
+      2080
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Not in regular use, so the relevant cost is the higher of the benefits forgone: resale $1,520 or substitution saving $2,080. The best alternative is substitution: $2,080.",
+    "explanation_fr": "Matière non réutilisée : coût pertinent = la meilleure alternative perdue, max(revente 1,520 $, économie de substitution 2,080 $) = 2,080 $.",
+    "trap": "Retenir la valeur de revente (la plus faible) ou le coût historique de 7 $/kg."
+  },
+  {
+    "id": "p2-ch04-004",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "An order needs 1,200 kg of material Z. There are 900 kg in inventory (original cost $4.10/kg, scrap value $1.20/kg). Z is not used for anything else. The current purchase price is $5.30/kg.\n\nWhat is the relevant cost (in $) of material Z for the order?",
+    "answer": [
+      2670
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Inventory held (900 kg) has no other use, so its relevant cost is the scrap value forgone: 900 x $1.20 = $1,080. The shortfall of 300 kg must be bought at $5.30: $1,590. Total $2,670.",
+    "explanation_fr": "Stock sans autre usage : valeur de rebut perdue (1,080 $). Les 300 kg manquants s'achètent au prix actuel (1,590 $). Total 2,670 $.",
+    "trap": "Valoriser tout le besoin au prix de remplacement (6 360 $) alors que le stock n'a pas d'autre usage."
+  },
+  {
+    "id": "p2-ch04-005",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A one-off job needs 120 hours of skilled labour paid $22/hour. The workforce currently has 300 hours of idle time this month and is paid a guaranteed wage whatever the hours worked.\n\nWhat is the relevant labour cost of the job?",
+    "options": [
+      "$0",
+      "$1,320",
+      "$2,640",
+      "$6,600"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "The workers are paid anyway and have enough idle time to do the job. No extra cash is spent and nothing is forgone, so the relevant cost is nil.",
+    "explanation_fr": "Les salariés sont payés de toute façon et ont du temps inoccupé : aucun décaissement supplémentaire, coût pertinent nul.",
+    "trap": "2 640 $ (120 h x 22 $) : prendre le coût comptable de la main-d'œuvre."
+  },
+  {
+    "id": "p2-ch04-006",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A special order needs 250 hours of grade A labour. Grade A labour is fully employed making product P, which earns a contribution of $13 per labour hour after charging labour at $18/hour. No extra grade A labour can be hired.\n\nWhat is the relevant labour cost (in $) of the order?",
+    "answer": [
+      7750
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Labour must be diverted from product P. Relevant cost = wage paid + contribution lost = 250 x ($18 + $13) = $7,750.",
+    "explanation_fr": "Main-d'œuvre rare : coût pertinent = salaire + contribution perdue sur P = 250 x (18 + 13) = 7,750 $.",
+    "trap": "Ne retenir que la contribution perdue (3 250 $) en oubliant le salaire, ou que le salaire (4 500 $)."
+  },
+  {
+    "id": "p2-ch04-007",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Workers are fully occupied. A new contract would need 160 extra hours, which would be worked as overtime at time-and-a-half. The basic rate is $15/hour.\n\nWhat is the relevant labour cost (in $) of the contract?",
+    "answer": [
+      3600
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "The extra cash cost is the overtime paid: 160 x $15 x 1.5 = $3,600.",
+    "explanation_fr": "Coût pertinent = heures supplémentaires payées : 160 x 15 x 1,5 = 3,600 $.",
+    "trap": "Ne compter que la majoration (1 200 $) ou que le taux de base (2 400 $)."
+  },
+  {
+    "id": "p2-ch04-008",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Brisa Co is deciding whether to launch a new product line. Which of the following are relevant costs for this decision? Select ALL that apply.",
+    "options": [
+      "Depreciation of existing machinery that will be used for the line",
+      "Salary of a supervisor recruited specifically for the line",
+      "Share of head office costs reallocated to the line",
+      "Rent that could be earned by letting the space the line will occupy",
+      "Additional electricity consumed by the line",
+      "Market research carried out last quarter"
+    ],
+    "answer": [
+      1,
+      3,
+      4
+    ],
+    "explanation_en": "Relevant costs are future, incremental cash flows: a new supervisor hired for the line, rent forgone on space that could be let, and extra electricity. Depreciation is not a cash flow, and apportioned head office costs do not change.",
+    "explanation_fr": "Sont pertinents : les flux futurs, différentiels et monétaires (nouveau superviseur, loyer perdu = coût d'opportunité, électricité supplémentaire). L'amortissement et les frais de siège répartis ne le sont pas."
+  },
+  {
+    "id": "p2-ch04-009",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "A notional rent charged on premises the company owns is always a relevant cost when deciding whether to use those premises for a new project.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A notional cost is relevant only if it reflects a real lost opportunity, for example an identified tenant willing to pay that rent. Otherwise no cash is forgone.",
+    "explanation_fr": "Un loyer notionnel n'est pertinent que s'il correspond à une opportunité réelle perdue (un locataire identifié). Sinon il n'y a aucun flux perdu."
+  },
+  {
+    "id": "p2-ch04-010",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Opportunity costs",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following best describes an opportunity cost?",
+    "options": [
+      "A cost already incurred that cannot be recovered",
+      "A cost that will arise in future because of a past contract",
+      "The benefit forgone from the best alternative that is rejected",
+      "The difference in total cost between two alternatives"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "An opportunity cost is the benefit sacrificed from the best rejected alternative when one course of action is chosen.",
+    "explanation_fr": "Le coût d'opportunité est l'avantage sacrifié de la meilleure alternative écartée.",
+    "trap": "Confondre avec le coût différentiel (option D) ou le coût engagé (option B)."
+  },
+  {
+    "id": "p2-ch04-011",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Opportunity costs",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A machine owned by Kell Co is idle but could be hired out for $3,500 a month. It could instead be used for two months on a new contract, which would also cause extra maintenance of $600 a month. The machine's depreciation charge is $900 a month.\n\nWhat is the relevant cost of using the machine on the contract?",
+    "options": [
+      "$1,200",
+      "$7,000",
+      "$8,200",
+      "$10,000"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Relevant cost = hire income forgone ($3,500 x 2 = $7,000) + extra maintenance ($600 x 2 = $1,200) = $8,200. Depreciation is not a cash flow.",
+    "explanation_fr": "Coût pertinent = location perdue (7 000 $) + maintenance supplémentaire (1 200 $) = 8 200 $. L'amortissement n'est pas un flux de trésorerie.",
+    "trap": "10 000 $ : ajouter l'amortissement (1 800 $), qui n'est pas un flux."
+  },
+  {
+    "id": "p2-ch04-012",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Avoidable and incremental costs",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Department D of Varo Co reports annual sales $520,000, variable costs $330,000, specific fixed costs $140,000 and apportioned head office costs $75,000 (a reported loss of $25,000). Head office costs would not change if D closed.\n\nWhat would be the effect on Varo's annual profit of closing department D?",
+    "options": [
+      "Increase of $25,000",
+      "Decrease of $50,000",
+      "Decrease of $190,000",
+      "Decrease of $25,000"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Closing D loses contribution of $190,000 ($520,000 - $330,000) and saves only avoidable specific fixed costs of $140,000. Profit falls by $50,000. Apportioned head office costs are unavoidable.",
+    "explanation_fr": "Fermer D fait perdre 190 000 $ de marge sur coûts variables et n'économise que 140 000 $ de fixes spécifiques : le résultat baisse de 50 000 $. Les frais de siège répartis sont inévitables.",
+    "trap": "« Hausse de 25 000 $ » : croire que supprimer un département en perte améliore forcément le résultat."
+  },
+  {
+    "id": "p2-ch04-013",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Avoidable and incremental costs",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The relevant cost of option X is $18,400 and of option Y is $21,100. The difference of $2,700 is best described as:",
+    "options": [
+      "An opportunity cost",
+      "An avoidable cost",
+      "A committed cost",
+      "A differential cost"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The difference in total cost between alternatives is the differential (or incremental) cost.",
+    "explanation_fr": "L'écart de coût total entre deux alternatives est le coût différentiel (ou incrémental)."
+  },
+  {
+    "id": "p2-ch04-014",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Tamsin Co holds 400 litres of a chemical with no other use. Disposing of it safely would cost $1.50 per litre. A new contract could use all 400 litres.\n\nWhat is the relevant cost of using the chemical on the contract?",
+    "options": [
+      "-$600",
+      "$0",
+      "$600",
+      "Its original purchase cost"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Using the chemical avoids disposal costs of 400 x $1.50 = $600. This is a saving, so the relevant cost is negative: -$600 (a relevant benefit).",
+    "explanation_fr": "Utiliser le produit évite 600 $ de frais d'élimination : le coût pertinent est négatif (-600 $), c'est un gain.",
+    "trap": "0 $ : oublier que l'économie de frais d'élimination est un flux pertinent."
+  },
+  {
+    "id": "p2-ch04-015",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Relevant costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Packaging for a new product has been ordered and delivered but will be paid for next month. The supplier contract is binding. In deciding whether to launch the product, this packaging cost is:",
+    "options": [
+      "Relevant, because it is a future cash outflow",
+      "Not relevant, because it is a committed cost",
+      "Relevant, because it is an incremental cost",
+      "Not relevant, because it is a notional cost"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "It will be paid whatever the decision because of a past, binding commitment. A committed cost is a future cost but it is not relevant.",
+    "explanation_fr": "Ce coût sera payé quelle que soit la décision (engagement passé irrévocable) : coût engagé, non pertinent, bien que futur.",
+    "trap": "Le juger pertinent parce que le paiement est futur."
+  },
+  {
+    "id": "p2-ch04-016",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Qualitative factors",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Ramsay Co is considering outsourcing its payroll function. Which of the following are qualitative factors it should consider? Select ALL that apply.",
+    "options": [
+      "Effect on the morale of remaining staff",
+      "Annual saving in payroll processing fees",
+      "Reliability of the outsourcing provider",
+      "Confidentiality of employee data",
+      "One-off redundancy payments"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Qualitative factors are hard to express in money: staff morale, supplier reliability and confidentiality of data. The fee saving and redundancy costs are quantifiable cash flows.",
+    "explanation_fr": "Les facteurs qualitatifs sont difficiles à chiffrer : moral du personnel, fiabilité du prestataire, confidentialité. Les économies d'honoraires et indemnités sont des flux chiffrables."
+  },
+  {
+    "id": "p2-ch04-017",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Sources of management information",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement correctly distinguishes data from information?",
+    "options": [
+      "Data are always numerical; information is always narrative",
+      "Information is raw input; data is the output of processing",
+      "Data come from external sources; information comes from internal sources",
+      "Data are unprocessed facts; information is data processed to be meaningful to the user"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Data are raw, unprocessed facts. Information is data processed so that it has meaning for the recipient and can support decisions.",
+    "explanation_fr": "Les données sont des faits bruts ; l'information est une donnée traitée qui a un sens pour son destinataire."
+  },
+  {
+    "id": "p2-ch04-018",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Sources of management information",
+    "type": "multi",
+    "difficulty": 1,
+    "question": "Which of the following are EXTERNAL sources of information for a manufacturer? Select ALL that apply.",
+    "options": [
+      "Payroll records",
+      "Competitor price lists",
+      "Employee timesheets",
+      "Government economic statistics",
+      "Supplier delivery terms"
+    ],
+    "answer": [
+      1,
+      3,
+      4
+    ],
+    "explanation_en": "Competitor price lists, government statistics and supplier delivery terms come from outside the organisation. Payroll and timesheet records are internal.",
+    "explanation_fr": "Externes : prix des concurrents, statistiques publiques, conditions des fournisseurs. Internes : paie et feuilles de temps."
+  },
+  {
+    "id": "p2-ch04-019",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "High quality data",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are costs a business is likely to incur when collecting, analysing and presenting high quality data? Select ALL that apply.",
+    "options": [
+      "Software licence fees",
+      "User training",
+      "Improved customer insight",
+      "Integrating several software products",
+      "Annual software maintenance charges"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation_en": "Typical costs: software licences, annual maintenance, training of IT staff and users, integration of systems and redundant infrastructure. Better customer insight is a benefit, not a cost.",
+    "explanation_fr": "Coûts typiques : licences, maintenance, formation, intégration des systèmes. Une meilleure connaissance client est un avantage."
+  },
+  {
+    "id": "p2-ch04-020",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Business intelligence",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In a typical business intelligence (BI) architecture, what is the role of ETL software?",
+    "options": [
+      "It extracts data from source systems, transforms it and loads it into a data warehouse",
+      "It displays dashboards and scorecards to managers",
+      "It encrypts data sent outside the organisation",
+      "It forecasts future sales using predictive models"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Extract, transform and load (ETL) software takes data from source systems, cleans and converts it, and loads it into the data warehouse. Dashboards sit in the presentation layer above.",
+    "explanation_fr": "L'ETL (extract, transform, load) extrait les données des systèmes sources, les nettoie et les charge dans l'entrepôt de données (data warehouse).",
+    "trap": "Confondre avec la couche de présentation (tableaux de bord)."
+  },
+  {
+    "id": "p2-ch04-021",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Data analytics and data mining",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A retailer analyses millions of till transactions and discovers that customers who buy barbecue charcoal often buy sun cream in the same visit. This process is best described as:",
+    "options": [
+      "Extract, transform and load",
+      "Data mining",
+      "Post-completion audit",
+      "Validity checking"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Data mining is sorting through large data sets to identify patterns and relationships between items, usually with software.",
+    "explanation_fr": "Le data mining consiste à fouiller de grands volumes de données pour y trouver des relations et tendances cachées."
+  },
+  {
+    "id": "p2-ch04-022",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Data analytics and data mining",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "BI systems and data analytics are limited to analysing historical financial data from the general ledger.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "BI combines financial and non-financial data, internal and external, and supports forward-looking and predictive analysis, not just historical reporting.",
+    "explanation_fr": "La BI combine données financières et non financières, internes et externes, et permet des analyses prévisionnelles."
+  },
+  {
+    "id": "p2-ch04-023",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Business intelligence",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is an example of business intelligence helping a company identify a NEW business opportunity?",
+    "options": [
+      "Consolidating applications on fewer servers",
+      "Producing regulatory reports more quickly",
+      "Selling anonymised customer footfall data to shopping-centre developers",
+      "Replacing several reporting tools with one BI tool"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Data with value outside the business can be sold or used for new services: here, anonymised footfall data becomes a new revenue stream. The other options are cost savings or compliance benefits.",
+    "explanation_fr": "Des données ayant une valeur hors de l'entreprise peuvent devenir une nouvelle source de revenus. Les autres options relèvent d'économies ou de conformité."
+  },
+  {
+    "id": "p2-ch04-024",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Data quality problems and controls",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which control is most directly designed to protect confidential data being transmitted over the internet?",
+    "options": [
+      "Completeness checks",
+      "Anti-glare screens",
+      "Segregation of duties",
+      "Data encryption"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Encryption scrambles data so that it cannot be read without the key if intercepted in transit.",
+    "explanation_fr": "Le chiffrement rend les données illisibles sans clé si elles sont interceptées pendant la transmission."
+  },
+  {
+    "id": "p2-ch04-025",
+    "subject": "P2",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Business intelligence",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Many benefits of a BI system, such as better-informed decisions and faster responses to market change, are intangible and therefore difficult to include in a financial appraisal of the system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "BI benefits such as better decision making and improved transparency are real but hard to quantify, which makes a pure NPV case difficult.",
+    "explanation_fr": "Les bénéfices de la BI (meilleures décisions, transparence) sont réels mais difficiles à chiffrer dans une VAN."
+  }
+]

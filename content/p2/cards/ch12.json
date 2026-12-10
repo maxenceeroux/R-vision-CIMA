@@ -1,0 +1,606 @@
+[
+  {
+    "id": "p2-ch12-001",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Categories of risk",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement best distinguishes risk from uncertainty?",
+    "options": [
+      "Risk can never be measured; uncertainty can",
+      "Probabilities can be assigned under risk but not under uncertainty",
+      "Risk only covers losses; uncertainty only covers gains",
+      "Risk applies to external events, uncertainty to internal events"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Risk exists when the possible outcomes and their probabilities can be estimated. Uncertainty arises from lack of information: probabilities cannot be assigned. More information reduces uncertainty.",
+    "explanation_fr": "Risque : on peut attribuer des probabilités aux résultats. Incertitude : manque d'information, pas de probabilités possibles."
+  },
+  {
+    "id": "p2-ch12-002",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "TARA and risk maps",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Using the TARA framework and a risk map, which response is normally appropriate for a risk with LOW likelihood but HIGH impact (for example, a fire destroying the main warehouse)?",
+    "options": [
+      "Transfer",
+      "Avoid",
+      "Reduce",
+      "Accept"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Low likelihood / high impact risks are usually transferred, typically by insurance. High/high: avoid. High likelihood / low impact: reduce. Low/low: accept.",
+    "explanation_fr": "Faible probabilité / fort impact : transférer (assurance). Fort/fort : éviter. Forte probabilité / faible impact : réduire. Faible/faible : accepter.",
+    "trap": "Choisir 'avoid' parce que l'impact est fort : l'évitement est réservé aux risques à la fois probables et graves."
+  },
+  {
+    "id": "p2-ch12-003",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "TARA and risk maps",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Under the TARA framework, which response is normally appropriate for a risk that is both highly likely and has a severe impact?",
+    "options": [
+      "Accept",
+      "Avoid",
+      "Transfer",
+      "Reduce"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A risk that is both likely and severe should usually be avoided, for example by withdrawing from the activity, market or country concerned.",
+    "explanation_fr": "Risque probable et grave : l'éviter, par exemple en se retirant de l'activité ou du pays."
+  },
+  {
+    "id": "p2-ch12-004",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "TARA and risk maps",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A hotel chain often has small breakages and minor guest complaints. Each incident costs little, but they happen every week. Which TARA response is most suitable?",
+    "options": [
+      "Avoid",
+      "Transfer",
+      "Accept",
+      "Reduce"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "High likelihood, low impact risks are best reduced (mitigated) with internal controls, training and better procedures, to lower their frequency.",
+    "explanation_fr": "Forte probabilité, faible impact : réduire le risque (contrôles internes, formation, procédures)."
+  },
+  {
+    "id": "p2-ch12-005",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "TARA and risk maps",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Match each action to the TARA response. Which of the following pairings are correct? Select ALL that apply.",
+    "options": [
+      "Buying insurance cover = Transfer",
+      "Installing a sprinkler system = Avoid",
+      "Selling a subsidiary in a politically unstable country = Avoid",
+      "Doing nothing about a small chance of rain at an outdoor event = Accept"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Buying insurance transfers (shares) risk. Selling a subsidiary in an unstable country avoids the risk. Taking no action on a minor risk of rain is acceptance. Installing a sprinkler system reduces the impact of fire; it is reduction, not avoidance.",
+    "explanation_fr": "Assurance = transfert. Vendre une filiale dans un pays instable = évitement. Ne rien faire face à un faible risque de pluie = acceptation. Installer des sprinklers = réduction, pas évitement."
+  },
+  {
+    "id": "p2-ch12-006",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Risk management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A board defines its risk appetite. According to CIMA guidance, risk appetite is determined by which two factors?",
+    "options": [
+      "Inherent risk and residual risk",
+      "Likelihood and impact",
+      "Risk capacity and risk attitude",
+      "Upside risk and downside risk"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Risk appetite (the amount of risk the organisation is willing to accept in pursuit of value) depends on risk capacity (how much risk it can bear) and risk attitude (how risk averse or risk seeking the board is).",
+    "explanation_fr": "Appétit pour le risque = capacité à supporter le risque + attitude face au risque (aversion ou goût du risque).",
+    "trap": "Choisir 'likelihood and impact' : ce sont les axes de la carte des risques, pas l'appétit."
+  },
+  {
+    "id": "p2-ch12-007",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Risk management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What is residual risk?",
+    "options": [
+      "The risk remaining after controls have been applied",
+      "The risk before any controls are considered",
+      "A risk that has been fully transferred to an insurer",
+      "The risk that the market compensates with a higher return"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Residual risk is the risk that remains after the organisation's controls and risk responses have been taken into account.",
+    "explanation_fr": "Le risque résiduel est le risque qui subsiste après la mise en place des contrôles."
+  },
+  {
+    "id": "p2-ch12-008",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Risk management",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Modern risk management is only concerned with protecting the organisation against losses (downside risk).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. The traditional view focused on conformance and avoiding the downside. The modern view also seeks to exploit opportunities (upside risk) to increase returns, balancing conformance and performance.",
+    "explanation_fr": "Faux. La vision moderne cherche aussi à saisir les opportunités (risque à la hausse), pas seulement à éviter les pertes."
+  },
+  {
+    "id": "p2-ch12-009",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Risk management",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "In the Ernst & Young model linking risk management and shareholder value, shareholder value is described as:",
+    "options": [
+      "Market capitalisation less the book value of net assets",
+      "Static NPV of the existing business model plus the value of future growth options",
+      "Profit after tax less a charge for the cost of capital",
+      "The present value of all expected dividends only"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Shareholder value = static NPV of the existing business model + value of future growth options. Good risk management protects the first and helps exploit the second.",
+    "explanation_fr": "Valeur actionnariale = VAN statique du modèle actuel + valeur des options de croissance futures."
+  },
+  {
+    "id": "p2-ch12-010",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Categories of risk",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An airline's profits fall sharply because the price of jet fuel rises and it cannot raise ticket prices. Which type of risk has crystallised?",
+    "options": [
+      "Product reputation risk",
+      "Contractual inadequacy risk",
+      "Commodity price risk",
+      "Strategic risk"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Commodity price risk is the exposure to unexpected changes in the price of a key commodity. It is classed as an operational risk in this framework.",
+    "explanation_fr": "Risque de prix des matières premières (commodity price risk), classé ici parmi les risques opérationnels."
+  },
+  {
+    "id": "p2-ch12-011",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Categories of risk",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A builder signs a fixed-price contract with a fixed completion date but includes no clause covering delays caused by the client's late payments. Which risk does this illustrate?",
+    "options": [
+      "Contractual inadequacy risk",
+      "Fraud and employee malfeasance risk",
+      "Product risk",
+      "Commodity price risk"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Contractual inadequacy risk is the risk that a contract's terms do not protect the business against all possible outcomes.",
+    "explanation_fr": "Risque d'inadéquation contractuelle : le contrat ne couvre pas tous les scénarios possibles."
+  },
+  {
+    "id": "p2-ch12-012",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Categories of risk",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The Basel Committee defines a type of risk as 'the risk of losses resulting from inadequate or failed internal processes, people and systems, or from external events'. Which risk is this?",
+    "options": [
+      "Strategic risk",
+      "Market risk",
+      "Product risk",
+      "Operational risk"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "This is the standard definition of operational risk. It is managed mainly through internal control systems.",
+    "explanation_fr": "C'est la définition du risque opérationnel, géré surtout par le contrôle interne."
+  },
+  {
+    "id": "p2-ch12-013",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Categories of risk",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A retailer decides to grow quickly by buying three competitors in one year rather than opening new stores itself. The risk that this growth strategy fails is best described as:",
+    "options": [
+      "Operational risk",
+      "Strategic risk",
+      "Contractual inadequacy risk",
+      "Commodity price risk"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Strategic risk arises from the consequences of strategic decisions such as acquisitions or major product launches. It should be assessed at board level. Growth by acquisition is usually riskier than organic growth.",
+    "explanation_fr": "Risque stratégique : conséquences des grandes décisions (acquisitions, lancements). À évaluer au niveau du conseil."
+  },
+  {
+    "id": "p2-ch12-014",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Ethics and risk",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A management accountant receives a bonus based on the reported profit figure she prepares. Under the CIMA Code of Ethics, which threat does this create?",
+    "options": [
+      "Self-interest threat",
+      "Intimidation threat",
+      "Self-review threat",
+      "Familiarity threat"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "A financial interest in the outcome of one's own work is a self-interest threat. Safeguards include having remuneration set by others and disclosing the interest to those charged with governance.",
+    "explanation_fr": "Un intérêt financier dans son propre travail = menace d'intérêt personnel (self-interest). Garde-fous : rémunération fixée par d'autres, déclaration de l'intérêt."
+  },
+  {
+    "id": "p2-ch12-015",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Ethics and risk",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A finance director tells a management accountant that he will lose his job unless he makes this quarter's forecast look more optimistic than the data supports. Which threat is this?",
+    "options": [
+      "Self-interest threat",
+      "Advocacy threat",
+      "Self-review threat",
+      "Intimidation threat"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Pressure or threats from a superior to act against the fundamental principles is an intimidation threat. Safeguards include consulting those charged with governance or the professional body.",
+    "explanation_fr": "Pression d'un supérieur pour agir contre les principes = menace d'intimidation."
+  },
+  {
+    "id": "p2-ch12-016",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Ethics and risk",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following is NOT one of the five fundamental principles of the CIMA Code of Ethics?",
+    "options": [
+      "Objectivity",
+      "Confidentiality",
+      "Profitability",
+      "Professional behaviour"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "The five fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Profitability is not an ethical principle.",
+    "explanation_fr": "Les cinq principes : intégrité, objectivité, compétence et diligence, confidentialité, comportement professionnel. La rentabilité n'en fait pas partie."
+  },
+  {
+    "id": "p2-ch12-017",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Ethics and risk",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "An accountant is asked to complete a complex treasury task for which she lacks the necessary experience, under tight deadlines. Which of the following are appropriate safeguards? Select ALL that apply.",
+    "options": [
+      "Obtain additional training or advice",
+      "Negotiate more time to complete the task",
+      "Complete the task and state that she is an expert",
+      "Get help from a colleague with relevant expertise"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "To protect professional competence, she can obtain advice or training, negotiate more time and get help from someone with the right expertise. Claiming expertise she does not have would breach integrity.",
+    "explanation_fr": "Garde-fous : se former ou demander conseil, négocier plus de temps, se faire aider par un expert. Prétendre avoir l'expertise violerait l'intégrité."
+  },
+  {
+    "id": "p2-ch12-018",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Ethics and risk",
+    "type": "truefalse",
+    "difficulty": 2,
+    "question": "Breaches of ethical principles by staff are a source of reputation risk for the organisation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. Unethical conduct, once public, can rapidly damage brand image and future sales. This is why ethical issues are treated as a source of business risk.",
+    "explanation_fr": "Vrai. Un comportement contraire à l'éthique peut détruire rapidement la réputation et les ventes futures."
+  },
+  {
+    "id": "p2-ch12-019",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Big Data",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The marketing director of a retailer worries that some of the social media and third-party data she is collecting is biased or inaccurate. Which of the four Vs of Big Data is her concern?",
+    "options": [
+      "Volume",
+      "Velocity",
+      "Veracity",
+      "Variety"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Veracity concerns the truthfulness and reliability of the data. Data from many sources raises the risk of bias and inconsistency, which can lead to poor decisions.",
+    "explanation_fr": "Véracité : fiabilité et exactitude des données. Plus les sources sont nombreuses, plus le risque d'erreur est élevé."
+  },
+  {
+    "id": "p2-ch12-020",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Big Data",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Data from a ride-sharing app streams in continuously, and the company's servers cannot analyse it fast enough to support real-time pricing. Which Big Data characteristic causes the problem?",
+    "options": [
+      "Velocity",
+      "Volume",
+      "Variety",
+      "Veracity"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Velocity is the speed at which data is generated and must be processed; constant streams can overwhelm systems designed for periodic batch processing.",
+    "explanation_fr": "Vélocité : vitesse de production des données, qui peut dépasser la capacité de traitement en temps réel.",
+    "trap": "Choisir 'volume' : le problème décrit est la vitesse du flux, pas la quantité totale."
+  },
+  {
+    "id": "p2-ch12-021",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Big Data",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are risks or challenges for an organisation adopting Big Data? Select ALL that apply.",
+    "options": [
+      "Shortage of staff with the skills to use Big Data systems",
+      "Security of the data collected",
+      "Compliance with data protection legislation",
+      "Faster innovation by answering business questions quickly"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation_en": "Key challenges are the shortage of skilled staff, data security and compliance with data protection law such as GDPR. Faster innovation is a benefit, not a risk.",
+    "explanation_fr": "Défis : manque de compétences, sécurité des données, protection des données (RGPD). L'innovation plus rapide est un avantage."
+  },
+  {
+    "id": "p2-ch12-022",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Big Data",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is an open source framework that processes very large data sets by spreading the work across many servers at once?",
+    "options": [
+      "A relational spreadsheet",
+      "Hadoop",
+      "An intranet",
+      "A logic bomb"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Hadoop is an open source framework for distributed storage and processing of large data sets across multiple servers.",
+    "explanation_fr": "Hadoop : cadre open source de traitement distribué des grands volumes de données sur plusieurs serveurs."
+  },
+  {
+    "id": "p2-ch12-023",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Information systems: costs, benefits and risks",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company increases the frequency of its production cost reports from monthly to daily. Which outcome is most likely if it goes too far?",
+    "options": [
+      "Benefits always rise faster than costs",
+      "Costs fall because of economies of scale",
+      "Decision-making always improves",
+      "Information overload reduces the net benefit"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Reporting costs rise roughly with frequency, while benefits rise quickly at first and then level off. Beyond some point information overload sets in and net benefits fall, so the optimal frequency is where benefits minus costs are highest.",
+    "explanation_fr": "Les coûts croissent avec la fréquence, les bénéfices plafonnent puis baissent (surcharge d'information). Il existe une fréquence optimale."
+  },
+  {
+    "id": "p2-ch12-024",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Information systems: costs, benefits and risks",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "A new sales information system will cost $84,000 to buy, install and introduce (including training). It is expected to generate net benefits of $35,000 a year, arising evenly.\n\nWhat is the payback period in years (one decimal place)?",
+    "answer": [
+      2.4
+    ],
+    "tolerance": 0.05,
+    "unit": "years",
+    "explanation_en": "Payback = initial cost / annual net benefit = 84,000 / 35,000 = 2.4 years.",
+    "explanation_fr": "Délai de récupération = 84 000 / 35 000 = 2,4 ans."
+  },
+  {
+    "id": "p2-ch12-025",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Information systems: costs, benefits and risks",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "An information system costs $120,000 now and will produce benefits of $50,000 a year for 3 years. The cost of capital is 10% and the 3-year annuity factor at 10% is 2.487.\n\nWhat is the NPV of the system?",
+    "answer": [
+      4350
+    ],
+    "tolerance": 5,
+    "unit": "$",
+    "explanation_en": "PV of benefits = 50,000 x 2.487 = $124,350. NPV = 124,350 - 120,000 = $4,350. The value of the information exceeds its cost, so the system is worthwhile.",
+    "explanation_fr": "VA des bénéfices = 50 000 x 2,487 = 124 350 $. VAN = 4 350 $ : le système vaut son coût."
+  },
+  {
+    "id": "p2-ch12-026",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Information systems: costs, benefits and risks",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "A company retrains its staff to use a new reporting system. Which of the following are costs of this training? Select ALL that apply.",
+    "options": [
+      "Fees paid to the trainer",
+      "Wages of staff while they are being trained",
+      "Wages of temporary cover for staff being trained",
+      "Purchase price of the software licence",
+      "Lower productivity while staff learn on the job"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "explanation_en": "Training costs include the trainer, wages of staff being trained, cover for their normal work, venue costs and lost or slower productivity. The purchase price of the software is an initial system cost, not a training cost.",
+    "explanation_fr": "Coûts de formation : formateur, salaires des formés, remplacement, salle, productivité perdue. Le prix du logiciel n'est pas un coût de formation."
+  },
+  {
+    "id": "p2-ch12-027",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "Information systems: costs, benefits and risks",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A program has been planted in a payroll system that will delete files automatically on 31 December. What type of malicious software is this?",
+    "options": [
+      "Logic bomb",
+      "Time bomb",
+      "Trap door",
+      "Worm"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A time bomb is triggered on a set date. A logic bomb is triggered by an event; a trojan hides one program inside another; a trap door is an undocumented entry point that bypasses controls.",
+    "explanation_fr": "Bombe à retardement (time bomb) : déclenchée à une date donnée. Bombe logique : déclenchée par un événement.",
+    "trap": "Choisir 'logic bomb' : elle dépend d'un événement, pas d'une date."
+  },
+  {
+    "id": "p2-ch12-028",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "TARA and risk maps",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A risk has a 20% chance each year of causing a loss of $400,000. A new control would cut the probability to 5% without changing the size of the loss. Assume the company is risk neutral.\n\nWhat is the maximum annual amount it should pay for the control?",
+    "answer": [
+      60000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Expected loss before = 20% x 400,000 = $80,000. After = 5% x 400,000 = $20,000. Reduction = $60,000, so a risk-neutral company should pay at most $60,000 a year.",
+    "explanation_fr": "Perte attendue avant = 80 000 $, après = 20 000 $. Gain = 60 000 $ : montant maximal à payer pour le contrôle.",
+    "trap": "Répondre 80 000 $ en oubliant le risque résiduel de 5 %."
+  },
+  {
+    "id": "p2-ch12-029",
+    "subject": "P2",
+    "chapter": 12,
+    "section": "D",
+    "topic": "TARA and risk maps",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A food producer estimates a 4% chance each year that contamination will force a product recall costing $750,000. An insurer offers full cover against this loss. Assume the producer is risk neutral and ignore the insurer's profit motive.\n\nWhat is the maximum annual premium the producer should be willing to pay?",
+    "answer": [
+      30000
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Expected annual loss = 4% x 750,000 = $30,000. A risk-neutral firm would pay up to its expected loss. A risk-averse firm might pay more to remove the chance of a large loss.",
+    "explanation_fr": "Perte attendue = 4 % x 750 000 = 30 000 $. Un décideur neutre au risque paie au plus ce montant ; un décideur averse peut payer davantage."
+  }
+]

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "p2-ch02-001",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Just-in-time",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement best describes a just-in-time (JIT) system?",
+    "options": [
+      "A push system in which inventory buffers separate purchasing, production and sales",
+      "A pull system in which production and purchasing respond to actual demand rather than building inventory",
+      "A system that produces to a forecast and holds safety inventory at every stage",
+      "A system that buys materials in bulk to obtain quantity discounts"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "JIT is a pull system: customer demand triggers final assembly, which triggers earlier stages and purchases. In a push system, inventory acts as a buffer between purchasing, production and sales.",
+    "explanation_fr": "Le JIT est un système tiré (pull) : la demande déclenche l'assemblage, qui déclenche les étapes amont et les achats. Le système poussé (push) utilise les stocks comme tampon."
+  },
+  {
+    "id": "p2-ch02-002",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Just-in-time",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are requirements for a JIT system to work? Select ALL that apply.",
+    "options": [
+      "A multi-skilled, versatile workforce",
+      "Production grouped by function (all lathes together, all presses together)",
+      "Close long-term relationships with fewer, reliable suppliers",
+      "A 'right first time', zero-defect approach",
+      "Large safety inventories of raw materials"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "JIT needs flexible workers, cells grouped by product line (not by function), a simple signal system such as kanban, zero defects and strong supplier relationships. Large safety inventories contradict JIT.",
+    "explanation_fr": "Le JIT exige une main-d'oeuvre polyvalente, une organisation par ligne de produits (pas par fonction), un système simple type kanban, le zéro défaut et des fournisseurs peu nombreux et fiables.",
+    "trap": "Option B : en JIT on regroupe par ligne de produits pour supprimer les déplacements de stocks entre ateliers."
+  },
+  {
+    "id": "p2-ch02-003",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Just-in-time",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A company introduces JIT. Which cost is most likely to INCREASE as a result?",
+    "options": [
+      "Warehouse rent for finished goods",
+      "Cost of obsolete inventory",
+      "Set-up costs",
+      "Interest on capital tied up in inventory"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "JIT produces in smaller, more frequent batches, so set-up costs rise. Training, higher-quality materials and faster deliveries can also cost more. Storage, obsolescence and financing costs fall.",
+    "explanation_fr": "Le JIT impose des lots plus petits et plus fréquents : les coûts de réglage augmentent (ainsi que formation, matières de qualité, livraisons rapides). Les coûts de stockage baissent."
+  },
+  {
+    "id": "p2-ch02-004",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Just-in-time",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "An order spends the following time in a factory: processing 2.5 days, inspection 0.5 days, moving between workstations 1 day, waiting in queues 16 days. What percentage of the total production lead time adds value?",
+    "answer": [
+      12.5
+    ],
+    "tolerance": 0.05,
+    "unit": "%",
+    "explanation_en": "Lead time = 2.5 + 0.5 + 1 + 16 = 20 days. Only processing adds value: 2.5/20 = 12.5%. JIT aims to bring lead time close to processing time.",
+    "explanation_fr": "Délai total = 20 jours. Seule la transformation ajoute de la valeur : 2,5 / 20 = 12,5 %. Le JIT vise un délai proche du temps de transformation.",
+    "trap": "15 % : on compte l'inspection comme valeur ajoutée. C'est une activité sans valeur ajoutée."
+  },
+  {
+    "id": "p2-ch02-005",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Just-in-time",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false? Under JIT, buffer inventory is held between workstations so that problems at one stage do not stop the rest of the line.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. JIT removes buffers on purpose: a problem stops the line and exposes the issue, which forces management to find a lasting solution instead of hiding it under inventory.",
+    "explanation_fr": "Faux. Le JIT supprime les stocks tampons : un problème arrête la ligne, ce qui oblige à le résoudre au lieu de le masquer."
+  },
+  {
+    "id": "p2-ch02-006",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Costs of quality",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "How would a quality-cost report classify these three costs?\n\n1. Quality training for new operators\n2. Replacing goods returned by customers under warranty\n3. Testing samples during production",
+    "options": [
+      "1 Prevention, 2 External failure, 3 Appraisal",
+      "1 Appraisal, 2 Internal failure, 3 Prevention",
+      "1 Prevention, 2 Internal failure, 3 Appraisal",
+      "1 Appraisal, 2 External failure, 3 Internal failure"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Training stops defects happening (prevention). Warranty replacements arise after the product reaches the customer (external failure). Testing measures conformity (appraisal).",
+    "explanation_fr": "Formation = prévention. Remplacement sous garantie après livraison = défaillance externe. Tests en cours de production = évaluation (appraisal)."
+  },
+  {
+    "id": "p2-ch02-007",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Costs of quality",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Monthly quality costs of Dremont Ltd:\n\n| Monthly cost | $ |\n|---|---|\n| Quality training for machine operators | 6,400 |\n| Inspecting incoming materials | 2,300 |\n| Reworking defective units found in the factory | 8,900 |\n| Warranty repairs at customers' premises | 5,600 |\n| Calibrating test equipment | 3,100 |\n| Supplier quality audits | 1,800 |\n| Scrap | 4,200 |\n\nWhat are Dremont's total conformance costs for the month?",
+    "answer": [
+      13600
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Conformance = prevention + appraisal. Prevention: training 6,400 + supplier audits 1,800 = 8,200. Appraisal: incoming inspection 2,300 + calibration 3,100 = 5,400. Total = $13,600.",
+    "explanation_fr": "Conformité = prévention + évaluation. Prévention : 6 400 + 1 800 = 8 200. Évaluation : 2 300 + 3 100 = 5 400. Total = 13 600 $.",
+    "trap": "18 700 $ : c'est le total de non-conformité (rebut, retouches, garanties)."
+  },
+  {
+    "id": "p2-ch02-008",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Costs of quality",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Using Dremont Ltd's costs:\n\n| Monthly cost | $ |\n|---|---|\n| Quality training for machine operators | 6,400 |\n| Inspecting incoming materials | 2,300 |\n| Reworking defective units found in the factory | 8,900 |\n| Warranty repairs at customers' premises | 5,600 |\n| Calibrating test equipment | 3,100 |\n| Supplier quality audits | 1,800 |\n| Scrap | 4,200 |\n\nWhich option gives the prevention, appraisal and non-conformance costs?",
+    "options": [
+      "Prevention $8,200; Appraisal $5,400; Non-conformance $18,700",
+      "Prevention $6,400; Appraisal $5,400; Non-conformance $13,100",
+      "Prevention $8,200; Appraisal $2,300; Non-conformance $21,800",
+      "Prevention $11,300; Appraisal $2,300; Non-conformance $18,700"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Prevention = 6,400 + 1,800 = 8,200. Appraisal = 2,300 + 3,100 = 5,400. Non-conformance = rework 8,900 + warranty 5,600 + scrap 4,200 = 18,700.",
+    "explanation_fr": "Prévention = 8 200. Évaluation = 5 400. Non-conformité = retouches 8 900 + garanties 5 600 + rebuts 4 200 = 18 700.",
+    "trap": "Classer l'étalonnage du matériel de test en prévention ou en défaillance : c'est un coût d'évaluation."
+  },
+  {
+    "id": "p2-ch02-009",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Costs of quality",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are PREVENTION costs? Select ALL that apply.",
+    "options": [
+      "Routine preventive maintenance of equipment",
+      "Inspection of goods on arrival from suppliers",
+      "Designing quality into a new product",
+      "Cost of a customer service team handling faults",
+      "Running quality circles"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation_en": "Prevention costs stop defects happening: preventive maintenance, quality design, training and quality circles. Incoming inspection is appraisal; a customer service team dealing with faults is external failure.",
+    "explanation_fr": "Prévention : maintenance préventive, conception orientée qualité, formation, cercles de qualité. Inspection à réception = évaluation ; service client pour pannes = défaillance externe."
+  },
+  {
+    "id": "p2-ch02-010",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Costs of quality",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Supporters of TQM say that 'quality is free'. What does this mean?",
+    "options": [
+      "Quality costs should not be recorded in the accounts",
+      "Savings in failure costs can pay for the whole quality programme",
+      "Suppliers bear all quality costs under JIT",
+      "Prevention costs are zero once zero defects is reached"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Internal and external failure costs are often so large that the savings from cutting them finance the extra prevention and appraisal spending.",
+    "explanation_fr": "Les économies sur les coûts de défaillance financent l'investissement en prévention et en évaluation."
+  },
+  {
+    "id": "p2-ch02-011",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Total quality management",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false? TQM encourages a company to set acceptable quality levels (AQL) for defects instead of measuring defects in parts per million.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. TQM moves away from AQLs, which accept some defects, towards defect levels in parts per million and zero-defect programmes.",
+    "explanation_fr": "Faux. La TQM abandonne les niveaux de qualité acceptables au profit d'une mesure en parties par million et du zéro défaut."
+  },
+  {
+    "id": "p2-ch02-012",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Total quality management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following best describes a quality circle?",
+    "options": [
+      "An external audit team certifying ISO standards",
+      "A small voluntary group of employees from the same area who meet regularly to solve work-related problems",
+      "A management committee that sets pay and conditions",
+      "A chain of suppliers that each inspect their own output"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A quality circle is a voluntary group of about 4 to 12 people from the same work area. It identifies and solves work problems and helps implement solutions. Pay and conditions are normally excluded.",
+    "explanation_fr": "Groupe volontaire de 4 à 12 personnes d'une même zone qui analyse et résout les problèmes de travail. Salaires et conditions de travail exclus."
+  },
+  {
+    "id": "p2-ch02-013",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Total quality management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which of the following is a potential DRAWBACK of adopting TQM?",
+    "options": [
+      "Higher non-conformance costs",
+      "Lower customer satisfaction",
+      "Conformance costs may rise so much that total quality costs are not minimised",
+      "Reduced employee involvement"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "TQM's drawbacks include higher conformance costs to reach zero defects, a delay before benefits appear, and resistance to change. Non-conformance costs fall and satisfaction rises.",
+    "explanation_fr": "Inconvénients : hausse des coûts de conformité, délai avant les bénéfices, résistance au changement. Les coûts de non-conformité baissent."
+  },
+  {
+    "id": "p2-ch02-014",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Throughput accounting and TOC",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Pressco makes one product that needs 0.75 hours on its presses, which are the bottleneck. It has 8 presses, each available 37.5 hours a week. The selling price is $64.00, direct materials are $28.75 and labour is $9.00 per unit. Total factory costs are $10,500 a week.\n\nWhat is the return per factory hour?",
+    "answer": [
+      47
+    ],
+    "tolerance": 0.01,
+    "unit": "$",
+    "explanation_en": "Throughput per unit = 64.00 - 28.75 = $35.25 (labour is part of fixed factory costs). Return per factory hour = 35.25 / 0.75 = $47.00.",
+    "explanation_fr": "Throughput unitaire = 64,00 - 28,75 = 35,25 $ (la main-d'oeuvre est un coût fixe d'usine). Rendement par heure = 35,25 / 0,75 = 47,00 $.",
+    "trap": "35,00 $ : on déduit aussi la main-d'oeuvre (26,25 / 0,75). En throughput accounting, seule la matière directe est variable."
+  },
+  {
+    "id": "p2-ch02-015",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Throughput accounting and TOC",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Using the Pressco data (throughput $35.25 per unit, 0.75 bottleneck hours per unit, 8 presses x 37.5 hours a week, total factory costs $10,500 a week), what is the throughput accounting ratio (2 d.p.)?",
+    "answer": [
+      1.34
+    ],
+    "tolerance": 0.005,
+    "explanation_en": "Return per factory hour = 35.25/0.75 = $47.00. Bottleneck hours = 8 x 37.5 = 300. Cost per factory hour = 10,500/300 = $35.00. TPAR = 47.00/35.00 = 1.34.",
+    "explanation_fr": "Rendement/heure = 47,00 $. Heures goulet = 300. Coût/heure = 10 500 / 300 = 35,00 $. TPAR = 47 / 35 = 1,34.",
+    "trap": "1,01 : on oublie de diviser le throughput par le temps goulet. 2,44 : on utilise le prix de vente au lieu du throughput."
+  },
+  {
+    "id": "p2-ch02-016",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Throughput accounting and TOC",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "In throughput accounting, which cost is treated as varying with output?",
+    "options": [
+      "Direct labour",
+      "Direct materials only",
+      "Direct materials and direct labour",
+      "Variable production overheads"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Throughput = sales revenue - direct material cost. All other costs, including labour, are treated as fixed total factory costs.",
+    "explanation_fr": "Throughput = ventes - matières directes. Tous les autres coûts, main-d'oeuvre comprise, sont des coûts fixes d'usine."
+  },
+  {
+    "id": "p2-ch02-017",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Throughput accounting and TOC",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In Goldratt's five focusing steps of the theory of constraints, which step comes immediately after 'decide how to exploit the bottleneck'?",
+    "options": [
+      "Elevate the bottleneck",
+      "Subordinate everything else to the exploitation decision",
+      "Identify the bottleneck",
+      "Return to step 1"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Order: 1 identify, 2 exploit, 3 subordinate, 4 elevate, 5 if a bottleneck is broken go back to step 1. Subordinating means non-bottleneck resources work only at the pace the bottleneck can absorb.",
+    "explanation_fr": "Ordre : identifier, exploiter, subordonner, élever, recommencer. Subordonner = les ressources non goulets travaillent au rythme du goulet.",
+    "trap": "Élever avant de subordonner : on investit avant d'avoir tiré le maximum du goulet existant."
+  },
+  {
+    "id": "p2-ch02-018",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Throughput accounting and TOC",
+    "type": "mcq",
+    "difficulty": 3,
+    "question": "Monthly capacities at a shoe factory: cutting 24,000 pairs, stitching 18,000, finishing 30,000. Maximum demand is 21,000 pairs. The firm buys a stitching machine that raises stitching capacity to 27,000. What now limits monthly output, and at what level?",
+    "options": [
+      "Cutting, at 24,000 pairs",
+      "Market demand, at 21,000 pairs",
+      "Stitching, at 27,000 pairs",
+      "Finishing, at 30,000 pairs"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "After elevation, the lowest internal capacity is cutting (24,000), but demand is only 21,000. The binding constraint is now the market, so output and sales are 21,000. The firm returns to step 1 and could elevate demand through marketing.",
+    "explanation_fr": "Après l'investissement, la plus faible capacité interne est la découpe (24 000), mais la demande n'est que de 21 000. La contrainte devient le marché : 21 000 paires.",
+    "trap": "Découpe à 24 000 : on oublie que produire au-delà de la demande ne crée pas de throughput."
+  },
+  {
+    "id": "p2-ch02-019",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Throughput accounting and TOC",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A product has a throughput accounting ratio of 0.85. What does this indicate?",
+    "options": [
+      "Each bottleneck hour used on it earns less than the factory cost of that hour, so it loses money",
+      "It earns 85% more than the factory cost per hour",
+      "It should be given priority on the bottleneck",
+      "Its direct material cost is 85% of the selling price"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "TPAR = return per factory hour / cost per factory hour. Below 1, the throughput from a bottleneck hour does not cover the factory cost of that hour. Management should raise price, cut material cost, cut bottleneck time or cut factory costs.",
+    "explanation_fr": "TPAR < 1 : le throughput généré par heure de goulet ne couvre pas le coût d'usine de cette heure. Il faut agir sur prix, matières, temps goulet ou coûts fixes."
+  },
+  {
+    "id": "p2-ch02-020",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Kaizen costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement contrasts Kaizen costing with standard costing correctly?",
+    "options": [
+      "Kaizen costing is a cost control system; standard costing is a cost reduction system",
+      "Kaizen costing assumes continuous improvement and sets reduction targets often (e.g. monthly); standard costing assumes current conditions and sets standards annually",
+      "Both set targets once a year and investigate adverse variances",
+      "Kaizen costing is used only at the design stage of a product"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Standard costing is cost control under current conditions, with standards revised annually or half-yearly. Kaizen costing is cost reduction assuming continuous improvement, with targets set and reviewed frequently, typically monthly.",
+    "explanation_fr": "Coût standard = maîtrise des coûts, conditions actuelles, révision annuelle. Kaizen = réduction des coûts, amélioration continue, objectifs mensuels.",
+    "trap": "Inverser contrôle et réduction : le Kaizen réduit, le standard contrôle."
+  },
+  {
+    "id": "p2-ch02-021",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Kaizen costing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A factory's variable production costs in the base period were $360,000. Management sets a Kaizen target reduction rate of 3% for the next period at the same activity level. What is the Kaizen target cost for the next period?",
+    "answer": [
+      349200
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Target reduction rate = target reduction amount / cost base, so reduction = 3% x 360,000 = $10,800. Target cost = 360,000 - 10,800 = $349,200.",
+    "explanation_fr": "Taux de réduction = montant de réduction / coût de base, donc réduction = 3 % x 360 000 = 10 800 $. Coût cible = 349 200 $.",
+    "trap": "10 800 $ : c'est le montant de réduction, pas le coût cible."
+  },
+  {
+    "id": "p2-ch02-022",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Kaizen costing",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following statements about Kaizen are TRUE? Select ALL that apply.",
+    "options": [
+      "Improvements are small, numerous and continuous rather than occasional and radical",
+      "Change is driven top-down by senior management",
+      "The person doing a job is seen as best placed to improve it",
+      "Kaizen activities should be tied to short-term KPIs",
+      "It focuses on housekeeping, waste elimination and standardisation"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation_en": "Kaizen means small incremental improvements made by everyone. The operator is seen as the expert, and the three areas are housekeeping, waste elimination and standardisation. It is bottom-up, and it should not be tied to short-term KPIs or tightly controlled by management.",
+    "explanation_fr": "Kaizen = petites améliorations continues, par tous, l'opérateur étant l'expert. Trois axes : rangement (housekeeping), élimination du gaspillage, standardisation. Démarche ascendante, non liée aux KPI de court terme."
+  },
+  {
+    "id": "p2-ch02-023",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Business process re-engineering",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following best describes business process re-engineering (BPR)?",
+    "options": [
+      "Small, continuous improvements made by employees",
+      "The fundamental rethinking and radical redesign of business processes to achieve dramatic improvements in cost, quality, service and speed",
+      "Automating existing processes without changing them",
+      "A one-off headcount reduction programme"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Hammer and Champy define BPR as fundamental rethinking and radical redesign of processes for dramatic improvements. It contrasts with Kaizen's incremental approach. Simple automation and pure staff cuts are misuses of BPR.",
+    "explanation_fr": "BPR = remise en cause fondamentale et refonte radicale des processus (Hammer et Champy). C'est l'opposé de l'amélioration incrémentale du Kaizen."
+  },
+  {
+    "id": "p2-ch02-024",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Business process re-engineering",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following statements about BPR are TRUE? Select ALL that apply.",
+    "options": [
+      "BPR aims at incremental improvements in performance",
+      "BPR can use technology to find new ways of doing business",
+      "BPR increases organisational complexity",
+      "BPR has sometimes been used as a pretext for staff reductions",
+      "BPR improves the organisation's ability to meet customer needs"
+    ],
+    "answer": [
+      1,
+      3,
+      4
+    ],
+    "explanation_en": "BPR uses IT levers, improves customer focus and reduces complexity by removing unnecessary activities. A common criticism is its misuse as a pretext for staff cuts or a quick fix. It is radical, not incremental.",
+    "explanation_fr": "Vrai : levier technologique, meilleure réponse aux clients, utilisé parfois comme prétexte à des suppressions de postes. Faux : incrémental (c'est radical) et plus de complexité (elle diminue)."
+  },
+  {
+    "id": "p2-ch02-025",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Business process re-engineering",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In a BPR project, at which stage is a prototype of the new process designed and built, involving customers where possible?",
+    "options": [
+      "Process identification",
+      "Process rationalisation",
+      "Process re-design",
+      "Process re-assembly"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "The four stages are: identification (choose the processes), rationalisation (measure the existing process, set a baseline, find IT levers), re-design (build a prototype) and re-assembly (implement).",
+    "explanation_fr": "Quatre étapes : identification, rationalisation (mesure de l'existant, leviers IT), re-conception (prototype), ré-assemblage (mise en oeuvre)."
+  },
+  {
+    "id": "p2-ch02-026",
+    "subject": "P2",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Business process re-engineering",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "In value-added analysis, which of the following activities is value-adding for a furniture maker?",
+    "options": [
+      "Moving chairs between two distant workstations",
+      "Inspecting finished chairs for defects",
+      "Varnishing the chairs",
+      "Re-working chairs returned by customers"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "A value-adding activity is one the customer will pay for, physically changes the output and is done right first time. Varnishing meets all three. Moving, inspecting and re-work are non-value-adding.",
+    "explanation_fr": "Activité à valeur ajoutée : le client paie, elle transforme physiquement le produit, elle est réussie du premier coup. Le vernissage répond aux trois critères ; transport, inspection et retouches non.",
+    "trap": "L'inspection : utile mais sans valeur ajoutée. Les activités indispensables comme le réglage sont dites « value-enabling »."
+  }
+]

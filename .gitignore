@@ -1,0 +1,16 @@
+# Copyrighted course material: never commit
+Dossier transmission PDF/
+work/
+*.pdf
+.DS_Store
+node_modules/
+dist/
+.env
+.env.local
+# Secrets: never commit
+.env.*
+!.env.example
+*.pem
+*.key
+supabase/.temp/
+supabase/.branches/

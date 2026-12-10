@@ -1,0 +1,521 @@
+[
+  {
+    "id": "p2-ch03-001",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Verano plc has invested $2,400,000 in a new kitchen appliance and requires a 15% annual return on this investment. The market price is set at $78 per unit and sales of 12,000 units a year are expected. What is the target cost per unit?",
+    "options": [
+      "$30.00",
+      "$48.00",
+      "$63.00",
+      "$66.30"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Required profit = 15% x $2,400,000 = $360,000, or $30 per unit (360,000/12,000). Target cost = 78 - 30 = $48.00.",
+    "explanation_fr": "Profit requis = 15 % x 2 400 000 = 360 000 $, soit 30 $ par unité. Coût cible = 78 - 30 = 48,00 $.",
+    "trap": "66,30 $ : on applique 15 % au prix (marge sur prix) au lieu du rendement exigé sur l'investissement. 30,00 $ : c'est le profit unitaire, pas le coût."
+  },
+  {
+    "id": "p2-ch03-002",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A new product will sell at $90. The company requires a mark-up of 20% on cost. The current estimated cost is $82 per unit. What is the cost gap per unit?",
+    "answer": [
+      7
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "With a mark-up on cost, price = cost x 1.20, so target cost = 90/1.20 = $75. Cost gap = estimated cost - target cost = 82 - 75 = $7.",
+    "explanation_fr": "Marge sur coût : prix = coût x 1,20, donc coût cible = 90 / 1,20 = 75 $. Écart = 82 - 75 = 7 $.",
+    "trap": "10 $ : on traite les 20 % comme une marge sur prix (90 x 0,8 = 72 $)."
+  },
+  {
+    "id": "p2-ch03-003",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "A product's target price is $72 and the required mark-up is 20% on cost. Material costs $18 per unit of finished output before allowing for a 10% process loss (for every 10 kg input, only 9 kg of output). Labour is the only other cost and each unit needs 2.5 hours. What is the maximum labour rate per hour that avoids a cost gap?",
+    "answer": [
+      16
+    ],
+    "tolerance": 0.005,
+    "unit": "$",
+    "explanation_en": "Target cost = 72/1.20 = $60. Material grossed up for the loss = 18/0.9 = $20. Labour allowance = 60 - 20 = $40, so maximum rate = 40/2.5 = $16.00 per hour.",
+    "explanation_fr": "Coût cible = 72 / 1,20 = 60 $. Matière ajustée de la perte = 18 / 0,9 = 20 $. Reste 40 $ pour 2,5 h : 16,00 $ de l'heure au maximum.",
+    "trap": "16,08 $ : on majore la matière de 10 % (18 x 1,1 = 19,80) au lieu de diviser par 0,9."
+  },
+  {
+    "id": "p2-ch03-004",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A firm in a competitive market with demanding shareholders finds a cost gap on a new product. Which action is a legitimate way to close the gap?",
+    "options": [
+      "Increase the selling price",
+      "Accept a lower profit margin",
+      "Redesign the product to use fewer, standard components",
+      "Reduce the selling price to win volume"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "In target costing the price is set by the market and the margin by shareholders, so the gap must be closed through cost: redesign, value engineering, cheaper materials, standard parts or productivity gains.",
+    "explanation_fr": "Le prix est fixé par le marché et la marge par les actionnaires : l'écart se comble par les coûts (re-conception, analyse de la valeur, composants standards, productivité)."
+  },
+  {
+    "id": "p2-ch03-005",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement correctly contrasts target costing with standard costing?",
+    "options": [
+      "Target costing is an internal, reactive cost control tool; standard costing is market-driven",
+      "Target costing starts from a market price and is a proactive cost reduction tool; standard costing is an internal cost control tool",
+      "Both start from a market price and subtract a profit margin",
+      "Standard costing is applied before design; target costing after production starts"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Target costing is a pull approach: market price minus required profit gives the cost ceiling before design. Standard costing is a push, internal, reactive control tool: cost plus mark-up gives the price.",
+    "explanation_fr": "Coût cible : approche tirée par le marché, proactive, réduction des coûts avant conception. Coût standard : outil interne, réactif, de contrôle (coût + marge = prix)."
+  },
+  {
+    "id": "p2-ch03-006",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following are features of target costing? Select ALL that apply.",
+    "options": [
+      "A cross-functional team including marketing, design and purchasing",
+      "The target is set before major development costs are incurred",
+      "The target is set once at the start of production and rarely reviewed",
+      "Focus on what the product should cost in the long term",
+      "The cost is based on production information only"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation_en": "Target costing uses a team approach, is set before development costs are committed, and focuses on the long-term cost with continuous reduction. Infrequent review and a production-only basis describe standard costs.",
+    "explanation_fr": "Coût cible : équipe pluridisciplinaire, fixé avant d'engager les coûts de développement, vision long terme. Révision rare et base production seule = coût standard."
+  },
+  {
+    "id": "p2-ch03-007",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false? Under target costing the target cost is found by deducting the required profit from a market-based selling price, and the product is then designed to meet that cost.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "True. Target cost = target price - target profit, and design and process decisions are made to reach it.",
+    "explanation_fr": "Vrai. Coût cible = prix cible - profit cible ; la conception doit ensuite respecter ce plafond."
+  },
+  {
+    "id": "p2-ch03-008",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Why are the savings from target costing usually larger than those from Kaizen costing?",
+    "options": [
+      "Kaizen applies only to fixed costs",
+      "Target costing acts at the design stage, where most of a product's costs are locked in",
+      "Kaizen targets are set annually rather than monthly",
+      "Target costing ignores the selling price"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Target costing works at the design stage, when around 80 to 90% of costs are committed. Kaizen costing works during manufacturing, when the design is fixed, so savings are smaller and incremental.",
+    "explanation_fr": "Le coût cible agit à la conception, où 80 à 90 % des coûts sont engagés. Le Kaizen agit en production, design figé : gains plus faibles et progressifs."
+  },
+  {
+    "id": "p2-ch03-009",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Target costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "What is 'Genka Kaizen' in Japanese cost management?",
+    "options": [
+      "A value engineering method used at the concept design stage",
+      "Continued target cost reduction during production, with targets reset regularly (often every six months or monthly)",
+      "A Japanese name for standard costing",
+      "A method of pricing based on full cost plus a mark-up"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Once production starts, target costing continues as Genka Kaizen: cost reduction targets for fixed and variable costs are reset frequently, and a committee helps managers who miss their targets.",
+    "explanation_fr": "Après le lancement, le coût cible se poursuit en Genka Kaizen : objectifs de réduction (fixes et variables) révisés fréquemment pendant la production."
+  },
+  {
+    "id": "p2-ch03-010",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Value analysis and value engineering",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What is the difference between value analysis and value engineering?",
+    "options": [
+      "Value analysis applies to existing products; value engineering to products not yet in production",
+      "Value analysis applies to new products; value engineering to existing products",
+      "Value analysis concerns services only; value engineering concerns manufactured goods",
+      "There is no difference; the terms are used only in different industries"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Both seek to deliver the required function and quality at lowest cost. Value analysis reviews existing products; value engineering is applied at design, before production.",
+    "explanation_fr": "Même objectif (fonction et qualité au moindre coût). Analyse de la valeur = produits existants ; ingénierie de la valeur = produits pas encore fabriqués."
+  },
+  {
+    "id": "p2-ch03-011",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Value analysis and value engineering",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "In value analysis, the amount a customer is willing to pay to own a product is its:",
+    "options": [
+      "Cost value",
+      "Use value",
+      "Esteem value",
+      "Exchange value"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Exchange value is the price customers will pay. Cost value is the producer's cost, use value is the product's function, and esteem value is the prestige of ownership.",
+    "explanation_fr": "Valeur d'échange = prix payé. Valeur de coût = coût de fabrication ; valeur d'usage = fonction ; valeur d'estime = prestige."
+  },
+  {
+    "id": "p2-ch03-012",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Value analysis and value engineering",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A luxury pen maker carries out value analysis. What should it aim for?",
+    "options": [
+      "Reduce esteem value to cut costs",
+      "Keep use and esteem value while reducing cost value",
+      "Increase cost value to support a premium price",
+      "Reduce exchange value to gain market share"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Value analysis aims to keep the use and esteem value the customer cares about while lowering cost value, improving the value/cost relationship.",
+    "explanation_fr": "Garder l'usage et l'estime auxquels tient le client, tout en baissant le coût : meilleure relation valeur/coût."
+  },
+  {
+    "id": "p2-ch03-013",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Functional analysis",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A smartwatch has a target cost of $240. Customer research shows that the heart-rate sensor accounts for 30% of the value customers place on the watch. Under functional analysis, what is the target cost of the heart-rate sensor function?",
+    "answer": [
+      72
+    ],
+    "tolerance": 0,
+    "unit": "$",
+    "explanation_en": "Function target cost = overall target cost x relative importance to customers = 240 x 30% = $72.",
+    "explanation_fr": "Coût cible de la fonction = coût cible global x importance pour le client = 240 x 30 % = 72 $."
+  },
+  {
+    "id": "p2-ch03-014",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Functional analysis",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The heart-rate sensor function has a target cost of $72 but its expected cost is $90. What is its value ratio and the appropriate action?",
+    "options": [
+      "1.25; keep the function as it is",
+      "0.80; modify, find an alternative way to provide it, or eliminate the function",
+      "0.80; increase the selling price of the watch",
+      "1.25; reduce spending on other functions instead"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Value ratio = target cost (value) / expected cost = 72/90 = 0.80. Below 1, the function costs more than customers value it, so it should be modified, re-evaluated or eliminated.",
+    "explanation_fr": "Ratio de valeur = 72 / 90 = 0,80. Inférieur à 1 : la fonction coûte plus que sa valeur pour le client. Il faut la modifier, trouver une alternative ou la supprimer.",
+    "trap": "1,25 : ratio inversé (coût / valeur)."
+  },
+  {
+    "id": "p2-ch03-015",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Value chain",
+    "type": "multi",
+    "difficulty": 1,
+    "question": "Which of the following are SUPPORT activities in Porter's value chain? Select ALL that apply.",
+    "options": [
+      "Procurement",
+      "Outbound logistics",
+      "Human resource management",
+      "Operations",
+      "Firm infrastructure",
+      "Technology development"
+    ],
+    "answer": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "explanation_en": "Support activities: procurement, technology development, human resource management, firm infrastructure. Primary activities: inbound logistics, operations, outbound logistics, marketing and sales, service.",
+    "explanation_fr": "Activités de soutien : approvisionnement, développement technologique, GRH, infrastructure. Activités principales : logistique amont, production, logistique aval, marketing-vente, service.",
+    "trap": "Procurement (achats) est un soutien, alors que la logistique amont (réception, stockage) est une activité principale."
+  },
+  {
+    "id": "p2-ch03-016",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Value chain",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A garden-equipment maker runs a finished-goods warehouse and schedules its own delivery vans to customers. In Porter's value chain these are part of:",
+    "options": [
+      "Inbound logistics",
+      "Operations",
+      "Outbound logistics",
+      "Procurement"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Outbound logistics covers distributing the finished product: finished goods warehousing, order processing, delivery vehicle operation and scheduling.",
+    "explanation_fr": "La logistique aval couvre la distribution du produit fini : entrepôt de produits finis, traitement des commandes, livraisons.",
+    "trap": "Logistique amont : elle concerne la réception et le stockage des intrants, pas des produits finis."
+  },
+  {
+    "id": "p2-ch03-017",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Value chain",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Shank and Govindarajan suggest a three-step method for strategic value chain analysis. Which is the correct sequence?",
+    "options": [
+      "Diagnose cost drivers; identify the industry value chain; set prices",
+      "Identify the industry value chain and assign costs, revenues and assets; diagnose the cost drivers of each activity; develop sustainable cost advantage",
+      "Benchmark competitors; outsource support activities; cut headcount",
+      "Develop cost advantage; identify activities; diagnose drivers"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Step 1: identify the industry value chain and assign costs, revenues and assets to activities. Step 2: diagnose the cost drivers of each activity. Step 3: build sustainable cost advantage by controlling drivers better than rivals or reconfiguring the chain.",
+    "explanation_fr": "1) Identifier la chaîne de valeur du secteur et y affecter coûts, revenus, actifs. 2) Diagnostiquer les inducteurs de chaque activité. 3) Créer un avantage de coût durable."
+  },
+  {
+    "id": "p2-ch03-018",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Halcyon will launch a product with lifetime sales of 15,000 units. Expected lifetime costs: design and development $64,000; manufacturing $18 per unit; decommissioning of the plant at the end of the life $26,000. What is the life-cycle cost per unit?",
+    "answer": [
+      24
+    ],
+    "tolerance": 0.005,
+    "unit": "$",
+    "explanation_en": "Total = 64,000 + 15,000 x 18 + 26,000 = $360,000. Per unit = 360,000/15,000 = $24.00.",
+    "explanation_fr": "Total = 64 000 + 270 000 + 26 000 = 360 000 $. Par unité = 24,00 $.",
+    "trap": "22,27 $ : on oublie le démantèlement. 18 $ : on ne garde que le coût de production."
+  },
+  {
+    "id": "p2-ch03-019",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "numeric",
+    "difficulty": 3,
+    "question": "Estimates for a product with a three-year life:\n\n| | Year 1 | Year 2 | Year 3 |\n|---|---|---|---|\n| Units made and sold | 4,000 | 7,000 | 5,000 |\n| Design costs ($) | 36,000 | 4,000 | 0 |\n| Variable production cost per unit ($) | 12.50 | 12.00 | 11.80 |\n| Fixed production costs ($) | 18,000 | 20,000 | 20,000 |\n| Marketing and distribution ($) | 15,000 | 12,000 | 9,000 |\n| Decommissioning ($) | 0 | 0 | 8,000 |\n\nWhat is the life-cycle cost per unit (2 d.p.)?",
+    "answer": [
+      20.94
+    ],
+    "tolerance": 0.01,
+    "unit": "$",
+    "explanation_en": "Variable = 50,000 + 84,000 + 59,000 = 193,000. Design 40,000, fixed 58,000, marketing and distribution 36,000, decommissioning 8,000. Total = $335,000 / 16,000 units = $20.94.",
+    "explanation_fr": "Variables = 193 000. Conception 40 000, fixes 58 000, marketing-distribution 36 000, démantèlement 8 000. Total = 335 000 $ / 16 000 = 20,94 $.",
+    "trap": "18,44 $ : on exclut les coûts de conception, alors qu'ils font partie du coût sur cycle de vie."
+  },
+  {
+    "id": "p2-ch03-020",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which of the following statements about life-cycle costing are TRUE? Select ALL that apply.",
+    "options": [
+      "It can help allocate resources to non-production activities, e.g. less marketing for a mature product",
+      "Planning and design costs are excluded from life-cycle cost",
+      "Lower costs can be achieved by designing costs out of the product early",
+      "It compares actual costs with a life-cycle cost budget for the product"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Life-cycle costing covers all costs from inception to abandonment, including planning and design. It supports resource allocation, encourages designing out costs, and monitors actual costs against a life-cycle budget.",
+    "explanation_fr": "Le coût sur cycle de vie inclut tout, de la conception à l'abandon. Il aide à allouer les ressources, pousse à éliminer les coûts dès la conception et suit le réel par rapport à un budget de cycle de vie."
+  },
+  {
+    "id": "p2-ch03-021",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "At which stage of the product life cycle must a product reach 'critical mass', the sales volume needed to make it viable in the medium term?",
+    "options": [
+      "Development",
+      "Introduction",
+      "Maturity",
+      "Decline"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "In the introduction stage demand is low and advertising is heavy. The aim is to reach critical mass within a set period.",
+    "explanation_fr": "En phase d'introduction : demande faible, publicité forte, objectif d'atteindre la masse critique dans un délai donné."
+  },
+  {
+    "id": "p2-ch03-022",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "True or false? A company is in a strong position if all of its products are at the same stage of the life cycle, because they can be managed with one strategy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "False. If all products are in the same stage the company is exposed: all in growth means problems ahead, and any other stage means immediate difficulties. A mix of stages and life-cycle lengths is preferable.",
+    "explanation_fr": "Faux. Tous les produits au même stade = vulnérabilité. Il faut un portefeuille équilibré, avec de nouveaux produits qui prennent le relais des produits en déclin."
+  },
+  {
+    "id": "p2-ch03-023",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which of the following is NOT one of the three factors to manage in order to maximise a product's return over its life cycle?",
+    "options": [
+      "Design costs out of the product",
+      "Minimise the time to market",
+      "Maximise the length of the life cycle",
+      "Delay the launch until competitors have tested the market"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The three factors are: design costs out, minimise time to market, and maximise the length of the life cycle. Delaying the launch shortens the profitable period and gives rivals an advantage.",
+    "explanation_fr": "Les trois leviers : éliminer les coûts dès la conception, réduire le délai de mise sur le marché, allonger le cycle de vie. Retarder le lancement profite aux concurrents."
+  },
+  {
+    "id": "p2-ch03-024",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "An insurer incurs high costs to check and register each new policyholder. What does customer life-cycle analysis suggest?",
+    "options": [
+      "New customers should be avoided because they are loss-making",
+      "Profitability per customer tends to rise the longer the customer stays, so retention strategies are valuable",
+      "Each customer should be costed only in the year of acquisition",
+      "Customer costs should be treated as facility-sustaining"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Acquisition costs are recovered over time, and customers tend to become more profitable the longer they stay, up to a plateau. Retention through good service and benefits therefore adds value, and a customer's lifetime can be discounted like an investment.",
+    "explanation_fr": "Les coûts d'acquisition se récupèrent avec le temps et un client fidèle devient plus rentable (jusqu'à un plateau). La fidélisation crée de la valeur ; la « vie » du client s'actualise comme un investissement."
+  },
+  {
+    "id": "p2-ch03-025",
+    "subject": "P2",
+    "chapter": 3,
+    "section": "A",
+    "topic": "Life-cycle costing",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "A hospital is choosing between two scanners with different purchase prices, energy use, maintenance and disposal costs. According to asset life-cycle costing, how should they be compared?",
+    "options": [
+      "On purchase price only",
+      "On total cost of ownership over the asset life, using discounted cash flows",
+      "On annual maintenance cost only",
+      "On the undiscounted sum of purchase and disposal costs only"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Running costs (maintenance, repair, downtime, energy, consumables, environmental and disposal costs) can exceed the purchase price. They arise at different times for each option, so total ownership costs should be compared on a discounted cash flow basis.",
+    "explanation_fr": "Les coûts d'exploitation et de fin de vie peuvent dépasser le prix d'achat. On compare le coût total de possession, actualisé (DCF)."
+  }
+]
