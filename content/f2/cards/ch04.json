@@ -207,8 +207,8 @@
     "options": [
       "They raise cash that earns returns from the start of the year",
       "They raise no new resources, so they cannot have increased earnings",
-      "They carry a higher dividend",
-      "They are issued at nominal value"
+      "They are issued at nominal value",
+      "They carry a higher dividend"
     ],
     "answer": [
       1
@@ -219,8 +219,8 @@
     "options_fr": [
       "Elles apportent de la trésorerie qui rapporte dès le début de l'année",
       "Elles n'apportent aucune ressource nouvelle, donc ne peuvent pas avoir augmenté le résultat",
-      "Elles portent un dividende plus élevé",
-      "Elles sont émises à la valeur nominale"
+      "Elles sont émises à la valeur nominale",
+      "Elles portent un dividende plus élevé"
     ],
     "trap": "Croire qu'elles apportent des fonds."
   },
@@ -234,22 +234,22 @@
     "difficulty": 2,
     "question": "In which of the following situations must the previous year's EPS be restated?",
     "options": [
-      "The company issued shares at full market price during the year",
-      "The company made a bonus issue during the year",
+      "The company paid an interim dividend",
       "The company repaid a bank loan during the year",
-      "The company paid an interim dividend"
+      "The company issued shares at full market price during the year",
+      "The company made a bonus issue during the year"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Bonus issues and the bonus element of rights issues change the number of shares without changing resources, so prior-year EPS is restated. A full price issue only affects the year in which it occurs.",
     "explanation_fr": "Les attributions gratuites et l'élément gratuit des augmentations avec droits modifient le nombre d'actions sans modifier les ressources : l'EPS antérieur est retraité. Une émission au prix de marché n'affecte que l'exercice concerné.",
     "question_fr": "Dans laquelle des situations suivantes l'EPS de l'exercice précédent doit-il être retraité ?",
     "options_fr": [
-      "La société a émis des actions au prix de marché dans l'année",
-      "La société a procédé à une attribution gratuite dans l'année",
+      "La société a versé un acompte sur dividende",
       "La société a remboursé un emprunt bancaire dans l'année",
-      "La société a versé un acompte sur dividende"
+      "La société a émis des actions au prix de marché dans l'année",
+      "La société a procédé à une attribution gratuite dans l'année"
     ],
     "trap": "Retraiter après toute émission d'actions."
   },
@@ -283,22 +283,22 @@
     "question": "Which TWO items are deducted from group profit after tax when calculating earnings for basic EPS?",
     "options": [
       "Profit attributable to non-controlling interests",
-      "Dividends on irredeemable preference shares",
       "Dividends paid on ordinary shares",
-      "Income tax expense"
+      "Income tax expense",
+      "Dividends on irredeemable preference shares"
     ],
     "answer": [
       0,
-      1
+      3
     ],
     "explanation_en": "Earnings = profit attributable to ordinary equity holders of the parent: deduct NCI share and irredeemable preference dividends. Ordinary dividends are a distribution, not a deduction. Tax is already deducted in profit after tax.",
     "explanation_fr": "Résultat = bénéfice revenant aux actionnaires ordinaires de la mère : on déduit la part des minoritaires et les dividendes de préférence irrémissibles. Les dividendes ordinaires sont une distribution, non une déduction. L'impôt est déjà déduit.",
     "question_fr": "Quels éléments sont déduits du résultat net du groupe pour calculer le résultat servant au calcul de l'EPS de base (deux réponses) ?",
     "options_fr": [
       "Le résultat revenant aux participations ne donnant pas le contrôle",
-      "Les dividendes des actions de préférence irrémissibles",
       "Les dividendes versés sur les actions ordinaires",
-      "La charge d'impôt sur le résultat"
+      "La charge d'impôt sur le résultat",
+      "Les dividendes des actions de préférence irrémissibles"
     ],
     "trap": "Déduire les dividendes ordinaires."
   },
@@ -407,10 +407,10 @@
     "difficulty": 1,
     "question": "What is the purpose of disclosing diluted EPS alongside basic EPS?",
     "options": [
-      "To show EPS if all profits were distributed",
+      "To show EPS on a cash basis",
       "To warn users of the potential fall in EPS if existing commitments to issue shares are exercised",
       "To show EPS excluding non-recurring items",
-      "To show EPS on a cash basis"
+      "To show EPS if all profits were distributed"
     ],
     "answer": [
       1
@@ -419,10 +419,10 @@
     "explanation_fr": "Les convertibles et options peuvent créer des actions nouvelles sans résultat supplémentaire proportionnel. L'EPS dilué montre l'effet le plus défavorable sur l'EPS actuel.",
     "question_fr": "Quel est l'objectif de la publication de l'EPS dilué à côté de l'EPS de base ?",
     "options_fr": [
-      "Montrer l'EPS si tous les bénéfices étaient distribués",
+      "Montrer l'EPS sur base de trésorerie",
       "Alerter les utilisateurs sur la baisse potentielle de l'EPS si les engagements existants d'émettre des actions sont exercés",
       "Montrer l'EPS hors éléments non récurrents",
-      "Montrer l'EPS sur base de trésorerie"
+      "Montrer l'EPS si tous les bénéfices étaient distribués"
     ],
     "trap": "Confondre dilution et distribution."
   },
@@ -436,22 +436,22 @@
     "difficulty": 2,
     "question": "When calculating diluted EPS for convertible bonds, which adjustment is made to the earnings figure?",
     "options": [
-      "Deduct the interest saved after tax",
-      "Add back the interest on the liability component, net of tax",
       "Add back the full coupon before tax",
-      "No adjustment is made"
+      "No adjustment is made",
+      "Deduct the interest saved after tax",
+      "Add back the interest on the liability component, net of tax"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Conversion removes the finance cost, so earnings rise by the interest charge (liability component x effective rate) less the tax relief that would be lost.",
     "explanation_fr": "La conversion supprime la charge financière : le résultat augmente de la charge d'intérêt (composante dette x taux effectif) diminuée de l'économie d'impôt perdue.",
     "question_fr": "Pour le calcul de l'EPS dilué avec des obligations convertibles, quel ajustement est apporté au résultat ?",
     "options_fr": [
-      "Déduire l'intérêt économisé après impôt",
-      "Réintégrer l'intérêt sur la composante dette, net d'impôt",
       "Réintégrer le coupon complet avant impôt",
-      "Aucun ajustement"
+      "Aucun ajustement",
+      "Déduire l'intérêt économisé après impôt",
+      "Réintégrer l'intérêt sur la composante dette, net d'impôt"
     ],
     "trap": "Réintégrer l'intérêt avant impôt."
   },
@@ -465,21 +465,21 @@
     "difficulty": 2,
     "question": "A company has a rights issue on 1 July (year end 31 December). Which statement about the weighted average number of shares is correct?",
     "options": [
+      "Post-issue shares are multiplied by cum rights price / TERP",
       "Pre-issue shares are multiplied by TERP / cum rights price",
       "Pre-issue shares are multiplied by cum rights price / TERP and weighted 6/12",
-      "Post-issue shares are multiplied by cum rights price / TERP",
       "All shares are weighted 12/12"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Only shares in issue before the rights issue are scaled up by CRP / TERP, and they count for the 6 months before the issue. The post-issue shares count at face for the final 6 months.",
     "explanation_fr": "Seules les actions existant avant l'opération sont majorées par CRP / TERP, pour les 6 mois précédents. Les actions d'après comptent pour leur nombre réel sur les 6 derniers mois.",
     "question_fr": "Une société réalise une augmentation de capital avec droits le 1er juillet (clôture le 31 décembre). Quelle affirmation sur le nombre moyen pondéré d'actions est exacte ?",
     "options_fr": [
+      "Les actions d'après sont multipliées par cours cum rights / TERP",
       "Les actions d'avant sont multipliées par TERP / cours cum rights",
       "Les actions d'avant sont multipliées par cours cum rights / TERP et pondérées 6/12",
-      "Les actions d'après sont multipliées par cours cum rights / TERP",
       "Toutes les actions sont pondérées 12/12"
     ],
     "trap": "Appliquer le coefficient aux actions postérieures."

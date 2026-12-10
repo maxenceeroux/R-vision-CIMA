@@ -1,4 +1,4 @@
-import { useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
 import { motion } from 'motion/react'
 import { useAuth } from '../state/auth'
 import { Button } from '../components/ui'
@@ -43,17 +43,86 @@ function FlipPreview() {
   )
 }
 
-function ForgotPassword() {
+const RESET_COOLDOWN_S = 60
+const RESET_KEY = 'cima:v1:reset-sent-at'
+
+function readLastReset(): number {
+  try {
+    return Number(localStorage.getItem(RESET_KEY)) || 0
+  } catch {
+    return 0
+  }
+}
+
+/** Secondes restantes avant de pouvoir redemander un lien (anti-spam côté client). */
+function useCooldown(): [number, () => void] {
+  const [last, setLast] = useState(readLastReset)
+  const [now, setNow] = useState(() => Date.now())
+  const left = Math.max(0, Math.ceil((last + RESET_COOLDOWN_S * 1000 - now) / 1000))
+  useEffect(() => {
+    if (left <= 0) return
+    const t = window.setInterval(() => setNow(Date.now()), 1000)
+    return () => window.clearInterval(t)
+  }, [left])
+  function start() {
+    const t = Date.now()
+    try {
+      localStorage.setItem(RESET_KEY, String(t))
+    } catch {
+      /* ignore */
+    }
+    setLast(t)
+    setNow(t)
+  }
+  return [left, start]
+}
+
+function ForgotPassword({ initialEmail }: { initialEmail: string }) {
+  const { requestPasswordReset } = useAuth()
   const [open, setOpen] = useState(false)
+  const [email, setEmail] = useState(initialEmail)
+  const [busy, setBusy] = useState(false)
+  const [sent, setSent] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const [left, startCooldown] = useCooldown()
+
+  function toggle() {
+    if (!open) setEmail((v) => v || initialEmail)
+    setOpen((v) => !v)
+  }
+
+  async function send(e: FormEvent) {
+    e.preventDefault()
+    e.stopPropagation()
+    if (left > 0 || !email.trim()) return
+    setBusy(true)
+    setError(null)
+    const err = await requestPasswordReset(email)
+    setBusy(false)
+    if (err) return setError(err)
+    startCooldown()
+    setSent(true)
+  }
+
   return (
     <div className="text-center">
-      <button type="button" className="text-sm font-medium text-accent underline-offset-4 hover:underline" aria-expanded={open} aria-controls="forgot-help" onClick={() => setOpen((v) => !v)}>
+      <button type="button" className="text-sm font-medium text-accent underline-offset-4 hover:underline" aria-expanded={open} aria-controls="forgot-panel" onClick={toggle}>
         Mot de passe oublié ?
       </button>
       {open && (
-        <p id="forgot-help" className="mt-2 rounded-2xl bg-surface-2 px-4 py-3 text-left text-sm text-muted">
-          Aucun email n’est envoyé par l’app. Demande à l’admin de ta classe de réinitialiser ton mot de passe, puis reconnecte-toi avec le nouveau.
-        </p>
+        <form id="forgot-panel" onSubmit={send} className="mt-3 space-y-3 rounded-2xl bg-surface-2 p-4 text-left">
+          <p className="text-sm text-muted">Indique l’email de ton compte : tu recevras un lien pour choisir un nouveau mot de passe.</p>
+          <Field label="Email" type="email" required autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="prenom.nom@ecole.fr" />
+          {sent && (
+            <p role="status" className="rounded-xl bg-ok-soft px-3 py-2 text-sm text-ok">
+              Si un compte existe avec cette adresse, un email vient d’être envoyé. Ouvre le lien sur cet appareil (pense aux spams).
+            </p>
+          )}
+          <ErrorBox error={error} />
+          <Button type="submit" variant="secondary" className="w-full" disabled={busy || left > 0 || !email.trim()}>
+            {busy ? 'Envoi…' : left > 0 ? `Renvoyer dans ${left} s` : sent ? 'Renvoyer le lien' : 'Recevoir le lien'}
+          </Button>
+        </form>
       )}
     </div>
   )
@@ -85,15 +154,17 @@ function SignInForm() {
   }
 
   return (
-    <form onSubmit={submit} className="space-y-4">
-      <Field label="Email" type="email" required autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="prenom.nom@ecole.fr" />
-      <PasswordField value={password} onChange={setPassword} autoComplete="current-password" />
-      <ErrorBox error={error} />
-      <Button type="submit" className="w-full" disabled={busy || !email || !password}>
-        {busy ? 'Connexion…' : 'Se connecter'}
-      </Button>
-      <ForgotPassword />
-    </form>
+    <div className="space-y-4">
+      <form onSubmit={submit} className="space-y-4">
+        <Field label="Email" type="email" required autoComplete="email" inputMode="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="prenom.nom@ecole.fr" />
+        <PasswordField value={password} onChange={setPassword} autoComplete="current-password" />
+        <ErrorBox error={error} />
+        <Button type="submit" className="w-full" disabled={busy || !email || !password}>
+          {busy ? 'Connexion…' : 'Se connecter'}
+        </Button>
+      </form>
+      <ForgotPassword initialEmail={email} />
+    </div>
   )
 }
 

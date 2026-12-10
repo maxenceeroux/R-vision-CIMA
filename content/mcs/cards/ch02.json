@@ -1,332 +1,332 @@
 [
- {
-  "id": "mcs-ch02-001",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "What is the best first step when you get the pre-seen?",
-  "options": [
-   "Skim it for the overall story, then read in detail",
-   "Memorise all numbers immediately",
-   "Wait until the final week",
-   "Only read the financial statements"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "A first skim gives context; detailed reading and annotation follow.",
-  "explanation_fr": "Un premier survol donne le contexte ; lecture détaillée et annotation suivent.",
-  "question_fr": "Quelle est la meilleure première étape avec le pre-seen ?",
-  "options_fr": [
-   "Le parcourir pour l'histoire globale puis lire en détail",
-   "Mémoriser tous les chiffres",
-   "Attendre la dernière semaine",
-   "Lire seulement les états financiers"
-  ]
- },
- {
-  "id": "mcs-ch02-002",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "multi",
-  "difficulty": 2,
-  "question": "Which belong on a one-page pre-seen fact sheet?",
-  "options": [
-   "Business model and products",
-   "Key ratios and trends",
-   "The marker's likely mark scheme",
-   "Main risks and stakeholders"
-  ],
-  "answer": [
-   0,
-   1,
-   3
-  ],
-  "explanation_en": "A fact sheet condenses the business, numbers, risks and people. The marking scheme is unknown.",
-  "explanation_fr": "La fiche résume l'entreprise, les chiffres, les risques et les acteurs. Le barème est inconnu.",
-  "question_fr": "Que mettre sur une fiche d'une page du pre-seen ?",
-  "options_fr": [
-   "Modèle économique et produits",
-   "Ratios clés et tendances",
-   "Le barème probable du correcteur",
-   "Risques et parties prenantes principaux"
-  ]
- },
- {
-  "id": "mcs-ch02-003",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "numeric",
-  "difficulty": 1,
-  "question": "Revenue rises from 80.0m to 88.0m. What is the growth rate?",
-  "answer": [
-   10
-  ],
-  "tolerance": 0.1,
-  "unit": "%",
-  "explanation_en": "(88 - 80) / 80 = 10 %.",
-  "explanation_fr": "(88 - 80) / 80 = 10 %.",
-  "question_fr": "Le chiffre d'affaires passe de 80,0 m à 88,0 m. Quel taux de croissance ?"
- },
- {
-  "id": "mcs-ch02-004",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "numeric",
-  "difficulty": 2,
-  "question": "Operating profit is 6.6m on revenue 88.0m. What is the operating margin?",
-  "answer": [
-   7.5
-  ],
-  "tolerance": 0.05,
-  "unit": "%",
-  "explanation_en": "6.6 / 88.0 = 7.5 %.",
-  "explanation_fr": "6,6 / 88,0 = 7,5 %.",
-  "question_fr": "Le résultat d'exploitation est 6,6 m pour un CA de 88,0 m. Quelle marge ?"
- },
- {
-  "id": "mcs-ch02-005",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "Why compute ratios and trends before the exam?",
-  "options": [
-   "So exam time goes to interpretation and recommendations",
-   "Because calculators are banned",
-   "Because the marker checks them in advance",
-   "It is not useful"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Pre-computed metrics save minutes and let you focus on insight.",
-  "explanation_fr": "Des indicateurs pré-calculés économisent du temps et laissent place à l'analyse.",
-  "question_fr": "Pourquoi calculer ratios et tendances avant l'examen ?",
-  "options_fr": [
-   "Pour consacrer le temps d'examen à l'interprétation et aux recommandations",
-   "Car les calculatrices sont interdites",
-   "Car le correcteur les vérifie avant",
-   "Ce n'est pas utile"
-  ]
- },
- {
-  "id": "mcs-ch02-006",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Pre-seen information may be incomplete or contain optimistic assumptions worth challenging.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Spotting gaps and weak assumptions is part of professional scepticism and often earns insight marks.",
-  "explanation_fr": "Repérer lacunes et hypothèses fragiles relève de l'esprit critique et rapporte des points d'analyse.",
-  "question_fr": "Le pre-seen peut être incomplet ou contenir des hypothèses optimistes à remettre en cause.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch02-007",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "The pre-seen shows revenue up 12 % but operating margin down from 11 % to 8 %. Best interpretation?",
-  "options": [
-   "Growth is costing profitability; investigate cost drivers and pricing",
-   "Performance is excellent",
-   "Nothing can be concluded",
-   "Revenue must be wrong"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Rising sales with falling margin signals cost or pricing problems: a typical P2/F2 hook.",
-  "explanation_fr": "Ventes en hausse et marge en baisse : problème de coûts ou de prix, un classique P2/F2.",
-  "question_fr": "Le pre-seen montre un CA en hausse de 12 % mais une marge d'exploitation de 11 % à 8 %. Meilleure lecture ?",
-  "options_fr": [
-   "La croissance dégrade la rentabilité ; examiner les coûts et les prix",
-   "La performance est excellente",
-   "On ne peut rien conclure",
-   "Le CA est faux"
-  ]
- },
- {
-  "id": "mcs-ch02-008",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Which tag best fits a pre-seen paragraph on a planned new IT platform?",
-  "options": [
-   "E2 (projects, digital, risk), possibly P2 appraisal",
-   "F2 only",
-   "None",
-   "P2 variances only"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "A new platform is a project and digital topic (E2) and may trigger investment appraisal (P2).",
-  "explanation_fr": "Une plateforme est un projet digital (E2) et peut appeler une évaluation d'investissement (P2).",
-  "question_fr": "Quelle étiquette convient à un paragraphe sur une future plateforme informatique ?",
-  "options_fr": [
-   "E2 (projets, digital, risque), éventuellement évaluation P2",
-   "F2 seulement",
-   "Aucune",
-   "Écarts P2 seulement"
-  ]
- },
- {
-  "id": "mcs-ch02-009",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Memorising the pre-seen word for word is the best preparation.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   1
-  ],
-  "explanation_en": "You can consult it in the exam. Understanding drivers and links is more valuable than recall.",
-  "explanation_fr": "Il est consultable pendant l'examen. Comprendre les causes et liens vaut mieux que mémoriser.",
-  "question_fr": "Apprendre le pre-seen mot pour mot est la meilleure préparation.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch02-010",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "What should you do with likely unseen scenarios (bid, cost overrun, conflict)?",
-  "options": [
-   "Prepare skeleton answers and relevant tools in advance",
-   "Ignore them, they are unpredictable",
-   "Write full model answers only",
-   "Wait for the exam"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "You cannot predict tasks, but you can rehearse structures and tool choices for likely themes.",
-  "explanation_fr": "Impossible de prédire les tâches, mais on peut répéter structures et choix d'outils.",
-  "question_fr": "Que faire des scénarios inédits probables (appel d'offres, dépassement, conflit) ?",
-  "options_fr": [
-   "Préparer des plans de réponse et les outils pertinents",
-   "Les ignorer",
-   "Écrire seulement des corrigés complets",
-   "Attendre l'examen"
-  ]
- },
- {
-  "id": "mcs-ch02-011",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "multi",
-  "difficulty": 2,
-  "question": "Which are possible red flags to note when reading the pre-seen?",
-  "options": [
-   "Missing data",
-   "Related-party dealings",
-   "A colourful logo",
-   "Forecasts much more optimistic than history"
-  ],
-  "answer": [
-   0,
-   1,
-   3
-  ],
-  "explanation_en": "Gaps, related parties and unrealistic forecasts all invite probing questions or ethical issues.",
-  "explanation_fr": "Lacunes, parties liées, prévisions irréalistes appellent des questions ou soulèvent des enjeux éthiques.",
-  "question_fr": "Quels signaux d'alerte noter à la lecture du pre-seen ?",
-  "options_fr": [
-   "Données manquantes",
-   "Opérations avec parties liées",
-   "Un logo coloré",
-   "Prévisions bien plus optimistes que l'historique"
-  ]
- },
- {
-  "id": "mcs-ch02-012",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "numeric",
-  "difficulty": 2,
-  "question": "ROCE: operating profit 9.0m, capital employed 75.0m. ROCE in %?",
-  "answer": [
-   12
-  ],
-  "tolerance": 0.05,
-  "unit": "%",
-  "explanation_en": "9.0 / 75.0 = 12 %.",
-  "explanation_fr": "9,0 / 75,0 = 12 %.",
-  "question_fr": "ROCE : résultat d'exploitation 9,0 m, capitaux engagés 75,0 m. ROCE en % ?"
- },
- {
-  "id": "mcs-ch02-013",
-  "subject": "MCS",
-  "chapter": 2,
-  "section": "A",
-  "topic": "Analysing the pre-seen",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "When unseen material contradicts the pre-seen, you should:",
-  "options": [
-   "Use the updated facts and say so",
-   "Ignore the unseen",
-   "Ignore the pre-seen",
-   "Ask the invigilator for rules"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "The exam information is more recent. Flagging the change shows awareness.",
-  "explanation_fr": "L'information d'examen est plus récente ; la signaler montre votre vigilance.",
-  "question_fr": "Quand l'unseen contredit le pre-seen, il faut :",
-  "options_fr": [
-   "Utiliser les faits à jour et le signaler",
-   "Ignorer l'unseen",
-   "Ignorer le pre-seen",
-   "Demander au surveillant"
-  ]
- }
+  {
+    "id": "mcs-ch02-001",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What is the best first step when you get the pre-seen?",
+    "options": [
+      "Memorise all numbers immediately",
+      "Skim it for the overall story, then read in detail",
+      "Only read the financial statements",
+      "Wait until the final week"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A first skim gives context; detailed reading and annotation follow.",
+    "explanation_fr": "Un premier survol donne le contexte ; lecture détaillée et annotation suivent.",
+    "question_fr": "Quelle est la meilleure première étape avec le pre-seen ?",
+    "options_fr": [
+      "Mémoriser tous les chiffres",
+      "Le parcourir pour l'histoire globale puis lire en détail",
+      "Lire seulement les états financiers",
+      "Attendre la dernière semaine"
+    ]
+  },
+  {
+    "id": "mcs-ch02-002",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which belong on a one-page pre-seen fact sheet?",
+    "options": [
+      "Key ratios and trends",
+      "The marker's likely mark scheme",
+      "Main risks and stakeholders",
+      "Business model and products"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "A fact sheet condenses the business, numbers, risks and people. The marking scheme is unknown.",
+    "explanation_fr": "La fiche résume l'entreprise, les chiffres, les risques et les acteurs. Le barème est inconnu.",
+    "question_fr": "Que mettre sur une fiche d'une page du pre-seen ?",
+    "options_fr": [
+      "Ratios clés et tendances",
+      "Le barème probable du correcteur",
+      "Risques et parties prenantes principaux",
+      "Modèle économique et produits"
+    ]
+  },
+  {
+    "id": "mcs-ch02-003",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Revenue rises from 80.0m to 88.0m. What is the growth rate?",
+    "answer": [
+      10
+    ],
+    "tolerance": 0.1,
+    "unit": "%",
+    "explanation_en": "(88 - 80) / 80 = 10 %.",
+    "explanation_fr": "(88 - 80) / 80 = 10 %.",
+    "question_fr": "Le chiffre d'affaires passe de 80,0 m à 88,0 m. Quel taux de croissance ?"
+  },
+  {
+    "id": "mcs-ch02-004",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Operating profit is 6.6m on revenue 88.0m. What is the operating margin?",
+    "answer": [
+      7.5
+    ],
+    "tolerance": 0.05,
+    "unit": "%",
+    "explanation_en": "6.6 / 88.0 = 7.5 %.",
+    "explanation_fr": "6,6 / 88,0 = 7,5 %.",
+    "question_fr": "Le résultat d'exploitation est 6,6 m pour un CA de 88,0 m. Quelle marge ?"
+  },
+  {
+    "id": "mcs-ch02-005",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Why compute ratios and trends before the exam?",
+    "options": [
+      "So exam time goes to interpretation and recommendations",
+      "Because calculators are banned",
+      "It is not useful",
+      "Because the marker checks them in advance"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Pre-computed metrics save minutes and let you focus on insight.",
+    "explanation_fr": "Des indicateurs pré-calculés économisent du temps et laissent place à l'analyse.",
+    "question_fr": "Pourquoi calculer ratios et tendances avant l'examen ?",
+    "options_fr": [
+      "Pour consacrer le temps d'examen à l'interprétation et aux recommandations",
+      "Car les calculatrices sont interdites",
+      "Ce n'est pas utile",
+      "Car le correcteur les vérifie avant"
+    ]
+  },
+  {
+    "id": "mcs-ch02-006",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Pre-seen information may be incomplete or contain optimistic assumptions worth challenging.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Spotting gaps and weak assumptions is part of professional scepticism and often earns insight marks.",
+    "explanation_fr": "Repérer lacunes et hypothèses fragiles relève de l'esprit critique et rapporte des points d'analyse.",
+    "question_fr": "Le pre-seen peut être incomplet ou contenir des hypothèses optimistes à remettre en cause.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch02-007",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The pre-seen shows revenue up 12 % but operating margin down from 11 % to 8 %. Best interpretation?",
+    "options": [
+      "Revenue must be wrong",
+      "Growth is costing profitability; investigate cost drivers and pricing",
+      "Performance is excellent",
+      "Nothing can be concluded"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Rising sales with falling margin signals cost or pricing problems: a typical P2/F2 hook.",
+    "explanation_fr": "Ventes en hausse et marge en baisse : problème de coûts ou de prix, un classique P2/F2.",
+    "question_fr": "Le pre-seen montre un CA en hausse de 12 % mais une marge d'exploitation de 11 % à 8 %. Meilleure lecture ?",
+    "options_fr": [
+      "Le CA est faux",
+      "La croissance dégrade la rentabilité ; examiner les coûts et les prix",
+      "La performance est excellente",
+      "On ne peut rien conclure"
+    ]
+  },
+  {
+    "id": "mcs-ch02-008",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which tag best fits a pre-seen paragraph on a planned new IT platform?",
+    "options": [
+      "P2 variances only",
+      "F2 only",
+      "E2 (projects, digital, risk), possibly P2 appraisal",
+      "None"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "A new platform is a project and digital topic (E2) and may trigger investment appraisal (P2).",
+    "explanation_fr": "Une plateforme est un projet digital (E2) et peut appeler une évaluation d'investissement (P2).",
+    "question_fr": "Quelle étiquette convient à un paragraphe sur une future plateforme informatique ?",
+    "options_fr": [
+      "Écarts P2 seulement",
+      "F2 seulement",
+      "E2 (projets, digital, risque), éventuellement évaluation P2",
+      "Aucune"
+    ]
+  },
+  {
+    "id": "mcs-ch02-009",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Memorising the pre-seen word for word is the best preparation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "You can consult it in the exam. Understanding drivers and links is more valuable than recall.",
+    "explanation_fr": "Il est consultable pendant l'examen. Comprendre les causes et liens vaut mieux que mémoriser.",
+    "question_fr": "Apprendre le pre-seen mot pour mot est la meilleure préparation.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch02-010",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What should you do with likely unseen scenarios (bid, cost overrun, conflict)?",
+    "options": [
+      "Prepare skeleton answers and relevant tools in advance",
+      "Ignore them, they are unpredictable",
+      "Wait for the exam",
+      "Write full model answers only"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "You cannot predict tasks, but you can rehearse structures and tool choices for likely themes.",
+    "explanation_fr": "Impossible de prédire les tâches, mais on peut répéter structures et choix d'outils.",
+    "question_fr": "Que faire des scénarios inédits probables (appel d'offres, dépassement, conflit) ?",
+    "options_fr": [
+      "Préparer des plans de réponse et les outils pertinents",
+      "Les ignorer",
+      "Attendre l'examen",
+      "Écrire seulement des corrigés complets"
+    ]
+  },
+  {
+    "id": "mcs-ch02-011",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which are possible red flags to note when reading the pre-seen?",
+    "options": [
+      "A colourful logo",
+      "Forecasts much more optimistic than history",
+      "Missing data",
+      "Related-party dealings"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Gaps, related parties and unrealistic forecasts all invite probing questions or ethical issues.",
+    "explanation_fr": "Lacunes, parties liées, prévisions irréalistes appellent des questions ou soulèvent des enjeux éthiques.",
+    "question_fr": "Quels signaux d'alerte noter à la lecture du pre-seen ?",
+    "options_fr": [
+      "Un logo coloré",
+      "Prévisions bien plus optimistes que l'historique",
+      "Données manquantes",
+      "Opérations avec parties liées"
+    ]
+  },
+  {
+    "id": "mcs-ch02-012",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "ROCE: operating profit 9.0m, capital employed 75.0m. ROCE in %?",
+    "answer": [
+      12
+    ],
+    "tolerance": 0.05,
+    "unit": "%",
+    "explanation_en": "9.0 / 75.0 = 12 %.",
+    "explanation_fr": "9,0 / 75,0 = 12 %.",
+    "question_fr": "ROCE : résultat d'exploitation 9,0 m, capitaux engagés 75,0 m. ROCE en % ?"
+  },
+  {
+    "id": "mcs-ch02-013",
+    "subject": "MCS",
+    "chapter": 2,
+    "section": "A",
+    "topic": "Analysing the pre-seen",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "When unseen material contradicts the pre-seen, you should:",
+    "options": [
+      "Ignore the unseen",
+      "Use the updated facts and say so",
+      "Ignore the pre-seen",
+      "Ask the invigilator for rules"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "The exam information is more recent. Flagging the change shows awareness.",
+    "explanation_fr": "L'information d'examen est plus récente ; la signaler montre votre vigilance.",
+    "question_fr": "Quand l'unseen contredit le pre-seen, il faut :",
+    "options_fr": [
+      "Ignorer l'unseen",
+      "Utiliser les faits à jour et le signaler",
+      "Ignorer le pre-seen",
+      "Demander au surveillant"
+    ]
+  }
 ]

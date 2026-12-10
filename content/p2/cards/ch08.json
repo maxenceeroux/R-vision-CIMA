@@ -9,23 +9,23 @@
     "difficulty": 1,
     "question": "The manager of the Northern division of Orca plc sets selling prices, controls operating costs and can approve capital expenditure up to $2m.\nWhat type of responsibility centre is the Northern division?",
     "options": [
-      "Investment centre",
       "Profit centre",
+      "Cost centre",
       "Revenue centre",
-      "Cost centre"
+      "Investment centre"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "The manager controls revenues, costs AND investment in assets, which defines an investment centre. A profit centre manager controls revenues and costs but not capital investment.",
     "explanation_fr": "Le responsable maîtrise recettes, coûts ET investissements : centre d'investissement. Un centre de profit ne décide pas des investissements.",
     "trap": "Profit centre : oublier que l'autorité sur les investissements change la catégorie.",
     "question_fr": "Le directeur de la division Nord d'Orca plc fixe les prix de vente, maîtrise les coûts d'exploitation et peut approuver des dépenses d'investissement jusqu'à $2m.\nDe quel type de centre de responsabilité (responsibility centre) s'agit-il ?",
     "options_fr": [
-      "Centre d'investissement (investment centre)",
       "Centre de profit (profit centre)",
+      "Centre de coûts (cost centre)",
       "Centre de revenus (revenue centre)",
-      "Centre de coûts (cost centre)"
+      "Centre d'investissement (investment centre)"
     ]
   },
   {
@@ -38,22 +38,22 @@
     "difficulty": 1,
     "question": "A regional sales team is held responsible only for the sales it generates. It has no say over production costs or investment.\nWhich KPI is most appropriate for this team?",
     "options": [
-      "Actual sales revenue compared with budgeted sales revenue",
-      "Return on investment",
+      "Residual income",
       "Cost per unit produced",
-      "Residual income"
+      "Return on investment",
+      "Actual sales revenue compared with budgeted sales revenue"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "This is a revenue centre, so it should be judged on revenue achieved against target. ROI and RI need control of assets; cost per unit is a cost-centre measure.",
     "explanation_fr": "Centre de recettes : on mesure le chiffre d'affaires réel vs budget. ROI et RI supposent un contrôle des actifs.",
     "question_fr": "Une équipe commerciale régionale n'est responsable que des ventes qu'elle génère. Elle n'a aucune prise sur les coûts de production ni sur les investissements.\nQuel indicateur clé de performance (KPI) est le plus approprié pour cette équipe ?",
     "options_fr": [
-      "Le chiffre d'affaires réel comparé au chiffre d'affaires budgété",
-      "Le retour sur investissement (ROI)",
+      "Le revenu résiduel (RI)",
       "Le coût par unité produite",
-      "Le revenu résiduel (RI)"
+      "Le retour sur investissement (ROI)",
+      "Le chiffre d'affaires réel comparé au chiffre d'affaires budgété"
     ]
   },
   {
@@ -67,9 +67,9 @@
     "question": "Which performance measure is most suitable for the manager of a cost centre such as a maintenance department?",
     "options": [
       "Actual cost compared with the flexed budget cost",
-      "Return on investment",
       "Gross profit margin",
-      "Market share"
+      "Market share",
+      "Return on investment"
     ],
     "answer": [
       0
@@ -79,9 +79,9 @@
     "question_fr": "Quelle mesure de performance convient le mieux au responsable d'un centre de coûts (cost centre) tel qu'un service de maintenance ?",
     "options_fr": [
       "Le coût réel comparé au coût du budget flexible (flexed budget)",
-      "Le retour sur investissement (ROI)",
       "Le taux de marge brute",
-      "La part de marché"
+      "La part de marché",
+      "Le retour sur investissement (ROI)"
     ]
   },
   {
@@ -118,27 +118,27 @@
     "difficulty": 2,
     "question": "Which of the following are recognised ADVANTAGES of decentralising a group into autonomous divisions?\nSelect ALL that apply.",
     "options": [
-      "Greater motivation of divisional managers",
-      "Less head-office bureaucracy and faster local decisions",
-      "Training ground for junior and middle managers",
       "Divisions always take decisions that benefit the group as a whole",
-      "Elimination of duplicated administrative costs"
+      "Training ground for junior and middle managers",
+      "Greater motivation of divisional managers",
+      "Elimination of duplicated administrative costs",
+      "Less head-office bureaucracy and faster local decisions"
     ],
     "answer": [
-      0,
       1,
-      2
+      2,
+      4
     ],
     "explanation_en": "Decentralisation motivates managers, speeds up decisions and develops future senior managers. Its main drawback is dysfunctional decisions (divisions acting in their own interest), and it often duplicates functions.",
     "explanation_fr": "La décentralisation motive, accélère les décisions et forme les managers. Inconvénients : décisions dysfonctionnelles et doublons de fonctions.",
     "trap": "Croire que les divisions agissent toujours dans l'intérêt du groupe : c'est le risque majeur, pas un avantage.",
     "question_fr": "Lesquels des éléments suivants sont des AVANTAGES reconnus de la décentralisation d'un groupe en divisions autonomes ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Une plus grande motivation des directeurs de division",
-      "Moins de bureaucratie du siège et des décisions locales plus rapides",
-      "Un terrain de formation pour les cadres juniors et intermédiaires",
       "Les divisions prennent toujours des décisions profitables au groupe dans son ensemble",
-      "La suppression des coûts administratifs en double"
+      "Un terrain de formation pour les cadres juniors et intermédiaires",
+      "Une plus grande motivation des directeurs de division",
+      "La suppression des coûts administratifs en double",
+      "Moins de bureaucratie du siège et des décisions locales plus rapides"
     ]
   },
   {
@@ -189,22 +189,22 @@
     "difficulty": 2,
     "question": "Which profit figure is most appropriate for assessing the performance of a divisional MANAGER (as opposed to the division as an economic unit)?",
     "options": [
-      "Controllable profit",
       "Profit after apportioned head-office costs",
       "Profit after tax",
+      "Controllable profit",
       "Gross profit"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "The manager should be judged on items he or she controls. Traceable but uncontrollable costs and apportioned head-office costs are relevant to the division's performance, not the manager's.",
     "explanation_fr": "Le manager est jugé sur le profit contrôlable. Les coûts traçables non contrôlables et les frais de siège concernent la division, pas le manager.",
     "trap": "Prendre le profit après frais de siège : utile pour juger la division, pas son responsable.",
     "question_fr": "Quel chiffre de profit est le plus approprié pour évaluer la performance d'un DIRECTEUR de division (par opposition à la division en tant qu'entité économique) ?",
     "options_fr": [
-      "Le profit contrôlable (controllable profit)",
       "Le profit après répartition des frais du siège",
       "Le profit après impôt",
+      "Le profit contrôlable (controllable profit)",
       "La marge brute"
     ]
   },
@@ -236,23 +236,23 @@
     "difficulty": 3,
     "question": "Division M earns $250,000 profit on capital employed of $1,600,000. The imputed interest rate is 12%. A new project needs $300,000 of capital and will earn $40,000 a year.\nIf the project is accepted, what happens to the division's ROI and RI?",
     "options": [
-      "ROI falls; RI rises",
+      "Both ROI and RI fall",
       "ROI rises; RI falls",
       "Both ROI and RI rise",
-      "Both ROI and RI fall"
+      "ROI falls; RI rises"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "ROI: before 250/1,600 = 15.63%; after 290/1,900 = 15.26%, so it falls. RI: project RI = 40,000 – 12% × 300,000 = +$4,000, so RI rises. A manager judged on ROI may reject a project that adds value.",
     "explanation_fr": "ROI : 15,63 % → 15,26 % (baisse). RI du projet = 40 000 – 36 000 = +4 000 $ (hausse). Un manager jugé au ROI rejetterait un projet créateur de valeur.",
     "trap": "Comparer le rendement du projet (13,3 %) au ROI actuel et conclure que tout baisse, en oubliant le coût du capital (12 %).",
     "question_fr": "La division M réalise un profit de $250,000 pour des capitaux employés de $1,600,000. Le taux d'intérêt imputé (imputed interest rate) est de 12%. Un nouveau projet nécessite $300,000 de capitaux et rapportera $40,000 par an.\nSi le projet est accepté, qu'advient-il du ROI et du RI (revenu résiduel) de la division ?",
     "options_fr": [
-      "Le ROI baisse ; le RI augmente",
+      "Le ROI et le RI baissent tous les deux",
       "Le ROI augmente ; le RI baisse",
       "Le ROI et le RI augmentent tous les deux",
-      "Le ROI et le RI baissent tous les deux"
+      "Le ROI baisse ; le RI augmente"
     ]
   },
   {
@@ -265,27 +265,27 @@
     "difficulty": 2,
     "question": "Which of the following are advantages of residual income (RI) over ROI as a divisional performance measure?\nSelect ALL that apply.",
     "options": [
-      "Managers are encouraged to accept projects earning more than the cost of capital",
-      "Different imputed interest rates can reflect different risk levels",
       "The cost of financing the division is made visible to managers",
+      "Managers are encouraged to accept projects earning more than the cost of capital",
       "It allows easy comparison of divisions of very different sizes",
-      "It is not based on accounting profit or asset values"
+      "It is not based on accounting profit or asset values",
+      "Different imputed interest rates can reflect different risk levels"
     ],
     "answer": [
       0,
       1,
-      2
+      4
     ],
     "explanation_en": "RI is an absolute measure that rewards any project beating the cost of capital, allows risk-adjusted rates and shows the cost of capital explicitly. Being absolute, it favours large divisions, and it still uses accounting figures.",
     "explanation_fr": "Le RI pousse à accepter tout projet rentable au-delà du coût du capital, permet des taux ajustés au risque et rend visible le coût du financement. Mesure absolue : comparaison difficile entre divisions de tailles différentes.",
     "trap": "Comparabilité entre divisions de tailles différentes : c'est un avantage du ROI (ratio), pas du RI.",
     "question_fr": "Lesquels des éléments suivants sont des avantages du revenu résiduel (residual income, RI) par rapport au ROI comme mesure de performance d'une division ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Les managers sont incités à accepter les projets dont la rentabilité dépasse le coût du capital",
-      "Des taux d'intérêt imputés différents peuvent refléter des niveaux de risque différents",
       "Le coût de financement de la division est rendu visible aux managers",
+      "Les managers sont incités à accepter les projets dont la rentabilité dépasse le coût du capital",
       "Il permet de comparer facilement des divisions de tailles très différentes",
-      "Il ne repose ni sur le profit comptable ni sur la valeur des actifs"
+      "Il ne repose ni sur le profit comptable ni sur la valeur des actifs",
+      "Des taux d'intérêt imputés différents peuvent refléter des niveaux de risque différents"
     ]
   },
   {
@@ -324,8 +324,8 @@
     "options": [
       "ROI rises, so the manager may delay replacing old assets",
       "ROI falls, so the manager will replace assets too early",
-      "ROI stays constant, so asset age has no effect",
-      "ROI rises, so the manager will invest more in new assets"
+      "ROI rises, so the manager will invest more in new assets",
+      "ROI stays constant, so asset age has no effect"
     ],
     "answer": [
       0
@@ -337,8 +337,8 @@
     "options_fr": [
       "Le ROI augmente, donc le manager risque de retarder le remplacement des actifs anciens",
       "Le ROI baisse, donc le manager remplacera les actifs trop tôt",
-      "Le ROI reste constant, donc l'âge des actifs n'a aucun effet",
-      "Le ROI augmente, donc le manager investira davantage dans de nouveaux actifs"
+      "Le ROI augmente, donc le manager investira davantage dans de nouveaux actifs",
+      "Le ROI reste constant, donc l'âge des actifs n'a aucun effet"
     ]
   },
   {
@@ -353,8 +353,8 @@
     "options": [
       "126",
       "161",
-      "102",
-      "198"
+      "198",
+      "102"
     ],
     "answer": [
       0
@@ -366,8 +366,8 @@
     "options_fr": [
       "126",
       "161",
-      "102",
-      "198"
+      "198",
+      "102"
     ]
   },
   {
@@ -399,27 +399,27 @@
     "difficulty": 2,
     "question": "When calculating EVA, which of the following adjustments are correct?\nSelect ALL that apply.",
     "options": [
-      "Add back accounting depreciation to profit",
+      "Use closing capital employed at book value for the capital charge",
       "Add back interest paid, net of tax",
+      "Add back accounting depreciation to profit",
       "Deduct economic depreciation",
-      "Deduct the increase in the provision for doubtful debts from profit",
-      "Use closing capital employed at book value for the capital charge"
+      "Deduct the increase in the provision for doubtful debts from profit"
     ],
     "answer": [
-      0,
       1,
-      2
+      2,
+      3
     ],
     "explanation_en": "Accounting depreciation is replaced by economic depreciation, interest is added back net of tax, and an increase in the doubtful debt provision is ADDED back. The capital charge normally uses opening capital at replacement (economic) value.",
     "explanation_fr": "On remplace l'amortissement comptable par l'économique, on réintègre les intérêts nets d'impôt et la dotation aux provisions. La charge du capital porte sur le capital d'ouverture en valeur économique.",
     "trap": "Utiliser le capital de clôture à la valeur comptable : l'EVA retient le capital d'ouverture, en valeur de remplacement.",
     "question_fr": "Pour le calcul de l'EVA (valeur économique ajoutée), lesquels des retraitements suivants sont corrects ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Réintégrer l'amortissement comptable au profit",
+      "Utiliser les capitaux employés de clôture en valeur comptable pour la charge du capital",
       "Réintégrer les intérêts payés, nets d'impôt",
+      "Réintégrer l'amortissement comptable au profit",
       "Déduire l'amortissement économique",
-      "Déduire du profit l'augmentation de la provision pour créances douteuses",
-      "Utiliser les capitaux employés de clôture en valeur comptable pour la charge du capital"
+      "Déduire du profit l'augmentation de la provision pour créances douteuses"
     ]
   },
   {
@@ -460,23 +460,23 @@
     "difficulty": 3,
     "question": "For EVA purposes, an operating lease is capitalised and amortised. What is the NET effect of this adjustment on NOPAT?",
     "options": [
+      "NOPAT increases by the full lease rental",
       "NOPAT increases by the implied interest cost of the lease",
       "NOPAT decreases by the full lease rental",
-      "NOPAT is unchanged",
-      "NOPAT increases by the full lease rental"
+      "NOPAT is unchanged"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "The lease rental is added back and the amortisation is deducted. The difference is the implied interest cost, so NOPAT rises by that amount, and capital employed rises by the value of the lease.",
     "explanation_fr": "On réintègre le loyer et on déduit l'amortissement : l'écart (intérêt implicite) augmente le NOPAT ; le capital employé augmente de la valeur du bail.",
     "trap": "Ajouter tout le loyer sans déduire l'amortissement.",
     "question_fr": "Pour le calcul de l'EVA, un contrat de location simple (operating lease) est capitalisé et amorti. Quel est l'effet NET de ce retraitement sur le NOPAT ?",
     "options_fr": [
+      "Le NOPAT augmente du loyer total",
       "Le NOPAT augmente du coût d'intérêt implicite de la location",
       "Le NOPAT diminue du loyer total",
-      "Le NOPAT est inchangé",
-      "Le NOPAT augmente du loyer total"
+      "Le NOPAT est inchangé"
     ]
   },
   {
@@ -513,23 +513,23 @@
     "difficulty": 1,
     "question": "A management accountant must show how budgeted profit moved to actual profit through each variance, with the largest movements standing out.\nWhich visual is most appropriate?",
     "options": [
-      "Waterfall (bridge) chart",
+      "Line chart",
       "Pie chart",
       "Map chart",
-      "Line chart"
+      "Waterfall (bridge) chart"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Waterfall charts show each variance as a step drawn to scale from budget to actual, so the eye goes to the biggest movements first.",
     "explanation_fr": "Le graphique en cascade (bridge) montre chaque écart à l'échelle, du budget au réel : les écarts majeurs sautent aux yeux.",
     "trap": "Courbe : adaptée aux tendances dans le temps, pas à la décomposition d'un écart.",
     "question_fr": "Un contrôleur de gestion doit montrer comment on passe du profit budgété au profit réel à travers chaque écart, en faisant ressortir les variations les plus importantes.\nQuel visuel est le plus approprié ?",
     "options_fr": [
-      "Graphique en cascade (waterfall / bridge chart)",
+      "Graphique en courbes",
       "Graphique en secteurs (camembert)",
       "Carte géographique",
-      "Graphique en courbes"
+      "Graphique en cascade (waterfall / bridge chart)"
     ]
   },
   {
@@ -542,10 +542,10 @@
     "difficulty": 2,
     "question": "Which of the following are among the five principles for effective report visualisation?\nSelect ALL that apply.",
     "options": [
-      "Ensure data is optimised for report visualisation",
       "Apply the relevant visualisation tool",
-      "Choose an appropriate report layout",
       "Optimise for the delivery channel (e.g. tablet, phone)",
+      "Choose an appropriate report layout",
+      "Ensure data is optimised for report visualisation",
       "Put as much data as possible on each page"
     ],
     "answer": [
@@ -559,10 +559,10 @@
     "trap": "Maximiser la densité d'information : contraire au principe de mise en page simple.",
     "question_fr": "Lesquels des éléments suivants font partie des cinq principes d'une visualisation efficace des rapports (report visualisation) ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "S'assurer que les données sont optimisées pour la visualisation",
       "Appliquer l'outil de visualisation pertinent",
-      "Choisir une mise en page adaptée du rapport",
       "Optimiser pour le canal de diffusion (ex. tablette, téléphone)",
+      "Choisir une mise en page adaptée du rapport",
+      "S'assurer que les données sont optimisées pour la visualisation",
       "Mettre le plus de données possible sur chaque page"
     ]
   },
@@ -576,22 +576,22 @@
     "difficulty": 1,
     "question": "What is the key to designing a useful management dashboard?",
     "options": [
-      "Identify the four or five key drivers that fit on one screen, with drill-down to detail",
       "Include every available KPI so nothing is missed",
-      "Show only financial data",
-      "Avoid colour so the report prints well in black and white"
+      "Identify the four or five key drivers that fit on one screen, with drill-down to detail",
+      "Avoid colour so the report prints well in black and white",
+      "Show only financial data"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "A dashboard summarises a business area on one page or screen using a few key drivers, and usually lets users drill down to a more detailed report.",
     "explanation_fr": "Un tableau de bord résume l'activité sur un écran avec 4 ou 5 indicateurs clés et permet d'explorer le détail (drill-down).",
     "question_fr": "Quelle est la clé pour concevoir un tableau de bord de gestion (management dashboard) utile ?",
     "options_fr": [
-      "Identifier les quatre ou cinq facteurs clés qui tiennent sur un seul écran, avec possibilité d'accéder au détail (drill-down)",
       "Inclure tous les KPI disponibles pour ne rien manquer",
-      "N'afficher que des données financières",
-      "Éviter la couleur pour que le rapport s'imprime bien en noir et blanc"
+      "Identifier les quatre ou cinq facteurs clés qui tiennent sur un seul écran, avec possibilité d'accéder au détail (drill-down)",
+      "Éviter la couleur pour que le rapport s'imprime bien en noir et blanc",
+      "N'afficher que des données financières"
     ]
   },
   {
@@ -642,22 +642,22 @@
     "difficulty": 1,
     "question": "A division has current assets of $360,000, of which inventory is $150,000. Current liabilities are $240,000.\nWhat is its quick (acid test) ratio?",
     "options": [
+      "0.63",
       "0.88",
       "1.50",
-      "0.63",
       "2.40"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "Quick ratio = (current assets – inventory) / current liabilities = (360,000 – 150,000) / 240,000 = 0.875, about 0.88.",
     "explanation_fr": "Ratio de liquidité immédiate = (actif courant – stocks) / passif courant = 210 000 / 240 000 = 0,875 ≈ 0,88.",
     "trap": "1,50 = ratio de liquidité générale (stocks non retirés).",
     "question_fr": "Une division a des actifs courants de $360,000, dont $150,000 de stocks. Les passifs courants s'élèvent à $240,000.\nQuel est son ratio de liquidité réduite (quick / acid test ratio) ?",
     "options_fr": [
+      "0.63",
       "0.88",
       "1.50",
-      "0.63",
       "2.40"
     ]
   }

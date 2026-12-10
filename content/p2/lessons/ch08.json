@@ -18,19 +18,19 @@
           "question": "A regional sales office is judged only on the revenue it earns. It does not set product costs. Which centre is it?",
           "question_fr": "Un bureau commercial régional est jugé uniquement sur le chiffre d'affaires. Il ne fixe pas les coûts des produits. Quel centre est-ce ?",
           "options": [
+            "Investment centre",
             "Revenue centre",
             "Cost centre",
-            "Profit centre",
-            "Investment centre"
+            "Profit centre"
           ],
           "options_fr": [
+            "Centre d'investissement",
             "Centre de recettes",
             "Centre de coûts",
-            "Centre de profit",
-            "Centre d'investissement"
+            "Centre de profit"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "A manager responsible only for revenue runs a revenue centre.",
           "explanation_fr": "Un responsable des seules recettes dirige un centre de recettes."
@@ -60,15 +60,15 @@
           "question_fr": "Un directeur de division fixe les prix, choisit les fournisseurs et valide les nouveaux équipements. Quel centre ?",
           "options": [
             "Investment centre",
+            "Revenue centre",
             "Profit centre",
-            "Cost centre",
-            "Revenue centre"
+            "Cost centre"
           ],
           "options_fr": [
             "Centre d'investissement",
+            "Centre de recettes",
             "Centre de profit",
-            "Centre de coûts",
-            "Centre de recettes"
+            "Centre de coûts"
           ],
           "answer": [
             0
@@ -101,19 +101,19 @@
           "question_fr": "Quels DEUX sont des avantages de la décentralisation ?",
           "options": [
             "Faster local decisions",
-            "Better goal congruence guaranteed",
             "Managers get training and motivation",
+            "Better goal congruence guaranteed",
             "No risk of dysfunctional decisions"
           ],
           "options_fr": [
             "Décisions locales plus rapides",
-            "Convergence des objectifs garantie",
             "Les managers se forment et se motivent",
+            "Convergence des objectifs garantie",
             "Aucun risque de décisions dysfonctionnelles"
           ],
           "answer": [
             0,
-            2
+            1
           ],
           "explanation_en": "Congruence is a risk, not a guarantee, when authority is delegated.",
           "explanation_fr": "La convergence est un risque, pas une garantie, quand on délègue."
@@ -157,19 +157,19 @@
               "question": "ROI and RI are only suitable for which type of centre?",
               "question_fr": "ROI et RI ne conviennent qu'à quel type de centre ?",
               "options": [
+                "Any centre",
                 "Investment centre",
                 "Cost centre",
-                "Revenue centre",
-                "Any centre"
+                "Revenue centre"
               ],
               "options_fr": [
+                "Tout centre",
                 "Centre d'investissement",
                 "Centre de coûts",
-                "Centre de recettes",
-                "Tout centre"
+                "Centre de recettes"
               ],
               "answer": [
-                0
+                1
               ],
               "explanation_en": "They need a capital base, which only investment centres control.",
               "explanation_fr": "Ils exigent une base de capital, que seuls les centres d'investissement maîtrisent."
@@ -231,19 +231,19 @@
           "question": "A division earns an ROI of 20%. Its cost of capital is 12%. A project would earn 15%. Will a manager judged on ROI accept it?",
           "question_fr": "Une division a un ROI de 20 %. Son coût du capital est de 12 %. Un projet rapporterait 15 %. Un manager jugé sur le ROI l'acceptera-t-il ?",
           "options": [
+            "It depends only on tax",
             "Probably not: it lowers the divisional ROI",
             "Yes: 15% is above the cost of capital, so ROI rises",
-            "Yes: ROI is unaffected by projects",
-            "It depends only on tax"
+            "Yes: ROI is unaffected by projects"
           ],
           "options_fr": [
+            "Cela dépend uniquement de l'impôt",
             "Probablement pas : il fait baisser le ROI",
             "Oui : 15 % dépasse le coût du capital, donc le ROI monte",
-            "Oui : le ROI n'est pas affecté",
-            "Cela dépend uniquement de l'impôt"
+            "Oui : le ROI n'est pas affecté"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "15% is below the current 20%, so the average falls, although 15% beats the 12% cost of capital.",
           "explanation_fr": "15 % est sous les 20 % actuels : la moyenne baisse, même si 15 % dépasse le coût du capital de 12 %."
@@ -421,19 +421,19 @@
           "question": "What is the best advice to head office?",
           "question_fr": "Quel est le meilleur conseil à donner au siège ?",
           "options": [
-            "Assess managers on RI, so they accept projects above 10%",
             "Keep ROI: it prevents all dysfunctional decisions",
             "Raise the imputed rate to 22%",
+            "Assess managers on RI, so they accept projects above 10%",
             "Ignore the project"
           ],
           "options_fr": [
-            "Évaluer les managers sur le RI pour qu'ils acceptent les projets au-dessus de 10 %",
             "Garder le ROI : il évite toute décision dysfonctionnelle",
             "Relever le taux imputé à 22 %",
+            "Évaluer les managers sur le RI pour qu'ils acceptent les projets au-dessus de 10 %",
             "Ignorer le projet"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "The project beats the 10% cost of capital but dilutes the ROI. Under RI the manager accepts it, which is good for the group.",
           "explanation_fr": "Le projet bat le coût du capital de 10 % mais dilue le ROI. Avec le RI le manager l'accepte, ce qui sert le groupe."
@@ -475,15 +475,15 @@
               "question_fr": "Quelle mesure compare le mieux des divisions de tailles très différentes ?",
               "options": [
                 "ROI",
-                "RI",
                 "Absolute profit",
-                "Total capital"
+                "Total capital",
+                "RI"
               ],
               "options_fr": [
                 "ROI",
-                "RI",
                 "Le profit absolu",
-                "Le capital total"
+                "Le capital total",
+                "RI"
               ],
               "answer": [
                 0
@@ -526,19 +526,19 @@
           "question": "EVA is positive. What does this say?",
           "question_fr": "L'EVA est positive. Que cela signifie-t-il ?",
           "options": [
-            "Shareholder value was created after charging for capital",
             "The division made an accounting profit",
             "The division beat its budget",
+            "Shareholder value was created after charging for capital",
             "Cash rose"
           ],
           "options_fr": [
-            "De la valeur actionnariale a été créée après charge du capital",
             "La division a un bénéfice comptable",
             "La division a dépassé son budget",
+            "De la valeur actionnariale a été créée après charge du capital",
             "La trésorerie a augmenté"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "EVA is profit left after a charge for all capital at the WACC.",
           "explanation_fr": "L'EVA est le profit restant après une charge sur tout le capital au WACC."
@@ -664,19 +664,19 @@
           "question": "Which capital figure is used in the EVA charge?",
           "question_fr": "Quel capital utilise-t-on dans la charge de l'EVA ?",
           "options": [
-            "Opening capital at replacement value",
-            "Closing book value",
             "Average historic cost",
-            "Share capital only"
+            "Closing book value",
+            "Share capital only",
+            "Opening capital at replacement value"
           ],
           "options_fr": [
-            "Capital d'ouverture à la valeur de remplacement",
-            "Valeur comptable de clôture",
             "Coût historique moyen",
-            "Capital social seul"
+            "Valeur comptable de clôture",
+            "Capital social seul",
+            "Capital d'ouverture à la valeur de remplacement"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "Economic capital, measured at the start of the year, at replacement value.",
           "explanation_fr": "Capital économique, mesuré en début d'année, à la valeur de remplacement."
@@ -732,19 +732,19 @@
               "question": "Which adjustment is made when moving from accounting profit to NOPAT?",
               "question_fr": "Quel ajustement fait-on pour passer du résultat comptable au NOPAT ?",
               "options": [
-                "Subtract economic depreciation after adding back accounting depreciation",
                 "Subtract the doubtful debt provision increase",
                 "Add the dividend",
-                "Subtract interest"
+                "Subtract interest",
+                "Subtract economic depreciation after adding back accounting depreciation"
               ],
               "options_fr": [
-                "Retrancher l'amortissement économique après réintégration du comptable",
                 "Retrancher la hausse de provision",
                 "Ajouter le dividende",
-                "Retrancher les intérêts"
+                "Retrancher les intérêts",
+                "Retrancher l'amortissement économique après réintégration du comptable"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Accounting depreciation is replaced by economic depreciation.",
               "explanation_fr": "L'amortissement comptable est remplacé par l'amortissement économique."
@@ -784,19 +784,19 @@
           "question": "You must show how budget profit turns into actual profit through several variances. Which visual fits best?",
           "question_fr": "Vous devez montrer comment le profit budgété devient le profit réel à travers plusieurs écarts. Quel visuel convient ?",
           "options": [
-            "Waterfall chart",
             "Pie chart",
-            "Map",
-            "Line chart of 5 years"
+            "Waterfall chart",
+            "Line chart of 5 years",
+            "Map"
           ],
           "options_fr": [
-            "Graphique en cascade",
             "Camembert",
-            "Carte",
-            "Courbe sur 5 ans"
+            "Graphique en cascade",
+            "Courbe sur 5 ans",
+            "Carte"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "A waterfall shows a start value, increments and an end value.",
           "explanation_fr": "Une cascade montre une valeur initiale, des variations et une valeur finale."
@@ -825,19 +825,19 @@
           "question": "A report is mainly read on phones. Which principle does this affect?",
           "question_fr": "Un rapport est surtout lu sur téléphone. Quel principe est concerné ?",
           "options": [
+            "Master data standards",
             "Fit the delivery channel",
-            "Optimise the data",
             "Pick the right visual tool",
-            "Master data standards"
+            "Optimise the data"
           ],
           "options_fr": [
+            "Normes des données de référence",
             "Adapter le canal de diffusion",
-            "Optimiser les données",
             "Choisir le bon outil visuel",
-            "Normes des données de référence"
+            "Optimiser les données"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Format and size must suit the device.",
           "explanation_fr": "Format et taille doivent convenir à l'appareil."
@@ -865,19 +865,19 @@
           "question": "Which TWO visuals match their purpose?",
           "question_fr": "Quels DEUX visuels correspondent à leur usage ?",
           "options": [
-            "Line chart for a sales trend",
             "Pie chart for a 12-month trend",
+            "Line chart for a sales trend",
             "Map for results by region",
             "Waterfall for market share by country"
           ],
           "options_fr": [
-            "Courbe pour une tendance de ventes",
             "Camembert pour une tendance sur 12 mois",
+            "Courbe pour une tendance de ventes",
             "Carte pour des résultats par région",
             "Cascade pour des parts de marché par pays"
           ],
           "answer": [
-            0,
+            1,
             2
           ],
           "explanation_en": "Trend = line. Geography = map. Pie and waterfall do not fit the other two.",
@@ -891,19 +891,19 @@
           "question": "Which format is the best answer?",
           "question_fr": "Quel format est le meilleur ?",
           "options": [
-            "A mobile dashboard with the five key drivers",
-            "A 40-page Excel print-out",
             "A waterfall of all invoices",
+            "A 40-page Excel print-out",
+            "A mobile dashboard with the five key drivers",
             "A map of store addresses"
           ],
           "options_fr": [
-            "Un tableau de bord mobile avec les cinq indicateurs clés",
-            "Un classeur Excel de 40 pages imprimé",
             "Une cascade de toutes les factures",
+            "Un classeur Excel de 40 pages imprimé",
+            "Un tableau de bord mobile avec les cinq indicateurs clés",
             "Une carte des adresses de magasins"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Few key drivers, one page, suited to the channel.",
           "explanation_fr": "Peu d'indicateurs, une page, adaptée au canal."
@@ -932,19 +932,19 @@
               "question": "Which chart best shows revenue by region?",
               "question_fr": "Quel graphique montre le mieux le CA par région ?",
               "options": [
-                "Map",
-                "Waterfall",
                 "Line chart",
-                "Dashboard of costs"
+                "Waterfall",
+                "Dashboard of costs",
+                "Map"
               ],
               "options_fr": [
-                "Carte",
-                "Cascade",
                 "Courbe",
-                "Tableau de bord des coûts"
+                "Cascade",
+                "Tableau de bord des coûts",
+                "Carte"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Geographic data suits a map.",
               "explanation_fr": "Des données géographiques appellent une carte."
@@ -972,19 +972,19 @@
               "question": "A dashboard should usually show:",
               "question_fr": "Un tableau de bord doit généralement montrer :",
               "options": [
+                "Raw transactions",
                 "4-5 key drivers",
-                "Every ledger account",
                 "Only one number",
-                "Raw transactions"
+                "Every ledger account"
               ],
               "options_fr": [
+                "Des transactions brutes",
                 "4-5 indicateurs clés",
-                "Tous les comptes du grand livre",
                 "Un seul chiffre",
-                "Des transactions brutes"
+                "Tous les comptes du grand livre"
               ],
               "answer": [
-                0
+                1
               ],
               "explanation_en": "Few vital measures keep the reader's attention.",
               "explanation_fr": "Quelques mesures vitales retiennent l'attention."

@@ -9,22 +9,22 @@
     "difficulty": 2,
     "question": "Kestrel Ltd raised the price of its desk lamp from $8.00 to $10.00. Monthly sales fell from 5,000 units to 4,000 units.\nWhat is the price elasticity of demand (ignoring the sign) and how is demand described?",
     "options": [
-      "0.80 – inelastic",
-      "1.25 – elastic",
       "0.80 – elastic",
+      "1.25 – elastic",
+      "0.80 – inelastic",
       "1.25 – inelastic"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "% change in quantity = 1,000 / 5,000 = 20%. % change in price = 2 / 8 = 25%. PED = 20% / 25% = 0.80. Below 1, so demand is inelastic.",
     "explanation_fr": "Variation de la quantité = 20 %, variation du prix = 25 %. PED = 20/25 = 0,80 < 1 : demande inélastique.",
     "trap": "1,25 = prix / quantité inversés (on divise la variation du prix par celle de la quantité).",
     "question_fr": "Kestrel Ltd a augmenté le prix de sa lampe de bureau de $8.00 à $10.00. Les ventes mensuelles sont passées de 5,000 à 4,000 unités.\nQuelle est l'élasticité-prix de la demande (price elasticity of demand), en ignorant le signe, et comment qualifie-t-on la demande ?",
     "options_fr": [
-      "0.80 – inélastique",
-      "1.25 – élastique",
       "0.80 – élastique",
+      "1.25 – élastique",
+      "0.80 – inélastique",
       "1.25 – inélastique"
     ]
   },
@@ -38,22 +38,22 @@
     "difficulty": 1,
     "question": "Demand for a product is price inelastic. Which action will increase total revenue?",
     "options": [
+      "Keep the price unchanged and increase advertising",
       "Increase the selling price",
       "Reduce the selling price",
-      "Keep the price unchanged and increase advertising",
       "Any price change, as revenue rises whichever way the price moves"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "With inelastic demand (PED < 1) the % fall in volume is smaller than the % rise in price, so a price increase raises total revenue.",
     "explanation_fr": "Demande inélastique : la baisse de volume (en %) est plus faible que la hausse de prix, donc le chiffre d'affaires augmente si on monte le prix.",
     "trap": "Confondre avec la demande élastique, où c'est la baisse de prix qui augmente le CA.",
     "question_fr": "La demande d'un produit est inélastique au prix (price inelastic). Quelle action augmentera le chiffre d'affaires total ?",
     "options_fr": [
+      "Laisser le prix inchangé et augmenter la publicité",
       "Augmenter le prix de vente",
       "Baisser le prix de vente",
-      "Laisser le prix inchangé et augmenter la publicité",
       "N'importe quelle variation de prix, car le chiffre d'affaires augmente quel que soit le sens de la variation"
     ]
   },
@@ -93,10 +93,10 @@
     "question": "Which of the following would tend to make demand for a product MORE price INELASTIC?\nSelect ALL that apply.",
     "options": [
       "There are few close substitutes for the product",
-      "The market is defined broadly (e.g. 'bottled drinks' rather than one brand of water)",
-      "Consumers have full, instant information on competitors' prices",
       "The product is heavily differentiated with strong brand loyalty",
-      "Many near-identical rival products are available"
+      "Many near-identical rival products are available",
+      "The market is defined broadly (e.g. 'bottled drinks' rather than one brand of water)",
+      "Consumers have full, instant information on competitors' prices"
     ],
     "answer": [
       0,
@@ -109,10 +109,10 @@
     "question_fr": "Lesquels des facteurs suivants tendent à rendre la demande d'un produit PLUS INÉLASTIQUE au prix ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
       "Il existe peu de substituts proches du produit",
-      "Le marché est défini de façon large (ex. « boissons en bouteille » plutôt qu'une seule marque d'eau)",
-      "Les consommateurs disposent d'une information complète et instantanée sur les prix des concurrents",
       "Le produit est fortement différencié, avec une forte fidélité à la marque",
-      "De nombreux produits concurrents quasi identiques sont disponibles"
+      "De nombreux produits concurrents quasi identiques sont disponibles",
+      "Le marché est défini de façon large (ex. « boissons en bouteille » plutôt qu'une seule marque d'eau)",
+      "Les consommateurs disposent d'une information complète et instantanée sur les prix des concurrents"
     ]
   },
   {
@@ -192,22 +192,22 @@
     "difficulty": 1,
     "question": "The demand function for a product is P = 200 – 0.04Q.\nWhich is the marginal revenue function?",
     "options": [
-      "MR = 200 – 0.08Q",
-      "MR = 200 – 0.02Q",
       "MR = 400 – 0.08Q",
+      "MR = 200 – 0.02Q",
+      "MR = 200 – 0.08Q",
       "MR = 100 – 0.04Q"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "For P = a – bQ, MR = a – 2bQ. Here a = 200 and b = 0.04, so MR = 200 – 0.08Q.",
     "explanation_fr": "Si P = a – bQ, alors RM = a – 2bQ : même ordonnée à l'origine, pente doublée → RM = 200 – 0,08Q.",
     "trap": "Diviser la pente par 2 au lieu de la multiplier (0,02).",
     "question_fr": "La fonction de demande d'un produit est P = 200 – 0.04Q.\nQuelle est la fonction de recette marginale (marginal revenue) ?",
     "options_fr": [
-      "MR = 200 – 0.08Q",
-      "MR = 200 – 0.02Q",
       "MR = 400 – 0.08Q",
+      "MR = 200 – 0.02Q",
+      "MR = 200 – 0.08Q",
       "MR = 100 – 0.04Q"
     ]
   },
@@ -245,10 +245,10 @@
     "difficulty": 2,
     "question": "Which of the following are limitations of using the MR = MC model to set prices in practice?\nSelect ALL that apply.",
     "options": [
-      "The demand curve is hard to estimate reliably",
+      "Demand also depends on quality, advertising and competitors, not just price",
       "Most organisations aim for a target profit rather than the maximum profit",
       "Marginal cost per unit may change with volume (e.g. bulk discounts, overtime)",
-      "Demand also depends on quality, advertising and competitors, not just price",
+      "The demand curve is hard to estimate reliably",
       "The model ignores variable costs"
     ],
     "answer": [
@@ -262,10 +262,10 @@
     "trap": "Cocher 'ignore les coûts variables' : faux, c'est précisément le CM utilisé.",
     "question_fr": "Lesquelles des affirmations suivantes sont des limites de l'utilisation du modèle MR = MC (recette marginale = coût marginal) pour fixer les prix en pratique ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "La courbe de demande est difficile à estimer de façon fiable",
+      "La demande dépend aussi de la qualité, de la publicité et des concurrents, pas seulement du prix",
       "La plupart des organisations visent un profit cible plutôt que le profit maximal",
       "Le coût marginal unitaire peut varier avec le volume (ex. remises sur quantité, heures supplémentaires)",
-      "La demande dépend aussi de la qualité, de la publicité et des concurrents, pas seulement du prix",
+      "La courbe de demande est difficile à estimer de façon fiable",
       "Le modèle ignore les coûts variables"
     ]
   },
@@ -298,23 +298,23 @@
     "difficulty": 2,
     "question": "Unit cost data for a garden bench:\n\n| Item | $ |\n|---|---|\n| Direct material | 14 |\n| Direct labour (2 hrs @ $15) | 30 |\n| Variable overhead | 6 |\n| Fixed overhead absorbed | 20 |\n\nThe company prices at marginal cost plus 60%. What is the selling price?",
     "options": [
-      "$80.00",
-      "$112.00",
+      "$50.00",
       "$70.40",
-      "$50.00"
+      "$112.00",
+      "$80.00"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Marginal (variable) cost = 14 + 30 + 6 = $50. Price = 50 × 1.6 = $80. Fixed overhead is excluded from the cost base.",
     "explanation_fr": "Coût marginal = 14 + 30 + 6 = 50 $. Prix = 50 × 1,6 = 80 $. Les frais fixes absorbés sont exclus.",
     "trap": "112 $ = marge appliquée au coût complet (70 $). 70,40 $ = oubli des frais variables.",
     "question_fr": "Données de coût unitaire d'un banc de jardin :\n\n| Élément | $ |\n|---|---|\n| Matières directes | 14 |\n| Main-d'œuvre directe (2 h à $15) | 30 |\n| Frais généraux variables | 6 |\n| Frais généraux fixes absorbés | 20 |\n\nL'entreprise fixe ses prix au coût marginal majoré (marginal cost-plus) de 60%. Quel est le prix de vente ?",
     "options_fr": [
-      "$80.00",
-      "$112.00",
+      "$50.00",
       "$70.40",
-      "$50.00"
+      "$112.00",
+      "$80.00"
     ]
   },
   {
@@ -327,23 +327,23 @@
     "difficulty": 2,
     "question": "A component has a full cost of $72. The company wants a profit MARGIN of 20% on the selling price.\nWhat price should be charged?",
     "options": [
-      "$90.00",
       "$86.40",
-      "$57.60",
-      "$96.00"
+      "$90.00",
+      "$96.00",
+      "$57.60"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "A 20% margin means cost = 80% of price. Price = 72 / 0.80 = $90 (profit $18 = 20% of $90).",
     "explanation_fr": "Marge de 20 % sur le prix : coût = 80 % du prix. Prix = 72 / 0,8 = 90 $.",
     "trap": "86,40 $ = majoration (mark-up) de 20 % sur le coût, pas une marge sur le prix.",
     "question_fr": "Un composant a un coût complet (full cost) de $72. L'entreprise souhaite une MARGE (margin) de 20% sur le prix de vente.\nQuel prix doit-elle pratiquer ?",
     "options_fr": [
-      "$90.00",
       "$86.40",
-      "$57.60",
-      "$96.00"
+      "$90.00",
+      "$96.00",
+      "$57.60"
     ]
   },
   {
@@ -356,23 +356,23 @@
     "difficulty": 2,
     "question": "Which of the following is an advantage of marginal cost-plus pricing compared with total cost-plus pricing?",
     "options": [
+      "It takes full account of customers' price sensitivity",
       "It is useful for pricing one-off contracts when there is spare capacity",
-      "It guarantees that all fixed costs are recovered",
       "It avoids the need to estimate any costs",
-      "It takes full account of customers' price sensitivity"
+      "It guarantees that all fixed costs are recovered"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "Knowing marginal cost shows the minimum acceptable price, so it helps price special orders and use spare capacity. It does not ensure fixed costs are covered, and like all cost-plus methods it ignores demand.",
     "explanation_fr": "Le coût marginal donne le prix plancher : utile pour les commandes ponctuelles et la capacité inutilisée. Il ne garantit pas la couverture des coûts fixes et ignore la demande.",
     "trap": "La couverture des coûts fixes est l'avantage du coût complet, pas du coût marginal.",
     "question_fr": "Lequel des éléments suivants est un avantage de la tarification au coût marginal majoré (marginal cost-plus pricing) par rapport à la tarification au coût complet majoré (total cost-plus pricing) ?",
     "options_fr": [
+      "Elle tient pleinement compte de la sensibilité des clients au prix",
       "Elle est utile pour chiffrer des contrats ponctuels lorsqu'il existe une capacité inutilisée",
-      "Elle garantit la couverture de tous les coûts fixes",
       "Elle évite d'avoir à estimer le moindre coût",
-      "Elle tient pleinement compte de la sensibilité des clients au prix"
+      "Elle garantit la couverture de tous les coûts fixes"
     ]
   },
   {
@@ -386,9 +386,9 @@
     "question": "Lumen Tech is launching an innovative smart-glasses product protected by patents. In which situation is market skimming most appropriate?",
     "options": [
       "The product is new and different, early buyers are willing to pay a high price and barriers to entry are high",
-      "Demand is highly elastic and there are large economies of scale",
+      "The product is a commodity with many identical rivals",
       "The company wants to deter competitors by winning market share quickly",
-      "The product is a commodity with many identical rivals"
+      "Demand is highly elastic and there are large economies of scale"
     ],
     "answer": [
       0
@@ -399,9 +399,9 @@
     "question_fr": "Lumen Tech lance des lunettes connectées innovantes protégées par des brevets. Dans quelle situation l'écrémage du marché (market skimming) est-il le plus approprié ?",
     "options_fr": [
       "Le produit est nouveau et différent, les premiers acheteurs sont prêts à payer un prix élevé et les barrières à l'entrée sont fortes",
-      "La demande est très élastique et les économies d'échelle sont importantes",
+      "Le produit est une commodité avec de nombreux concurrents identiques",
       "L'entreprise veut dissuader les concurrents en gagnant rapidement des parts de marché",
-      "Le produit est une commodité avec de nombreux concurrents identiques"
+      "La demande est très élastique et les économies d'échelle sont importantes"
     ]
   },
   {
@@ -414,26 +414,26 @@
     "difficulty": 2,
     "question": "Which of the following circumstances favour a penetration pricing policy?\nSelect ALL that apply.",
     "options": [
-      "Significant economies of scale from high volumes",
-      "Demand is highly price elastic",
       "The company wants to discourage new entrants",
+      "Significant economies of scale from high volumes",
       "Demand is price inelastic",
+      "Demand is highly price elastic",
       "The product life cycle is expected to be very short"
     ],
     "answer": [
       0,
       1,
-      2
+      3
     ],
     "explanation_en": "A low entry price wins volume and share fast. It pays when unit costs fall with volume, customers respond strongly to price and the firm wants to make the market unattractive to entrants.",
     "explanation_fr": "Prix bas de lancement pour gagner vite du volume : utile avec économies d'échelle, demande élastique et volonté de dissuader les entrants.",
     "trap": "Cycle de vie court et demande inélastique plaident pour l'écrémage (récupérer vite l'investissement).",
     "question_fr": "Lesquelles des circonstances suivantes favorisent une politique de prix de pénétration (penetration pricing) ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "D'importantes économies d'échelle grâce à des volumes élevés",
-      "La demande est très élastique au prix",
       "L'entreprise veut décourager les nouveaux entrants",
+      "D'importantes économies d'échelle grâce à des volumes élevés",
       "La demande est inélastique au prix",
+      "La demande est très élastique au prix",
       "Le cycle de vie du produit devrait être très court"
     ]
   },
@@ -449,8 +449,8 @@
     "options": [
       "Time",
       "Type of customer",
-      "Geographical location",
-      "Product content"
+      "Product content",
+      "Geographical location"
     ],
     "answer": [
       0
@@ -462,8 +462,8 @@
     "options_fr": [
       "Le moment (temps)",
       "Le type de client",
-      "La localisation géographique",
-      "Le contenu du produit"
+      "Le contenu du produit",
+      "La localisation géographique"
     ]
   },
   {
@@ -476,23 +476,23 @@
     "difficulty": 2,
     "question": "Which condition is ESSENTIAL for price discrimination to be successful?",
     "options": [
-      "Customers in the low-price segment cannot resell to customers in the high-price segment",
       "Demand has the same price elasticity in every segment",
-      "The product has no competitors at all",
-      "Variable cost per unit is different in each segment"
+      "Customers in the low-price segment cannot resell to customers in the high-price segment",
+      "Variable cost per unit is different in each segment",
+      "The product has no competitors at all"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "Segments must be kept separate; otherwise buyers arbitrage by buying cheap and reselling. Segments should also have DIFFERENT elasticities, otherwise there is no gain from charging different prices.",
     "explanation_fr": "Les segments doivent être étanches (pas de revente du segment bon marché vers le segment cher) et avoir des élasticités différentes.",
     "trap": "Même élasticité partout : dans ce cas, discriminer n'apporte rien.",
     "question_fr": "Quelle condition est INDISPENSABLE au succès d'une discrimination par les prix (price discrimination) ?",
     "options_fr": [
-      "Les clients du segment à bas prix ne peuvent pas revendre aux clients du segment à prix élevé",
       "La demande a la même élasticité-prix dans chaque segment",
-      "Le produit n'a absolument aucun concurrent",
-      "Le coût variable unitaire est différent dans chaque segment"
+      "Les clients du segment à bas prix ne peuvent pas revendre aux clients du segment à prix élevé",
+      "Le coût variable unitaire est différent dans chaque segment",
+      "Le produit n'a absolument aucun concurrent"
     ]
   },
   {
@@ -505,22 +505,22 @@
     "difficulty": 1,
     "question": "A coffee-machine maker sells its machine below cost but only its own high-margin coffee pods fit the machine.\nWhich pricing strategy is this?",
     "options": [
+      "Market skimming",
       "Loss leader pricing",
       "Premium pricing",
-      "Market skimming",
       "Discount pricing"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "The main product is priced low to win the customer, and profit is earned on the high-priced related items that only the supplier provides.",
     "explanation_fr": "Produit principal vendu à perte pour capter le client ; le profit vient des consommables captifs vendus cher.",
     "trap": "Discount pricing = prix bas durable sur toute l'offre (modèle low-cost), sans produit captif.",
     "question_fr": "Un fabricant de machines à café vend sa machine en dessous du coût, mais seules ses propres capsules à forte marge sont compatibles avec la machine.\nDe quelle stratégie de prix s'agit-il ?",
     "options_fr": [
+      "Écrémage du marché (market skimming)",
       "Produit d'appel (loss leader pricing)",
       "Prix premium (premium pricing)",
-      "Écrémage du marché (market skimming)",
       "Prix réduit (discount pricing)"
     ]
   },
@@ -535,9 +535,9 @@
     "question": "Which statement best describes premium pricing?",
     "options": [
       "Pricing permanently above competitors, supported by brand, quality or image",
+      "Charging different prices to different market segments",
       "Setting a high price at launch and lowering it over time",
-      "Selling a package of products for one price",
-      "Charging different prices to different market segments"
+      "Selling a package of products for one price"
     ],
     "answer": [
       0
@@ -548,9 +548,9 @@
     "question_fr": "Quelle affirmation décrit le mieux la tarification premium (premium pricing) ?",
     "options_fr": [
       "Fixer durablement un prix supérieur à celui des concurrents, justifié par la marque, la qualité ou l'image",
+      "Pratiquer des prix différents selon les segments de marché",
       "Fixer un prix élevé au lancement puis le baisser progressivement",
-      "Vendre un ensemble de produits pour un prix unique",
-      "Pratiquer des prix différents selon les segments de marché"
+      "Vendre un ensemble de produits pour un prix unique"
     ]
   },
   {
@@ -583,9 +583,9 @@
     "question": "During which stage of the product life cycle is the original supplier usually most profitable, as volumes rise and unit costs fall through economies of scale?",
     "options": [
       "Growth",
-      "Introduction",
+      "Decline",
       "Maturity",
-      "Decline"
+      "Introduction"
     ],
     "answer": [
       0
@@ -596,9 +596,9 @@
     "question_fr": "À quelle phase du cycle de vie du produit (product life cycle) le fournisseur d'origine est-il généralement le plus rentable, les volumes augmentant et les coûts unitaires baissant grâce aux économies d'échelle ?",
     "options_fr": [
       "Croissance",
-      "Lancement",
+      "Déclin",
       "Maturité",
-      "Déclin"
+      "Lancement"
     ]
   },
   {
@@ -611,23 +611,23 @@
     "difficulty": 2,
     "question": "A product has reached the maturity stage of its life cycle. Which pricing approach is most typical?",
     "options": [
+      "Raise prices sharply because demand is growing rapidly",
       "Differentiate the product to reduce price elasticity and defend market share",
-      "Set a high skimming price to target early adopters",
       "Stop pricing decisions as sales have not started",
-      "Raise prices sharply because demand is growing rapidly"
+      "Set a high skimming price to target early adopters"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "At maturity sales flatten and share must be taken from competitors, so firms differentiate and look for new users to keep elasticity low.",
     "explanation_fr": "En maturité, les ventes plafonnent : on différencie le produit pour réduire l'élasticité et défendre sa part de marché.",
     "trap": "L'écrémage relève de l'introduction, pas de la maturité.",
     "question_fr": "Un produit a atteint la phase de maturité de son cycle de vie. Quelle approche de prix est la plus typique ?",
     "options_fr": [
+      "Augmenter fortement les prix car la demande croît rapidement",
       "Différencier le produit pour réduire l'élasticité-prix et défendre la part de marché",
-      "Fixer un prix d'écrémage élevé pour cibler les premiers adoptants",
       "Cesser les décisions de prix car les ventes n'ont pas commencé",
-      "Augmenter fortement les prix car la demande croît rapidement"
+      "Fixer un prix d'écrémage élevé pour cibler les premiers adoptants"
     ]
   },
   {

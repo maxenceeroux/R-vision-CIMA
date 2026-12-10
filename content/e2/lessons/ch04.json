@@ -1,0 +1,634 @@
+{
+  "subject": "E2",
+  "chapter": 4,
+  "section": "B",
+  "title": "Leadership and management",
+  "title_fr": "Leadership et management",
+  "lessons": [
+    {
+      "id": "e2-ch04-l1",
+      "title": "Leader, manager, power and authority",
+      "title_fr": "Leader, manager, pouvoir et autorité",
+      "objective_fr": "Distinguer manager/leader, bases du pouvoir, types d'autorité et délégation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A finance manager hands an induction task to a senior accountant, who does it badly. Who still answers to the finance director?",
+          "question_fr": "Un responsable financier confie l'accueil d'un nouvel analyste à un comptable senior, qui le bâcle. Qui reste redevable devant le directeur financier ?",
+          "options": [
+            "The finance manager",
+            "Nobody",
+            "The senior accountant only"
+          ],
+          "options_fr": [
+            "Le responsable financier",
+            "Personne",
+            "Le comptable senior seul"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Authority is delegated, responsibility never is.",
+          "explanation_fr": "L'autorité se délègue, pas la responsabilité."
+        },
+        {
+          "type": "concept",
+          "title": "Manager or leader?",
+          "title_fr": "Manager ou leader ?",
+          "body_md": "A **manager** holds a position; a **leader** gets people to act willingly. Fayol: plan, organise, co-ordinate, command, control. Mintzberg: ten roles in three groups (interpersonal, informational, decisional).",
+          "body_fr_md": "Un **manager** occupe un poste ; un **leader** fait agir les gens de plein gré. Fayol : planifier, organiser, coordonner, commander, contrôler. Mintzberg : dix rôles en trois groupes (interpersonnel, informationnel, décisionnel).",
+          "key_terms": [
+            {
+              "en": "leader",
+              "fr": "leader"
+            },
+            {
+              "en": "manager",
+              "fr": "manager"
+            }
+          ],
+          "analogy_fr": "Le capitaine nommé et le coéquipier que tout le monde suit."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A director signs legal documents for the company. Mintzberg's group?",
+          "question_fr": "Un directeur signe des documents juridiques pour l'entreprise. Groupe de Mintzberg ?",
+          "options": [
+            "Decisional only",
+            "Informational",
+            "Interpersonal (figurehead)"
+          ],
+          "options_fr": [
+            "Décisionnel seulement",
+            "Informationnel",
+            "Interpersonnel (figure de proue)"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Ceremonial and legal duties = figurehead.",
+          "explanation_fr": "Devoirs cérémoniels et légaux = figure de proue."
+        },
+        {
+          "type": "concept",
+          "title": "Power, authority, delegation",
+          "title_fr": "Pouvoir, autorité, délégation",
+          "body_md": "**Power** (French and Raven): reward, coercive, referent, expert, legitimate. **Authority** (Weber): charismatic, traditional, rational-legal.\n\nPower = ability to influence; authority = right to use it. You can delegate **authority**, never **responsibility**.",
+          "body_fr_md": "**Pouvoir** (French et Raven) : de récompense, coercitif, référent, d'expert, légitime. **Autorité** (Weber) : charismatique, traditionnelle, rationnelle-légale.\n\nPouvoir = capacité d'influencer ; autorité = droit de l'exercer. On délègue l'**autorité**, jamais la **responsabilité**.",
+          "key_terms": [
+            {
+              "en": "referent power",
+              "fr": "pouvoir référent"
+            },
+            {
+              "en": "delegation",
+              "fr": "délégation"
+            }
+          ],
+          "analogy_fr": "Le médecin a l'expertise ; l'hôpital lui donne le droit de prescrire."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Staff work hard for a head of department because they admire her. Power base?",
+          "question_fr": "Des salariés travaillent dur pour une cheffe qu'ils admirent. Base du pouvoir ?",
+          "options": [
+            "Coercive",
+            "Legitimate",
+            "Referent"
+          ],
+          "options_fr": [
+            "Coercitif",
+            "Légitime",
+            "Référent"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Admiration and identification = referent.",
+          "explanation_fr": "Admiration et identification = référent."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are HR adviser at Tolga Ltd. A manager asks a team leader to run a safety audit and says: \"Now it's your problem, not mine.\" The audit is missed and the board asks who answers.",
+          "scenario_fr_md": "Vous êtes conseiller RH chez Tolga Ltd. Un manager confie un audit sécurité à un chef d'équipe : « C'est ton problème maintenant. » L'audit est raté et le conseil demande qui doit répondre.",
+          "qtype": "mcq",
+          "question": "What is the correct view?",
+          "question_fr": "Quelle est la bonne analyse ?",
+          "options": [
+            "Responsibility transferred in full",
+            "Only the team leader is responsible",
+            "The manager stays responsible and accountable"
+          ],
+          "options_fr": [
+            "La responsabilité est transférée en totalité",
+            "Seul le chef d'équipe est responsable",
+            "Le manager reste responsable et redevable"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Responsibility cannot be delegated.",
+          "explanation_fr": "La responsabilité ne se délègue pas."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Manager = position; leader = willing followers.",
+            "Power bases: reward, coercive, referent, expert, legitimate.",
+            "Delegate authority, never responsibility."
+          ],
+          "bullets_fr": [
+            "Manager = poste ; leader = adhésion volontaire.",
+            "Bases du pouvoir : récompense, coercition, référent, expert, légitime.",
+            "On délègue l'autorité, jamais la responsabilité."
+          ],
+          "trap_fr": "Le pouvoir est la capacité d'influencer ; l'autorité est le droit de l'exercer."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Officials are obeyed because of position and written rules. Weber's type?",
+              "question_fr": "On obéit aux fonctionnaires à cause du poste et de règles écrites. Type de Weber ?",
+              "options": [
+                "Traditional",
+                "Rational-legal",
+                "Charismatic"
+              ],
+              "options_fr": [
+                "Traditionnelle",
+                "Rationnelle-légale",
+                "Charismatique"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Rules and position.",
+              "explanation_fr": "Règles et fonction."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Empowerment needs trust and clear boundaries.",
+              "question_fr": "L'autonomisation exige confiance et limites claires.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Staff decide within set limits.",
+              "explanation_fr": "Le personnel décide dans des limites fixées."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A tax expert's advice is followed on tax but ignored on marketing. This shows expert power is...",
+              "question_fr": "Un expert fiscal est écouté en fiscalité mais pas en marketing. Le pouvoir d'expert est...",
+              "options": [
+                "Legal",
+                "Specific to its field",
+                "Universal"
+              ],
+              "options_fr": [
+                "Légal",
+                "Propre à son domaine",
+                "Universel"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Limited to the expertise.",
+              "explanation_fr": "Limité à l'expertise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch04-l2",
+      "title": "Classical theories and motivation",
+      "title_fr": "Théories classiques et motivation",
+      "objective_fr": "Reconnaître Taylor, Herzberg, Maslow, Trist et Bamforth, Burns et Stalker.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A manager uses time-and-motion studies and piece-rate pay, believing money is the main motivator. Which school?",
+          "question_fr": "Un manager utilise des études de temps et mouvements et le paiement à la pièce, persuadé que l'argent motive avant tout. Quelle école ?",
+          "options": [
+            "Herzberg",
+            "Taylor's scientific management",
+            "Socio-technical"
+          ],
+          "options_fr": [
+            "Herzberg",
+            "Le management scientifique de Taylor",
+            "Socio-technique"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "One best way plus piece-rate = Taylor.",
+          "explanation_fr": "Une meilleure méthode + paiement à la pièce = Taylor."
+        },
+        {
+          "type": "concept",
+          "title": "Herzberg and Maslow",
+          "title_fr": "Herzberg et Maslow",
+          "body_md": "**Herzberg**: **hygiene factors** (pay, conditions, security) prevent dissatisfaction; **motivators** (recognition, growth, achievement) motivate.\n\n**Maslow**: needs are a hierarchy; a lower unmet need (safety) blocks higher offers (development).",
+          "body_fr_md": "**Herzberg** : les **facteurs d'hygiène** (salaire, conditions, sécurité) évitent l'insatisfaction ; les **motivateurs** (reconnaissance, évolution, accomplissement) motivent.\n\n**Maslow** : les besoins sont hiérarchisés ; un besoin inférieur non satisfait (sécurité) bloque les offres supérieures (développement).",
+          "key_terms": [
+            {
+              "en": "hygiene factors",
+              "fr": "facteurs d'hygiène"
+            },
+            {
+              "en": "motivators",
+              "fr": "facteurs de motivation"
+            }
+          ],
+          "analogy_fr": "Impossible d'apprécier un menu gastronomique quand on a très faim."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is a hygiene factor?",
+          "question_fr": "Lequel est un facteur d'hygiène ?",
+          "options": [
+            "Working conditions",
+            "Recognition",
+            "Growth"
+          ],
+          "options_fr": [
+            "Conditions de travail",
+            "Reconnaissance",
+            "Évolution"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Conditions and pay are hygiene.",
+          "explanation_fr": "Conditions et salaire = hygiène."
+        },
+        {
+          "type": "concept",
+          "title": "Structure and context",
+          "title_fr": "Structure et contexte",
+          "body_md": "**Trist and Bamforth**: new technology that breaks up close work groups can hurt morale. **Burns and Stalker**: **mechanistic** structures suit stable settings; **organic** structures suit fast-changing ones.",
+          "body_fr_md": "**Trist et Bamforth** : une technologie qui disloque les équipes soudées peut nuire au moral. **Burns et Stalker** : les structures **mécanistes** conviennent aux environnements stables ; les **organiques** aux environnements mouvants.",
+          "key_terms": [
+            {
+              "en": "mechanistic",
+              "fr": "mécaniste"
+            },
+            {
+              "en": "organic",
+              "fr": "organique"
+            }
+          ],
+          "analogy_fr": "Une ligne d'usine rigide contre une cuisine de start-up qui s'improvise."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A start-up faces changing technology every few months. Best structure?",
+          "question_fr": "Une start-up voit sa technologie changer tous les quelques mois. Meilleure structure ?",
+          "options": [
+            "Bureaucratic",
+            "Mechanistic",
+            "Organic"
+          ],
+          "options_fr": [
+            "Bureaucratique",
+            "Mécaniste",
+            "Organique"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Fast change = organic.",
+          "explanation_fr": "Changement rapide = organique."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You advise Granite Mining, which installed efficient cutting machines that split close-knit crews into isolated shifts. Absenteeism is rising and morale is falling.",
+          "scenario_fr_md": "Vous conseillez Granite Mining, qui a installé des machines efficaces séparant des équipes soudées en postes isolés. L'absentéisme monte et le moral baisse.",
+          "qtype": "mcq",
+          "question": "Which lesson does this illustrate?",
+          "question_fr": "Quelle leçon cela illustre-t-il ?",
+          "options": [
+            "Organic structures always fail",
+            "Technical and social systems must be designed together (Trist and Bamforth)",
+            "Pay is the only motivator"
+          ],
+          "options_fr": [
+            "Les structures organiques échouent toujours",
+            "Systèmes technique et social se conçoivent ensemble (Trist et Bamforth)",
+            "Le salaire est le seul motivateur"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Socio-technical design.",
+          "explanation_fr": "Conception socio-technique."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Taylor: one best way, piece-rate.",
+            "Herzberg: hygiene vs motivators; Maslow: needs hierarchy.",
+            "Mechanistic = stable; organic = changing."
+          ],
+          "bullets_fr": [
+            "Taylor : une meilleure méthode, paiement à la pièce.",
+            "Herzberg : hygiène vs motivateurs ; Maslow : hiérarchie des besoins.",
+            "Mécaniste = stable ; organique = changeant."
+          ],
+          "trap_fr": "Salaire et conditions sont des facteurs d'hygiène ; reconnaissance et évolution des motivateurs."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is a motivator for Herzberg?",
+              "question_fr": "Lequel est un motivateur selon Herzberg ?",
+              "options": [
+                "Supervision",
+                "Achievement",
+                "Pay"
+              ],
+              "options_fr": [
+                "Encadrement",
+                "Accomplissement",
+                "Salaire"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Achievement motivates.",
+              "explanation_fr": "L'accomplissement motive."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "An anxious employee worried about redundancy will respond well to a career development offer.",
+              "question_fr": "Une salariée inquiète d'une suppression de poste réagira bien à une offre de développement.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Safety needs come first (Maslow).",
+              "explanation_fr": "Les besoins de sécurité passent d'abord (Maslow)."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Rigid rules and clear hierarchy fit a...",
+              "question_fr": "Règles rigides et hiérarchie claire conviennent à une structure...",
+              "options": [
+                "Organic structure",
+                "Virtual team",
+                "Mechanistic structure"
+              ],
+              "options_fr": [
+                "Organique",
+                "Équipe virtuelle",
+                "Mécaniste"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Stable setting.",
+              "explanation_fr": "Environnement stable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch04-l3",
+      "title": "Leadership styles and ethics",
+      "title_fr": "Styles de leadership et éthique",
+      "objective_fr": "Choisir un style selon le contexte ; appliquer Blake et Mouton, Fiedler, Goleman.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A supervisor is warm, avoids pressure and overlooks poor results. Where on the Blake and Mouton grid (production, people)?",
+          "question_fr": "Un chef est chaleureux, évite la pression et ferme les yeux sur les mauvais résultats. Où sur la grille de Blake et Mouton (production, personnes) ?",
+          "options": [
+            "(1,9) country club",
+            "(9,9) team",
+            "(9,1) task"
+          ],
+          "options_fr": [
+            "(1,9) club de campagne",
+            "(9,9) équipe",
+            "(9,1) tâche"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Low production, high people = (1,9).",
+          "explanation_fr": "Production faible, personnes fortes = (1,9)."
+        },
+        {
+          "type": "concept",
+          "title": "Styles and the grid",
+          "title_fr": "Styles et grille",
+          "body_md": "**McGregor**: Theory X (people dislike work, need control) vs Theory Y. **Lewin**: autocratic, democratic, laissez-faire.\n\n**Blake and Mouton** (production, people): (9,1) task, (1,9) country club, (1,1) impoverished, (5,5) middle road, (9,9) team. No one best style.",
+          "body_fr_md": "**McGregor** : théorie X (les gens fuient le travail, il faut les contrôler) vs théorie Y. **Lewin** : autocratique, démocratique, laisser-faire.\n\n**Blake et Mouton** (production, personnes) : (9,1) tâche, (1,9) club de campagne, (1,1) appauvri, (5,5) compromis, (9,9) équipe. Pas de style unique idéal.",
+          "key_terms": [
+            {
+              "en": "Theory X / Y",
+              "fr": "théorie X / Y"
+            },
+            {
+              "en": "laissez-faire",
+              "fr": "laisser-faire"
+            }
+          ],
+          "analogy_fr": "Le prof sévère, le prof copain, le prof qui laisse tout faire."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which Blake and Mouton position is high on production, low on people?",
+          "question_fr": "Quelle position est haute en production, basse en personnes ?",
+          "options": [
+            "(9,1)",
+            "(1,9)",
+            "(5,5)"
+          ],
+          "options_fr": [
+            "(9,1)",
+            "(1,9)",
+            "(5,5)"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Order is (production, people).",
+          "explanation_fr": "L'ordre est (production, personnes)."
+        },
+        {
+          "type": "concept",
+          "title": "Contingency and Goleman",
+          "title_fr": "Contingence et Goleman",
+          "body_md": "**Adair**: balance task, group and individual needs. **Fiedler**: favourability = leader-member relations + task structure + position power. **Bennis**: transactional vs transformational. **Goleman**: visionary, coaching, affiliative, democratic, pacesetting, commanding (crises only).",
+          "body_fr_md": "**Adair** : équilibrer tâche, groupe, individu. **Fiedler** : favorabilité = relations leader-membres + structure de la tâche + pouvoir de position. **Bennis** : transactionnel vs transformationnel. **Goleman** : visionnaire, coach, affiliatif, démocratique, pacesetter, directif (crises seulement).",
+          "key_terms": [
+            {
+              "en": "transformational",
+              "fr": "transformationnel"
+            },
+            {
+              "en": "commanding",
+              "fr": "directif"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "When is Goleman's commanding style appropriate?",
+          "question_fr": "Quand le style directif de Goleman convient-il ?",
+          "options": [
+            "In every situation",
+            "In a crisis",
+            "With skilled volunteers"
+          ],
+          "options_fr": [
+            "En toutes circonstances",
+            "En situation de crise",
+            "Avec des bénévoles qualifiés"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Crises only.",
+          "explanation_fr": "Crises seulement."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You mentor Dana, an ex-military officer now heading a skilled finance team. She gives orders and the team resents her.",
+          "scenario_fr_md": "Vous êtes le mentor de Dana, ancienne militaire devenue cheffe d'une équipe financière qualifiée. Elle donne des ordres et l'équipe lui en veut.",
+          "qtype": "mcq",
+          "question": "Which advice fits best?",
+          "question_fr": "Quel conseil convient le mieux ?",
+          "options": [
+            "Move gradually to a democratic or coaching style, involving key staff",
+            "Go fully laissez-faire",
+            "Keep commanding: it is always best"
+          ],
+          "options_fr": [
+            "Passer progressivement à un style démocratique ou coaching, en impliquant les clés",
+            "Passer au laisser-faire total",
+            "Continuer à commander : c'est toujours le mieux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Skilled staff suit Theory Y.",
+          "explanation_fr": "Un personnel qualifié correspond à la théorie Y."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "No single best style: context decides.",
+            "Blake and Mouton order = (production, people).",
+            "Commanding style is for crises only.",
+            "Tone from the top AND the middle shapes ethics."
+          ],
+          "bullets_fr": [
+            "Pas de style idéal unique : le contexte décide.",
+            "Blake et Mouton : (production, personnes).",
+            "Le style directif est réservé aux crises.",
+            "L'exemplarité du sommet ET du milieu façonne l'éthique."
+          ],
+          "trap_fr": "Lewin : le style démocratique était le plus productif, mais « il n'y a pas de meilleur style »."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A leader trades bonuses for loyalty within the existing culture. This is...",
+              "question_fr": "Un leader échange primes contre loyauté dans la culture existante. C'est...",
+              "options": [
+                "Laissez-faire",
+                "Transformational",
+                "Transactional"
+              ],
+              "options_fr": [
+                "Laisser-faire",
+                "Transformationnel",
+                "Transactionnel"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Exchange of rewards.",
+              "explanation_fr": "Échange de récompenses."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Contingency theory says one leadership style is best everywhere.",
+              "question_fr": "La théorie de la contingence dit qu'un style est le meilleur partout.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Style depends on the situation.",
+              "explanation_fr": "Le style dépend de la situation."
+            },
+            {
+              "qtype": "mcq",
+              "question": "What underpins an effective virtual team?",
+              "question_fr": "Qu'est-ce qui fonde une équipe virtuelle efficace ?",
+              "options": [
+                "Daily office presence",
+                "Trust",
+                "Coercion"
+              ],
+              "options_fr": [
+                "La présence quotidienne au bureau",
+                "La confiance",
+                "La coercition"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Trust is harder with little face-to-face contact.",
+              "explanation_fr": "La confiance est plus dure avec peu de contacts directs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

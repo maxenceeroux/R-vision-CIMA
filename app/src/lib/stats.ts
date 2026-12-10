@@ -7,7 +7,7 @@ export interface Attempt {
   chapter: number
   section: string
   correct: boolean
-  mode: 'swipe' | 'exam'
+  mode: 'swipe' | 'exam' | 'lesson'
   ms: number
   created_at: string
   /** Confiance 1-5 déclarée avant de répondre (local uniquement). */

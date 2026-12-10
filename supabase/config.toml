@@ -16,7 +16,7 @@ major_version = 15
 enabled = true
 port = 54323
 
-# Local mail catcher (the app sends no email: email + password, no confirmation)
+# Local mail catcher (only password-recovery emails; no sign-up confirmation)
 [local_smtp]
 enabled = true
 port = 54324
@@ -39,8 +39,8 @@ minimum_password_length = 8
 password_requirements = ""
 
 [auth.rate_limit]
-# No email is ever sent (no confirmation, no magic link); keep the cap low anyway
-email_sent = 2
+# Emails sent per hour, project-wide (password recovery only). Needs custom SMTP.
+email_sent = 30
 # Password sign-ins / sign-ups per 5 min per IP (anti brute force)
 sign_in_sign_ups = 30
 
@@ -53,6 +53,28 @@ secure_password_change = false
 otp_length = 6
 otp_expiry = 3600
 max_frequency = "60s"
+
+# French templates (paths relative to the repo root, where `supabase` commands run).
+[auth.email.template.recovery]
+subject = "Révision CIMA : réinitialise ton mot de passe"
+content_path = "./supabase/templates/recovery.html"
+
+[auth.email.template.email_change]
+subject = "Révision CIMA : confirme ta nouvelle adresse email"
+content_path = "./supabase/templates/email_change.html"
+
+# Custom SMTP. NO real value here (public repo): everything comes from the
+# environment of whoever runs `supabase config push` (see docs/deploy.md, "Emails").
+# Secrets and addresses come from env(...); only the port and sender name are inline.
+[auth.email.smtp]
+enabled = true
+host = "env(SUPABASE_SMTP_HOST)"
+# Not a secret; 587 = STARTTLS (465 = implicit TLS). Change here if the provider differs.
+port = 587
+user = "env(SUPABASE_SMTP_USER)"
+pass = "env(SUPABASE_SMTP_PASS)"
+admin_email = "env(SUPABASE_SMTP_ADMIN_EMAIL)"
+sender_name = "Révision CIMA"
 
 # Edge Function called by pg_cron/pg_net with a shared secret (x-cron-secret),
 # not with a user JWT: the function checks the secret itself.

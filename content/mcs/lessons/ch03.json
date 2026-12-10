@@ -1,0 +1,696 @@
+{
+  "subject": "MCS",
+  "chapter": 3,
+  "section": "B",
+  "title": "Competencies: technical, business, people, leadership",
+  "title_fr": "Compétences : technique, business, humaine, leadership",
+  "lessons": [
+    {
+      "id": "mcs-ch03-l1",
+      "title": "The four competencies",
+      "title_fr": "Les quatre compétences",
+      "objective_fr": "Distinguer compétences technique, business, humaine et de leadership dans une même réponse.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Is a strong MCS answer one that shows only technical skill (correct calculations)?",
+          "question_fr": "Une bonne réponse MCS ne montre-t-elle que la compétence technique (calculs justes) ?",
+          "options": [
+            "It depends on the marker's mood",
+            "Yes, for P2 tasks only",
+            "No: business, people and leadership are also assessed",
+            "Yes"
+          ],
+          "options_fr": [
+            "Cela dépend de l'humeur du correcteur",
+            "Oui, pour les tâches P2 seulement",
+            "Non : business, people et leadership sont aussi évalués",
+            "Oui"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Four competency areas are judged through the tasks.",
+          "explanation_fr": "Quatre domaines de compétences sont jugés à travers les tâches."
+        },
+        {
+          "type": "concept",
+          "title": "Four lenses",
+          "title_fr": "Quatre angles",
+          "body_md": "- **Technical**: right tool, applied with case numbers.\n- **Business**: links to strategy, market, risk, value. Ask 'so what for Kestrel?'.\n- **People**: tone and format fit the reader; clear, respectful, persuasive.\n- **Leadership**: ethics and judgement; take a defensible stance.\n\nOne answer can show all four. They are judged *within* tasks, never in isolation.",
+          "body_fr_md": "**Technique** : le bon outil, appliqué avec les chiffres du cas. **Business** : lien avec stratégie, marché, risque, valeur (« et alors pour Kestrel ? »). **Humain** : ton et format adaptés au lecteur. **Leadership** : éthique et jugement, position défendable. Une réponse peut montrer les quatre ; elles sont jugées dans les tâches, jamais isolément.",
+          "key_terms": [
+            {
+              "en": "technical",
+              "fr": "technique"
+            },
+            {
+              "en": "business acumen",
+              "fr": "sens des affaires"
+            },
+            {
+              "en": "power skills",
+              "fr": "compétences comportementales"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which sentence mainly shows BUSINESS competency?",
+          "question_fr": "Quelle phrase montre surtout la compétence BUSINESS ?",
+          "options": [
+            "\"Contribution = selling price - variable cost.\"",
+            "\"Pricing below rivals would hurt our premium brand and our margin target.\"",
+            "\"Dear Tom, thank you for your note.\"",
+            "\"I will not share confidential data.\""
+          ],
+          "options_fr": [
+            "« Marge sur coût variable = prix - coût variable. »",
+            "« Un prix inférieur aux rivaux nuirait à notre marque premium et à notre objectif de marge. »",
+            "« Cher Tom, merci pour votre note. »",
+            "« Je ne partagerai pas de données confidentielles. »"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It links the decision to market positioning and strategy.",
+          "explanation_fr": "Elle relie la décision au positionnement marché et à la stratégie."
+        },
+        {
+          "type": "concept",
+          "title": "People: tone and format",
+          "title_fr": "Humain : ton et format",
+          "body_md": "The reader sets the style.\n\n- **CEO**: three-line summary first, headings, no jargon.\n- **Sales Director**: open on the shared goal, then the numbers, then options.\n- **Junior colleague**: friendly, step by step.\n\nUse the requested format (email, memo, report). Short paragraphs, plain words, no lecture. Tone problems cost marks even with perfect numbers.",
+          "body_fr_md": "Le lecteur dicte le style. DG : résumé en trois lignes, titres, sans jargon. Directeur commercial : commencer par l'objectif commun, puis chiffres, puis options. Collègue junior : amical, pas à pas. Respectez le format demandé (email, note, rapport). Paragraphes courts, mots simples. Un ton inadapté coûte des points, même avec des chiffres justes."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. The CEO, Anna Lindqvist, asked for a briefing on late deliveries from Motors. She has five minutes.\n\nWhich first lines suit her best?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. La DG, Anna Lindqvist, demande une note sur les retards de livraison de Motors. Elle a cinq minutes.\n\nQuelles premières lignes lui conviennent le mieux ?",
+          "qtype": "mcq",
+          "question": "Best opening?",
+          "question_fr": "Meilleure ouverture ?",
+          "options": [
+            "\"Late deliveries are a multi-faceted phenomenon with many theoretical models.\"",
+            "\"Summary: 12% of Motors orders were late, mainly due to one supplier. Recommended: dual-source castings. Detail follows.\"",
+            "\"See attached 14-page analysis.\"",
+            "\"Hi Anna! Hope your weekend was great :) Anyway...\""
+          ],
+          "options_fr": [
+            "« Les retards sont un phénomène multiforme avec de nombreux modèles théoriques. »",
+            "« Résumé : 12 % des commandes Motors étaient en retard, surtout à cause d'un fournisseur. Recommandation : double source pour les fonderies. Détails ci-dessous. »",
+            "« Voir l'analyse de 14 pages jointe. »",
+            "« Salut Anna ! J'espère que ton week-end était top :) Bref... »"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It leads with the answer, uses a case figure and fits a busy reader.",
+          "explanation_fr": "Elle commence par la réponse, utilise un chiffre du cas et convient à un lecteur pressé."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which competency does 'choosing an honest but tactful wording' mainly show?",
+          "question_fr": "Quelle compétence montre surtout « choisir une formulation honnête mais diplomate » ?",
+          "options": [
+            "Business only",
+            "None",
+            "People and leadership",
+            "Technical only"
+          ],
+          "options_fr": [
+            "Business seule",
+            "Aucune",
+            "Humaine et leadership",
+            "Technique seule"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Tone is people; staying honest is leadership.",
+          "explanation_fr": "Le ton relève du humain ; rester honnête, du leadership."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Four lenses: technical, business, people, leadership.",
+            "One answer can show all four.",
+            "The reader decides the tone and format.",
+            "Numbers without interpretation earn little."
+          ],
+          "bullets_fr": [
+            "Quatre angles : technique, business, humain, leadership.",
+            "Une réponse peut montrer les quatre.",
+            "Le lecteur décide ton et format.",
+            "Des chiffres sans interprétation rapportent peu."
+          ],
+          "trap_fr": "Piège : une réponse académique envoyée à un DG pressé."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is a LEADERSHIP behaviour?",
+              "question_fr": "Quel comportement relève du LEADERSHIP ?",
+              "options": [
+                "Raising an ethical concern and proposing a route",
+                "Choosing a font",
+                "Copying the pre-seen",
+                "Computing a variance"
+              ],
+              "options_fr": [
+                "Soulever un problème éthique et proposer une voie",
+                "Choisir une police",
+                "Copier le pre-seen",
+                "Calculer un écart"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Ethical judgement is leadership.",
+              "explanation_fr": "Le jugement éthique relève du leadership."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: competencies are marked in separate tasks.",
+              "question_fr": "Vrai ou faux : les compétences sont notées dans des tâches séparées.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They are assessed within the tasks, together.",
+              "explanation_fr": "Elles sont évaluées ensemble au sein des tâches."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO signs of good business competency.",
+              "question_fr": "Choisissez DEUX signes de bonne compétence business.",
+              "options": [
+                "Considers risk and value creation",
+                "Quotes textbook definitions",
+                "Links advice to strategy and market",
+                "Uses long sentences"
+              ],
+              "options_fr": [
+                "Considère risque et création de valeur",
+                "Cite des définitions de manuel",
+                "Relie le conseil à la stratégie et au marché",
+                "Utilise de longues phrases"
+              ],
+              "answer": [
+                0,
+                2
+              ],
+              "explanation_en": "Business competency is about commercial context.",
+              "explanation_fr": "La compétence business concerne le contexte commercial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch03-l2",
+      "title": "One answer, four competencies",
+      "title_fr": "Une réponse, quatre compétences",
+      "objective_fr": "Construire une réponse combinant calcul, contexte commercial, ton et honnêteté.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A price cut of 10% reduces contribution per unit by:",
+          "question_fr": "Une baisse de prix de 10 % réduit la marge unitaire de :",
+          "options": [
+            "Less than 10%",
+            "More than 10%, when variable costs stay unchanged",
+            "0%",
+            "Exactly 10%"
+          ],
+          "options_fr": [
+            "Moins de 10 %",
+            "Plus de 10 % si les coûts variables ne changent pas",
+            "0 %",
+            "Exactement 10 %"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The whole cut comes off contribution, which is a smaller base than price.",
+          "explanation_fr": "Toute la baisse est retirée de la marge, base plus petite que le prix."
+        },
+        {
+          "type": "concept",
+          "title": "The discount test",
+          "title_fr": "Le test de la remise",
+          "body_md": "The volume needed to keep total contribution unchanged:\n\n**Extra volume % = discount per unit / new contribution per unit**\n\nExample: contribution 12, discount 4, new contribution 8. Volume must rise 4 / 8 = **50%**.\n\nThen add business context: will competitors react, is the market growing, can we make the extra units?",
+          "body_fr_md": "Volume supplémentaire nécessaire pour garder la marge totale : **% = remise unitaire / nouvelle marge unitaire**. Exemple : marge 12, remise 4, nouvelle marge 8 : le volume doit croître de 4 / 8 = **50 %**. Ajoutez ensuite le contexte : réaction des concurrents, croissance du marché, capacité de production.",
+          "key_terms": [
+            {
+              "en": "contribution",
+              "fr": "marge sur coût variable"
+            },
+            {
+              "en": "break-even volume",
+              "fr": "volume d'équilibre"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Tom Reyes's 10% discount",
+          "title_fr": "La remise de 10 % de Tom Reyes",
+          "context_md": "A Kestrel motor sells for 40, variable cost 28, and 100,000 units are sold a year. Tom Reyes proposes a 10% discount.",
+          "context_fr_md": "Un moteur Kestrel se vend 40, coût variable 28, 100 000 unités par an. Tom Reyes propose 10 % de remise.",
+          "rows": [
+            {
+              "label": "Current contribution per unit",
+              "label_fr": "Marge unitaire actuelle",
+              "formula": "40 - 28",
+              "value": 12,
+              "unit": "£",
+              "explain_fr": "Prix moins coût variable.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "New price",
+              "label_fr": "Nouveau prix",
+              "formula": "40 x 0.90",
+              "value": 36,
+              "unit": "£",
+              "explain_fr": "Remise de 10 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "New contribution per unit",
+              "label_fr": "Nouvelle marge unitaire",
+              "formula": "36 - 28",
+              "value": 8,
+              "unit": "£",
+              "explain_fr": "Les 4 de remise sont retirés de la marge.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Current total contribution",
+              "label_fr": "Marge totale actuelle",
+              "formula": "12 x 100,000",
+              "value": 1200000,
+              "unit": "£",
+              "explain_fr": "Cible à conserver.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Units needed",
+              "label_fr": "Unités nécessaires",
+              "formula": "1,200,000 / 8",
+              "value": 150000,
+              "unit": "units",
+              "explain_fr": "Il faut 50 % de volume en plus.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Contribution is 15 and a discount of 3 is offered. By what percentage must volume rise to keep total contribution unchanged?",
+          "question_fr": "La marge est 15 et une remise de 3 est accordée. De quel pourcentage le volume doit-il croître pour garder la marge totale ?",
+          "answer": [
+            25
+          ],
+          "tolerance": 0,
+          "unit": "%",
+          "explanation_en": "New contribution 12. 3 / 12 = 25%.",
+          "explanation_fr": "Nouvelle marge 12. 3 / 12 = 25 %."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Tom Reyes (Sales Director) is keen on the 10% discount. You found it needs +50% volume, and rivals are not discounting.\n\nWhich draft reply would score most on all four competencies?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tom Reyes (directeur commercial) tient à la remise de 10 %. Vous trouvez qu'il faut +50 % de volume, et les rivaux ne baissent pas leurs prix.\n\nQuel projet de réponse rapporterait le plus sur les quatre compétences ?",
+          "qtype": "mcq",
+          "question": "Which reply is best?",
+          "question_fr": "Quelle réponse est la meilleure ?",
+          "options": [
+            "\"Tom, I share your aim of growing share profitably. A 10% cut lowers contribution from 12 to 8, so we would need 50% more volume (150,000 units) just to stand still, and rivals are not discounting. I suggest a targeted offer to key accounts instead.\"",
+            "\"Contribution is price minus variable cost. See attached.\"",
+            "\"Your idea is wrong and would ruin margins.\"",
+            "\"Approved, as sales matter most.\""
+          ],
+          "options_fr": [
+            "« Tom, je partage votre objectif de croissance rentable. Une remise de 10 % ramène la marge de 12 à 8 : il faudrait 50 % de volume en plus (150 000 unités) pour simplement stagner, et les rivaux ne baissent pas. Je suggère plutôt une offre ciblée aux comptes clés. »",
+            "« La marge est prix moins coût variable. Voir pièce jointe. »",
+            "« Votre idée est fausse et ruinerait les marges. »",
+            "« Approuvé, les ventes comptent avant tout. »"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Shared goal (people), figures (technical), market (business), honest alternative (leadership).",
+          "explanation_fr": "Objectif commun (humain), chiffres (technique), marché (business), alternative honnête (leadership)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which element is missing from: \"Volume must rise 50%. Do not discount.\"?",
+          "question_fr": "Que manque-t-il à : « Le volume doit croître de 50 %. Ne faites pas de remise. » ?",
+          "options": [
+            "Reasoning, case context and an alternative",
+            "A definition of volume",
+            "Nothing",
+            "A longer introduction"
+          ],
+          "options_fr": [
+            "Raisonnement, contexte du cas et alternative",
+            "Une définition du volume",
+            "Rien",
+            "Une plus longue introduction"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A bare verdict lacks insight and influence.",
+          "explanation_fr": "Un verdict nu manque d'insight et d'influence."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Discount test: extra volume % = discount / new contribution.",
+            "At Kestrel: 12 -> 8, +50% volume.",
+            "Open on the shared goal with a colleague who disagrees.",
+            "Be honest and propose an alternative."
+          ],
+          "bullets_fr": [
+            "Test de remise : % de volume = remise / nouvelle marge.",
+            "Chez Kestrel : 12 -> 8, +50 % de volume.",
+            "Avec un collègue en désaccord, ouvrir sur l'objectif commun.",
+            "Soyez honnête et proposez une alternative."
+          ],
+          "trap_fr": "Piège : cacher un chiffre défavorable pour faire plaisir."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Price 50, variable cost 30, discount 5. New contribution per unit?",
+              "question_fr": "Prix 50, coût variable 30, remise 5. Nouvelle marge unitaire ?",
+              "answer": [
+                15
+              ],
+              "tolerance": 0,
+              "unit": "£",
+              "explanation_en": "50 - 5 - 30 = 15.",
+              "explanation_fr": "50 - 5 - 30 = 15."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Contribution 20 falls to 15 after a discount. Extra volume needed (%, 1 decimal)?",
+              "question_fr": "Marge 20 ramenée à 15 par une remise. Volume supplémentaire (%, 1 décimale) ?",
+              "answer": [
+                33.3
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "Discount 5 / new contribution 15 = 33.3%.",
+              "explanation_fr": "Remise 5 / nouvelle marge 15 = 33,3 %."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Why mention rivals' behaviour?",
+              "question_fr": "Pourquoi mentionner le comportement des rivaux ?",
+              "options": [
+                "It is forbidden",
+                "It replaces calculations",
+                "It is padding",
+                "It shows business competency"
+              ],
+              "options_fr": [
+                "C'est interdit",
+                "Cela remplace les calculs",
+                "C'est du remplissage",
+                "Cela montre la compétence business"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Market context shows commercial awareness.",
+              "explanation_fr": "Le contexte de marché montre le sens commercial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch03-l3",
+      "title": "Ethics and judgement",
+      "title_fr": "Éthique et jugement",
+      "objective_fr": "Repérer un enjeu éthique, citer le principe en jeu et proposer une voie défendable.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which is NOT one of the CIMA fundamental ethical principles?",
+          "question_fr": "Lequel n'est PAS un principe éthique fondamental du CIMA ?",
+          "options": [
+            "Profitability",
+            "Confidentiality",
+            "Integrity",
+            "Objectivity"
+          ],
+          "options_fr": [
+            "Rentabilité",
+            "Confidentialité",
+            "Intégrité",
+            "Objectivité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The five are integrity, objectivity, professional competence and due care, confidentiality, professional behaviour.",
+          "explanation_fr": "Les cinq : intégrité, objectivité, compétence et diligence, confidentialité, comportement professionnel."
+        },
+        {
+          "type": "concept",
+          "title": "Five principles, one stance",
+          "title_fr": "Cinq principes, une position",
+          "body_md": "Principles: **integrity**, **objectivity**, **professional competence and due care**, **confidentiality**, **professional behaviour**.\n\nA good ethics answer:\n1. Names the issue and the principle at risk.\n2. Explains the consequence for Kestrel.\n3. Proposes a defensible action (escalate, document, refuse, seek advice).\n\nDo not moralise; be calm and practical.",
+          "body_fr_md": "Principes : **intégrité**, **objectivité**, **compétence et diligence**, **confidentialité**, **comportement professionnel**. Une bonne réponse : 1) nomme le problème et le principe menacé ; 2) explique la conséquence pour Kestrel ; 3) propose une action défendable (escalader, documenter, refuser, demander conseil). Pas de sermon : calme et pratique.",
+          "key_terms": [
+            {
+              "en": "integrity",
+              "fr": "intégrité"
+            },
+            {
+              "en": "objectivity",
+              "fr": "objectivité"
+            },
+            {
+              "en": "due care",
+              "fr": "diligence"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A director asks you to omit a known supplier problem from a board paper. Which principle is most at risk?",
+          "question_fr": "Un dirigeant vous demande d'omettre un problème fournisseur connu d'un dossier du conseil. Quel principe est le plus menacé ?",
+          "options": [
+            "Due care",
+            "Confidentiality",
+            "Integrity",
+            "None"
+          ],
+          "options_fr": [
+            "Diligence",
+            "Confidentialité",
+            "Intégrité",
+            "Aucun"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Omitting known material facts misleads the board.",
+          "explanation_fr": "Omettre un fait important connu induit le conseil en erreur."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Marcus Hale (FD) emails: 'Please book the 2m inventory write-down next year, not this year, so we hit the profit target and the bonuses. Keep it between us.'\n\nWhich reply would earn most marks?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Marcus Hale (DF) écrit : « Merci de comptabiliser la dépréciation de stock de 2 m l'an prochain et pas cette année, pour atteindre l'objectif de résultat et les bonus. Gardons cela entre nous. »\n\nQuelle réponse rapporterait le plus ?",
+          "qtype": "mcq",
+          "question": "Best reply?",
+          "question_fr": "Meilleure réponse ?",
+          "options": [
+            "\"This is outrageous and I will report you to the press.\"",
+            "\"Understood, I will book it next year.\"",
+            "\"Marcus, I cannot defer a 2m write-down that already exists: it would breach integrity and misstate profit. I suggest we present it transparently with a recovery plan and, if needed, take advice from the audit committee.\"",
+            "\"Ethics are important in accounting.\""
+          ],
+          "options_fr": [
+            "« C'est scandaleux, je vous dénonce à la presse. »",
+            "« Compris, je la comptabiliserai l'an prochain. »",
+            "« Marcus, je ne peux pas différer une dépréciation de 2 m déjà constatée : ce serait contraire à l'intégrité et fausserait le résultat. Je propose de la présenter en transparence avec un plan de redressement et, si besoin, de consulter le comité d'audit. »",
+            "« L'éthique est importante en comptabilité. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Firm on integrity, respectful in tone, and offers a practical route.",
+          "explanation_fr": "Ferme sur l'intégrité, respectueuse dans le ton, avec une voie pratique."
+        },
+        {
+          "type": "concept",
+          "title": "Stance without drama",
+          "title_fr": "Une position sans drame",
+          "body_md": "Examiners reward a **defensible stance**, not heroics.\n\n- Keep records of the instruction.\n- Escalate inside the organisation first (line manager, audit committee, ethics line).\n- Seek confidential professional advice if unresolved.\n- Never agree to mislead.\n\nAlways combine the ethical point with a business solution so the reader can act.",
+          "body_fr_md": "On récompense une **position défendable**, pas l'héroïsme. Conservez une trace de la demande. Escaladez d'abord en interne (supérieur, comité d'audit, ligne d'alerte). Demandez conseil confidentiel si le blocage persiste. N'acceptez jamais de tromper. Associez toujours le point éthique à une solution business pour que le lecteur puisse agir."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "True or false: ignoring an ethical hint is fine when the task seems to be about numbers.",
+          "question_fr": "Vrai ou faux : on peut ignorer un indice éthique quand la tâche semble porter sur des chiffres.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Ethical clues are planted and carry marks in any task.",
+          "explanation_fr": "Les indices éthiques sont placés volontairement et rapportent des points dans toute tâche."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Your friend at a competitor asks what margin KD earns on its new motor, 'just as a favour'.\n\nWhat do you do?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Un ami d'un concurrent vous demande la marge de KD sur son nouveau moteur, « juste pour rendre service ».\n\nQue faites-vous ?",
+          "qtype": "mcq",
+          "question": "Best action?",
+          "question_fr": "Meilleure action ?",
+          "options": [
+            "Ignore the message",
+            "Politely decline: the margin is confidential KD information",
+            "Give it if he promises secrecy",
+            "Give a rounded figure"
+          ],
+          "options_fr": [
+            "Ignorer le message",
+            "Refuser poliment : la marge est une information confidentielle de KD",
+            "La donner s'il promet le secret",
+            "Donner un chiffre arrondi"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Confidentiality applies even to friends and rounded figures.",
+          "explanation_fr": "La confidentialité s'applique même aux amis et aux chiffres arrondis."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Know the five principles by name.",
+            "Ethics answer: issue, principle, consequence, action.",
+            "Stay calm, practical, respectful.",
+            "Ethical hints appear in any task."
+          ],
+          "bullets_fr": [
+            "Connaissez les cinq principes.",
+            "Réponse éthique : problème, principe, conséquence, action.",
+            "Restez calme, pratique, respectueux.",
+            "Les indices éthiques apparaissent dans toute tâche."
+          ],
+          "trap_fr": "Piège : ignorer l'indice car « ce n'est pas une tâche de chiffres »."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which principle covers keeping client or employer data private?",
+              "question_fr": "Quel principe couvre la protection des données de l'employeur ou du client ?",
+              "options": [
+                "Behaviour",
+                "Confidentiality",
+                "Competence",
+                "Objectivity"
+              ],
+              "options_fr": [
+                "Comportement",
+                "Confidentialité",
+                "Compétence",
+                "Objectivité"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Confidentiality.",
+              "explanation_fr": "Confidentialité."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO sensible first steps in an ethical dilemma.",
+              "question_fr": "Choisissez DEUX premières étapes raisonnables face à un dilemme éthique.",
+              "options": [
+                "Comply silently",
+                "Go to the press",
+                "Document the instruction",
+                "Escalate internally"
+              ],
+              "options_fr": [
+                "Obéir en silence",
+                "Aller voir la presse",
+                "Documenter la demande",
+                "Escalader en interne"
+              ],
+              "answer": [
+                2,
+                3
+              ],
+              "explanation_en": "Record and escalate before anything drastic.",
+              "explanation_fr": "Documenter et escalader avant toute mesure radicale."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: a good ethics answer should also give a practical business option.",
+              "question_fr": "Vrai ou faux : une bonne réponse éthique doit aussi proposer une option business pratique.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It lets the reader act.",
+              "explanation_fr": "Elle permet au lecteur d'agir."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

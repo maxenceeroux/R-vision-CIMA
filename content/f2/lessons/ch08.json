@@ -1,0 +1,904 @@
+{
+  "subject": "F2",
+  "chapter": 8,
+  "section": "B",
+  "title": "Intangible assets (IAS 38)",
+  "title_fr": "Immobilisations incorporelles (IAS 38)",
+  "lessons": [
+    {
+      "id": "f2-ch08-l1",
+      "title": "Research, development and PIRATE",
+      "title_fr": "Recherche, développement et PIRATE",
+      "objective_fr": "Distinguer ce qui est activé de ce qui est passé en charge et calculer le premier amortissement.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company spends $50,000 on market research and $200,000 developing a prototype that is technically feasible and certain to be sold. Which amount could be capitalised?",
+          "question_fr": "Une société dépense 50 000 $ en étude de marché et 200 000 $ pour un prototype techniquement faisable et sûr d'être vendu. Quel montant peut être activé ?",
+          "options": [
+            "The $200,000 only",
+            "Neither",
+            "The $50,000 only",
+            "Both"
+          ],
+          "options_fr": [
+            "200 000 $ seulement",
+            "Aucun",
+            "50 000 $ seulement",
+            "Les deux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Research is always expensed. Development can be capitalised once all criteria are met.",
+          "explanation_fr": "La recherche est toujours en charge. Le développement s'active quand tous les critères sont remplis."
+        },
+        {
+          "type": "concept",
+          "title": "Intangible asset: the definition",
+          "title_fr": "Immobilisation incorporelle : la définition",
+          "body_md": "An **intangible asset** is an identifiable, non-monetary asset **without physical substance**, controlled by the entity, with probable future benefits and a reliably measured cost.\n\n**Identifiable** = separable, or arising from legal or contractual rights.\n\nPurchased: capitalise at cost. **Internally generated** brands, mastheads, customer lists: never capitalised.",
+          "body_fr_md": "Une immobilisation incorporelle est un actif identifiable, non monétaire, sans substance physique, contrôlé, avec avantages futurs probables et coût fiable. Identifiable = séparable ou issu de droits légaux/contractuels. Acquise : activée au coût. Marques, titres, fichiers clients créés en interne : jamais activés.",
+          "key_terms": [
+            {
+              "en": "Identifiable",
+              "fr": "identifiable"
+            },
+            {
+              "en": "Internally generated",
+              "fr": "générée en interne"
+            }
+          ],
+          "analogy_fr": "Une recette de grand-mère peut valoir cher, mais tant que vous ne l'avez pas achetée, elle n'est pas au bilan."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "An internally generated brand name may be capitalised if its cost can be measured reliably.",
+          "question_fr": "Une marque créée en interne peut être activée si son coût est mesurable de façon fiable.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "IAS 38 prohibits capitalising internal brands, even if costs are known.",
+          "explanation_fr": "IAS 38 interdit d'activer les marques internes, même si le coût est connu."
+        },
+        {
+          "type": "concept",
+          "title": "Research versus development (PIRATE)",
+          "title_fr": "Recherche vs développement (PIRATE)",
+          "body_md": "**Research**: always an expense.\n\n**Development**: capitalise from the date **all** criteria are met:\n- **P**robable future benefits\n- **I**ntention to complete\n- **R**esources available\n- **A**bility to use or sell\n- **T**echnical feasibility\n- **E**xpenditure measurable\n\nCosts before that date stay expensed: **no reinstatement**.",
+          "body_fr_md": "Recherche : toujours en charge. Développement : activé à partir de la date où TOUS les critères sont remplis (PIRATE : avantages probables, intention, ressources, capacité d'utiliser/vendre, faisabilité technique, dépenses mesurables). Les coûts antérieurs restent en charge, sans réintégration.",
+          "key_terms": [
+            {
+              "en": "Development costs",
+              "fr": "frais de développement"
+            },
+            {
+              "en": "Research",
+              "fr": "recherche"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Development costs of $30,000 were expensed in year 1. In year 2 all criteria are met. What happens to the $30,000?",
+          "question_fr": "Des frais de développement de 30 000 $ ont été passés en charge en année 1. En année 2, tous les critères sont remplis. Que devient ce montant ?",
+          "options": [
+            "It stays expensed",
+            "It is capitalised in year 2",
+            "It is shown as a prepayment",
+            "It is credited to retained earnings"
+          ],
+          "options_fr": [
+            "Il reste en charge",
+            "Il est activé en année 2",
+            "Il est présenté en charges constatées d'avance",
+            "Il est crédité en réserves"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Costs already expensed cannot be reinstated.",
+          "explanation_fr": "Les coûts déjà passés en charge ne sont pas réintégrés."
+        },
+        {
+          "type": "worked",
+          "title": "Split the spend and amortise",
+          "title_fr": "Répartir les dépenses et amortir",
+          "context_md": "Zeta Co year end 31 December. Research $70,000. Development $45,000 before criteria met and $160,000 after. Production starts 1 April; life 5 years, no residual value.",
+          "context_fr_md": "Zeta Co, clôture 31 décembre. Recherche 70 000 $. Développement 45 000 $ avant les critères et 160 000 $ après. Production au 1er avril ; durée 5 ans, sans valeur résiduelle.",
+          "rows": [
+            {
+              "label": "Capitalised",
+              "label_fr": "Activé",
+              "formula": "160,000",
+              "value": 160000,
+              "unit": "$",
+              "explain_fr": "Seulement les coûts engagés après que tous les critères sont remplis. Dr Intangible 160,000 / Cr Cash 160,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Expensed",
+              "label_fr": "En charge",
+              "formula": "70,000+45,000",
+              "value": 115000,
+              "unit": "$",
+              "explain_fr": "Recherche + développement antérieur. Dr Expenses 115,000 / Cr Cash 115,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Full-year amortisation",
+              "label_fr": "Amortissement annuel",
+              "formula": "160,000/5",
+              "value": 32000,
+              "unit": "$",
+              "explain_fr": "Coût / durée.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 charge (9 months)",
+              "label_fr": "Charge année 1 (9 mois)",
+              "formula": "160,000/5 x 9/12",
+              "value": 24000,
+              "unit": "$",
+              "explain_fr": "Prorata : avril à décembre. Dr Amortisation expense / Cr Accumulated amortisation.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount at year end",
+              "label_fr": "Valeur comptable fin d'année",
+              "formula": "160,000-160,000/5 x 9/12",
+              "value": 136000,
+              "unit": "$",
+              "explain_fr": "Coût - amortissement cumulé.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: another project",
+          "title_fr": "À vous : un autre projet",
+          "context_md": "Orbis Co year end 31 December. Research $55,000. Development $30,000 before criteria met and $210,000 after. Production starts 1 July; life 6 years, no residual value.",
+          "context_fr_md": "Orbis Co, clôture 31 décembre. Recherche 55 000 $. Développement 30 000 $ avant et 210 000 $ après. Production au 1er juillet ; durée 6 ans.",
+          "rows": [
+            {
+              "label": "Capitalised",
+              "label_fr": "Activé",
+              "formula": "210,000",
+              "value": 210000,
+              "unit": "$",
+              "explain_fr": "Après les critères.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Expensed",
+              "label_fr": "En charge",
+              "formula": "55,000+30,000",
+              "value": 85000,
+              "unit": "$",
+              "explain_fr": "Recherche + développement antérieur.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 charge (6 months)",
+              "label_fr": "Charge année 1 (6 mois)",
+              "formula": "210,000/6 x 6/12",
+              "value": 17500,
+              "unit": "$",
+              "explain_fr": "Juillet à décembre.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount at year end",
+              "label_fr": "Valeur comptable fin d'année",
+              "formula": "210,000-210,000/6 x 6/12",
+              "value": 192500,
+              "unit": "$",
+              "explain_fr": "Coût - amortissement.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Where PIRATE fails",
+          "title_fr": "Quand PIRATE échoue",
+          "body_md": "If any criterion is missing, the spend is an **expense**. Typical exam signals:\n- 'Management has not yet decided to proceed' = no intention.\n- 'Funding not secured' = no resources.\n\nThe capitalised amount is **only** the spend from the date all six criteria are proved.",
+          "body_fr_md": "Si un critère manque, la dépense est une charge. Indices d'examen : « la direction n'a pas encore décidé » = pas d'intention ; « financement non obtenu » = pas de ressources. On active seulement les dépenses postérieures à la preuve des six critères."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the financial controller at Kelta Co. A team has spent $80,000 on a new software product. The board will only approve the project next month, and funding has not been arranged. A colleague wants to capitalise the $80,000.",
+          "scenario_fr_md": "Vous êtes contrôleur financier chez Kelta Co. Une équipe a dépensé 80 000 $ pour un nouveau logiciel. Le conseil n'approuvera le projet que le mois prochain, sans financement. Un collègue veut activer les 80 000 $.",
+          "qtype": "mcq",
+          "question": "What is the correct treatment?",
+          "question_fr": "Quel est le bon traitement ?",
+          "options": [
+            "Capitalise half",
+            "Defer as a prepayment",
+            "Capitalise all $80,000",
+            "Expense all $80,000 now"
+          ],
+          "options_fr": [
+            "Activer la moitié",
+            "Différer en charges constatées d'avance",
+            "Activer 80 000 $",
+            "Tout passer en charge"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Intention and resources are not demonstrated, so the criteria are not all met.",
+          "explanation_fr": "Intention et ressources non démontrées : les critères ne sont pas tous remplis."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Research is expensed; development is capitalised only when all PIRATE criteria are met.",
+            "No reinstatement of costs previously expensed.",
+            "Internal brands, customer lists, training: never capitalised.",
+            "Amortise from availability for use, time-apportioned in year 1."
+          ],
+          "bullets_fr": [
+            "Recherche en charge ; développement activé si PIRATE complet.",
+            "Pas de réintégration des coûts passés.",
+            "Marques internes, fichiers clients, formation : jamais activés.",
+            "Amortir dès la mise en service, au prorata la première année."
+          ],
+          "trap_fr": "Piège : ajouter le développement antérieur aux critères au montant activé."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Research $20,000; development $15,000 before criteria and $90,000 after. How much is expensed?",
+              "question_fr": "Recherche 20 000 $ ; développement 15 000 $ avant et 90 000 $ après. Quel montant en charge ?",
+              "answer": [
+                35000
+              ],
+              "tolerance": 0,
+              "explanation_en": "20,000 + 15,000 = $35,000.",
+              "explanation_fr": "20 000 + 15 000 = 35 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Capitalised development $120,000; production starts 1 October; life 4 years; year end 31 December. Year 1 amortisation?",
+              "question_fr": "Développement activé 120 000 $ ; production au 1er octobre ; durée 4 ans ; clôture 31 décembre. Amortissement année 1 ?",
+              "answer": [
+                7500
+              ],
+              "tolerance": 0,
+              "explanation_en": "120,000 / 4 x 3/12 = $7,500.",
+              "explanation_fr": "120 000 / 4 x 3/12 = 7 500 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which item can NEVER be capitalised when internally generated?",
+              "question_fr": "Quel élément ne peut JAMAIS être activé quand il est créé en interne ?",
+              "options": [
+                "A patent registration cost",
+                "A purchased licence",
+                "Software development meeting PIRATE",
+                "A customer list"
+              ],
+              "options_fr": [
+                "Frais d'enregistrement d'un brevet",
+                "Une licence achetée",
+                "Un logiciel respectant PIRATE",
+                "Un fichier clients"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Customer lists, like brands, are barred by IAS 38.",
+              "explanation_fr": "Les fichiers clients, comme les marques, sont exclus par IAS 38."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch08-l2",
+      "title": "Amortisation and impairment",
+      "title_fr": "Amortissement et dépréciation",
+      "objective_fr": "Amortir un incorporel, traiter une durée indéterminée et un changement d'estimation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A trademark can be renewed indefinitely at low cost. Should it be amortised?",
+          "question_fr": "Une marque peut être renouvelée indéfiniment à faible coût. Faut-il l'amortir ?",
+          "options": [
+            "No, but test for impairment yearly",
+            "Yes, over 40 years",
+            "No, and never test it",
+            "Yes, over 10 years"
+          ],
+          "options_fr": [
+            "Non, mais test annuel de dépréciation",
+            "Oui, sur 40 ans",
+            "Non, et jamais de test",
+            "Oui, sur 10 ans"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Indefinite life: no amortisation, annual impairment test.",
+          "explanation_fr": "Durée indéterminée : pas d'amortissement, test de dépréciation annuel."
+        },
+        {
+          "type": "concept",
+          "title": "Amortising a finite life",
+          "title_fr": "Amortir une durée finie",
+          "body_md": "Amortise over the **useful life** (not the legal life if shorter), starting when the asset is **available for use**.\n\n**Annual charge = (cost - residual value) / useful life.**\n\nResidual value is normally nil. Method reflects the pattern of benefits (straight line if unknown). Dr Amortisation expense / Cr Accumulated amortisation.",
+          "body_fr_md": "On amortit sur la durée d'utilité (pas la durée légale si elle est plus courte), dès la mise en service. Charge = (coût - valeur résiduelle) / durée. Valeur résiduelle normalement nulle. Méthode = rythme des avantages (linéaire par défaut).",
+          "key_terms": [
+            {
+              "en": "Useful life",
+              "fr": "durée d'utilité"
+            },
+            {
+              "en": "Available for use",
+              "fr": "prêt à être utilisé"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Licence cost $90,000, useful life 6 years, residual nil. Annual amortisation?",
+          "question_fr": "Licence 90 000 $, durée 6 ans, valeur résiduelle nulle. Amortissement annuel ?",
+          "answer": [
+            15000
+          ],
+          "tolerance": 0,
+          "explanation_en": "90,000 / 6 = $15,000.",
+          "explanation_fr": "90 000 / 6 = 15 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Indefinite life and impairment",
+          "title_fr": "Durée indéterminée et dépréciation",
+          "body_md": "**Indefinite life** means no foreseeable limit to the period of benefit: **no amortisation**, but an **impairment test every year** (and on any indication), and a review that the life is still indefinite.\n\nFinite-life assets: impairment test only if indicators exist.\n\nGoodwill is outside IAS 38: IFRS 3, never amortised.",
+          "body_fr_md": "Durée indéterminée : pas d'amortissement mais test de dépréciation chaque année et sur indice, et vérification que la durée reste indéterminée. Durée finie : test seulement sur indice. Goodwill : hors IAS 38, jamais amorti.",
+          "key_terms": [
+            {
+              "en": "Indefinite life",
+              "fr": "durée indéterminée"
+            },
+            {
+              "en": "Impairment test",
+              "fr": "test de dépréciation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "An intangible asset with an indefinite life needs no review after initial recognition.",
+          "question_fr": "Un incorporel à durée indéterminée ne nécessite aucun suivi après la comptabilisation initiale.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It needs an annual impairment test and a review of the indefinite-life assumption.",
+          "explanation_fr": "Il faut un test annuel et une revue de l'hypothèse de durée indéterminée."
+        },
+        {
+          "type": "worked",
+          "title": "Patent and a change of estimate",
+          "title_fr": "Brevet et changement d'estimation",
+          "context_md": "Delta Co buys a patent on 1 July 20X1 for $360,000. Legal life 12 years but useful life 8 years. Year end 31 December. At 1 January 20X3 the remaining useful life is re-estimated at 5 years.",
+          "context_fr_md": "Delta Co achète un brevet le 1er juillet 20X1 pour 360 000 $. Durée légale 12 ans, durée d'utilité 8 ans. Clôture 31 décembre. Au 1er janvier 20X3, durée restante réestimée à 5 ans.",
+          "rows": [
+            {
+              "label": "Annual amortisation",
+              "label_fr": "Amortissement annuel",
+              "formula": "360,000/8",
+              "value": 45000,
+              "unit": "$",
+              "explain_fr": "On utilise la durée d'utilité (8), plus courte que la durée légale.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "20X1 charge (6 months)",
+              "label_fr": "Charge 20X1 (6 mois)",
+              "formula": "360,000/8 x 6/12",
+              "value": 22500,
+              "unit": "$",
+              "explain_fr": "Juillet à décembre.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount 31 Dec 20X2",
+              "label_fr": "VNC au 31/12/20X2",
+              "formula": "360,000-360,000/8 x 6/12-360,000/8",
+              "value": 292500,
+              "unit": "$",
+              "explain_fr": "Coût - 22 500 - 45 000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "New annual charge from 20X3",
+              "label_fr": "Nouvelle charge dès 20X3",
+              "formula": "(360,000-360,000/8 x 6/12-360,000/8)/5",
+              "value": 58500,
+              "unit": "$",
+              "explain_fr": "Changement d'estimation : prospectif, VNC / durée restante, pas de retraitement du passé.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: licence",
+          "title_fr": "À vous : une licence",
+          "context_md": "Cato Co buys a licence on 1 April 20X1 for $480,000, useful life 10 years, year end 31 December. At 1 January 20X3 the remaining life is re-estimated at 4 years.",
+          "context_fr_md": "Cato Co achète une licence le 1er avril 20X1 pour 480 000 $, durée 10 ans, clôture 31 décembre. Au 1er janvier 20X3, durée restante réestimée à 4 ans.",
+          "rows": [
+            {
+              "label": "Annual amortisation",
+              "label_fr": "Amortissement annuel",
+              "formula": "480,000/10",
+              "value": 48000,
+              "unit": "$",
+              "explain_fr": "Coût / durée.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "20X1 charge (9 months)",
+              "label_fr": "Charge 20X1 (9 mois)",
+              "formula": "480,000/10 x 9/12",
+              "value": 36000,
+              "unit": "$",
+              "explain_fr": "Avril à décembre.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount 31 Dec 20X2",
+              "label_fr": "VNC au 31/12/20X2",
+              "formula": "480,000-480,000/10 x 9/12-480,000/10",
+              "value": 396000,
+              "unit": "$",
+              "explain_fr": "Coût - amortissements cumulés.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "New annual charge from 20X3",
+              "label_fr": "Nouvelle charge dès 20X3",
+              "formula": "(480,000-480,000/10 x 9/12-480,000/10)/4",
+              "value": 99000,
+              "unit": "$",
+              "explain_fr": "Prospectif sur la durée restante.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Impairment loss",
+          "title_fr": "Perte de valeur",
+          "body_md": "If the recoverable amount is below the carrying amount, write the asset down (IAS 36): **Dr Impairment loss (P&L) / Cr Asset**. Then amortise the new carrying amount over the remaining life.\n\n**Recoverable amount = higher of fair value less costs of disposal and value in use.**",
+          "body_fr_md": "Si le montant recouvrable est inférieur à la valeur comptable, on déprécie (IAS 36) : Dr Perte de valeur / Cr Actif, puis on amortit la nouvelle valeur. Montant recouvrable = le plus élevé de la juste valeur nette des coûts de sortie et de la valeur d'utilité."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Maro Co. A finite-life patent has a carrying amount of $140,000. Competitors have launched a rival product; the patent's recoverable amount is now estimated at $100,000.",
+          "scenario_fr_md": "Vous êtes comptable chez Maro Co. Un brevet à durée finie a une VNC de 140 000 $. Un concurrent lance un produit rival ; le montant recouvrable est estimé à 100 000 $.",
+          "qtype": "mcq",
+          "question": "What is the impairment loss?",
+          "question_fr": "Quelle est la perte de valeur ?",
+          "options": [
+            "$40,000 charged to profit or loss",
+            "$40,000 charged to OCI",
+            "No loss until sold",
+            "$100,000 charged to profit or loss"
+          ],
+          "options_fr": [
+            "40 000 $ en résultat",
+            "40 000 $ en OCI",
+            "Aucune perte avant la cession",
+            "100 000 $ en résultat"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "140,000 - 100,000 = $40,000, expensed (no earlier revaluation surplus).",
+          "explanation_fr": "140 000 - 100 000 = 40 000 $, en charge (pas de surplus antérieur)."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Amortise over useful life from availability for use; residual value normally nil.",
+            "Change in life or method = change in estimate: prospective.",
+            "Indefinite life: no amortisation, annual impairment test.",
+            "Impairment: write down to recoverable amount, loss in profit or loss."
+          ],
+          "bullets_fr": [
+            "Amortir sur la durée d'utilité dès la mise en service.",
+            "Changement de durée = changement d'estimation, prospectif.",
+            "Durée indéterminée : pas d'amortissement, test annuel.",
+            "Dépréciation : ramener au montant recouvrable, perte en résultat."
+          ],
+          "trap_fr": "Piège : utiliser la durée légale quand la durée d'utilité est plus courte."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "A $75,000 software asset has a 5-year life and is used from 1 September; year end 31 December. Year 1 charge?",
+              "question_fr": "Un logiciel de 75 000 $, durée 5 ans, utilisé dès le 1er septembre ; clôture 31 décembre. Charge année 1 ?",
+              "answer": [
+                5000
+              ],
+              "tolerance": 0,
+              "explanation_en": "75,000 / 5 x 4/12 = $5,000.",
+              "explanation_fr": "75 000 / 5 x 4/12 = 5 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A change in the estimated useful life is applied retrospectively by restating prior years.",
+              "question_fr": "Un changement de durée d'utilité s'applique rétrospectivement en retraitant les exercices antérieurs.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It is a change in estimate, applied prospectively.",
+              "explanation_fr": "C'est un changement d'estimation, appliqué de façon prospective."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Carrying amount $200,000 after 2 years; remaining life re-estimated at 8 years. New annual charge?",
+              "question_fr": "VNC 200 000 $ après 2 ans ; durée restante réestimée à 8 ans. Nouvelle charge annuelle ?",
+              "answer": [
+                25000
+              ],
+              "tolerance": 0,
+              "explanation_en": "200,000 / 8 = $25,000.",
+              "explanation_fr": "200 000 / 8 = 25 000 $.",
+              "unit": "$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch08-l3",
+      "title": "Revaluation and goodwill",
+      "title_fr": "Réévaluation et goodwill",
+      "objective_fr": "Appliquer le modèle de réévaluation et situer le goodwill hors d'IAS 38.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Under IAS 38, when can an intangible asset be revalued above cost?",
+          "question_fr": "Selon IAS 38, quand peut-on réévaluer un incorporel au-dessus du coût ?",
+          "options": [
+            "Only for goodwill",
+            "Whenever management wishes",
+            "Never",
+            "Only if there is an active market"
+          ],
+          "options_fr": [
+            "Seulement pour le goodwill",
+            "Quand la direction le souhaite",
+            "Jamais",
+            "Seulement s'il existe un marché actif"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Revaluation requires an active market, which is rare for intangibles.",
+          "explanation_fr": "La réévaluation exige un marché actif, rare pour les incorporels."
+        },
+        {
+          "type": "concept",
+          "title": "The revaluation model",
+          "title_fr": "Le modèle de réévaluation",
+          "body_md": "Allowed only with an **active market** (homogeneous items, willing buyers and sellers, public prices). The **whole class** is revalued, regularly.\n\n**Surplus** = fair value - carrying amount: Dr Asset / Cr **Revaluation surplus (OCI)**.\n\nAfterwards, amortise the revalued amount over the remaining life.",
+          "body_fr_md": "Réservé aux actifs avec marché actif. Toute la classe est réévaluée régulièrement. Écart = juste valeur - VNC : Dr Actif / Cr Écart de réévaluation (OCI). Ensuite, on amortit le montant réévalué sur la durée restante.",
+          "key_terms": [
+            {
+              "en": "Active market",
+              "fr": "marché actif"
+            },
+            {
+              "en": "Revaluation surplus",
+              "fr": "écart de réévaluation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The surplus on revaluation is measured against...",
+          "question_fr": "L'écart de réévaluation se mesure par rapport à...",
+          "options": [
+            "Carrying amount",
+            "Original cost",
+            "Previous fair value",
+            "Tax base"
+          ],
+          "options_fr": [
+            "Valeur comptable",
+            "Coût d'origine",
+            "Ancienne juste valeur",
+            "Base fiscale"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Always against the carrying amount (cost less accumulated amortisation).",
+          "explanation_fr": "Toujours par rapport à la valeur comptable."
+        },
+        {
+          "type": "concept",
+          "title": "Downward revaluation",
+          "title_fr": "Réévaluation à la baisse",
+          "body_md": "A **deficit** is charged first against any **existing surplus** on that same asset (in OCI); any excess goes to **profit or loss**.\n\nDr Revaluation surplus (up to its balance) / Dr P&L (excess) / Cr Asset.",
+          "body_fr_md": "Un déficit s'impute d'abord sur le surplus existant du même actif (OCI), l'excédent va en résultat. Dr Surplus (dans la limite du solde) / Dr Résultat (excédent) / Cr Actif.",
+          "key_terms": [
+            {
+              "en": "Deficit",
+              "fr": "moins-value de réévaluation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "An asset has a revaluation surplus of $12,000 and is revalued down by $20,000. How much is charged to profit or loss?",
+          "question_fr": "Un actif a un surplus de 12 000 $ et est réévalué à la baisse de 20 000 $. Combien en résultat ?",
+          "answer": [
+            8000
+          ],
+          "tolerance": 0,
+          "explanation_en": "20,000 - 12,000 = $8,000.",
+          "explanation_fr": "20 000 - 12 000 = 8 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Revaluing a licence upwards",
+          "title_fr": "Réévaluer une licence à la hausse",
+          "context_md": "Rho Co bought a licence for $500,000 on 1 January 20X1, amortised over 10 years. On 1 January 20X4 an active market gives a fair value of $420,000.",
+          "context_fr_md": "Rho Co a acheté une licence 500 000 $ le 1er janvier 20X1, amortie sur 10 ans. Au 1er janvier 20X4, un marché actif donne une juste valeur de 420 000 $.",
+          "rows": [
+            {
+              "label": "Annual amortisation",
+              "label_fr": "Amortissement annuel",
+              "formula": "500,000/10",
+              "value": 50000,
+              "unit": "$",
+              "explain_fr": "Coût / durée.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount, 1 Jan 20X4",
+              "label_fr": "VNC au 1/1/20X4",
+              "formula": "500,000-3 x 500,000/10",
+              "value": 350000,
+              "unit": "$",
+              "explain_fr": "3 ans d'amortissement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Revaluation surplus",
+              "label_fr": "Surplus de réévaluation",
+              "formula": "420,000-(500,000-3 x 500,000/10)",
+              "value": 70000,
+              "unit": "$",
+              "explain_fr": "Juste valeur - VNC. Dr Licence 70,000 / Cr Surplus (OCI) 70,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "New annual amortisation",
+              "label_fr": "Nouvelle charge annuelle",
+              "formula": "420,000/7",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "Montant réévalué / 7 ans restants.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: revaluation down",
+          "title_fr": "À vous : réévaluation à la baisse",
+          "context_md": "Sima Co has an intangible with cost $240,000, 5-year life, 2 years elapsed. It has an existing revaluation surplus of $10,000. Fair value is now $120,000.",
+          "context_fr_md": "Sima Co détient un incorporel de coût 240 000 $, durée 5 ans, 2 ans écoulés. Surplus existant 10 000 $. Juste valeur actuelle 120 000 $.",
+          "rows": [
+            {
+              "label": "Carrying amount",
+              "label_fr": "VNC",
+              "formula": "240,000-2 x 240,000/5",
+              "value": 144000,
+              "unit": "$",
+              "explain_fr": "Coût - 2 ans d'amortissement.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Deficit",
+              "label_fr": "Moins-value",
+              "formula": "240,000-2 x 240,000/5-120,000",
+              "value": 24000,
+              "unit": "$",
+              "explain_fr": "VNC - juste valeur.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Charged to OCI (surplus)",
+              "label_fr": "Imputé sur le surplus (OCI)",
+              "formula": "10,000",
+              "value": 10000,
+              "unit": "$",
+              "explain_fr": "Dans la limite du solde existant.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Charged to profit or loss",
+              "label_fr": "Imputé en résultat",
+              "formula": "240,000-2 x 240,000/5-120,000-10,000",
+              "value": 14000,
+              "unit": "$",
+              "explain_fr": "Excédent du déficit.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Wix Co, which owns a purchased fishing quota. The quota is traded daily on a public exchange. Management asks whether the quota can be shown at its market value of $90,000 against a carrying amount of $70,000.",
+          "scenario_fr_md": "Vous êtes comptable chez Wix Co, propriétaire d'un quota de pêche acheté, coté chaque jour sur une bourse publique. La direction demande s'il peut être présenté à sa valeur de marché 90 000 $ (VNC 70 000 $).",
+          "qtype": "mcq",
+          "question": "What is the correct response?",
+          "question_fr": "Quelle est la bonne réponse ?",
+          "options": [
+            "Yes: credit $90,000 to OCI",
+            "No: intangibles stay at cost",
+            "Yes: credit $20,000 to profit or loss",
+            "Yes: an active market exists; credit $20,000 to a revaluation surplus"
+          ],
+          "options_fr": [
+            "Oui : créditer 90 000 $ en OCI",
+            "Non : coût obligatoire",
+            "Oui : créditer 20 000 $ au résultat",
+            "Oui : marché actif ; créditer 20 000 $ au surplus de réévaluation"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Active market means the revaluation model is allowed; the 20,000 increase goes to OCI.",
+          "explanation_fr": "Marché actif : modèle autorisé ; la hausse de 20 000 $ va en OCI."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Revaluation only with an active market, on a whole class.",
+            "Surplus = fair value - carrying amount, credited to OCI.",
+            "Deficit: first against surplus, then profit or loss.",
+            "Goodwill: IFRS 3, never amortised, not an IAS 38 asset."
+          ],
+          "bullets_fr": [
+            "Réévaluation seulement avec marché actif, sur toute la classe.",
+            "Surplus = juste valeur - VNC, en OCI.",
+            "Déficit : d'abord sur le surplus, puis en résultat.",
+            "Goodwill : IFRS 3, jamais amorti, hors IAS 38."
+          ],
+          "trap_fr": "Piège : mesurer le surplus par rapport au coût au lieu de la VNC."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Carrying amount $85,000; fair value $100,000 in an active market. Revaluation surplus?",
+              "question_fr": "VNC 85 000 $ ; juste valeur 100 000 $ (marché actif). Surplus ?",
+              "answer": [
+                15000
+              ],
+              "tolerance": 0,
+              "explanation_en": "100,000 - 85,000 = $15,000.",
+              "explanation_fr": "100 000 - 85 000 = 15 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Revalued amount $210,000, 7 years remaining. Annual amortisation?",
+              "question_fr": "Montant réévalué 210 000 $, 7 ans restants. Amortissement annuel ?",
+              "answer": [
+                30000
+              ],
+              "tolerance": 0,
+              "explanation_en": "210,000 / 7 = $30,000.",
+              "explanation_fr": "210 000 / 7 = 30 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Purchased goodwill is accounted for under...",
+              "question_fr": "Le goodwill acquis relève de...",
+              "options": [
+                "IAS 16",
+                "IFRS 3, not amortised",
+                "IAS 38, amortised",
+                "IFRS 15"
+              ],
+              "options_fr": [
+                "IAS 16",
+                "IFRS 3, non amorti",
+                "IAS 38, amorti",
+                "IFRS 15"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Goodwill arises on a business combination (IFRS 3), tested for impairment, never amortised.",
+              "explanation_fr": "Le goodwill naît d'un regroupement (IFRS 3), testé, jamais amorti."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

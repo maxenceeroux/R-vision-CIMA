@@ -1,0 +1,1004 @@
+{
+  "subject": "F2",
+  "chapter": 2,
+  "section": "A",
+  "title": "Cost of capital",
+  "title_fr": "Le coût du capital",
+  "lessons": [
+    {
+      "id": "f2-ch02-l1",
+      "title": "Cost of equity: the dividend models",
+      "title_fr": "Coût des fonds propres : modèles de dividende",
+      "objective_fr": "Calculer ke avec le modèle de dividende (constant ou croissant), estimer g.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A share pays a constant dividend of 30c and its ex div price is $3.00. What annual return (in %) are shareholders getting?",
+          "question_fr": "Une action verse un dividende constant de 30 c et cote 3,00 $ ex div. Quel rendement annuel (en %) obtiennent les actionnaires ?",
+          "answer": [
+            10
+          ],
+          "tolerance": 0.1,
+          "unit": "%",
+          "explanation_en": "30c / $3.00 = 10%.",
+          "explanation_fr": "30 c / 3,00 $ = 10 %."
+        },
+        {
+          "type": "concept",
+          "title": "Dividend valuation model",
+          "title_fr": "Modèle d'évaluation par les dividendes",
+          "body_md": "Share value = PV of future dividends.\n\n- Constant dividend: **ke = d / P0**\n- Growing dividend: **P0 = d1 / (ke - g)**, so **ke = d1 / P0 + g**, with d1 = d0 (1 + g).\n\nP0 must be the **ex div** price. If the price is cum div, subtract the dividend about to be paid. Formula sheet gives d1 / P0 + g.",
+          "body_fr_md": "Valeur de l'action = VA des dividendes futurs. Dividende constant : ke = d / P0. Dividende croissant : ke = d1 / P0 + g avec d1 = d0 (1 + g). P0 doit être le cours ex div ; si le cours est cum div, on déduit le dividende sur le point d'être versé. La formule fournie est d1 / P0 + g.",
+          "key_terms": [
+            {
+              "en": "Ex div",
+              "fr": "ex dividende"
+            },
+            {
+              "en": "Cost of equity",
+              "fr": "coût des fonds propres"
+            }
+          ],
+          "analogy_fr": "Acheter cum div, c'est acheter le billet avec le ticket de dividende déjà collé dessus : le prix le comprend."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Shares are $2.70 cum div. A dividend of 20c is about to be paid and will then stay constant. ke in % (1 dp)?",
+          "question_fr": "Actions à 2,70 $ cum div. Dividende de 20 c sur le point d'être versé, puis constant. ke en % (1 déc.) ?",
+          "answer": [
+            8
+          ],
+          "tolerance": 0.1,
+          "unit": "%",
+          "explanation_en": "Ex div = 2.70 - 0.20 = 2.50; ke = 0.20 / 2.50 = 8.0%.",
+          "explanation_fr": "Ex div = 2,50 ; ke = 0,20 / 2,50 = 8,0 %."
+        },
+        {
+          "type": "concept",
+          "title": "Estimating growth g",
+          "title_fr": "Estimer la croissance g",
+          "body_md": "If g is not given:\n\n- **History**: g = (latest dividend / dividend n years ago)^(1/n) - 1. The exponent is the number of **intervals**.\n- **Retention**: g = r x b, where r = return on reinvested funds, b = **retention rate** (1 - payout ratio). Valid when retained profit is the only investment source.",
+          "body_fr_md": "Si g n'est pas donné : historique : g = (dernier dividende / dividende d'il y a n ans)^(1/n) - 1, n = nombre d'intervalles. Rétention : g = r x b, r = rendement des fonds réinvestis, b = taux de rétention (1 - taux de distribution). Valable si les bénéfices mis en réserve sont la seule source d'investissement.",
+          "key_terms": [
+            {
+              "en": "Retention rate",
+              "fr": "taux de rétention"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Dividends were 20.0c four years ago and 26.6c now. Annual growth g in % (1 dp)?",
+          "question_fr": "Dividendes : 20,0 c il y a 4 ans, 26,6 c aujourd'hui. Croissance annuelle g en % (1 déc.) ?",
+          "answer": [
+            7.4
+          ],
+          "tolerance": 0.1,
+          "unit": "%",
+          "explanation_en": "(26.6 / 20.0)^(1/4) - 1 = 1.330^0.25 - 1 = 7.4%.",
+          "explanation_fr": "(26,6 / 20,0)^(1/4) - 1 = 7,4 %."
+        },
+        {
+          "type": "worked",
+          "title": "ke with growth",
+          "title_fr": "ke avec croissance",
+          "context_md": "Brava plc: dividend just paid (d0) 24c, growth 4% a year, ex div price $3.12.",
+          "context_fr_md": "Brava plc : dividende versé (d0) 24 c, croissance 4 %, cours ex div 3,12 $.",
+          "rows": [
+            {
+              "label": "d1",
+              "label_fr": "d1",
+              "formula": "0.24 x 1.04",
+              "value": 0.2496,
+              "unit": "$",
+              "explain_fr": "On fait croître d0 d'un an.",
+              "blank": false,
+              "tolerance": 0.0001
+            },
+            {
+              "label": "d1 / P0",
+              "label_fr": "d1 / P0",
+              "formula": "0.2496 / 3.12",
+              "value": 0.08,
+              "unit": "",
+              "explain_fr": "Rendement du dividende : 8 %.",
+              "blank": false,
+              "tolerance": 0.0001
+            },
+            {
+              "label": "ke",
+              "label_fr": "ke",
+              "formula": "0.08 + 0.04",
+              "value": 0.12,
+              "unit": "",
+              "explain_fr": "On ajoute g : 12 %.",
+              "blank": false,
+              "tolerance": 0.0001
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: cum div price",
+          "title_fr": "À vous : cours cum div",
+          "context_md": "Corvin plc: price $2.70 cum div, dividend of 20c about to be paid (d0), g = 6%.",
+          "context_fr_md": "Corvin plc : cours 2,70 $ cum div, dividende de 20 c sur le point d'être versé (d0), g = 6 %.",
+          "rows": [
+            {
+              "label": "Ex div price",
+              "label_fr": "Cours ex div",
+              "formula": "2.70 - 0.20",
+              "value": 2.5,
+              "unit": "$",
+              "explain_fr": "Toujours retirer le dividende imminent.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "d1",
+              "label_fr": "d1",
+              "formula": "0.20 x 1.06",
+              "value": 0.212,
+              "unit": "$",
+              "explain_fr": "d0 x (1 + g).",
+              "blank": true,
+              "tolerance": 0.001
+            },
+            {
+              "label": "d1 / P0",
+              "label_fr": "d1 / P0",
+              "formula": "0.212 / 2.50",
+              "value": 0.0848,
+              "unit": "",
+              "explain_fr": "Rendement du dividende.",
+              "blank": true,
+              "tolerance": 0.0001
+            },
+            {
+              "label": "ke",
+              "label_fr": "ke",
+              "formula": "0.0848 + 0.06",
+              "value": 0.1448,
+              "unit": "",
+              "explain_fr": "14,48 %.",
+              "blank": true,
+              "tolerance": 0.0001
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A junior suggests: 'Pelham plc paid 12c, price $2.00, g = 5%, so ke = 12c / 2.00 + 5% = 11%.' The price is ex div.",
+          "scenario_fr_md": "Un junior propose : « Pelham plc a versé 12 c, cours 2,00 $, g = 5 %, donc ke = 12 c / 2,00 + 5 % = 11 %. » Le cours est ex div.",
+          "qtype": "mcq",
+          "question": "What is wrong?",
+          "question_fr": "Qu'est-ce qui ne va pas ?",
+          "options": [
+            "g should be subtracted",
+            "Nothing",
+            "d0 must be grown: d1 = 12c x 1.05, giving ke = 11.3%",
+            "The price should be cum div"
+          ],
+          "options_fr": [
+            "g doit être soustrait",
+            "Rien",
+            "d0 doit être majoré : d1 = 12 c x 1,05, d'où ke = 11,3 %",
+            "Le cours devrait être cum div"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "0.12 x 1.05 / 2.00 = 6.3%; plus 5% = 11.3%.",
+          "explanation_fr": "0,12 x 1,05 / 2,00 = 6,3 % ; plus 5 % = 11,3 %."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "ke = d / P0 (constant) or d1 / P0 + g (growth).",
+            "Always use the ex div price.",
+            "d1 = d0 (1 + g).",
+            "g from history (geometric) or g = r x b."
+          ],
+          "bullets_fr": [
+            "ke = d / P0 (constant) ou d1 / P0 + g (croissance).",
+            "Toujours le cours ex div.",
+            "d1 = d0 (1 + g).",
+            "g historique (géométrique) ou g = r x b."
+          ],
+          "trap_fr": "Piège : oublier de multiplier d0 par (1 + g)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "d0 = 10c, g = 5%, ex div price $1.05. ke in % (1 dp)?",
+              "question_fr": "d0 = 10 c, g = 5 %, cours ex div 1,05 $. ke en % (1 déc.) ?",
+              "answer": [
+                15
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "0.10 x 1.05 / 1.05 = 10%; + 5% = 15%.",
+              "explanation_fr": "0,10 x 1,05 / 1,05 = 10 % ; + 5 % = 15 %."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Return on reinvestment 12%; the company pays out 60% of earnings. g in % (1 dp)?",
+              "question_fr": "Rendement du réinvestissement 12 % ; distribution de 60 %. g en % ?",
+              "answer": [
+                4.8
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "b = 40%; g = 12% x 40% = 4.8%.",
+              "explanation_fr": "b = 40 % ; g = 12 % x 40 % = 4,8 %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "If the price is cum div, use it directly in the dividend valuation model.",
+              "question_fr": "Si le cours est cum div, on l'utilise tel quel dans le modèle.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Deduct the dividend about to be paid first.",
+              "explanation_fr": "Il faut d'abord déduire le dividende imminent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch02-l2",
+      "title": "Cost of preference shares and debt",
+      "title_fr": "Coût des actions de préférence et de la dette",
+      "objective_fr": "Calculer kp, kd (irremboursable, prêt bancaire) et distinguer kd du YTM.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company pays $100 interest and is taxed at 30%. What is the real cash cost of that interest?",
+          "question_fr": "Une société paie 100 $ d'intérêts, taux d'impôt 30 %. Quel est le coût réel ?",
+          "options": [
+            "$30",
+            "$130",
+            "$70",
+            "$100"
+          ],
+          "options_fr": [
+            "30 $",
+            "130 $",
+            "70 $",
+            "100 $"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Interest saves tax: 100 x (1 - 0.30) = $70.",
+          "explanation_fr": "Les intérêts économisent de l'impôt : 100 x (1 - 0,30) = 70 $."
+        },
+        {
+          "type": "concept",
+          "title": "Preference shares and irredeemable debt",
+          "title_fr": "Actions de préférence et dette irremboursable",
+          "body_md": "**kp = fixed dividend / ex div price.** No tax adjustment: preference dividends are not deductible.\n\n**Irredeemable debt: kd = i (1 - T) / P0**, where i = annual interest on nominal, P0 = ex interest market price.\n\n**Bank loan: kd = r (1 - T).** Always use the **market price**, never the coupon alone.",
+          "body_fr_md": "kp = dividende fixe / cours ex div. Pas d'ajustement fiscal. Dette irremboursable : kd = i (1 - T) / P0, i = intérêt annuel sur le nominal, P0 = cours de marché ex intérêt. Prêt bancaire : kd = r (1 - T). Toujours utiliser le cours de marché.",
+          "key_terms": [
+            {
+              "en": "Irredeemable",
+              "fr": "irremboursable"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "$1 8% preference shares trade at $0.95 ex div. kp in % (2 dp)?",
+          "question_fr": "Actions de préférence 8 % de 1 $ à 0,95 $ ex div. kp en % (2 déc.) ?",
+          "answer": [
+            8.42
+          ],
+          "tolerance": 0.01,
+          "unit": "%",
+          "explanation_en": "8c / 95c = 8.42%.",
+          "explanation_fr": "8 c / 95 c = 8,42 %."
+        },
+        {
+          "type": "worked",
+          "title": "kd for irredeemable debt",
+          "title_fr": "kd de la dette irremboursable",
+          "context_md": "Irredeemable 8% bonds, nominal $100, market price $95 ex interest, tax rate 25%.",
+          "context_fr_md": "Obligations irremboursables 8 %, nominal 100 $, cours 95 $ ex intérêt, impôt 25 %.",
+          "rows": [
+            {
+              "label": "Annual interest",
+              "label_fr": "Intérêt annuel",
+              "formula": "8% x 100",
+              "value": 8,
+              "unit": "$",
+              "explain_fr": "Coupon sur le nominal.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Post-tax interest",
+              "label_fr": "Intérêt après impôt",
+              "formula": "8 x (1 - 0.25)",
+              "value": 6,
+              "unit": "$",
+              "explain_fr": "Économie d'impôt de 25 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "kd",
+              "label_fr": "kd",
+              "formula": "6 / 95",
+              "value": 6.32,
+              "unit": "%",
+              "explain_fr": "Divisé par le cours de marché.",
+              "blank": false,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: kd and YTM",
+          "title_fr": "À vous : kd et YTM",
+          "context_md": "Irredeemable 7% bonds, nominal $100, market price $92 ex interest, tax rate 25%.",
+          "context_fr_md": "Obligations irremboursables 7 %, nominal 100 $, cours 92 $, impôt 25 %.",
+          "rows": [
+            {
+              "label": "Post-tax interest",
+              "label_fr": "Intérêt après impôt",
+              "formula": "7 x 0.75",
+              "value": 5.25,
+              "unit": "$",
+              "explain_fr": "Après impôt.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "kd",
+              "label_fr": "kd",
+              "formula": "5.25 / 92",
+              "value": 5.71,
+              "unit": "%",
+              "explain_fr": "Coût de la dette pour la société.",
+              "blank": true,
+              "tolerance": 0.01
+            },
+            {
+              "label": "YTM (pre-tax)",
+              "label_fr": "YTM (avant impôt)",
+              "formula": "7 / 92",
+              "value": 7.61,
+              "unit": "%",
+              "explain_fr": "Rendement de l'investisseur : pas d'ajustement fiscal.",
+              "blank": true,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Marlow Co has a 6% bank loan and a tax rate of 30%. The CFO says: 'Our kd is 6%.'",
+          "scenario_fr_md": "Marlow Co a un prêt bancaire à 6 % et un impôt de 30 %. Le directeur financier dit : « Notre kd est de 6 %. »",
+          "qtype": "mcq",
+          "question": "What is the correct kd?",
+          "question_fr": "Quel est le bon kd ?",
+          "options": [
+            "8.6%",
+            "1.8%",
+            "6.0%",
+            "4.2%"
+          ],
+          "options_fr": [
+            "8,6 %",
+            "1,8 %",
+            "6,0 %",
+            "4,2 %"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "kd = 6% x (1 - 0.30) = 4.2%.",
+          "explanation_fr": "kd = 6 % x (1 - 0,30) = 4,2 %."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "kp = dividend / ex div price, no tax effect.",
+            "kd irredeemable = i (1 - T) / P0.",
+            "Bank loan kd = r (1 - T).",
+            "YTM is pre-tax: the investor's return."
+          ],
+          "bullets_fr": [
+            "kp = dividende / cours ex div, sans impôt.",
+            "kd irremboursable = i (1 - T) / P0.",
+            "Prêt bancaire : kd = r (1 - T).",
+            "YTM avant impôt : rendement de l'investisseur."
+          ],
+          "trap_fr": "Piège : utiliser le coupon à la place du cours de marché."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Irredeemable 10% debt, nominal $100, price $80, tax 20%. kd in % (1 dp)?",
+              "question_fr": "Dette irremboursable 10 %, nominal 100 $, cours 80 $, impôt 20 %. kd en % ?",
+              "answer": [
+                10
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "10 x 0.8 / 80 = 10%.",
+              "explanation_fr": "10 x 0,8 / 80 = 10 %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Preference dividends reduce the tax charge, so kp uses (1 - T).",
+              "question_fr": "Les dividendes de préférence réduisent l'impôt : kp utilise (1 - T).",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They are paid from post-tax profit.",
+              "explanation_fr": "Ils sont payés après impôt."
+            },
+            {
+              "qtype": "mcq",
+              "question": "The YTM of irredeemable debt equals...",
+              "question_fr": "Le YTM d'une dette irremboursable est égal à...",
+              "options": [
+                "interest x T",
+                "interest / nominal",
+                "interest x (1 - T) / market price",
+                "interest / market price"
+              ],
+              "options_fr": [
+                "intérêt x T",
+                "intérêt / nominal",
+                "intérêt x (1 - T) / cours",
+                "intérêt / cours"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "YTM is pre-tax.",
+              "explanation_fr": "Le YTM est avant impôt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch02-l3",
+      "title": "Redeemable debt and convertibles",
+      "title_fr": "Dette remboursable et convertibles",
+      "objective_fr": "Calculer kd par TRI sur flux après impôt, et choisir entre remboursement et conversion.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A bond costs $94 and repays $100 in 3 years with a 6% coupon. Is the investor's return above or below 6%?",
+          "question_fr": "Une obligation coûte 94 $, rembourse 100 $ dans 3 ans, coupon 6 %. Le rendement est-il supérieur ou inférieur à 6 % ?",
+          "options": [
+            "Exactly 6%",
+            "Below 6%",
+            "Above 6%",
+            "Cannot say"
+          ],
+          "options_fr": [
+            "Exactement 6 %",
+            "Inférieur à 6 %",
+            "Supérieur à 6 %",
+            "Impossible à dire"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Buying below par adds a capital gain on top of the coupon.",
+          "explanation_fr": "Acheter sous le pair ajoute une plus-value au coupon."
+        },
+        {
+          "type": "concept",
+          "title": "kd for redeemable debt",
+          "title_fr": "kd d'une dette remboursable",
+          "body_md": "kd is the **IRR** of post-tax flows:\n\n- T0: -market price\n- Years 1-n: interest x (1 - T)\n- Year n: + redemption value\n\nPick two rates L and H, compute NPVs, then interpolate:\n\n**IRR = L + [NPV_L / (NPV_L - NPV_H)] x (H - L)**",
+          "body_fr_md": "kd est le TRI des flux après impôt : T0 : -cours ; années 1 à n : intérêt x (1 - T) ; année n : + remboursement. On choisit deux taux L et H, on calcule les VAN et on interpole : TRI = L + [VAN_L / (VAN_L - VAN_H)] x (H - L).",
+          "key_terms": [
+            {
+              "en": "IRR",
+              "fr": "TRI"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "IRR of a redeemable bond",
+          "title_fr": "TRI d'une obligation remboursable",
+          "context_md": "6% bond, nominal $100, price $94, redeemed at par in 3 years, tax 25%. Post-tax interest $4.50 a year. Use 6% and 8%.",
+          "context_fr_md": "Obligation 6 %, nominal 100 $, cours 94 $, remboursée au pair dans 3 ans, impôt 25 %. Intérêt après impôt 4,50 $. Taux 6 % et 8 %.",
+          "rows": [
+            {
+              "label": "Post-tax interest",
+              "label_fr": "Intérêt après impôt",
+              "formula": "6 x 0.75",
+              "value": 4.5,
+              "unit": "$",
+              "explain_fr": "Chaque année.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NPV at 6%",
+              "label_fr": "VAN à 6 %",
+              "formula": "-94 + 4.5 x 2.6730 + 100 x 0.8396",
+              "value": 1.99,
+              "unit": "$",
+              "explain_fr": "Flux actualisés à 6 % (voir tableau) : +1,99.",
+              "blank": false,
+              "tolerance": 0.02
+            },
+            {
+              "label": "NPV at 8%",
+              "label_fr": "VAN à 8 %",
+              "formula": "-94 + 4.5 x 2.5771 + 100 x 0.7938",
+              "value": -3.02,
+              "unit": "$",
+              "explain_fr": "Négative : le TRI est entre 6 % et 8 %.",
+              "blank": false,
+              "tolerance": 0.02
+            },
+            {
+              "label": "IRR",
+              "label_fr": "TRI",
+              "formula": "6 + 1.99 / (1.99 + 3.02) x 2",
+              "value": 6.79,
+              "unit": "%",
+              "explain_fr": "Interpolation linéaire.",
+              "blank": false,
+              "tolerance": 0.02
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Convertible bonds",
+          "title_fr": "Obligations convertibles",
+          "body_md": "Holders choose at maturity between **cash redemption** and **conversion** into shares.\n\n**Conversion value = shares per bond x forecast share price.**\n\nAssume investors take the **higher** value, and put it in the year-n cash flow of the IRR. Forecast price = today's price x (1 + growth)^n.",
+          "body_fr_md": "À l'échéance, le porteur choisit entre remboursement en espèces et conversion en actions. Valeur de conversion = actions par obligation x cours prévu. On suppose le choix de la valeur la plus élevée, qu'on place dans le flux de l'année n du TRI. Cours prévu = cours actuel x (1 + croissance)^n.",
+          "key_terms": [
+            {
+              "en": "Conversion value",
+              "fr": "valeur de conversion"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Redeem or convert?",
+          "title_fr": "Rembourser ou convertir ?",
+          "context_md": "Each $100 bond converts into 25 shares in 3 years. The share price is $3.20 now. Redemption is at par ($100).",
+          "context_fr_md": "Chaque obligation de 100 $ se convertit en 25 actions dans 3 ans. Cours actuel 3,20 $. Remboursement au pair (100 $).",
+          "rows": [
+            {
+              "label": "Price in 3 years at 5% growth",
+              "label_fr": "Cours à 3 ans, croissance 5 %",
+              "formula": "3.20 x 1.05^3",
+              "value": 3.7,
+              "unit": "$",
+              "explain_fr": "Cours futur.",
+              "blank": false,
+              "tolerance": 0.01
+            },
+            {
+              "label": "Conversion value at 5%",
+              "label_fr": "Valeur de conversion à 5 %",
+              "formula": "25 x 3.7044",
+              "value": 92.61,
+              "unit": "$",
+              "explain_fr": "Inférieure à 100 : on choisit le remboursement.",
+              "blank": true,
+              "tolerance": 0.05
+            },
+            {
+              "label": "Price in 3 years at 8% growth",
+              "label_fr": "Cours à 3 ans, croissance 8 %",
+              "formula": "3.20 x 1.08^3",
+              "value": 4.03,
+              "unit": "$",
+              "explain_fr": "Cours futur avec croissance supérieure.",
+              "blank": true,
+              "tolerance": 0.01
+            },
+            {
+              "label": "Conversion value at 8%",
+              "label_fr": "Valeur de conversion à 8 %",
+              "formula": "25 x 4.0311",
+              "value": 100.78,
+              "unit": "$",
+              "explain_fr": "Supérieure à 100 : conversion.",
+              "blank": true,
+              "tolerance": 0.05
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A bond can be redeemed at $100 or converted into shares worth $92.61 at maturity.",
+          "scenario_fr_md": "Une obligation peut être remboursée à 100 $ ou convertie en actions valant 92,61 $ à l'échéance.",
+          "qtype": "mcq",
+          "question": "Which value goes into the final-year cash flow of the kd calculation?",
+          "question_fr": "Quelle valeur va dans le flux final du calcul de kd ?",
+          "options": [
+            "$7.39",
+            "$92.61",
+            "$100",
+            "$192.61"
+          ],
+          "options_fr": [
+            "7,39 $",
+            "92,61 $",
+            "100 $",
+            "192,61 $"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Investors take the higher: $100 cash.",
+          "explanation_fr": "Les investisseurs prennent la plus élevée : 100 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Redeemable kd = IRR of post-tax flows.",
+            "IRR = L + NPV_L / (NPV_L - NPV_H) x (H - L).",
+            "Convertible: compare redemption vs conversion value.",
+            "Use the higher figure in the last-year flow."
+          ],
+          "bullets_fr": [
+            "kd remboursable = TRI des flux après impôt.",
+            "TRI = L + VAN_L / (VAN_L - VAN_H) x (H - L).",
+            "Convertible : comparer remboursement et conversion.",
+            "Utiliser la plus élevée dans le dernier flux."
+          ],
+          "trap_fr": "Piège : la valeur de conversion se calcule sur le cours futur, pas le cours actuel."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "NPV at 5% = +4.00; NPV at 10% = -6.00. IRR in % (1 dp)?",
+              "question_fr": "VAN à 5 % = +4,00 ; VAN à 10 % = -6,00. TRI en % ?",
+              "answer": [
+                7
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "5 + 4 / 10 x 5 = 7.0%.",
+              "explanation_fr": "5 + 4 / 10 x 5 = 7,0 %."
+            },
+            {
+              "qtype": "mcq",
+              "question": "The interest used in a redeemable-debt IRR is...",
+              "question_fr": "L'intérêt utilisé dans le TRI est...",
+              "options": [
+                "zero",
+                "the nominal value",
+                "pre-tax",
+                "post-tax"
+              ],
+              "options_fr": [
+                "nul",
+                "la valeur nominale",
+                "avant impôt",
+                "après impôt"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Tax relief on interest is included.",
+              "explanation_fr": "L'économie d'impôt est incluse."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Conversion: 20 shares per bond, price in 2 years $5.50. Conversion value in $?",
+              "question_fr": "20 actions par obligation, cours dans 2 ans 5,50 $. Valeur de conversion ?",
+              "answer": [
+                110
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "20 x 5.50 = 110.",
+              "explanation_fr": "20 x 5,50 = 110."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch02-l4",
+      "title": "WACC",
+      "title_fr": "Le coût moyen pondéré du capital (CMPC)",
+      "objective_fr": "Calculer le CMPC avec les valeurs de marché et connaître ses conditions d'utilisation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "Equity is 60% of financing at a cost of 10%, debt 40% at a cost of 5%. What is the average cost in %?",
+          "question_fr": "Les fonds propres représentent 60 % à 10 %, la dette 40 % à 5 %. Coût moyen en % ?",
+          "answer": [
+            8
+          ],
+          "tolerance": 0.1,
+          "unit": "%",
+          "explanation_en": "0.6 x 10 + 0.4 x 5 = 8%.",
+          "explanation_fr": "0,6 x 10 + 0,4 x 5 = 8 %."
+        },
+        {
+          "type": "concept",
+          "title": "WACC",
+          "title_fr": "CMPC",
+          "body_md": "**WACC = [Ve ke + Vp kp + Vd kd] / (Ve + Vp + Vd)**\n\nWeights = **market values**: equity = shares x ex div price; debt = nominal x price/100.\n\nWACC is a valid project discount rate only if: the **capital structure stays constant**, the project has the **same business risk**, and it is **marginal** in size.",
+          "body_fr_md": "CMPC = [Ve ke + Vp kp + Vd kd] / (Ve + Vp + Vd). Pondérations en valeurs de marché : fonds propres = actions x cours ex div ; dette = nominal x cours/100. Taux d'actualisation valable si la structure financière reste constante, le risque d'activité est identique et le projet est marginal.",
+          "key_terms": [
+            {
+              "en": "WACC",
+              "fr": "CMPC"
+            },
+            {
+              "en": "Market value",
+              "fr": "valeur de marché"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which weights are used in the WACC?",
+          "question_fr": "Quelles pondérations dans le CMPC ?",
+          "options": [
+            "Nominal values only",
+            "Equal weights",
+            "Market values",
+            "Book values"
+          ],
+          "options_fr": [
+            "Valeurs nominales",
+            "Poids égaux",
+            "Valeurs de marché",
+            "Valeurs comptables"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Market values reflect the current cost of each source.",
+          "explanation_fr": "Les valeurs de marché reflètent le coût actuel de chaque source."
+        },
+        {
+          "type": "worked",
+          "title": "WACC: equity and debt",
+          "title_fr": "CMPC : fonds propres et dette",
+          "context_md": "Quill Co: 2.5m shares at $2.40 ex div, ke 12.875%. $1.5m nominal bonds at $95, kd 6.316%.",
+          "context_fr_md": "Quill Co : 2,5 M d'actions à 2,40 $ ex div, ke 12,875 %. 1,5 M$ d'obligations à 95, kd 6,316 %.",
+          "rows": [
+            {
+              "label": "Equity value",
+              "label_fr": "Valeur des fonds propres",
+              "formula": "2.5m x 2.40",
+              "value": 6.0,
+              "unit": "$m",
+              "explain_fr": "Nombre d'actions x cours.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Debt value",
+              "label_fr": "Valeur de la dette",
+              "formula": "1.5m x 0.95",
+              "value": 1.425,
+              "unit": "$m",
+              "explain_fr": "Nominal x cours / 100.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total value",
+              "label_fr": "Valeur totale",
+              "formula": "6.0 + 1.425",
+              "value": 7.425,
+              "unit": "$m",
+              "explain_fr": "Somme des valeurs de marché.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "WACC",
+              "label_fr": "CMPC",
+              "formula": "(6.0 x 12.875 + 1.425 x 6.316) / 7.425",
+              "value": 11.6,
+              "unit": "%",
+              "explain_fr": "Moyenne pondérée : 11,6 %.",
+              "blank": false,
+              "tolerance": 0.05
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: three sources",
+          "title_fr": "À vous : trois sources",
+          "context_md": "Equity $10m at ke 11%; preference shares $2m at kp 8%; debt $3m at kd 5%.",
+          "context_fr_md": "Fonds propres 10 M$ à 11 % ; préférence 2 M$ à 8 % ; dette 3 M$ à 5 %.",
+          "rows": [
+            {
+              "label": "Total value",
+              "label_fr": "Valeur totale",
+              "formula": "10 + 2 + 3",
+              "value": 15,
+              "unit": "$m",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Equity contribution",
+              "label_fr": "Contribution des fonds propres",
+              "formula": "10 x 11",
+              "value": 110,
+              "unit": "",
+              "explain_fr": "Valeur x coût.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Pref + debt contributions",
+              "label_fr": "Contributions préférence + dette",
+              "formula": "2 x 8 + 3 x 5",
+              "value": 31,
+              "unit": "",
+              "explain_fr": "16 + 15.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "WACC",
+              "label_fr": "CMPC",
+              "formula": "(110 + 31) / 15",
+              "value": 9.4,
+              "unit": "%",
+              "explain_fr": "9,4 %.",
+              "blank": true,
+              "tolerance": 0.05
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A firm with a WACC of 9% plans a project in a totally different industry, financed by heavy new debt.",
+          "scenario_fr_md": "Une entreprise au CMPC de 9 % prévoit un projet dans un secteur totalement différent, financé par beaucoup de dette nouvelle.",
+          "qtype": "mcq",
+          "question": "Should the 9% WACC be used?",
+          "question_fr": "Faut-il utiliser le CMPC de 9 % ?",
+          "options": [
+            "Yes, always",
+            "Yes, but only for tax",
+            "No: business risk and capital structure differ",
+            "No: WACC ignores debt"
+          ],
+          "options_fr": [
+            "Oui, toujours",
+            "Oui, pour l'impôt",
+            "Non : risque d'activité et structure financière diffèrent",
+            "Non : le CMPC ignore la dette"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The conditions for WACC use are not met.",
+          "explanation_fr": "Les conditions d'utilisation du CMPC ne sont pas remplies."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "WACC = market-value-weighted average of ke, kp, kd.",
+            "Equity value uses the ex div price.",
+            "kd is post-tax; kp has no tax effect.",
+            "Use WACC only if structure and risk stay constant."
+          ],
+          "bullets_fr": [
+            "CMPC = moyenne pondérée par les valeurs de marché.",
+            "Fonds propres : cours ex div.",
+            "kd après impôt ; kp sans effet fiscal.",
+            "CMPC seulement si structure et risque constants."
+          ],
+          "trap_fr": "Piège : pondérer avec les valeurs comptables."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Equity $8m at 12%, debt $2m at 5%. WACC in % (1 dp)?",
+              "question_fr": "Fonds propres 8 M$ à 12 %, dette 2 M$ à 5 %. CMPC en % ?",
+              "answer": [
+                10.6
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "(8 x 12 + 2 x 5) / 10 = 10.6%.",
+              "explanation_fr": "(8 x 12 + 2 x 5) / 10 = 10,6 %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "WACC can be used for any project regardless of its risk.",
+              "question_fr": "Le CMPC peut servir pour tout projet quel que soit son risque.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Only for projects with the same business risk, constant structure and marginal size.",
+              "explanation_fr": "Seulement si même risque, structure constante et projet marginal."
+            },
+            {
+              "qtype": "mcq",
+              "question": "5m shares, ex div price $3, ke 10%. Equity value used as weight?",
+              "question_fr": "5 M d'actions, cours ex div 3 $. Valeur des fonds propres ?",
+              "options": [
+                "$3m",
+                "$5m",
+                "$15m",
+                "$1.5m"
+              ],
+              "options_fr": [
+                "3 M$",
+                "5 M$",
+                "15 M$",
+                "1,5 M$"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "5m x $3 = $15m.",
+              "explanation_fr": "5 M x 3 $ = 15 M$."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

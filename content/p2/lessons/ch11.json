@@ -18,19 +18,19 @@
           "question": "A manager knows a project has a 30% chance of failing. Is this risk or uncertainty?",
           "question_fr": "Un manager sait qu'un projet a 30 % de chances d'échouer. Est-ce du risque ou de l'incertitude ?",
           "options": [
-            "Risk: probabilities are known",
             "Uncertainty: probabilities are unknown",
+            "Risk: probabilities are known",
             "Neither",
             "Both mean the same"
           ],
           "options_fr": [
-            "Risque : les probabilités sont connues",
             "Incertitude : probabilités inconnues",
+            "Risque : les probabilités sont connues",
             "Ni l'un ni l'autre",
             "Les deux sont identiques"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "If probabilities can be assigned it is risk; if not, uncertainty.",
           "explanation_fr": "Si l'on peut attribuer des probabilités, c'est du risque ; sinon, de l'incertitude."
@@ -204,19 +204,19 @@
           "question": "Which is a limitation of sensitivity analysis?",
           "question_fr": "Quelle est une limite de l'analyse de sensibilité ?",
           "options": [
-            "It changes one variable at a time",
             "It requires probabilities",
-            "It gives a decision rule",
-            "It ignores NPV"
+            "It changes one variable at a time",
+            "It ignores NPV",
+            "It gives a decision rule"
           ],
           "options_fr": [
-            "Elle ne fait varier qu'une variable à la fois",
             "Elle exige des probabilités",
-            "Elle fournit une règle de décision",
-            "Elle ignore la VAN"
+            "Elle ne fait varier qu'une variable à la fois",
+            "Elle ignore la VAN",
+            "Elle fournit une règle de décision"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Real variables move together and no probabilities are used.",
           "explanation_fr": "Les variables réelles bougent ensemble et aucune probabilité n'est utilisée."
@@ -272,19 +272,19 @@
               "question": "Which variable is the MOST critical?",
               "question_fr": "Quelle variable est la PLUS critique ?",
               "options": [
-                "Price: 4%",
-                "Volume: 11%",
                 "Variable cost: 9%",
-                "Investment: 30%"
+                "Volume: 11%",
+                "Investment: 30%",
+                "Price: 4%"
               ],
               "options_fr": [
-                "Prix : 4 %",
-                "Volume : 11 %",
                 "Coût variable : 9 %",
-                "Investissement : 30 %"
+                "Volume : 11 %",
+                "Investissement : 30 %",
+                "Prix : 4 %"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "The smallest sensitivity margin.",
               "explanation_fr": "La marge de sensibilité la plus faible."
@@ -491,14 +491,14 @@
           "options": [
             "Y",
             "X",
-            "Same",
-            "Cannot tell"
+            "Cannot tell",
+            "Same"
           ],
           "options_fr": [
             "Y",
             "X",
-            "Identiques",
-            "Impossible à dire"
+            "Impossible à dire",
+            "Identiques"
           ],
           "answer": [
             0
@@ -514,19 +514,19 @@
           "question": "Which is less risky relative to its return?",
           "question_fr": "Laquelle est la moins risquée par rapport à son rendement ?",
           "options": [
-            "Q: CV 0.15 against P: CV 0.20",
             "P: CV 0.20 against Q: CV 0.15",
+            "Q: CV 0.15 against P: CV 0.20",
             "P, because its SD is smaller",
             "They are equal"
           ],
           "options_fr": [
-            "Q : CV 0,15 contre P : CV 0,20",
             "P : CV 0,20 contre Q : CV 0,15",
+            "Q : CV 0,15 contre P : CV 0,20",
             "P, car son écart-type est plus petit",
             "Elles sont égales"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "CV(P) = 10/50 = 0.20; CV(Q) = 30/200 = 0.15. Q is less risky per $.",
           "explanation_fr": "CV(P) = 10/50 = 0,20 ; CV(Q) = 30/200 = 0,15. Q est moins risquée par $."
@@ -609,19 +609,19 @@
           "question": "A cautious manager picks the option whose WORST outcome is the best. Which criterion?",
           "question_fr": "Un manager prudent choisit l'option dont le PIRE résultat est le meilleur. Quel critère ?",
           "options": [
-            "Maximin",
-            "Maximax",
             "Minimax regret",
-            "Expected value"
+            "Expected value",
+            "Maximax",
+            "Maximin"
           ],
           "options_fr": [
-            "Maximin",
-            "Maximax",
             "Minimax des regrets",
-            "Valeur espérée"
+            "Valeur espérée",
+            "Maximax",
+            "Maximin"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "Maximin = best of the worst outcomes (pessimist, risk averse).",
           "explanation_fr": "Maximin = meilleur des pires résultats (pessimiste, averse au risque)."
@@ -788,19 +788,19 @@
           "question": "Where is regret calculated?",
           "question_fr": "Où calcule-t-on le regret ?",
           "options": [
-            "Within each state (column)",
             "Within each option (row)",
             "Only for the best option",
-            "On the EV"
+            "On the EV",
+            "Within each state (column)"
           ],
           "options_fr": [
-            "Dans chaque état (colonne)",
             "Dans chaque option (ligne)",
             "Uniquement pour la meilleure option",
-            "Sur l'EV"
+            "Sur l'EV",
+            "Dans chaque état (colonne)"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "Regret compares an option with the best option in the same state.",
           "explanation_fr": "Le regret compare une option à la meilleure option du même état."
@@ -814,15 +814,15 @@
           "question_fr": "Nova doit-elle commander l'étude ?",
           "options": [
             "No: cost exceeds the maximum value of information",
-            "Yes: information is always worth buying",
+            "Only if it is imperfect",
             "Yes: the EVPI is positive",
-            "Only if it is imperfect"
+            "Yes: information is always worth buying"
           ],
           "options_fr": [
             "Non : le coût dépasse la valeur maximale de l'information",
-            "Oui : l'information vaut toujours le coup",
+            "Seulement si elle est imparfaite",
             "Oui : l'EVPI est positive",
-            "Seulement si elle est imparfaite"
+            "Oui : l'information vaut toujours le coup"
           ],
           "answer": [
             0
@@ -866,19 +866,19 @@
               "question": "Payoffs: option X 10, 40; option Y 20, 25 (two states). Which does maximin choose?",
               "question_fr": "Gains : option X 10, 40 ; option Y 20, 25 (deux états). Quelle option le maximin choisit-il ?",
               "options": [
-                "Y",
                 "X",
                 "Tie",
-                "Neither"
+                "Neither",
+                "Y"
               ],
               "options_fr": [
-                "Y",
                 "X",
                 "Égalité",
-                "Aucune"
+                "Aucune",
+                "Y"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Worst cases: X = 10, Y = 20. Y is the best of the worst.",
               "explanation_fr": "Pires cas : X = 10, Y = 20. Y est le meilleur des pires."
@@ -888,19 +888,19 @@
               "question": "A risk-seeking manager would typically use:",
               "question_fr": "Un manager preneur de risque utiliserait typiquement :",
               "options": [
-                "Maximax",
                 "Maximin",
+                "Payback only",
                 "Minimax regret",
-                "Payback only"
+                "Maximax"
               ],
               "options_fr": [
-                "Maximax",
                 "Maximin",
+                "Le délai de récupération seul",
                 "Minimax des regrets",
-                "Le délai de récupération seul"
+                "Maximax"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Maximax picks the highest possible payoff.",
               "explanation_fr": "Le maximax retient le gain maximal possible."
@@ -922,19 +922,19 @@
           "question": "In a decision tree, which shape shows a point where the manager chooses?",
           "question_fr": "Dans un arbre de décision, quelle forme indique un point où le manager choisit ?",
           "options": [
-            "Square",
-            "Circle",
             "Triangle",
-            "Diamond"
+            "Square",
+            "Diamond",
+            "Circle"
           ],
           "options_fr": [
-            "Carré",
-            "Cercle",
             "Triangle",
-            "Losange"
+            "Carré",
+            "Losange",
+            "Cercle"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Squares = decisions; circles = chance events.",
           "explanation_fr": "Carrés = décisions ; cercles = événements aléatoires."
@@ -1155,19 +1155,19 @@
               "question": "Roll back means:",
               "question_fr": "Remonter l'arbre signifie :",
               "options": [
-                "Solve from the right-hand end to the left",
+                "Redraw the tree",
                 "Solve from left to right",
                 "Ignore probabilities",
-                "Redraw the tree"
+                "Solve from the right-hand end to the left"
               ],
               "options_fr": [
-                "Résoudre de la droite vers la gauche",
+                "Redessiner l'arbre",
                 "Résoudre de gauche à droite",
                 "Ignorer les probabilités",
-                "Redessiner l'arbre"
+                "Résoudre de la droite vers la gauche"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Start at the outcomes and work back to the first decision.",
               "explanation_fr": "On part des résultats et on remonte jusqu'à la première décision."
@@ -1202,15 +1202,15 @@
           "question_fr": "À quelle question la valeur en risque (VaR) répond-elle ?",
           "options": [
             "What loss will not be exceeded, with a given confidence, over a period?",
+            "What is the payback?",
             "What is the average profit?",
-            "What is the best case?",
-            "What is the payback?"
+            "What is the best case?"
           ],
           "options_fr": [
             "Quelle perte ne sera pas dépassée, avec un niveau de confiance donné, sur une période ?",
+            "Quel est le délai de récupération ?",
             "Quel est le profit moyen ?",
-            "Quel est le meilleur cas ?",
-            "Quel est le délai de récupération ?"
+            "Quel est le meilleur cas ?"
           ],
           "answer": [
             0
@@ -1318,14 +1318,14 @@
           "options": [
             "Stress testing",
             "Sensitivity analysis",
-            "Payback",
-            "EV"
+            "EV",
+            "Payback"
           ],
           "options_fr": [
             "Stress test",
             "Analyse de sensibilité",
-            "Délai de récupération",
-            "EV"
+            "EV",
+            "Délai de récupération"
           ],
           "answer": [
             0
@@ -1342,14 +1342,14 @@
           "question_fr": "La VaR à 95 % est-elle cohérente avec z = 1,65 ?",
           "options": [
             "No: it should be about $1.65m",
-            "Yes: 2.2 = 1.65 x 1.0",
             "Yes: VaR is always 2.2 x SD",
+            "Yes: 2.2 = 1.65 x 1.0",
             "Not enough data"
           ],
           "options_fr": [
             "Non : elle devrait être d'environ 1,65 M$",
-            "Oui : 2,2 = 1,65 x 1,0",
             "Oui : la VaR vaut toujours 2,2 x SD",
+            "Oui : 2,2 = 1,65 x 1,0",
             "Données insuffisantes"
           ],
           "answer": [
@@ -1394,19 +1394,19 @@
               "question": "A limitation of Monte Carlo simulation is:",
               "question_fr": "Une limite de la simulation de Monte Carlo est :",
               "options": [
-                "It is costly and depends on input quality",
                 "It handles only one variable",
+                "It is costly and depends on input quality",
                 "It uses no probabilities",
                 "It gives a decision rule"
               ],
               "options_fr": [
-                "Elle est coûteuse et dépend de la qualité des données",
                 "Elle ne traite qu'une variable",
+                "Elle est coûteuse et dépend de la qualité des données",
                 "Elle n'utilise pas de probabilités",
                 "Elle donne une règle de décision"
               ],
               "answer": [
-                0
+                1
               ],
               "explanation_en": "Garbage in, garbage out; and it produces a distribution, not a decision.",
               "explanation_fr": "Données médiocres, résultats médiocres ; et elle donne une distribution, pas une décision."

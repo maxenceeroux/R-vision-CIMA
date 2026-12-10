@@ -1,0 +1,607 @@
+{
+  "subject": "MCS",
+  "chapter": 8,
+  "section": "D",
+  "title": "Common mistakes and exam-day checklist",
+  "title_fr": "Erreurs courantes et checklist du jour J",
+  "lessons": [
+    {
+      "id": "mcs-ch08-l1",
+      "title": "The seven classic mistakes",
+      "title_fr": "Les sept erreurs classiques",
+      "objective_fr": "Reconnaître les erreurs les plus fréquentes et leur remède.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which is the most common reason strong candidates lose marks?",
+          "question_fr": "Quelle est la raison la plus fréquente de pertes de points chez de bons candidats ?",
+          "options": [
+            "Generic answers not linked to the case",
+            "Typing too fast",
+            "Answering in the right format",
+            "Using too many case facts"
+          ],
+          "options_fr": [
+            "Des réponses génériques non liées au cas",
+            "Taper trop vite",
+            "Répondre dans le bon format",
+            "Utiliser trop de faits du cas"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Applying to THIS case is what earns marks.",
+          "explanation_fr": "Appliquer à CE cas est ce qui rapporte."
+        },
+        {
+          "type": "concept",
+          "title": "Mistake and fix",
+          "title_fr": "Erreur et remède",
+          "body_md": "1. Generic answer -> link to case facts.\n2. No recommendation -> always conclude.\n3. Wrong format -> obey email, memo or report.\n4. Ignoring numbers -> use at least two figures per answer.\n5. Running out of time -> time-box.\n6. Unsupported claims -> give evidence.\n7. Missing the unseen twist -> read the unseen first.",
+          "body_fr_md": "1. Réponse générique -> liez aux faits du cas. 2. Pas de recommandation -> concluez toujours. 3. Mauvais format -> respectez email, note ou rapport. 4. Chiffres ignorés -> au moins deux chiffres par réponse. 5. Manque de temps -> limitez le temps. 6. Affirmations non étayées -> preuves. 7. Rebondissement inédit manqué -> lisez d'abord l'unseen.",
+          "key_terms": [
+            {
+              "en": "time-box",
+              "fr": "limiter le temps"
+            },
+            {
+              "en": "red flag",
+              "fr": "signal d'alerte"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Cut costs' with no figure and no conclusion breaks which fixes?",
+          "question_fr": "« Réduire les coûts » sans chiffre ni conclusion enfreint quels remèdes ?",
+          "options": [
+            "Time-box",
+            "None",
+            "Read the unseen first",
+            "Use figures and always conclude"
+          ],
+          "options_fr": [
+            "Limiter le temps",
+            "Aucun",
+            "Lire d'abord l'unseen",
+            "Utiliser des chiffres et toujours conclure"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "No figures and no recommendation.",
+          "explanation_fr": "Pas de chiffres et pas de recommandation."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task: 'Advise Anna on whether to bid for a 4m contract from a new customer.' Candidate X writes a page on bidding theory. Candidate Y writes: 'Bid. Contribution is about 30% of 4m = 1.2m; capacity at Dunmore is 68% used so there is room; risk is a late payer, so ask for a deposit.'\n\nWhich scores higher, and why?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâche : « Conseillez Anna sur une offre pour un contrat de 4 m avec un nouveau client. » Le candidat X écrit une page sur la théorie des offres. Le candidat Y écrit : « Répondre. La marge est d'environ 30 % de 4 m = 1,2 m ; Dunmore est utilisé à 68 %, il y a de la place ; le risque est un mauvais payeur, demander un acompte. »\n\nQui obtient le plus, et pourquoi ?",
+          "qtype": "mcq",
+          "question": "Which candidate scores higher?",
+          "question_fr": "Quel candidat obtient le plus ?",
+          "options": [
+            "X: theory shows knowledge",
+            "Y: case figures, a decision and a risk",
+            "Neither",
+            "Equal"
+          ],
+          "options_fr": [
+            "X : la théorie montre le savoir",
+            "Y : chiffres du cas, décision et risque",
+            "Aucun",
+            "Égaux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Y applies, quantifies (30% x 4m = 1.2m) and decides.",
+          "explanation_fr": "Y applique, chiffre (30 % x 4 m = 1,2 m) et décide."
+        },
+        {
+          "type": "concept",
+          "title": "Copying the pre-seen",
+          "title_fr": "Recopier le pre-seen",
+          "body_md": "Pasting pre-seen text earns no marks: the marker already has it. The pre-seen is on screen anyway.\n\nInstead **use** it: pick the two or three facts that matter, and explain what they mean. Also avoid long introductions repeating the question, and avoid defining techniques the examiner assumes you know.",
+          "body_fr_md": "Coller du texte du pre-seen ne rapporte rien : le correcteur l'a déjà ; il est de toute façon à l'écran. **Utilisez**-le : choisissez deux ou trois faits importants et expliquez leur sens. Évitez aussi les longues introductions qui répètent la consigne et les définitions de techniques que l'examinateur suppose connues."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which line uses the pre-seen well?",
+          "question_fr": "Quelle ligne utilise bien le pre-seen ?",
+          "options": [
+            "A paragraph copied from page 4",
+            "\"Dunmore's 68% utilisation means fixed costs are spread over too few units.\"",
+            "A definition of utilisation",
+            "\"As stated in the pre-seen...\" and nothing else"
+          ],
+          "options_fr": [
+            "Un paragraphe copié de la page 4",
+            "« L'utilisation de 68 % de Dunmore signifie des coûts fixes répartis sur trop peu d'unités. »",
+            "Une définition de l'utilisation",
+            "« Comme indiqué dans le pre-seen... » et rien d'autre"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Use the fact and explain it.",
+          "explanation_fr": "Utiliser le fait et l'expliquer."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Link to the case, conclude, obey the format.",
+            "Use figures and evidence.",
+            "Time-box and read the unseen first.",
+            "Never copy the pre-seen."
+          ],
+          "bullets_fr": [
+            "Liez au cas, concluez, respectez le format.",
+            "Chiffres et preuves.",
+            "Limitez le temps, lisez d'abord l'unseen.",
+            "Ne recopiez jamais le pre-seen."
+          ],
+          "trap_fr": "Piège : longue introduction qui répète la consigne."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "True or false: copy-pasting the pre-seen earns marks.",
+              "question_fr": "Vrai ou faux : copier-coller le pre-seen rapporte des points.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The marker already has it.",
+              "explanation_fr": "Le correcteur l'a déjà."
+            },
+            {
+              "qtype": "numeric",
+              "question": "How many figures should each answer use at minimum (checklist rule)?",
+              "question_fr": "Combien de chiffres minimum par réponse (règle de la liste) ?",
+              "answer": [
+                2
+              ],
+              "tolerance": 0,
+              "unit": "",
+              "explanation_en": "At least two case figures per answer.",
+              "explanation_fr": "Au moins deux chiffres du cas par réponse."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Best fix for running out of time?",
+              "question_fr": "Meilleur remède au manque de temps ?",
+              "options": [
+                "Skip the recommendation",
+                "Hope",
+                "Type faster at the end",
+                "Time-box each sub-task"
+              ],
+              "options_fr": [
+                "Sauter la recommandation",
+                "Espérer",
+                "Taper plus vite à la fin",
+                "Limiter le temps de chaque sous-tâche"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Plan time per mark.",
+              "explanation_fr": "Planifier le temps par point."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch08-l2",
+      "title": "Ethics twists and calculations",
+      "title_fr": "Rebondissements éthiques et calculs",
+      "objective_fr": "Traiter un indice éthique dans l'unseen et présenter un calcul proprement.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "The unseen email hints you should hide bad news from the board. What do you do?",
+          "question_fr": "L'email inédit laisse entendre qu'il faut cacher une mauvaise nouvelle au conseil. Que faites-vous ?",
+          "options": [
+            "Comply",
+            "Address the integrity issue explicitly and propose a transparent route",
+            "Ignore it",
+            "Reply only with numbers"
+          ],
+          "options_fr": [
+            "Obéir",
+            "Traiter explicitement le problème d'intégrité et proposer une voie transparente",
+            "L'ignorer",
+            "Répondre par des chiffres seulement"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Ethical hints must be addressed.",
+          "explanation_fr": "Les indices éthiques doivent être traités."
+        },
+        {
+          "type": "concept",
+          "title": "Respond to the twist",
+          "title_fr": "Réagir au rebondissement",
+          "body_md": "If the unseen hints at pressure, bias or confidentiality, **address it explicitly**: name the issue, the principle, and propose a route.\n\nDo it alongside the business answer, not instead of it. Keep a professional, calm tone: the aim is a workable path, not a lecture.",
+          "body_fr_md": "Si l'unseen laisse entendre pression, biais ou confidentialité, **traitez-le explicitement** : nommez le problème et le principe, puis proposez une voie. Faites-le en plus de la réponse business, pas à sa place. Ton professionnel et calme : on veut une voie praticable, pas un sermon."
+        },
+        {
+          "type": "worked",
+          "title": "The 8% cost-cut target",
+          "title_fr": "L'objectif de réduction de 8 %",
+          "context_md": "Anna asks for an 8% cost cut. Revenue is 112.0m and operating profit is 10.08m.",
+          "context_fr_md": "Anna demande 8 % de réduction des coûts. Le CA est de 112,0 m et le résultat d'exploitation de 10,08 m.",
+          "rows": [
+            {
+              "label": "Total operating costs",
+              "label_fr": "Total des coûts d'exploitation",
+              "formula": "112.0 - 10.08",
+              "value": 101.92,
+              "unit": "m",
+              "explain_fr": "CA moins résultat.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "8% cost cut",
+              "label_fr": "Réduction de 8 %",
+              "formula": "101.92 x 8%",
+              "value": 8.1536,
+              "unit": "m",
+              "explain_fr": "Environ 8,15 m.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Share of current profit",
+              "label_fr": "Part du profit actuel",
+              "formula": "8.1536 / 10.08 x 100",
+              "value": 80.89,
+              "unit": "%",
+              "explain_fr": "L'objectif équivaut à 81 % du profit actuel : très ambitieux.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. The CEO emails: 'Cut costs 8% but do not mention the supplier problem to the board.' You have the 8.15m figure.\n\nWhich reply would score most?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. La DG écrit : « Réduisez les coûts de 8 % mais ne parlez pas du problème fournisseur au conseil. » Vous avez le chiffre de 8,15 m.\n\nQuelle réponse rapporterait le plus ?",
+          "qtype": "mcq",
+          "question": "Best reply?",
+          "question_fr": "Meilleure réponse ?",
+          "options": [
+            "\"Agreed; I will cut 8% and keep quiet.\"",
+            "\"Cost cutting is a complex topic.\"",
+            "\"I refuse and will resign.\"",
+            "\"An 8% cut is 8.15m, about 81% of current profit, so we need phased options (procurement, overtime, Dunmore utilisation). I cannot omit the supplier issue from the board without breaching integrity, so I suggest we present it with a mitigation plan.\""
+          ],
+          "options_fr": [
+            "« D'accord ; je réduis de 8 % et je me tais. »",
+            "« La réduction des coûts est un sujet complexe. »",
+            "« Je refuse et je démissionne. »",
+            "« Une baisse de 8 % représente 8,15 m, soit environ 81 % du profit actuel : il faut des options étalées (achats, heures supplémentaires, utilisation de Dunmore). Je ne peux pas omettre le problème fournisseur devant le conseil sans enfreindre l'intégrité ; je propose de le présenter avec un plan d'atténuation. »"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Business answer with figures and an explicit integrity stance.",
+          "explanation_fr": "Réponse business chiffrée et position d'intégrité explicite."
+        },
+        {
+          "type": "concept",
+          "title": "Calculation hygiene",
+          "title_fr": "Hygiène du calcul",
+          "body_md": "- Show the working: the marker credits method.\n- State assumptions.\n- Round sensibly (e.g. 8.15m).\n- Give the unit.\n- Add one comment: what does the result mean?\n\nA correct figure with no comment earns Information only.",
+          "body_fr_md": "Montrez le détail : la méthode est créditée. Énoncez vos hypothèses. Arrondissez raisonnablement (ex. 8,15 m). Donnez l'unité. Ajoutez un commentaire : que signifie le résultat ? Un chiffre juste sans commentaire reste de l'Information."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which presentation of a result is best?",
+          "question_fr": "Quelle présentation d'un résultat est la meilleure ?",
+          "options": [
+            "\"See calculator.\"",
+            "\"Big saving.\"",
+            "\"225000\"",
+            "\"Saving = 0.9 x 250,000 = 225,000 a year (assumes stable volumes), roughly 0.2% of revenue.\""
+          ],
+          "options_fr": [
+            "« Voir calculatrice. »",
+            "« Grosse économie. »",
+            "« 225000 »",
+            "« Économie = 0,9 x 250 000 = 225 000 par an (volumes stables supposés), soit environ 0,2 % du CA. »"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Working, unit, assumption and comment.",
+          "explanation_fr": "Détail, unité, hypothèse et commentaire."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Address ethical hints explicitly.",
+            "Keep a business answer alongside.",
+            "Calculations: working, assumptions, rounding, unit, comment.",
+            "Be calm and practical."
+          ],
+          "bullets_fr": [
+            "Traitez explicitement les indices éthiques.",
+            "Gardez une réponse business à côté.",
+            "Calculs : détail, hypothèses, arrondi, unité, commentaire.",
+            "Restez calme et pratique."
+          ],
+          "trap_fr": "Piège : un calcul juste sans commentaire."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Costs 80m, a 5% cut. Saving (m)?",
+              "question_fr": "Coûts de 80 m, réduction de 5 %. Économie (m) ?",
+              "answer": [
+                4
+              ],
+              "tolerance": 0,
+              "unit": "m",
+              "explanation_en": "80 x 5% = 4.",
+              "explanation_fr": "80 x 5 % = 4."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: units and assumptions should be stated with calculations.",
+              "question_fr": "Vrai ou faux : unités et hypothèses doivent accompagner les calculs.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "They add clarity and marks.",
+              "explanation_fr": "Elles apportent clarté et points."
+            },
+            {
+              "qtype": "mcq",
+              "question": "The unseen hints at a conflict of interest. Best action?",
+              "question_fr": "L'unseen évoque un conflit d'intérêts. Meilleure action ?",
+              "options": [
+                "Flag it and suggest independent review",
+                "Ignore it",
+                "Hide it",
+                "Accuse someone"
+              ],
+              "options_fr": [
+                "Le signaler et suggérer une revue indépendante",
+                "L'ignorer",
+                "Le cacher",
+                "Accuser quelqu'un"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Flag calmly and propose a route.",
+              "explanation_fr": "Signaler calmement et proposer une voie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch08-l3",
+      "title": "The checklist and exam day",
+      "title_fr": "La checklist et le jour J",
+      "objective_fr": "Appliquer la checklist de six points et préparer la veille et le jour de l'examen.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "The day before the exam, the best use of time is:",
+          "question_fr": "La veille de l'examen, le meilleur usage du temps est :",
+          "options": [
+            "Review your fact sheet and answer skeletons, then sleep",
+            "Learn a whole new topic",
+            "Stay up all night",
+            "Do not prepare"
+          ],
+          "options_fr": [
+            "Revoir fiche et squelettes de réponse, puis dormir",
+            "Apprendre un nouveau thème entier",
+            "Veiller toute la nuit",
+            "Ne pas préparer"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "No new learning the day before.",
+          "explanation_fr": "Pas de nouvel apprentissage la veille."
+        },
+        {
+          "type": "concept",
+          "title": "The six-step checklist",
+          "title_fr": "La checklist en six étapes",
+          "body_md": "Per task:\n1. Read requirement and **format**.\n2. Make a **3-line plan**.\n3. **Answer first** (recommendation).\n4. Use **case data twice** at least.\n5. State a **risk or limit**.\n6. End with a **next step**.\n\nThis takes seconds once drilled and prevents most classic errors.",
+          "body_fr_md": "Par tâche : 1) lire la consigne et le **format** ; 2) **plan en 3 lignes** ; 3) **réponse d'abord** ; 4) utiliser les **données du cas au moins deux fois** ; 5) énoncer un **risque ou une limite** ; 6) finir par une **prochaine étape**. Une fois entraînée, la liste prend quelques secondes et évite la plupart des erreurs classiques."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which checklist step helps avoid generic answers?",
+          "question_fr": "Quelle étape évite les réponses génériques ?",
+          "options": [
+            "State the format",
+            "Plan in three lines",
+            "Use case data at least twice",
+            "Next step"
+          ],
+          "options_fr": [
+            "Indiquer le format",
+            "Plan en trois lignes",
+            "Utiliser les données du cas au moins deux fois",
+            "Prochaine étape"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Case data ties the answer to the company.",
+          "explanation_fr": "Les données du cas lient la réponse à l'entreprise."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Exam day: login is at 8:30, the scratch pad is open and your first task is in front of you. You feel panicky.\n\nWhich action is most useful?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Jour J : connexion à 8 h 30, le brouillon est ouvert et la première tâche s'affiche. Vous paniquez.\n\nQuelle action est la plus utile ?",
+          "qtype": "mcq",
+          "question": "Best action?",
+          "question_fr": "Meilleure action ?",
+          "options": [
+            "Reread the whole pre-seen",
+            "Close your eyes for five minutes",
+            "Rush into typing",
+            "Breathe, read the requirement and format, then write a 3-line plan"
+          ],
+          "options_fr": [
+            "Relire tout le pre-seen",
+            "Fermer les yeux cinq minutes",
+            "Se précipiter pour taper",
+            "Respirer, lire la consigne et le format, puis écrire un plan en 3 lignes"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A routine calms nerves and gets you moving.",
+          "explanation_fr": "Une routine calme les nerfs et fait avancer."
+        },
+        {
+          "type": "concept",
+          "title": "Day-of routine",
+          "title_fr": "Routine du jour J",
+          "body_md": "- Bring ID, check the login and take the tutorial.\n- Test the scratch pad.\n- Drink water; breathe.\n- Do not edit earlier tasks mentally: they are locked.\n- Between tasks, reset: new task, new facts.\n\nA calm, repeatable routine beats last-minute cramming.",
+          "body_fr_md": "Apportez une pièce d'identité, vérifiez la connexion, faites le tutoriel. Testez le brouillon. Buvez de l'eau, respirez. Ne ressassez pas les tâches précédentes : elles sont verrouillées. Entre deux tâches, réinitialisez : nouvelle tâche, nouveaux faits. Une routine calme vaut mieux que le bachotage de dernière minute."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task 1 went badly: you forgot to recommend. Task 2 starts now with 60 minutes.\n\nWhat should you do?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. La tâche 1 s'est mal passée : vous avez oublié de recommander. La tâche 2 commence, 60 minutes.\n\nQue faire ?",
+          "qtype": "mcq",
+          "question": "Best response?",
+          "question_fr": "Meilleure réponse ?",
+          "options": [
+            "Move on, apply the checklist, and make sure task 2 ends with a recommendation",
+            "Give up",
+            "Ask to reopen task 1",
+            "Mention task 1 in task 2"
+          ],
+          "options_fr": [
+            "Avancer, appliquer la checklist et finir la tâche 2 par une recommandation",
+            "Abandonner",
+            "Demander de rouvrir la tâche 1",
+            "Évoquer la tâche 1 dans la tâche 2"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Locked tasks cannot be edited; focus forward.",
+          "explanation_fr": "Les tâches verrouillées ne se modifient pas ; regardez devant."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Checklist: format, plan, answer first, data x2, risk, next step.",
+            "Day before: no new learning; review skeletons; sleep.",
+            "Day of: ID, login, tutorial, scratch pad, water.",
+            "Focus on the current task only."
+          ],
+          "bullets_fr": [
+            "Checklist : format, plan, réponse d'abord, données x2, risque, suite.",
+            "La veille : pas de nouveau thème ; squelettes ; sommeil.",
+            "Jour J : pièce d'identité, connexion, tutoriel, brouillon, eau.",
+            "Concentrez-vous sur la tâche en cours."
+          ],
+          "trap_fr": "Piège : paniquer et vouloir corriger une tâche passée."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "The first step of the checklist is:",
+              "question_fr": "La première étape de la checklist est :",
+              "options": [
+                "Calculate",
+                "Read the requirement and format",
+                "Reread the pre-seen",
+                "Type the answer"
+              ],
+              "options_fr": [
+                "Calculer",
+                "Lire la consigne et le format",
+                "Relire le pre-seen",
+                "Taper la réponse"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Always the requirement first.",
+              "explanation_fr": "Toujours la consigne d'abord."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: learning new topics the night before is recommended.",
+              "question_fr": "Vrai ou faux : apprendre de nouveaux thèmes la veille est recommandé.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Review, then rest.",
+              "explanation_fr": "Réviser puis se reposer."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Checklist rule: how many lines for the quick plan?",
+              "question_fr": "Règle de la checklist : combien de lignes pour le plan rapide ?",
+              "answer": [
+                3
+              ],
+              "tolerance": 0,
+              "unit": "lines",
+              "explanation_en": "A 3-line plan.",
+              "explanation_fr": "Un plan en 3 lignes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

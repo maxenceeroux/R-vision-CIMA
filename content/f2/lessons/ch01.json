@@ -1,0 +1,996 @@
+{
+  "subject": "F2",
+  "chapter": 1,
+  "section": "A",
+  "title": "Long-term finance",
+  "title_fr": "Le financement long terme",
+  "lessons": [
+    {
+      "id": "f2-ch01-l1",
+      "title": "Shares, preference shares and capital markets",
+      "title_fr": "Actions, actions de préférence et marchés de capitaux",
+      "objective_fr": "Distinguer actions ordinaires et de préférence, et les rôles primaire/secondaire d'un marché de capitaux.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company goes into liquidation. Who is paid LAST?",
+          "question_fr": "Une société est liquidée. Qui est payé EN DERNIER ?",
+          "options": [
+            "Unsecured trade creditors",
+            "Preference shareholders",
+            "Secured lenders",
+            "Ordinary shareholders"
+          ],
+          "options_fr": [
+            "Fournisseurs non garantis",
+            "Actionnaires de préférence",
+            "Prêteurs garantis",
+            "Actionnaires ordinaires"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Ordinary shareholders are the residual owners: they receive what is left after all creditors and preference shareholders.",
+          "explanation_fr": "Les actionnaires ordinaires sont les propriétaires résiduels : ils reçoivent le solde après tous les créanciers et les actionnaires de préférence."
+        },
+        {
+          "type": "concept",
+          "title": "Ordinary vs preference shares",
+          "title_fr": "Actions ordinaires vs actions de préférence",
+          "body_md": "**Ordinary shares**: vote, dividend at the board's discretion, last in line on liquidation, highest risk and return.\n\n**Preference shares**: fixed dividend, normally no vote, paid before ordinary shareholders but after all creditors.\n\nTypes: redeemable, irredeemable, **cumulative** (missed dividends carried forward), **participating**, convertible.\n\nPreference dividends are paid from post-tax profit: **no tax relief**.",
+          "body_fr_md": "Ordinaires : droit de vote, dividende discrétionnaire, derniers servis en cas de liquidation, risque et rendement les plus élevés. Préférence : dividende fixe, en général sans vote, payées avant les ordinaires mais après tous les créanciers. Types : remboursables, irremboursables, cumulatives (dividendes manqués reportés), participantes, convertibles. Dividendes payés sur le résultat après impôt : aucune économie d'impôt.",
+          "key_terms": [
+            {
+              "en": "Cumulative",
+              "fr": "cumulative"
+            },
+            {
+              "en": "Residual owner",
+              "fr": "propriétaire résiduel"
+            }
+          ],
+          "analogy_fr": "Les ordinaires montent dans le train en dernier : ils reçoivent les places restantes, mais profitent seuls de la belle vue si le train va loin."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which statement about preference dividends is correct?",
+          "question_fr": "Quelle affirmation sur les dividendes de préférence est correcte ?",
+          "options": [
+            "They are always discretionary",
+            "They rank after ordinary dividends",
+            "They are paid from post-tax profit",
+            "They reduce the tax charge like interest"
+          ],
+          "options_fr": [
+            "Ils sont toujours discrétionnaires",
+            "Ils passent après les dividendes ordinaires",
+            "Ils sont payés sur le résultat après impôt",
+            "Ils réduisent l'impôt comme les intérêts"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Dividends are an appropriation of profit after tax, so no tax shield. They rank before ordinary dividends.",
+          "explanation_fr": "Les dividendes sont une distribution du résultat après impôt : pas de bouclier fiscal. Ils passent avant les dividendes ordinaires."
+        },
+        {
+          "type": "concept",
+          "title": "Capital markets: two functions",
+          "title_fr": "Marchés de capitaux : deux fonctions",
+          "body_md": "**Primary function**: raise new finance for companies (new issues of shares and bonds).\n\n**Secondary function**: let investors trade existing securities. A liquid secondary market makes investors more willing to buy new issues, and gives shares a market price.\n\nA stock market **listing** brings marketability, a market valuation and profile, but also cost, more regulation and possible loss of control.",
+          "body_fr_md": "Fonction primaire : lever des fonds neufs (émissions d'actions et d'obligations). Fonction secondaire : permettre aux investisseurs d'échanger des titres existants. Un marché secondaire liquide encourage la souscription aux émissions et donne un prix aux actions. La cotation apporte négociabilité, valorisation et notoriété, mais aussi coûts, réglementation et risque de perte de contrôle.",
+          "key_terms": [
+            {
+              "en": "Primary market",
+              "fr": "marché primaire"
+            },
+            {
+              "en": "Secondary market",
+              "fr": "marché secondaire"
+            },
+            {
+              "en": "Listing",
+              "fr": "cotation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Shares in an already listed company are sold from one investor to another. Which function of the capital market is this?",
+          "question_fr": "Des actions d'une société cotée sont vendues d'un investisseur à un autre. De quelle fonction s'agit-il ?",
+          "options": [
+            "Secondary: trading existing securities",
+            "Primary: raising new finance",
+            "Underwriting",
+            "Tender offer"
+          ],
+          "options_fr": [
+            "Secondaire : échange de titres existants",
+            "Primaire : lever des fonds",
+            "Garantie de placement",
+            "Offre à prix minimum"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "No cash reaches the company: ownership is merely transferred. That is the secondary function.",
+          "explanation_fr": "Aucune trésorerie n'arrive à la société : seule la propriété change. C'est la fonction secondaire."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You advise Lumen Foods, a family-owned firm thinking of a stock market listing. The owners want more funds and liquidity, but fear losing control and the costs of extra reporting.",
+          "scenario_fr_md": "Vous conseillez Lumen Foods, une entreprise familiale qui envisage une cotation. Les propriétaires veulent plus de fonds et de liquidité, mais craignent de perdre le contrôle et le coût du reporting supplémentaire.",
+          "qtype": "mcq",
+          "question": "Which TWO-sided conclusion is most accurate?",
+          "question_fr": "Quelle conclusion nuancée est la plus juste ?",
+          "options": [
+            "Listing has only advantages",
+            "Listing removes the need for any dividends",
+            "Listing gives marketability and a valuation but adds cost, regulation and dilution of control",
+            "Listing is only possible for loss-making firms"
+          ],
+          "options_fr": [
+            "La cotation n'a que des avantages",
+            "La cotation supprime les dividendes",
+            "La cotation apporte négociabilité et valorisation mais ajoute coûts, réglementation et dilution du contrôle",
+            "La cotation est réservée aux sociétés déficitaires"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Both benefits and drawbacks must be weighed.",
+          "explanation_fr": "Il faut peser avantages et inconvénients."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Ordinary shares: vote, residual claim, last paid.",
+            "Preference: fixed dividend, ranks before ordinary, after creditors, no tax relief.",
+            "Primary market = new money; secondary = trading existing securities.",
+            "Listing: marketability and valuation vs cost, regulation, dilution."
+          ],
+          "bullets_fr": [
+            "Ordinaires : vote, créance résiduelle, derniers payés.",
+            "Préférence : dividende fixe, avant les ordinaires, après les créanciers, sans économie d'impôt.",
+            "Primaire = argent frais ; secondaire = échange de titres existants.",
+            "Cotation : négociabilité et valorisation contre coûts, réglementation, dilution."
+          ],
+          "trap_fr": "Piège : un dividende de préférence n'est jamais déductible, contrairement aux intérêts."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "Redeemable preference shares carry the same risk as ordinary shares.",
+              "question_fr": "Les actions de préférence remboursables ont le même risque que les ordinaires.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They rank ahead of ordinary shares and have a fixed return, so risk is lower.",
+              "explanation_fr": "Elles passent avant les ordinaires avec un rendement fixe : risque moindre."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Cumulative preference shares mean that...",
+              "question_fr": "Des actions de préférence cumulatives signifient que...",
+              "options": [
+                "dividends missed are carried forward",
+                "they can be converted",
+                "dividends are tax deductible",
+                "they vote at meetings"
+              ],
+              "options_fr": [
+                "les dividendes manqués sont reportés",
+                "elles sont convertibles",
+                "les dividendes sont déductibles",
+                "elles votent aux assemblées"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Arrears accumulate and must be paid before any ordinary dividend.",
+              "explanation_fr": "Les arriérés s'accumulent et doivent être payés avant tout dividende ordinaire."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is a benefit of an equity listing?",
+              "question_fr": "Quel est un avantage de la cotation ?",
+              "options": [
+                "Lower regulatory burden",
+                "No dilution of control",
+                "No issue costs",
+                "An independent market valuation"
+              ],
+              "options_fr": [
+                "Moins de contraintes réglementaires",
+                "Aucune dilution",
+                "Aucun frais d'émission",
+                "Une valorisation de marché indépendante"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Listing creates a market price and marketability of shares.",
+              "explanation_fr": "La cotation crée un prix de marché et rend les actions négociables."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch01-l2",
+      "title": "Rights issues and TERP",
+      "title_fr": "Augmentations de capital avec droits et TERP",
+      "objective_fr": "Calculer le TERP, le nombre d'actions nouvelles et la valeur d'un droit.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A shareholder holds 1,000 shares worth $6.00 each and buys 250 new shares at $4.80. What is the average value per share of her 1,250 shares, in $ (2 dp), if her total wealth is the old holding plus the cash paid?",
+          "question_fr": "Une actionnaire détient 1 000 actions à 6,00 $ et achète 250 actions nouvelles à 4,80 $. Quelle est la valeur moyenne par action de ses 1 250 actions (en $, 2 déc.), si sa richesse = ancienne valeur + espèces versées ?",
+          "answer": [
+            5.76
+          ],
+          "tolerance": 0.01,
+          "unit": "$",
+          "explanation_en": "Value before 1,000 x 6.00 = 6,000, plus cash paid 250 x 4.80 = 1,200, gives 7,200 across 1,250 shares = $5.76 each. That is the TERP idea.",
+          "explanation_fr": "Avant : 6 000 ; plus 1 200 versés : 7 200 pour 1 250 actions = 5,76 $ chacune : c'est l'idée du TERP."
+        },
+        {
+          "type": "concept",
+          "title": "Rights issue mechanics",
+          "title_fr": "Mécanique d'une augmentation avec droits",
+          "body_md": "Existing shareholders get **pre-emption rights** to buy new shares at a **discount**, in proportion to their holding (e.g. 1 for 4).\n\nNew shares = existing shares / N.\nCash raised = new shares x issue price.\n\nShareholders can take up the rights, **sell** them, or let them lapse (and lose value). No wealth is lost if they act correctly.",
+          "body_fr_md": "Les actionnaires existants ont un droit préférentiel de souscription à prix décoté, proportionnel à leur détention (ex. 1 pour 4). Actions nouvelles = actions existantes / N. Fonds levés = actions nouvelles x prix d'émission. Ils peuvent souscrire, vendre leurs droits ou les laisser expirer (et perdre de la valeur).",
+          "key_terms": [
+            {
+              "en": "Pre-emption right",
+              "fr": "droit préférentiel"
+            },
+            {
+              "en": "Cum rights",
+              "fr": "coupon attaché"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A company has 8,000,000 shares and makes a 1 for 4 rights issue at $4.80. How much cash is raised, in $?",
+          "question_fr": "Une société a 8 000 000 d'actions et émet 1 pour 4 à 4,80 $. Quels fonds sont levés (en $) ?",
+          "answer": [
+            9600000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "New shares = 8,000,000 / 4 = 2,000,000; cash = 2,000,000 x 4.80 = $9,600,000.",
+          "explanation_fr": "Actions nouvelles = 2 000 000 ; fonds = 2 000 000 x 4,80 = 9 600 000 $."
+        },
+        {
+          "type": "concept",
+          "title": "The theoretical ex-rights price",
+          "title_fr": "Le cours théorique ex-droit",
+          "body_md": "**TERP = [(N x cum rights price) + issue price] / (N + 1)**\n\nN = old shares needed per new share. It is a **weighted** average, not a simple average of two prices.\n\nValue of a right per **existing** share = (TERP - issue price) / N.",
+          "body_fr_md": "TERP = [(N x cours coupon attaché) + prix d'émission] / (N + 1), N = anciennes actions par action nouvelle. Moyenne pondérée, pas moyenne simple des deux prix. Valeur du droit par action existante = (TERP - prix d'émission) / N.",
+          "key_terms": [
+            {
+              "en": "TERP",
+              "fr": "cours théorique ex-droit"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "TERP and rights",
+          "title_fr": "TERP et droits",
+          "context_md": "Shares trade at $6.00 cum rights. The company makes a 1 for 4 rights issue at $4.80, with 8,000,000 shares in issue.",
+          "context_fr_md": "Cours 6,00 $ coupon attaché. Émission 1 pour 4 à 4,80 $, 8 000 000 d'actions en circulation.",
+          "rows": [
+            {
+              "label": "Weighted value of old shares",
+              "label_fr": "Valeur des anciennes actions",
+              "formula": "4 x 6.00",
+              "value": 24.0,
+              "unit": "$",
+              "explain_fr": "Quatre actions existantes au cours coupon attaché.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Add one new share",
+              "label_fr": "Ajouter une action nouvelle",
+              "formula": "24.00 + 4.80",
+              "value": 28.8,
+              "unit": "$",
+              "explain_fr": "On ajoute le prix payé pour l'action nouvelle.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "TERP",
+              "label_fr": "TERP",
+              "formula": "28.80 / 5",
+              "value": 5.76,
+              "unit": "$",
+              "explain_fr": "Divisé par 5 actions au total (N + 1).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Value of a right per existing share",
+              "label_fr": "Valeur du droit par action existante",
+              "formula": "(5.76 - 4.80) / 4",
+              "value": 0.24,
+              "unit": "$",
+              "explain_fr": "Gain par action nouvelle divisé par N.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: 1 for 3",
+          "title_fr": "À vous : 1 pour 3",
+          "context_md": "Shares trade at $2.40 cum rights. 1 for 3 rights issue at $1.80. A shareholder holds 3,000 shares.",
+          "context_fr_md": "Cours 2,40 $. Émission 1 pour 3 à 1,80 $. Un actionnaire détient 3 000 actions.",
+          "rows": [
+            {
+              "label": "Weighted value of old shares",
+              "label_fr": "Valeur des anciennes",
+              "formula": "3 x 2.40",
+              "value": 7.2,
+              "unit": "$",
+              "explain_fr": "Trois actions existantes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total with new share",
+              "label_fr": "Total avec l'action nouvelle",
+              "formula": "7.20 + 1.80",
+              "value": 9.0,
+              "unit": "$",
+              "explain_fr": "Ajouter le prix d'émission.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "TERP",
+              "label_fr": "TERP",
+              "formula": "9.00 / 4",
+              "value": 2.25,
+              "unit": "$",
+              "explain_fr": "Divisé par 4 actions.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "New shares taken up",
+              "label_fr": "Actions nouvelles souscrites",
+              "formula": "3,000 / 3",
+              "value": 1000,
+              "unit": "shares",
+              "explain_fr": "Une nouvelle pour trois anciennes.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Cash paid",
+              "label_fr": "Espèces versées",
+              "formula": "1,000 x 1.80",
+              "value": 1800,
+              "unit": "$",
+              "explain_fr": "Actions nouvelles x prix d'émission.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Holding value after the issue",
+              "label_fr": "Valeur après l'émission",
+              "formula": "4,000 x 2.25",
+              "value": 9000,
+              "unit": "$",
+              "explain_fr": "7 200 de valeur initiale + 1 800 versés : aucune perte de richesse.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the finance manager of Tolan plc (shares $2.40 cum rights). A director says: 'The rights issue price is below market, so existing shareholders lose out.'",
+          "scenario_fr_md": "Vous êtes responsable financier de Tolan plc (cours 2,40 $ coupon attaché). Un administrateur dit : « Le prix d'émission est inférieur au marché : les actionnaires existants perdent. »",
+          "qtype": "mcq",
+          "question": "What is the best reply?",
+          "question_fr": "Quelle est la meilleure réponse ?",
+          "options": [
+            "The discount increases wealth for new investors only",
+            "He is right: wealth falls whenever the price is below market",
+            "No loss if they take up or sell the rights: the price falls to TERP but they gain on the new shares",
+            "Shareholders should always let rights lapse"
+          ],
+          "options_fr": [
+            "La décote ne profite qu'aux nouveaux",
+            "Il a raison : la richesse baisse",
+            "Pas de perte s'ils souscrivent ou vendent les droits : le cours tombe au TERP mais ils gagnent sur les actions nouvelles",
+            "Il faut laisser les droits expirer"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The discount is compensated: the share price falls to TERP and the right has value.",
+          "explanation_fr": "La décote est compensée : le cours tombe au TERP et le droit a une valeur."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "TERP = [(N x cum price) + issue price] / (N + 1).",
+            "New shares = old shares / N; cash = new shares x issue price.",
+            "Value of a right per existing share = (TERP - issue price) / N.",
+            "Taking up or selling rights leaves shareholder wealth unchanged."
+          ],
+          "bullets_fr": [
+            "TERP = [(N x cours coupon attaché) + prix d'émission] / (N + 1).",
+            "Actions nouvelles = anciennes / N ; fonds = nouvelles x prix.",
+            "Valeur du droit par action = (TERP - prix d'émission) / N.",
+            "Souscrire ou vendre les droits ne change pas la richesse."
+          ],
+          "trap_fr": "Piège : le TERP est une moyenne pondérée par le nombre d'actions, pas une moyenne simple."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Shares are $3.60 cum rights; 1 for 5 rights issue at $3.00. TERP in $ (2 dp)?",
+              "question_fr": "Cours 3,60 $ ; émission 1 pour 5 à 3,00 $. TERP en $ (2 déc.) ?",
+              "answer": [
+                3.5
+              ],
+              "tolerance": 0.01,
+              "unit": "$",
+              "explanation_en": "(5 x 3.60 + 3.00) / 6 = 21.00 / 6 = 3.50.",
+              "explanation_fr": "(5 x 3,60 + 3,00) / 6 = 21,00 / 6 = 3,50."
+            },
+            {
+              "qtype": "numeric",
+              "question": "A company with 6,000,000 shares makes a 1 for 3 rights issue at $2.50. Cash raised in $?",
+              "question_fr": "Une société de 6 000 000 d'actions émet 1 pour 3 à 2,50 $. Fonds levés en $ ?",
+              "answer": [
+                5000000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "New shares 2,000,000 x 2.50 = $5,000,000.",
+              "explanation_fr": "Actions nouvelles 2 000 000 x 2,50 = 5 000 000 $."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A shareholder does not want to buy more shares. Best action?",
+              "question_fr": "Un actionnaire ne veut pas acheter d'actions. Meilleure action ?",
+              "options": [
+                "Sell the rights",
+                "Let the rights lapse",
+                "Wait for the TERP to rise",
+                "Buy more shares"
+              ],
+              "options_fr": [
+                "Vendre les droits",
+                "Laisser expirer",
+                "Attendre",
+                "Acheter plus"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Selling the rights realises their value and protects wealth.",
+              "explanation_fr": "Vendre les droits en réalise la valeur et protège la richesse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch01-l3",
+      "title": "Issue methods and tender offers",
+      "title_fr": "Modes d'émission et offres à prix minimum",
+      "objective_fr": "Choisir entre IPO, placement et droits, et fixer le prix d'une offre à prix minimum.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company needs $9m. Investors bid for shares at different prices. Which single price would you set so that ALL successful bidders pay the same?",
+          "question_fr": "Une société a besoin de 9 M$. Les investisseurs enchérissent à différents prix. Quel type de prix unique fait payer le même prix à tous ?",
+          "options": [
+            "The lowest nominal value",
+            "The highest bid",
+            "The cum rights price",
+            "A strike price"
+          ],
+          "options_fr": [
+            "La valeur nominale",
+            "L'enchère la plus haute",
+            "Le cours coupon attaché",
+            "Un prix de référence unique (strike)"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "In a tender offer one strike price applies to all successful bidders.",
+          "explanation_fr": "Dans une offre à prix minimum, un seul prix s'applique à tous les souscripteurs retenus."
+        },
+        {
+          "type": "concept",
+          "title": "Ways to issue shares",
+          "title_fr": "Modes d'émission",
+          "body_md": "**IPO** (initial public offering): first listing, at a fixed price or by tender offer.\n**Placing**: shares sold to a few institutions: cheap and fast.\n**Rights issue**: to existing shareholders, preserves control, discount to market.\n\nUnderwriters guarantee the cash for a fee: they can work on **debt as well as equity** issues.",
+          "body_fr_md": "IPO : première cotation, prix fixe ou offre à prix minimum. Placement : quelques institutionnels, rapide et peu coûteux. Droits : actionnaires existants, contrôle préservé, décote. Les garants (underwriters) garantissent les fonds contre commission, pour des émissions d'actions comme de dettes.",
+          "key_terms": [
+            {
+              "en": "Placing",
+              "fr": "placement privé"
+            },
+            {
+              "en": "Underwriter",
+              "fr": "garant de placement"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which method is usually cheapest and fastest for a small raise?",
+          "question_fr": "Quelle méthode est en général la moins chère et la plus rapide pour une petite levée ?",
+          "options": [
+            "Placing",
+            "Rights issue",
+            "Bonus issue",
+            "IPO by prospectus"
+          ],
+          "options_fr": [
+            "Placement",
+            "Droits préférentiels",
+            "Attribution gratuite",
+            "IPO avec prospectus"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A placing avoids a full prospectus and works with a few institutions.",
+          "explanation_fr": "Un placement évite un prospectus complet et passe par peu d'institutions."
+        },
+        {
+          "type": "concept",
+          "title": "Setting a tender strike price",
+          "title_fr": "Fixer le prix d'une offre à prix minimum",
+          "body_md": "Investors bid quantities at different prices. Rank bids from the **highest price** down and accumulate shares.\n\nAt each price: cumulative shares x price = cash raised if that is the strike.\n\nChoose the **highest price where cash raised >= required funds**. A lower price brings in more shares, but at less per share.",
+          "body_fr_md": "Les investisseurs enchérissent des quantités à divers prix. On classe de la plus haute enchère à la plus basse et on cumule les actions. À chaque prix : actions cumulées x prix = fonds levés. On retient le prix le plus haut pour lequel fonds levés >= fonds requis.",
+          "key_terms": [
+            {
+              "en": "Strike price",
+              "fr": "prix d'exercice / prix de référence"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Setting the strike price",
+          "title_fr": "Fixer le prix de référence",
+          "context_md": "Hale Co needs $9m. Bids: 2.0m shares at $3.00; 1.5m at $2.60; 2.0m at $2.20; 2.5m at $1.80.",
+          "context_fr_md": "Hale Co a besoin de 9 M$. Offres : 2,0 M d'actions à 3,00 $ ; 1,5 M à 2,60 $ ; 2,0 M à 2,20 $ ; 2,5 M à 1,80 $.",
+          "rows": [
+            {
+              "label": "Cash at $3.00",
+              "label_fr": "Fonds à 3,00 $",
+              "formula": "2.0m x 3.00",
+              "value": 6.0,
+              "unit": "$m",
+              "explain_fr": "Seule la première offre est retenue.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cash at $2.60",
+              "label_fr": "Fonds à 2,60 $",
+              "formula": "3.5m x 2.60",
+              "value": 9.1,
+              "unit": "$m",
+              "explain_fr": "Toutes les offres >= 2,60 $ : 2,0 + 1,5 = 3,5 M d'actions. 9,1 >= 9 : suffisant.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Strike price",
+              "label_fr": "Prix retenu",
+              "formula": "highest price with cash >= 9m",
+              "value": 2.6,
+              "unit": "$",
+              "explain_fr": "2,60 $ est le plus haut prix qui lève au moins 9 M$.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: another tender",
+          "title_fr": "À vous : une autre offre",
+          "context_md": "Brey Co needs $10m. Bids: 3.0m shares at $2.50; 2.0m at $2.10; 2.5m at $1.80; 3.0m at $1.50.",
+          "context_fr_md": "Brey Co a besoin de 10 M$. Offres : 3,0 M à 2,50 $ ; 2,0 M à 2,10 $ ; 2,5 M à 1,80 $ ; 3,0 M à 1,50 $.",
+          "rows": [
+            {
+              "label": "Cash at $2.50",
+              "label_fr": "Fonds à 2,50 $",
+              "formula": "3.0m x 2.50",
+              "value": 7.5,
+              "unit": "$m",
+              "explain_fr": "3,0 M d'actions seulement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cash at $2.10",
+              "label_fr": "Fonds à 2,10 $",
+              "formula": "5.0m x 2.10",
+              "value": 10.5,
+              "unit": "$m",
+              "explain_fr": "3,0 + 2,0 = 5,0 M d'actions ; 10,5 >= 10.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Strike price",
+              "label_fr": "Prix retenu",
+              "formula": "highest price with cash >= 10m",
+              "value": 2.1,
+              "unit": "$",
+              "explain_fr": "Le plus haut prix qui atteint 10 M$.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Shares sold",
+              "label_fr": "Actions vendues",
+              "formula": "3.0m + 2.0m",
+              "value": 5.0,
+              "unit": "m shares",
+              "explain_fr": "Toutes les offres à 2,10 $ ou plus, au prix unique de 2,10 $.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Hale Co's finance director proposes setting the strike at the highest bid, $3.00, 'to maximise the price'.",
+          "scenario_fr_md": "Le directeur financier de Hale Co propose le prix le plus élevé, 3,00 $, « pour maximiser le prix ».",
+          "qtype": "mcq",
+          "question": "What is the problem?",
+          "question_fr": "Quel est le problème ?",
+          "options": [
+            "It lowers the TERP",
+            "Only 2.0m shares sell for $6m, short of the $9m required",
+            "It breaks the covenants",
+            "None: highest price is always best"
+          ],
+          "options_fr": [
+            "Cela baisse le TERP",
+            "Seules 2,0 M d'actions se vendent pour 6 M$, sous les 9 M$ requis",
+            "Cela viole les covenants",
+            "Aucun : le plus haut prix est toujours le meilleur"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The strike must raise the required funds: take the highest price that still does.",
+          "explanation_fr": "Le prix doit lever les fonds requis : le plus haut prix qui y parvient."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "IPO, placing, rights issue: different cost, speed and control effects.",
+            "Underwriters can cover debt as well as equity issues.",
+            "Tender: accumulate shares from the highest bid down.",
+            "Strike = highest price where cumulative shares x price >= funds needed."
+          ],
+          "bullets_fr": [
+            "IPO, placement, droits : coût, rapidité et contrôle différents.",
+            "Les garants couvrent aussi les dettes.",
+            "Offre à prix minimum : cumuler les actions à partir de l'offre la plus haute.",
+            "Prix = plus haut prix où actions cumulées x prix >= fonds requis."
+          ],
+          "trap_fr": "Piège : ne prenez pas simplement la plus haute offre ; vérifiez les fonds levés."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Cumulative 4.0m shares at $2.50. Cash raised in $m?",
+              "question_fr": "4,0 M d'actions cumulées à 2,50 $. Fonds levés en M$ ?",
+              "answer": [
+                10
+              ],
+              "tolerance": 0,
+              "unit": "$m",
+              "explanation_en": "4.0 x 2.50 = 10.0.",
+              "explanation_fr": "4,0 x 2,50 = 10,0."
+            },
+            {
+              "qtype": "mcq",
+              "question": "In a tender offer, successful bidders pay...",
+              "question_fr": "Dans une offre à prix minimum, les souscripteurs retenus paient...",
+              "options": [
+                "the single strike price",
+                "their own bid",
+                "the cum rights price",
+                "the nominal value"
+              ],
+              "options_fr": [
+                "le prix unique retenu",
+                "leur propre offre",
+                "le cours coupon attaché",
+                "la valeur nominale"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "All pay the strike price.",
+              "explanation_fr": "Tous paient le prix retenu."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A placing is made to existing shareholders in proportion to their holdings.",
+              "question_fr": "Un placement s'adresse aux actionnaires existants au prorata.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "That describes a rights issue; a placing targets selected institutions.",
+              "explanation_fr": "C'est une émission avec droits ; un placement vise des institutions choisies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch01-l4",
+      "title": "Debt, security and other sources",
+      "title_fr": "Dette, sûretés et autres sources",
+      "objective_fr": "Comparer dette et capitaux propres, sûretés fixes/flottantes, covenants et sources alternatives.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Why do companies like debt finance compared with equity?",
+          "question_fr": "Pourquoi les entreprises aiment-elles la dette par rapport aux capitaux propres ?",
+          "options": [
+            "Interest is tax deductible",
+            "It never has to be repaid",
+            "It carries votes",
+            "It has no risk"
+          ],
+          "options_fr": [
+            "Les intérêts sont déductibles",
+            "Elle n'est jamais remboursée",
+            "Elle donne un droit de vote",
+            "Elle est sans risque"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Interest is a deductible expense, but it is a compulsory payment.",
+          "explanation_fr": "Les intérêts sont déductibles, mais leur paiement est obligatoire."
+        },
+        {
+          "type": "concept",
+          "title": "Security and covenants",
+          "title_fr": "Sûretés et covenants",
+          "body_md": "**Fixed charge**: on a specific asset (e.g. a building); the asset cannot be sold without lender consent; ranks first.\n**Floating charge**: on a pool of changing assets (inventory, receivables); becomes fixed on default.\n\n**Covenants** are loan conditions: limits on dividends, gearing, interest cover or extra borrowing. Breach can make the debt repayable immediately.",
+          "body_fr_md": "Sûreté fixe : sur un actif précis, ne peut être vendu sans accord du prêteur, passe en premier. Sûreté flottante : sur un ensemble d'actifs changeants (stocks, créances), se fixe en cas de défaut. Covenants : conditions du prêt (limites sur dividendes, endettement, couverture des intérêts). En cas de violation, la dette peut devenir exigible.",
+          "key_terms": [
+            {
+              "en": "Fixed charge",
+              "fr": "sûreté fixe"
+            },
+            {
+              "en": "Covenant",
+              "fr": "clause restrictive"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A loan secured on the company's changing inventory and receivables is secured by...",
+          "question_fr": "Un prêt garanti par les stocks et créances changeants est garanti par...",
+          "options": [
+            "a warrant",
+            "a covenant",
+            "a fixed charge",
+            "a floating charge"
+          ],
+          "options_fr": [
+            "un bon de souscription",
+            "un covenant",
+            "une sûreté fixe",
+            "une sûreté flottante"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A floating charge covers a changing pool of assets.",
+          "explanation_fr": "Une sûreté flottante couvre un ensemble d'actifs changeants."
+        },
+        {
+          "type": "concept",
+          "title": "Other sources of finance",
+          "title_fr": "Autres sources de financement",
+          "body_md": "**Retained earnings**: cheap, but profit is not cash.\n**Sale and leaseback**: sell an asset, lease it back: raises cash, keeps use.\n**Warrants**: right to buy shares, **detachable** and tradable.\n**Convertible bonds**: convert into shares, **not detachable**.\n**Venture capital**: equity in unquoted growth firms; exit usually by IPO.",
+          "body_fr_md": "Bénéfices non distribués : peu coûteux mais un profit n'est pas de la trésorerie. Cession-bail : vendre un actif et le reprendre en location. Warrants : droit d'acheter des actions, détachables. Obligations convertibles : non détachables. Capital-risque : fonds propres de sociétés non cotées en croissance, sortie par introduction en bourse.",
+          "key_terms": [
+            {
+              "en": "Warrant",
+              "fr": "bon de souscription"
+            },
+            {
+              "en": "Venture capital",
+              "fr": "capital-risque"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "The conversion right of a convertible bond can be sold separately from the bond.",
+          "question_fr": "Le droit de conversion d'une obligation convertible peut être vendu séparément.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Only warrants are detachable; the conversion right is part of the bond.",
+          "explanation_fr": "Seuls les warrants sont détachables ; le droit de conversion fait partie de l'obligation."
+        },
+        {
+          "type": "case",
+          "scenario_md": "Rowan Ltd needs $5m. Its profit is $5m but cash is only $0.4m. A director says: 'Just use retained earnings.'",
+          "scenario_fr_md": "Rowan Ltd a besoin de 5 M$. Son bénéfice est de 5 M$ mais la trésorerie n'est que de 0,4 M$. Un administrateur dit : « Utilisons les bénéfices non distribués. »",
+          "qtype": "mcq",
+          "question": "What is wrong with this suggestion?",
+          "question_fr": "Quel est le défaut de cette suggestion ?",
+          "options": [
+            "Retained earnings must be repaid",
+            "Retained earnings cannot fund equipment",
+            "Retained earnings are accumulated profit, not necessarily cash",
+            "Retained earnings have no cost"
+          ],
+          "options_fr": [
+            "Ils doivent être remboursés",
+            "Ils ne financent pas de matériel",
+            "Les bénéfices non distribués sont des profits cumulés, pas forcément de la trésorerie",
+            "Ils n'ont aucun coût"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Profit may already be tied up in inventory, receivables and fixed assets.",
+          "explanation_fr": "Le profit peut déjà être immobilisé en stocks, créances et immobilisations."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Interest is tax deductible but compulsory.",
+            "Fixed charge ranks first; floating charge covers changing assets.",
+            "Covenants restrict dividends, gearing and borrowing.",
+            "Warrants detach; convertible conversion rights do not."
+          ],
+          "bullets_fr": [
+            "Intérêts déductibles mais obligatoires.",
+            "Sûreté fixe en premier ; flottante pour actifs changeants.",
+            "Covenants : limites sur dividendes, endettement, emprunts.",
+            "Warrants détachables ; droit de conversion non."
+          ],
+          "trap_fr": "Piège : bénéfices non distribués ne signifient pas trésorerie disponible."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which ranks first in a liquidation?",
+              "question_fr": "Qui passe en premier en liquidation ?",
+              "options": [
+                "Ordinary shareholder",
+                "Fixed charge holder",
+                "Floating charge holder",
+                "Preference shareholder"
+              ],
+              "options_fr": [
+                "Actionnaire ordinaire",
+                "Titulaire de sûreté fixe",
+                "Titulaire de sûreté flottante",
+                "Actionnaire de préférence"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Fixed charge holders are repaid first from their specific asset.",
+              "explanation_fr": "Le titulaire de sûreté fixe est payé en premier sur son actif."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Sale and leaseback raises cash while the company keeps using the asset.",
+              "question_fr": "La cession-bail procure du cash tout en gardant l'usage de l'actif.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The asset is sold, then leased back.",
+              "explanation_fr": "L'actif est vendu puis repris en location."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is a typical covenant?",
+              "question_fr": "Quel est un covenant typique ?",
+              "options": [
+                "A free share issue",
+                "A tax holiday",
+                "A right to vote",
+                "A cap on dividends"
+              ],
+              "options_fr": [
+                "Une attribution gratuite",
+                "Une exonération fiscale",
+                "Un droit de vote",
+                "Un plafond de dividendes"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Dividend restrictions protect lenders.",
+              "explanation_fr": "Limiter les dividendes protège les prêteurs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

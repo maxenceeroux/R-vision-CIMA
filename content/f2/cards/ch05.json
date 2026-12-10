@@ -9,23 +9,23 @@
     "difficulty": 2,
     "question": "Which TWO of the following situations would normally indicate that a lessor has a finance lease?",
     "options": [
-      "Ownership of the asset transfers to the lessee at the end of the lease",
+      "The lessor can freely cancel the lease at any time",
       "The lease term covers about one third of the asset's useful life",
-      "The present value of the lease payments is substantially all of the asset's fair value",
-      "The lessor can freely cancel the lease at any time"
+      "Ownership of the asset transfers to the lessee at the end of the lease",
+      "The present value of the lease payments is substantially all of the asset's fair value"
     ],
     "answer": [
-      0,
-      2
+      2,
+      3
     ],
     "explanation_en": "A finance lease transfers substantially all risks and rewards: transfer of ownership, a lease term covering the major part of the life, or PV of payments close to fair value. A short term relative to life points to an operating lease.",
     "explanation_fr": "Un contrat de location-financement transfère l'essentiel des risques et avantages : transfert de propriété, durée couvrant l'essentiel de la vie de l'actif, ou valeur actuelle des loyers proche de la juste valeur. Une durée courte par rapport à la vie de l'actif indique une location simple.",
     "question_fr": "Lesquelles des situations suivantes indiquent normalement qu'un bailleur est en présence d'un contrat de location-financement (finance lease) (deux réponses) ?",
     "options_fr": [
-      "La propriété de l'actif est transférée au preneur à la fin du contrat",
+      "Le bailleur peut résilier librement le contrat à tout moment",
       "La durée du contrat couvre environ un tiers de la durée d'utilité de l'actif",
-      "La valeur actuelle des loyers représente la quasi-totalité de la juste valeur de l'actif",
-      "Le bailleur peut résilier librement le contrat à tout moment"
+      "La propriété de l'actif est transférée au preneur à la fin du contrat",
+      "La valeur actuelle des loyers représente la quasi-totalité de la juste valeur de l'actif"
     ],
     "trap": "Retenir une durée de 1/3 de la vie utile : insuffisante pour une location-financement."
   },
@@ -39,10 +39,10 @@
     "difficulty": 2,
     "question": "A lessor leases a machine for 4 years. The machine has a useful life of 8 years and a fair value of $600,000. The present value of the lease payments is $330,000 and there is no purchase option or transfer of ownership. How should the lessor classify the lease?",
     "options": [
-      "Finance lease, because the lease is longer than 3 years",
+      "Operating lease, because the PV of payments exceeds 50% of fair value",
       "Operating lease, because risks and rewards of ownership remain with the lessor",
       "Finance lease, because the lessor receives regular payments",
-      "Operating lease, because the PV of payments exceeds 50% of fair value"
+      "Finance lease, because the lease is longer than 3 years"
     ],
     "answer": [
       1
@@ -51,10 +51,10 @@
     "explanation_fr": "La durée est la moitié de la vie utile et la valeur actuelle des loyers ne représente que 55 % de la juste valeur : les risques et avantages n'ont pas été transférés pour l'essentiel. C'est une location simple.",
     "question_fr": "Un bailleur loue une machine pour 4 ans. La machine a une durée d'utilité de 8 ans et une juste valeur de 600 000 $. La valeur actuelle des loyers est de 330 000 $ et il n'y a ni option d'achat ni transfert de propriété. Comment le bailleur classe-t-il le contrat ?",
     "options_fr": [
-      "Location-financement, car le contrat dépasse 3 ans",
+      "Location simple, car la valeur actuelle des loyers dépasse 50 % de la juste valeur",
       "Location simple (operating lease), car les risques et avantages restent chez le bailleur",
       "Location-financement, car le bailleur reçoit des loyers réguliers",
-      "Location simple, car la valeur actuelle des loyers dépasse 50 % de la juste valeur"
+      "Location-financement, car le contrat dépasse 3 ans"
     ],
     "trap": "Déduire le classement de la régularité des loyers ou d'une durée supérieure à 3 ans."
   },
@@ -220,22 +220,22 @@
     "difficulty": 2,
     "question": "Which of the following is NOT included in a lessor's net investment in a finance lease?",
     "options": [
-      "Fixed rentals still to be received",
-      "Residual value guaranteed by the lessee",
       "Rentals or deposits already received at the start of the lease",
-      "Termination penalties expected to be received"
+      "Termination penalties expected to be received",
+      "Fixed rentals still to be received",
+      "Residual value guaranteed by the lessee"
     ],
     "answer": [
-      2
+      0
     ],
     "explanation_en": "The net investment is the present value of amounts not yet received. Deposits and advance rentals already received are excluded.",
     "explanation_fr": "L'investissement net est la valeur actuelle des montants non encore perçus. Les dépôts et loyers d'avance déjà perçus en sont exclus.",
     "question_fr": "Lequel des éléments suivants n'est PAS inclus dans l'investissement net d'un bailleur dans un contrat de location-financement ?",
     "options_fr": [
-      "Les loyers fixes restant à percevoir",
-      "La valeur résiduelle garantie par le preneur",
       "Les loyers ou dépôts déjà perçus au début du contrat",
-      "Les pénalités de résiliation attendues"
+      "Les pénalités de résiliation attendues",
+      "Les loyers fixes restant à percevoir",
+      "La valeur résiduelle garantie par le preneur"
     ],
     "trap": "Inclure les loyers déjà encaissés."
   },
@@ -249,21 +249,21 @@
     "difficulty": 1,
     "question": "Which statement about a lessor's accounting for an operating lease is correct?",
     "options": [
-      "The asset is derecognised and a receivable is recorded",
       "The asset stays in the lessor's statement of financial position and is depreciated",
       "Lease income is recognised only when cash is received",
+      "The asset is derecognised and a receivable is recorded",
       "A right-of-use asset is recognised by the lessor"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Under an operating lease the lessor keeps the asset, depreciates it, and recognises rental income on a straight-line basis. The receivable and derecognition apply to finance leases.",
     "explanation_fr": "En location simple, le bailleur conserve l'actif, l'amortit et comptabilise les loyers de façon linéaire. La créance et la décomptabilisation concernent les locations-financements.",
     "question_fr": "Quelle affirmation sur la comptabilisation d'un contrat de location simple par le bailleur est exacte ?",
     "options_fr": [
-      "L'actif est décomptabilisé et une créance est enregistrée",
       "L'actif reste au bilan du bailleur et est amorti",
       "Le produit de location n'est comptabilisé qu'à l'encaissement",
+      "L'actif est décomptabilisé et une créance est enregistrée",
       "Le bailleur comptabilise un droit d'utilisation"
     ],
     "trap": "Appliquer le traitement de la location-financement."
@@ -366,9 +366,9 @@
     "difficulty": 2,
     "question": "Under IFRS 16, how does a lessee normally account for a lease of equipment for 4 years that is not short-term or low-value?",
     "options": [
-      "Expense the rentals on a straight-line basis",
-      "Recognise a right-of-use asset and a lease liability, with depreciation and interest in profit or loss",
       "Recognise a lease receivable and interest income",
+      "Recognise a right-of-use asset and a lease liability, with depreciation and interest in profit or loss",
+      "Expense the rentals on a straight-line basis",
       "Disclose the commitment in a note only"
     ],
     "answer": [
@@ -378,9 +378,9 @@
     "explanation_fr": "IFRS 16 prévoit un modèle unique pour le preneur : droit d'utilisation et dette locative. Les contrats de courte durée ou de faible valeur peuvent être comptabilisés en charges linéaires par exemption.",
     "question_fr": "Selon IFRS 16, comment un preneur comptabilise-t-il normalement la location d'un équipement pour 4 ans, ni de courte durée ni de faible valeur ?",
     "options_fr": [
-      "Comptabiliser les loyers en charges de façon linéaire",
-      "Comptabiliser un droit d'utilisation et une dette locative, avec amortissement et intérêts en résultat",
       "Comptabiliser une créance de location et des produits d'intérêts",
+      "Comptabiliser un droit d'utilisation et une dette locative, avec amortissement et intérêts en résultat",
+      "Comptabiliser les loyers en charges de façon linéaire",
       "Mentionner l'engagement en annexe uniquement"
     ],
     "trap": "Appliquer l'ancien traitement des locations simples chez le preneur."
@@ -395,10 +395,10 @@
     "difficulty": 3,
     "question": "Lessor Rain leases a machine for 3 years at $10,000 a year in arrears. The lessee guarantees a residual value of $2,000. The implicit rate is 10%. Which statement is correct?",
     "options": [
-      "The residual value guarantee is ignored until it is received",
-      "Net investment includes the PV of the 3 rentals and the PV of the guaranteed residual value",
       "Net investment equals the undiscounted total of $32,000",
-      "Only the rentals are discounted; the residual value is included at $2,000"
+      "Net investment includes the PV of the 3 rentals and the PV of the guaranteed residual value",
+      "Only the rentals are discounted; the residual value is included at $2,000",
+      "The residual value guarantee is ignored until it is received"
     ],
     "answer": [
       1
@@ -407,10 +407,10 @@
     "explanation_fr": "L'investissement net est la valeur actuelle des loyers et de la valeur résiduelle garantie, actualisée au taux implicite : 10 000 x 2,487 + 2 000 x 0,751 = 26 372.",
     "question_fr": "Le bailleur Rain loue une machine pour 3 ans moyennant 10 000 $ par an à terme échu. Le preneur garantit une valeur résiduelle de 2 000 $. Le taux implicite est de 10 %. Quelle affirmation est exacte ?",
     "options_fr": [
-      "La garantie de valeur résiduelle est ignorée jusqu'à son encaissement",
-      "L'investissement net inclut la VA des 3 loyers et la VA de la valeur résiduelle garantie",
       "L'investissement net est égal au total non actualisé de 32 000 $",
-      "Seuls les loyers sont actualisés ; la valeur résiduelle est retenue à 2 000 $"
+      "L'investissement net inclut la VA des 3 loyers et la VA de la valeur résiduelle garantie",
+      "Seuls les loyers sont actualisés ; la valeur résiduelle est retenue à 2 000 $",
+      "La garantie de valeur résiduelle est ignorée jusqu'à son encaissement"
     ],
     "trap": "Ne pas actualiser la valeur résiduelle."
   }

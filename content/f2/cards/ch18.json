@@ -9,9 +9,9 @@
     "difficulty": 1,
     "question": "According to the <IR> Framework, the primary purpose of an integrated report is to explain to providers of financial capital:",
     "options": [
-      "How the organisation complies with accounting standards",
       "How the organisation will distribute dividends",
       "How much tax the organisation pays",
+      "How the organisation complies with accounting standards",
       "How the organisation creates, preserves or erodes value over time"
     ],
     "answer": [
@@ -21,9 +21,9 @@
     "explanation_fr": "Comment l'organisation crée, préserve ou érode de la valeur dans le temps. Les autres parties prenantes en bénéficient aussi.",
     "question_fr": "Selon le cadre <IR>, l'objectif principal d'un rapport intégré est d'expliquer aux apporteurs de capitaux financiers :",
     "options_fr": [
-      "Comment l'organisation respecte les normes comptables",
       "Comment l'organisation distribuera ses dividendes",
       "Le montant d'impôt payé par l'organisation",
+      "Comment l'organisation respecte les normes comptables",
       "Comment l'organisation crée, préserve ou érode de la valeur dans le temps"
     ]
   },
@@ -61,24 +61,24 @@
     "difficulty": 1,
     "question": "Which THREE of the following are capitals identified in the <IR> Framework?",
     "options": [
-      "Human capital",
-      "Natural capital",
       "Political capital",
-      "Intellectual capital"
+      "Intellectual capital",
+      "Natural capital",
+      "Human capital"
     ],
     "answer": [
-      0,
       1,
+      2,
       3
     ],
     "explanation_en": "The six capitals are financial, manufactured, intellectual, human, social and relationship, and natural. 'Political' and 'regulatory' are not capitals in the framework.",
     "explanation_fr": "Les six capitaux sont financier, manufacturé, intellectuel, humain, social et relationnel, et naturel. « Politique » et « réglementaire » n'en font pas partie.",
     "question_fr": "Lesquels (TROIS réponses) des éléments suivants sont des capitaux identifiés dans le cadre <IR> ?",
     "options_fr": [
-      "Capital humain",
-      "Capital naturel",
       "Capital politique",
-      "Capital intellectuel"
+      "Capital intellectuel",
+      "Capital naturel",
+      "Capital humain"
     ]
   },
   {
@@ -91,23 +91,23 @@
     "difficulty": 2,
     "question": "A company's patents, software and tacit knowledge are best classified as which capital?",
     "options": [
-      "Human capital",
+      "Intellectual capital",
       "Social and relationship capital",
       "Manufactured capital",
-      "Intellectual capital"
+      "Human capital"
     ],
     "answer": [
-      3
+      0
     ],
     "explanation_en": "Organisational, knowledge-based intangibles (IP, systems, procedures) form intellectual capital.",
     "explanation_fr": "Les incorporels fondés sur la connaissance (propriété intellectuelle, systèmes, procédures) constituent le capital intellectuel.",
     "trap": "Confondre avec le capital humain : les compétences des personnes, pas les actifs de connaissance de l'organisation.",
     "question_fr": "Les brevets, logiciels et savoir-faire tacite d'une société relèvent de quel capital ?",
     "options_fr": [
-      "Capital humain",
+      "Capital intellectuel",
       "Capital social et relationnel",
       "Capital manufacturé",
-      "Capital intellectuel"
+      "Capital humain"
     ]
   },
   {
@@ -120,22 +120,22 @@
     "difficulty": 2,
     "question": "Employee training that improves staff competencies increases which capital?",
     "options": [
-      "Manufactured capital",
       "Human capital",
-      "Natural capital",
-      "Financial capital"
+      "Financial capital",
+      "Manufactured capital",
+      "Natural capital"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Competencies, capabilities and experience of people are human capital. The training cost reduces financial capital: capitals transform into each other.",
     "explanation_fr": "Les compétences et l'expérience des personnes forment le capital humain. Le coût diminue le capital financier : les capitaux se transforment.",
     "question_fr": "Une formation qui améliore les compétences du personnel accroît quel capital ?",
     "options_fr": [
-      "Capital manufacturé",
       "Capital humain",
-      "Capital naturel",
-      "Capital financier"
+      "Capital financier",
+      "Capital manufacturé",
+      "Capital naturel"
     ]
   },
   {
@@ -149,21 +149,21 @@
     "question": "A company's brand reputation and its trust-based relationships with local communities are part of:",
     "options": [
       "Intellectual capital",
-      "Social and relationship capital",
       "Manufactured capital",
-      "Financial capital"
+      "Financial capital",
+      "Social and relationship capital"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Social and relationship capital includes stakeholder relationships, brand and reputation, and the social licence to operate.",
     "explanation_fr": "Le capital social et relationnel inclut les relations avec les parties prenantes, la marque, la réputation et la licence sociale d'exploitation.",
     "question_fr": "La réputation de marque et les relations de confiance d'une société avec les communautés locales relèvent du :",
     "options_fr": [
       "Capital intellectuel",
-      "Capital social et relationnel",
       "Capital manufacturé",
-      "Capital financier"
+      "Capital financier",
+      "Capital social et relationnel"
     ]
   },
   {
@@ -176,23 +176,23 @@
     "difficulty": 1,
     "question": "A factory building and delivery vehicles owned by the entity are:",
     "options": [
-      "Financial capital",
-      "Natural capital",
       "Manufactured capital",
-      "Human capital"
+      "Human capital",
+      "Financial capital",
+      "Natural capital"
     ],
     "answer": [
-      2
+      0
     ],
     "explanation_en": "Manufactured physical objects used in production or service delivery are manufactured capital.",
     "explanation_fr": "Les objets physiques fabriqués utilisés pour produire ou fournir un service sont du capital manufacturé.",
     "trap": "Capital naturel = ressources environnementales (eau, forêts), pas les objets fabriqués.",
     "question_fr": "Un bâtiment d'usine et des véhicules de livraison détenus par l'entité sont du :",
     "options_fr": [
-      "Capital financier",
-      "Capital naturel",
       "Capital manufacturé",
-      "Capital humain"
+      "Capital humain",
+      "Capital financier",
+      "Capital naturel"
     ]
   },
   {
@@ -206,21 +206,21 @@
     "question": "Which of the following is natural capital?",
     "options": [
       "A purchased warehouse",
-      "A water source that an entity uses in production",
+      "A bank loan",
       "A staff pension scheme",
-      "A bank loan"
+      "A water source that an entity uses in production"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Water, land, forests, minerals, biodiversity and eco-system health.",
     "explanation_fr": "Eau, terres, forêts, minéraux, biodiversité et santé des écosystèmes.",
     "question_fr": "Lequel des éléments suivants est du capital naturel ?",
     "options_fr": [
       "Un entrepôt acheté",
-      "Une source d'eau utilisée en production",
+      "Un prêt bancaire",
       "Un régime de retraite du personnel",
-      "Un prêt bancaire"
+      "Une source d'eau utilisée en production"
     ]
   },
   {
@@ -233,22 +233,22 @@
     "difficulty": 2,
     "question": "A company spends $2m on training. Which description of the effect on capitals is most accurate?",
     "options": [
+      "Human capital falls",
       "Only financial capital changes",
-      "Financial capital falls and human capital rises",
       "Natural capital rises",
-      "Human capital falls"
+      "Financial capital falls and human capital rises"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Spending reduces financial capital and increases human capital: capitals are stocks that are increased, decreased or transformed.",
     "explanation_fr": "La dépense réduit le capital financier et accroît le capital humain : les capitaux sont des stocks qui augmentent, diminuent ou se transforment.",
     "question_fr": "Une société dépense 2 M$ en formation. Quelle description de l'effet sur les capitaux est la plus exacte ?",
     "options_fr": [
+      "Le capital humain baisse",
       "Seul le capital financier varie",
-      "Le capital financier baisse et le capital humain augmente",
       "Le capital naturel augmente",
-      "Le capital humain baisse"
+      "Le capital financier baisse et le capital humain augmente"
     ]
   },
   {
@@ -261,9 +261,9 @@
     "difficulty": 2,
     "question": "Integrated thinking is best described as:",
     "options": [
-      "Combining the financial statements of the group",
       "Thinking only about shareholders",
       "Preparing a single report instead of several",
+      "Combining the financial statements of the group",
       "Active consideration of the relationships between operating units and the capitals used or affected"
     ],
     "answer": [
@@ -273,9 +273,9 @@
     "explanation_fr": "La prise en compte active des relations entre les unités opérationnelles et fonctionnelles et les capitaux que l'organisation utilise ou affecte.",
     "question_fr": "La réflexion intégrée (integrated thinking) se décrit au mieux comme :",
     "options_fr": [
-      "Combiner les états financiers du groupe",
       "Ne penser qu'aux actionnaires",
       "Produire un seul rapport au lieu de plusieurs",
+      "Combiner les états financiers du groupe",
       "Prise en compte active des relations entre unités opérationnelles et capitaux utilisés ou affectés"
     ]
   },
@@ -290,21 +290,21 @@
     "question": "The role of the International Integrated Reporting Council (IIRC) was to:",
     "options": [
       "Audit integrated reports",
-      "Issue IFRS accounting standards",
       "Enforce integrated reporting for all companies",
-      "Create the International <IR> Framework"
+      "Create the International <IR> Framework",
+      "Issue IFRS accounting standards"
     ],
     "answer": [
-      3
+      2
     ],
     "explanation_en": "It created the International <IR> Framework; it did not enforce or audit reports.",
     "explanation_fr": "Il a créé le cadre international <IR> ; il n'imposait ni n'auditait les rapports.",
     "question_fr": "Le rôle de l'International Integrated Reporting Council (IIRC) était de :",
     "options_fr": [
       "Auditer les rapports intégrés",
-      "Émettre les normes comptables IFRS",
       "Imposer le rapport intégré à toutes les sociétés",
-      "Créer le cadre international <IR>"
+      "Créer le cadre international <IR>",
+      "Émettre les normes comptables IFRS"
     ]
   },
   {
@@ -317,23 +317,23 @@
     "difficulty": 2,
     "question": "Which TWO are benefits of integrated reporting?",
     "options": [
+      "The report is always audited",
       "More forward-looking information for decisions",
       "Improved reputation through transparency",
-      "The report is always audited",
       "Easy comparison across all sectors"
     ],
     "answer": [
-      0,
-      1
+      1,
+      2
     ],
     "explanation_en": "More forward-looking information and better stakeholder reputation through transparency are benefits. Bias and information overload are limitations.",
     "explanation_fr": "Davantage d'informations prospectives et une meilleure réputation grâce à la transparence sont des avantages. Biais et surabondance d'informations sont des limites.",
     "trap": "Croire que le rapport <IR> est audité obligatoirement.",
     "question_fr": "Lesquels (DEUX réponses) sont des avantages du rapport intégré ?",
     "options_fr": [
+      "Le rapport est toujours audité",
       "Plus d'informations prospectives pour les décisions",
       "Meilleure réputation grâce à la transparence",
-      "Le rapport est toujours audité",
       "Comparaison aisée entre tous les secteurs"
     ]
   },
@@ -348,21 +348,21 @@
     "question": "Which of the following is a limitation of integrated reporting?",
     "options": [
       "It reduces transparency",
+      "There is potential for bias as reports need not be audited",
       "It is mandatory for all entities worldwide",
-      "It cannot include non-financial information",
-      "There is potential for bias as reports need not be audited"
+      "It cannot include non-financial information"
     ],
     "answer": [
-      3
+      1
     ],
     "explanation_en": "Reports are not required to be audited, which creates a risk of bias; entities may also be reluctant to disclose competitive information.",
     "explanation_fr": "Les rapports ne sont pas obligatoirement audités, d'où un risque de biais ; les entités peuvent aussi hésiter à divulguer des informations concurrentielles.",
     "question_fr": "Laquelle des propositions suivantes est une limite du rapport intégré ?",
     "options_fr": [
       "Il réduit la transparence",
+      "Risque de biais car les rapports ne sont pas obligatoirement audités",
       "Il est obligatoire pour toutes les entités du monde",
-      "Il ne peut pas inclure d'informations non financières",
-      "Risque de biais car les rapports ne sont pas obligatoirement audités"
+      "Il ne peut pas inclure d'informations non financières"
     ]
   },
   {
@@ -375,22 +375,22 @@
     "difficulty": 1,
     "question": "The International Sustainability Standards Board (ISSB) was established by:",
     "options": [
-      "The United Nations",
-      "The IIRC alone",
       "The Global Reporting Initiative",
-      "The IFRS Foundation"
+      "The IFRS Foundation",
+      "The IIRC alone",
+      "The United Nations"
     ],
     "answer": [
-      3
+      1
     ],
     "explanation_en": "The IFRS Foundation, to deliver a global baseline of sustainability disclosure standards.",
     "explanation_fr": "La Fondation IFRS, pour fournir un socle mondial de normes d'informations sur la durabilité.",
     "question_fr": "L'International Sustainability Standards Board (ISSB) a été créé par :",
     "options_fr": [
-      "Les Nations Unies",
-      "L'IIRC seul",
       "La Global Reporting Initiative",
-      "La Fondation IFRS"
+      "La Fondation IFRS",
+      "L'IIRC seul",
+      "Les Nations Unies"
     ]
   },
   {
@@ -403,24 +403,24 @@
     "difficulty": 2,
     "question": "IFRS S1 requires disclosures on four areas. Which THREE of the following are among them?",
     "options": [
-      "Governance",
       "Strategy",
-      "Dividend policy",
-      "Metrics and targets"
+      "Governance",
+      "Metrics and targets",
+      "Dividend policy"
     ],
     "answer": [
       0,
       1,
-      3
+      2
     ],
     "explanation_en": "Governance, strategy, risk management, and metrics and targets. Dividend policy is not one of them.",
     "explanation_fr": "Gouvernance, stratégie, gestion des risques, indicateurs et objectifs. La politique de dividendes n'en fait pas partie.",
     "question_fr": "IFRS S1 exige des informations sur quatre domaines. Lesquels (TROIS réponses) en font partie ?",
     "options_fr": [
-      "Gouvernance",
       "Stratégie",
-      "Politique de dividendes",
-      "Indicateurs et objectifs"
+      "Gouvernance",
+      "Indicateurs et objectifs",
+      "Politique de dividendes"
     ]
   },
   {
@@ -433,23 +433,23 @@
     "difficulty": 2,
     "question": "IFRS S1 requires disclosure of sustainability-related risks and opportunities that:",
     "options": [
-      "Relate only to climate",
       "Could reasonably be expected to affect cash flows, access to finance or cost of capital",
       "Exist anywhere in the world",
-      "Are mentioned by NGOs"
+      "Are mentioned by NGOs",
+      "Relate only to climate"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital over the short, medium or long term.",
     "explanation_fr": "Pourraient raisonnablement affecter les flux de trésorerie, l'accès au financement ou le coût du capital de l'entité à court, moyen ou long terme.",
     "trap": "Penser que S1 vise l'impact de l'entité sur la société (c'est l'approche de la GRI).",
     "question_fr": "IFRS S1 exige de publier les risques et opportunités liés à la durabilité qui :",
     "options_fr": [
-      "Concernent uniquement le climat",
       "Pourraient raisonnablement affecter flux de trésorerie, accès au financement ou coût du capital",
       "Existent n'importe où dans le monde",
-      "Sont mentionnés par des ONG"
+      "Sont mentionnés par des ONG",
+      "Concernent uniquement le climat"
     ]
   },
   {
@@ -486,21 +486,21 @@
     "difficulty": 1,
     "question": "IFRS S2 deals with:",
     "options": [
+      "Revenue recognition",
       "Employee benefits",
       "Climate-related disclosures",
-      "Revenue recognition",
       "Related parties"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Climate-related disclosures.",
     "explanation_fr": "Informations à fournir relatives au climat.",
     "question_fr": "IFRS S2 traite de :",
     "options_fr": [
+      "Comptabilisation du chiffre d'affaires",
       "Avantages du personnel",
       "Informations relatives au climat",
-      "Comptabilisation du chiffre d'affaires",
       "Parties liées"
     ]
   },
@@ -514,22 +514,22 @@
     "difficulty": 2,
     "question": "The Global Reporting Initiative (GRI) standards primarily aim to:",
     "options": [
-      "Support capital markets only",
-      "Report impacts on people and the environment to a wide range of stakeholders",
       "Audit financial statements",
-      "Replace IFRS"
+      "Replace IFRS",
+      "Support capital markets only",
+      "Report impacts on people and the environment to a wide range of stakeholders"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Ensure transparency of an organisation's economic, environmental and social impacts on people and the environment, for a wide stakeholder audience.",
     "explanation_fr": "Assurer la transparence des impacts économiques, environnementaux et sociaux de l'organisation sur les personnes et l'environnement, pour un large public.",
     "question_fr": "Les normes de la Global Reporting Initiative (GRI) visent principalement à :",
     "options_fr": [
-      "Servir uniquement les marchés de capitaux",
-      "Rendre compte des impacts sur les personnes et l'environnement à de nombreuses parties prenantes",
       "Auditer les états financiers",
-      "Remplacer les IFRS"
+      "Remplacer les IFRS",
+      "Servir uniquement les marchés de capitaux",
+      "Rendre compte des impacts sur les personnes et l'environnement à de nombreuses parties prenantes"
     ]
   },
   {
@@ -542,21 +542,21 @@
     "difficulty": 2,
     "question": "Under the UN Global Compact, a participating company is encouraged to produce each year:",
     "options": [
-      "A Communication on Progress report",
       "A tax return",
       "A dividend declaration",
+      "A Communication on Progress report",
       "An IFRS S1 audit"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "A Communication on Progress describing actions on human rights, labour, environment and anti-corruption.",
     "explanation_fr": "Une communication sur le progrès décrivant les actions en matière de droits de l'homme, travail, environnement et lutte contre la corruption.",
     "question_fr": "Dans le cadre du Pacte mondial des Nations Unies, une société participante est encouragée à produire chaque année :",
     "options_fr": [
-      "Une communication sur le progrès (Communication on Progress)",
       "Une déclaration fiscale",
       "Une déclaration de dividendes",
+      "Une communication sur le progrès (Communication on Progress)",
       "Un audit IFRS S1"
     ]
   },
@@ -571,21 +571,21 @@
     "question": "Which is NOT a typical reason for an entity to report on sustainable development?",
     "options": [
       "Identify growth opportunities in sustainable products",
-      "Avoid paying tax",
+      "Reduce reputational and regulatory risk",
       "Meet investors' growing interest",
-      "Reduce reputational and regulatory risk"
+      "Avoid paying tax"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Reputation, regulatory risk, access to funding and growth opportunities motivate reporting. Reporting does not remove the legal obligation to pay tax.",
     "explanation_fr": "Réputation, risque réglementaire, accès au financement et croissance motivent le reporting. Il ne supprime pas l'obligation fiscale.",
     "question_fr": "Laquelle n'est PAS une raison courante, pour une entité, de rendre compte du développement durable ?",
     "options_fr": [
       "Identifier des opportunités de croissance sur les produits durables",
-      "Éviter de payer l'impôt",
+      "Réduire le risque de réputation et réglementaire",
       "Répondre à l'intérêt croissant des investisseurs",
-      "Réduire le risque de réputation et réglementaire"
+      "Éviter de payer l'impôt"
     ]
   },
   {
@@ -599,21 +599,21 @@
     "question": "Which sequence correctly describes events affecting the IIRC?",
     "options": [
       "IIRC became part of the IASB in 2010",
-      "IIRC merged with SASB (VRF) in 2021, then VRF joined the IFRS Foundation in 2022",
       "IIRC was formed in 2022 from the ISSB",
-      "IIRC merged with the GRI in 2021"
+      "IIRC merged with the GRI in 2021",
+      "IIRC merged with SASB (VRF) in 2021, then VRF joined the IFRS Foundation in 2022"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "The IIRC merged with SASB in 2021 to form the Value Reporting Foundation, which was consolidated into the IFRS Foundation in 2022.",
     "explanation_fr": "L'IIRC a fusionné avec le SASB en 2021 pour former la Value Reporting Foundation, intégrée à la Fondation IFRS en 2022.",
     "question_fr": "Quelle séquence décrit correctement les événements concernant l'IIRC ?",
     "options_fr": [
       "L'IIRC est devenu une partie de l'IASB en 2010",
-      "Fusion IIRC et SASB (VRF) en 2021, puis VRF dans la Fondation IFRS en 2022",
       "L'IIRC a été créé en 2022 à partir de l'ISSB",
-      "Fusion de l'IIRC avec la GRI en 2021"
+      "Fusion de l'IIRC avec la GRI en 2021",
+      "Fusion IIRC et SASB (VRF) en 2021, puis VRF dans la Fondation IFRS en 2022"
     ]
   }
 ]

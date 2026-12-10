@@ -129,23 +129,23 @@
     "difficulty": 2,
     "question": "Which TWO of the following instruments issued by an entity would be classified as financial liabilities under IAS 32?",
     "options": [
+      "Non-cumulative irredeemable preference shares with fully discretionary dividends",
       "Preference shares redeemable in cash in five years",
       "Cumulative irredeemable preference shares carrying a fixed dividend",
-      "Ordinary shares with discretionary dividends",
-      "Non-cumulative irredeemable preference shares with fully discretionary dividends"
+      "Ordinary shares with discretionary dividends"
     ],
     "answer": [
-      0,
-      1
+      1,
+      2
     ],
     "explanation_en": "A contractual obligation to deliver cash makes an instrument a liability. Redemption creates it, and so does a cumulative fixed dividend that must be paid in a later period. Fully discretionary dividends with no redemption leave no obligation, so equity.",
     "explanation_fr": "Une obligation contractuelle de remettre de la trésorerie fait un passif. Le remboursement la crée, tout comme un dividende fixe cumulatif à verser plus tard. Sans remboursement et avec dividende entièrement discrétionnaire, il n'y a pas d'obligation : capitaux propres.",
     "question_fr": "Parmi les instruments suivants émis par une entité, lesquels seraient classés en passifs financiers selon IAS 32 (deux réponses) ?",
     "options_fr": [
+      "Actions de préférence non cumulatives irrémissibles à dividende entièrement discrétionnaire",
       "Actions de préférence remboursables en numéraire dans cinq ans",
       "Actions de préférence cumulatives irrémissibles à dividende fixe",
-      "Actions ordinaires à dividendes discrétionnaires",
-      "Actions de préférence non cumulatives irrémissibles à dividende entièrement discrétionnaire"
+      "Actions ordinaires à dividendes discrétionnaires"
     ],
     "trap": "Croire qu'une action irrémissible est toujours un instrument de capitaux propres."
   },
@@ -159,22 +159,22 @@
     "difficulty": 2,
     "question": "Dividends paid on preference shares that are classified as a financial liability should be presented:",
     "options": [
-      "In the statement of changes in equity",
-      "As a finance cost in profit or loss",
       "As a deduction from share premium",
-      "In other comprehensive income"
+      "In other comprehensive income",
+      "As a finance cost in profit or loss",
+      "In the statement of changes in equity"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "The treatment of dividends or interest follows the classification of the instrument. Liability: finance cost through profit or loss. Equity: shown in the statement of changes in equity.",
     "explanation_fr": "Le traitement des dividendes ou intérêts suit la classification de l'instrument. Passif : charge financière en résultat. Capitaux propres : tableau de variation des capitaux propres.",
     "question_fr": "Les dividendes versés sur des actions de préférence classées en passif financier doivent être présentés :",
     "options_fr": [
-      "Dans le tableau de variation des capitaux propres",
-      "En charge financière dans le résultat",
       "En déduction de la prime d'émission",
-      "Dans les autres éléments du résultat global"
+      "Dans les autres éléments du résultat global",
+      "En charge financière dans le résultat",
+      "Dans le tableau de variation des capitaux propres"
     ],
     "trap": "Mettre un dividende sur instrument de dette en variation des capitaux propres."
   },
@@ -283,21 +283,21 @@
     "difficulty": 2,
     "question": "An entity holds a bond to collect its contractual cash flows to maturity. The cash flows are solely payments of principal and interest. How should the bond be measured?",
     "options": [
-      "Fair value through profit or loss",
       "Fair value through other comprehensive income",
       "Amortised cost",
+      "Fair value through profit or loss",
       "Cost less impairment, with no interest recognised"
     ],
     "answer": [
-      2
+      1
     ],
     "explanation_en": "Hold-to-collect business model plus the solely-payments-of-principal-and-interest test gives amortised cost. FVOCI applies if the model is to both collect and sell.",
     "explanation_fr": "Un modèle économique « détenir pour percevoir les flux » plus le test des flux de principal et d'intérêts uniquement donne le coût amorti. Le FVOCI s'applique si le modèle est de percevoir et de vendre.",
     "question_fr": "Une entité détient une obligation pour en percevoir les flux contractuels jusqu'à l'échéance. Ces flux sont uniquement du principal et des intérêts. Comment l'obligation doit-elle être évaluée ?",
     "options_fr": [
-      "Juste valeur par résultat",
       "Juste valeur par autres éléments du résultat global",
       "Coût amorti",
+      "Juste valeur par résultat",
       "Coût diminué des dépréciations, sans comptabiliser d'intérêts"
     ],
     "trap": "Retenir la juste valeur parce que l'obligation est cotée."
@@ -312,9 +312,9 @@
     "difficulty": 3,
     "question": "Alta Co invests in a convertible bond issued by another company. The bond pays a below-market coupon in exchange for the conversion option. Alta intends to hold it to maturity. How is the bond measured?",
     "options": [
-      "Amortised cost, because the business model is to hold",
-      "Fair value through profit or loss, because the cash flows are not solely principal and interest",
       "Fair value through OCI, because it is convertible",
+      "Fair value through profit or loss, because the cash flows are not solely principal and interest",
+      "Amortised cost, because the business model is to hold",
       "It is not recognised until converted"
     ],
     "answer": [
@@ -324,9 +324,9 @@
     "explanation_fr": "L'option de conversion signifie qu'une partie du rendement n'est pas du principal ni des intérêts : le test des flux contractuels échoue. La catégorie par défaut, FVPL, s'applique quel que soit le modèle économique.",
     "question_fr": "Alta Co investit dans une obligation convertible émise par une autre société. L'obligation verse un coupon inférieur au marché en contrepartie de l'option de conversion. Alta compte la conserver jusqu'à l'échéance. Comment est-elle évaluée ?",
     "options_fr": [
-      "Coût amorti, car le modèle est de détenir",
-      "Juste valeur par résultat, car les flux ne sont pas uniquement du principal et des intérêts",
       "Juste valeur par OCI, car elle est convertible",
+      "Juste valeur par résultat, car les flux ne sont pas uniquement du principal et des intérêts",
+      "Coût amorti, car le modèle est de détenir",
       "Elle n'est pas comptabilisée avant conversion"
     ],
     "trap": "Ne regarder que le modèle économique et oublier le test des flux contractuels."
@@ -360,21 +360,21 @@
     "difficulty": 3,
     "question": "For a debt financial asset measured at fair value through OCI, which statement is correct?",
     "options": [
+      "Fair value changes go to profit or loss",
       "Interest income is based on fair value and recognised in OCI",
       "Interest income is calculated as for amortised cost, and fair value changes go to OCI",
-      "Fair value changes go to profit or loss",
       "No interest income is recognised"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "The effective interest income is taken to profit or loss exactly as under amortised cost. Only the remeasurement to fair value goes through OCI.",
     "explanation_fr": "Le produit d'intérêt effectif va en résultat exactement comme au coût amorti. Seule la réévaluation à la juste valeur passe par l'OCI.",
     "question_fr": "Pour un actif financier de dette évalué à la juste valeur par OCI, quelle affirmation est exacte ?",
     "options_fr": [
+      "Les variations de juste valeur vont en résultat",
       "Les produits d'intérêts reposent sur la juste valeur et vont en OCI",
       "Les produits d'intérêts sont calculés comme au coût amorti, et les variations de juste valeur vont en OCI",
-      "Les variations de juste valeur vont en résultat",
       "Aucun produit d'intérêts n'est comptabilisé"
     ],
     "trap": "Croire que la juste valeur modifie le produit d'intérêts."
@@ -428,9 +428,9 @@
     "question": "Which TWO of the following are characteristics of a derivative financial instrument?",
     "options": [
       "Its value changes in response to an underlying item such as a price or rate",
-      "It requires a large initial investment equal to the underlying exposure",
+      "It always gives the holder voting rights",
       "It is settled at a future date",
-      "It always gives the holder voting rights"
+      "It requires a large initial investment equal to the underlying exposure"
     ],
     "answer": [
       0,
@@ -441,9 +441,9 @@
     "question_fr": "Lesquelles des caractéristiques suivantes sont celles d'un instrument financier dérivé (deux réponses) ?",
     "options_fr": [
       "Sa valeur varie en fonction d'un sous-jacent tel qu'un prix ou un taux",
-      "Elle exige un investissement initial important égal à l'exposition sous-jacente",
+      "Il donne toujours des droits de vote au détenteur",
       "Il est réglé à une date future",
-      "Il donne toujours des droits de vote au détenteur"
+      "Elle exige un investissement initial important égal à l'exposition sous-jacente"
     ],
     "trap": "Penser qu'un dérivé exige un investissement initial élevé."
   },
@@ -482,22 +482,22 @@
     "difficulty": 3,
     "question": "Under IAS 32, when may a financial asset and a financial liability be offset in the statement of financial position?",
     "options": [
-      "Whenever they are with the same counterparty",
-      "When there is a legally enforceable right of set-off and an intention to settle net or simultaneously",
       "Whenever the amounts are equal",
-      "Whenever the entity expects to settle within 12 months"
+      "Whenever the entity expects to settle within 12 months",
+      "Whenever they are with the same counterparty",
+      "When there is a legally enforceable right of set-off and an intention to settle net or simultaneously"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Offsetting is allowed only in very limited circumstances: an enforceable legal right to set off AND an intention to settle net or realise the asset and settle the liability together.",
     "explanation_fr": "La compensation n'est admise que dans des cas très limités : droit juridiquement exécutoire de compensation ET intention de régler net ou de réaliser l'actif et régler le passif simultanément.",
     "question_fr": "Selon IAS 32, quand un actif financier et un passif financier peuvent-ils être compensés dans l'état de la situation financière ?",
     "options_fr": [
-      "Dès qu'ils concernent la même contrepartie",
-      "Lorsqu'il existe un droit juridiquement exécutoire de compensation et l'intention de régler net ou simultanément",
       "Dès que les montants sont égaux",
-      "Dès que l'entité prévoit un règlement sous 12 mois"
+      "Dès que l'entité prévoit un règlement sous 12 mois",
+      "Dès qu'ils concernent la même contrepartie",
+      "Lorsqu'il existe un droit juridiquement exécutoire de compensation et l'intention de régler net ou simultanément"
     ],
     "trap": "Compenser dès qu'il y a la même contrepartie, sans droit exécutoire."
   },
@@ -511,22 +511,22 @@
     "difficulty": 2,
     "question": "How are directly attributable transaction costs treated when a financial liability is classified at fair value through profit or loss?",
     "options": [
-      "Deducted from the liability",
-      "Added to the liability",
+      "Charged directly to equity",
       "Expensed immediately in profit or loss",
-      "Charged directly to equity"
+      "Added to the liability",
+      "Deducted from the liability"
     ],
     "answer": [
-      2
+      1
     ],
     "explanation_en": "For FVPL items, transaction costs are expensed immediately. For amortised cost liabilities they are deducted from the carrying amount and spread through the effective interest rate.",
     "explanation_fr": "Pour les éléments FVPL, les frais de transaction sont immédiatement passés en charges. Pour les passifs au coût amorti, ils sont déduits de la valeur comptable et étalés via le taux effectif.",
     "question_fr": "Comment les frais de transaction directement attribuables sont-ils traités lorsqu'un passif financier est classé à la juste valeur par résultat ?",
     "options_fr": [
-      "Déduits du passif",
-      "Ajoutés au passif",
+      "Imputés directement sur les capitaux propres",
       "Passés immédiatement en charges au résultat",
-      "Imputés directement sur les capitaux propres"
+      "Ajoutés au passif",
+      "Déduits du passif"
     ],
     "trap": "Déduire du passif comme pour le coût amorti."
   }

@@ -1,11 +1,21 @@
 /**
- * Progression du parcours « Apprendre », locale à l'appareil et par utilisateur
- * (clé `cima:v1:<uid>:lessons`). Le store principal (state/store.ts) n'a pas encore
- * de champ pour les leçons ni de type d'attempt `lesson` : rien n'est synchronisé avec Supabase.
+ * Progression du parcours « Apprendre ».
+ * - Résultats des leçons : dans le store (LocalData.lessons), synchronisés avec `lesson_progress` (v3).
+ * - Dernière matière ouverte : réglage du compte (`learnSubject`, profiles.settings).
+ * - Points de reprise d'une leçon en cours : locaux à l'appareil (`cima:v1:<uid>:lesson-resume`),
+ *   comme l'examen en cours : un état d'écran transitoire, pas une progression acquise.
  */
 import { useSyncExternalStore } from 'react'
-import { currentUser, subscribe as subscribeStore } from '../state/store'
-import { mergeResult, type LessonResult, type ProgressMap } from './lessons'
+import {
+  currentUser,
+  getData,
+  getSettings,
+  putLessonResult,
+  subscribe as subscribeStore,
+  subscribeSettings,
+  updateSettings,
+} from '../state/store'
+import { findLesson, mergeResult, type LessonResult, type ProgressMap } from './lessons'
 
 export interface ResumePoint {
   lessonId: string
@@ -19,44 +29,50 @@ export interface ResumePoint {
 
 export interface LessonProgressData {
   lessons: ProgressMap
-  /** Leçons commencées puis quittées. */
+  /** Leçons commencées puis quittées (cet appareil). */
   resume: Record<string, ResumePoint>
   /** Dernière matière ouverte dans le parcours. */
   lastSubject: string | null
 }
 
-const empty = (): LessonProgressData => ({ lessons: {}, resume: {}, lastSubject: null })
-const key = (uid: string) => `cima:v1:${uid}:lessons`
+const resumeKey = (uid: string) => `cima:v1:${uid}:lesson-resume`
+const legacyKey = (uid: string) => `cima:v1:${uid}:lessons`
 
-function read(uid: string): LessonProgressData {
+function readResume(uid: string): Record<string, ResumePoint> {
   try {
-    const raw = localStorage.getItem(key(uid))
-    return raw ? { ...empty(), ...(JSON.parse(raw) as Partial<LessonProgressData>) } : empty()
+    const raw = localStorage.getItem(resumeKey(uid))
+    if (raw) return JSON.parse(raw) as Record<string, ResumePoint>
+    const legacy = localStorage.getItem(legacyKey(uid)) // avant la v3
+    return legacy ? ((JSON.parse(legacy) as { resume?: Record<string, ResumePoint> }).resume ?? {}) : {}
   } catch {
-    return empty()
+    return {}
   }
 }
 
-let uid = ''
-let snap: LessonProgressData = empty()
+let resumeUid = ''
+let resume: Record<string, ResumePoint> = {}
+let snap: LessonProgressData = { lessons: {}, resume: {}, lastSubject: null }
 const listeners = new Set<() => void>()
 
 function current(): LessonProgressData {
   const u = currentUser()
-  if (u !== uid) {
-    uid = u
-    snap = read(u)
+  if (u !== resumeUid) {
+    resumeUid = u
+    resume = readResume(u)
   }
+  const lessons = getData().lessons
+  const lastSubject = getSettings().learnSubject
+  if (snap.lessons !== lessons || snap.resume !== resume || snap.lastSubject !== lastSubject) snap = { lessons, resume, lastSubject }
   return snap
 }
 
-function save(next: LessonProgressData): void {
+function saveResumeMap(next: Record<string, ResumePoint>): void {
   current()
-  snap = next
+  resume = next
   try {
-    localStorage.setItem(key(uid), JSON.stringify(next))
+    localStorage.setItem(resumeKey(resumeUid), JSON.stringify(next))
   } catch {
-    /* stockage indisponible : la progression reste en mémoire */
+    /* stockage indisponible : la reprise reste en mémoire */
   }
   listeners.forEach((l) => l())
 }
@@ -69,10 +85,12 @@ export function useLessonProgress(): LessonProgressData {
   return useSyncExternalStore(
     (l) => {
       listeners.add(l)
-      const off = subscribeStore(l) // changement d'utilisateur
+      const off = subscribeStore(l) // résultats, changement d'utilisateur
+      const offSettings = subscribeSettings(l)
       return () => {
         listeners.delete(l)
         off()
+        offSettings()
       }
     },
     current,
@@ -81,27 +99,37 @@ export function useLessonProgress(): LessonProgressData {
 
 export function completeLesson(id: string, result: LessonResult): void {
   const d = current()
-  const resume = { ...d.resume }
-  delete resume[id]
-  save({ ...d, lessons: { ...d.lessons, [id]: mergeResult(d.lessons[id], result) }, resume })
+  const prev = d.lessons[id]
+  const ref = findLesson(id)
+  const merged = mergeResult(prev, result)
+  putLessonResult(id, {
+    ...merged,
+    attempts: (prev?.attempts ?? (prev?.done ? 1 : 0)) + 1,
+    subject: ref?.subject ?? prev?.subject,
+    chapter: ref?.chapter ?? prev?.chapter,
+  })
+  if (d.resume[id]) {
+    const next = { ...d.resume }
+    delete next[id]
+    saveResumeMap(next)
+  }
 }
 
 export function saveResume(p: ResumePoint): void {
   const d = current()
-  save({ ...d, resume: { ...d.resume, [p.lessonId]: p } })
+  saveResumeMap({ ...d.resume, [p.lessonId]: p })
 }
 
 export function clearResume(id: string): void {
   const d = current()
   if (!d.resume[id]) return
-  const resume = { ...d.resume }
-  delete resume[id]
-  save({ ...d, resume })
+  const next = { ...d.resume }
+  delete next[id]
+  saveResumeMap(next)
 }
 
 export function setLastSubject(s: string): void {
-  const d = current()
-  if (d.lastSubject !== s) save({ ...d, lastSubject: s })
+  if (getSettings().learnSubject !== s) updateSettings({ learnSubject: s })
 }
 
 /** Leçons terminées aujourd'hui (pour la session du jour). */
@@ -112,13 +140,13 @@ export function lessonsDoneOn(progress: ProgressMap, day: Date): string[] {
     .map(([id]) => id)
 }
 
-/* Objectif quotidien local (repli si le profil n'a pas daily_goal_min). */
-const GOAL_KEY = 'cima:v1:daily-goal-min'
+/* Objectif quotidien : cache local du profil, par compte (affichage hors ligne avant le chargement du profil). */
+const goalKey = () => `cima:v1:${currentUser()}:daily-goal-min`
 export const GOAL_CHOICES = [5, 10, 15, 20, 30] as const
 
 export function readLocalGoal(): number | null {
   try {
-    const n = Number(localStorage.getItem(GOAL_KEY))
+    const n = Number(localStorage.getItem(goalKey()))
     return GOAL_CHOICES.includes(n as (typeof GOAL_CHOICES)[number]) ? n : null
   } catch {
     return null
@@ -127,7 +155,7 @@ export function readLocalGoal(): number | null {
 
 export function writeLocalGoal(n: number): void {
   try {
-    localStorage.setItem(GOAL_KEY, String(n))
+    localStorage.setItem(goalKey(), String(n))
   } catch {
     /* ignore */
   }

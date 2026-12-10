@@ -1,0 +1,820 @@
+{
+  "subject": "F2",
+  "chapter": 13,
+  "section": "C",
+  "title": "Associates and joint arrangements (IAS 28, IFRS 11)",
+  "title_fr": "Entreprises associées et accords conjoints (IAS 28, IFRS 11)",
+  "lessons": [
+    {
+      "id": "f2-ch13-l1",
+      "title": "Associates and the equity method",
+      "title_fr": "Entreprises associées et mise en équivalence",
+      "objective_fr": "Calculer la valeur d'une participation mise en équivalence et la quote-part de résultat.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "An investor holds 30% of a company's votes and has a seat on its board. How should the investment be accounted for?",
+          "question_fr": "Un investisseur détient 30 % des droits de vote et siège au conseil. Comment comptabiliser ?",
+          "options": [
+            "Financial asset at cost",
+            "Not recorded",
+            "Consolidate line by line",
+            "Equity method"
+          ],
+          "options_fr": [
+            "Actif financier au coût",
+            "Non comptabilisé",
+            "Consolidation ligne à ligne",
+            "Mise en équivalence"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Significant influence: associate, equity method.",
+          "explanation_fr": "Influence notable : entreprise associée, mise en équivalence."
+        },
+        {
+          "type": "concept",
+          "title": "Significant influence",
+          "title_fr": "L'influence notable",
+          "body_md": "An **associate** is an entity over which the investor has **significant influence**: power to participate in policy decisions, **presumed from 20%** of votes (rebuttable).\n\nIndicators: board seat, policy input, material transactions, exchange of managers, technical dependence.\n\nBelow 20% and no influence: financial asset (IFRS 9).",
+          "body_fr_md": "Une associée = influence notable : pouvoir de participer aux décisions de politique, présumée dès 20 % des droits de vote (réfutable). Indices : siège au conseil, participation aux politiques, transactions significatives, échange de dirigeants, dépendance technique. Sinon : actif financier (IFRS 9).",
+          "key_terms": [
+            {
+              "en": "Associate",
+              "fr": "entreprise associée"
+            },
+            {
+              "en": "Significant influence",
+              "fr": "influence notable"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Significant influence is presumed from which holding of voting power?",
+          "question_fr": "À partir de quelle détention de droits de vote l'influence notable est-elle présumée ?",
+          "options": [
+            "30%",
+            "10%",
+            "20%",
+            "50%"
+          ],
+          "options_fr": [
+            "30 %",
+            "10 %",
+            "20 %",
+            "50 %"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "IAS 28 presumes it from 20%.",
+          "explanation_fr": "IAS 28 la présume dès 20 %."
+        },
+        {
+          "type": "concept",
+          "title": "The equity method",
+          "title_fr": "La mise en équivalence",
+          "body_md": "**Carrying amount = cost + P% x post-acquisition profit (and OCI) - dividends received - URP - impairment.**\n\nP&L: **share of profit after tax** on one line below operating profit. The associate's assets and liabilities are **not** added line by line.\n\nDividend received = P% x dividend: it **reduces** the investment, not income.",
+          "body_fr_md": "Valeur = coût + P % x résultat post-acquisition (et OCI) - dividendes reçus - PUP - dépréciation. Résultat : quote-part du résultat net sur une ligne. Les actifs et passifs de l'associée ne sont pas ajoutés. Dividende reçu = P % x dividende : il réduit la participation, pas un produit.",
+          "key_terms": [
+            {
+              "en": "Equity method",
+              "fr": "mise en équivalence"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Cost $200,000 for 25%; associate profit after tax $120,000; dividend $40,000 paid. Closing carrying amount?",
+          "question_fr": "Coût 200 000 $ pour 25 % ; résultat de l'associée 120 000 $ ; dividende 40 000 $. Valeur de clôture ?",
+          "answer": [
+            220000
+          ],
+          "tolerance": 0,
+          "explanation_en": "200,000 + 30,000 - 10,000 = $220,000.",
+          "explanation_fr": "200 000 + 30 000 - 10 000 = 220 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Carrying amount year 1",
+          "title_fr": "Valeur comptable année 1",
+          "context_md": "Ana Co buys 30% of Bor Co for $300,000. In the year Bor reports profit after tax of $140,000 and pays a dividend of $50,000.",
+          "context_fr_md": "Ana Co achète 30 % de Bor Co pour 300 000 $. Dans l'année, Bor a un résultat de 140 000 $ et verse 50 000 $ de dividende.",
+          "rows": [
+            {
+              "label": "Share of profit",
+              "label_fr": "Quote-part du résultat",
+              "formula": "0.3 x 140,000",
+              "value": 42000,
+              "unit": "$",
+              "explain_fr": "Dr Investment 42,000 / Cr Share of profit of associate 42,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Dividend received",
+              "label_fr": "Dividende reçu",
+              "formula": "0.3 x 50,000",
+              "value": 15000,
+              "unit": "$",
+              "explain_fr": "Dr Cash 15,000 / Cr Investment 15,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing carrying amount",
+              "label_fr": "Valeur de clôture",
+              "formula": "300,000+0.3 x 140,000-0.3 x 50,000",
+              "value": 327000,
+              "unit": "$",
+              "explain_fr": "Coût + quote-part - dividende.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: goodwill and impairment",
+          "title_fr": "À vous : goodwill et dépréciation",
+          "context_md": "Cid Co buys 40% of Dax Co for $520,000 when Dax's net assets have a fair value of $1,100,000. Year 1: Dax profit after tax $210,000, dividend $60,000. Impairment of the investment $10,000.",
+          "context_fr_md": "Cid Co achète 40 % de Dax Co pour 520 000 $ quand l'actif net de Dax vaut 1 100 000 $ à la JV. Année 1 : résultat de Dax 210 000 $, dividende 60 000 $. Dépréciation de la participation 10 000 $.",
+          "rows": [
+            {
+              "label": "Implicit goodwill",
+              "label_fr": "Goodwill implicite",
+              "formula": "520,000-0.4 x 1,100,000",
+              "value": 80000,
+              "unit": "$",
+              "explain_fr": "Coût - 40 % de l'actif net.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Share of profit",
+              "label_fr": "Quote-part du résultat",
+              "formula": "0.4 x 210,000",
+              "value": 84000,
+              "unit": "$",
+              "explain_fr": "40 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Dividend received",
+              "label_fr": "Dividende reçu",
+              "formula": "0.4 x 60,000",
+              "value": 24000,
+              "unit": "$",
+              "explain_fr": "40 % x dividende.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing carrying amount",
+              "label_fr": "Valeur de clôture",
+              "formula": "520,000+0.4 x 210,000-0.4 x 60,000-10,000",
+              "value": 570000,
+              "unit": "$",
+              "explain_fr": "Coût + quote-part - dividende - dépréciation.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Losses and impairment",
+          "title_fr": "Pertes et dépréciation",
+          "body_md": "The investor's share of losses reduces the investment **down to nil**; then stop, unless it has obligations.\n\nImplicit goodwill is **not** tested separately: the **whole** carrying amount is tested under IAS 36 when an indication of impairment exists.",
+          "body_fr_md": "Les pertes réduisent la participation jusqu'à zéro, puis on s'arrête (sauf engagements). Le goodwill implicite n'est pas testé séparément : on teste la valeur comptable globale (IAS 36) sur indice."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Mira plc. Mira owns 35% of an associate. The associate lost $400,000 this year. Mira's investment has a carrying amount of $100,000 and Mira has no obligations to fund the associate.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Mira plc. Mira détient 35 % d'une associée qui perd 400 000 $. Valeur de la participation 100 000 $ ; aucun engagement de financement.",
+          "qtype": "mcq",
+          "question": "What share of loss is recognised?",
+          "question_fr": "Quelle perte est comptabilisée ?",
+          "options": [
+            "$140,000",
+            "$400,000",
+            "$100,000",
+            "Nil"
+          ],
+          "options_fr": [
+            "140 000 $",
+            "400 000 $",
+            "100 000 $",
+            "Nul"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "35% x 400,000 = 140,000, but recognition stops at the carrying amount of $100,000.",
+          "explanation_fr": "35 % x 400 000 = 140 000, mais limité à la valeur de la participation : 100 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Associate: 20% presumed influence; equity method.",
+            "Carrying amount = cost + share of profit - dividends - URP - impairment.",
+            "One line in P&L; no line-by-line addition.",
+            "Losses stop at nil unless there are obligations."
+          ],
+          "bullets_fr": [
+            "Associée : 20 % présumés ; mise en équivalence.",
+            "Valeur = coût + quote-part - dividendes - PUP - dépréciation.",
+            "Une ligne au résultat ; pas d'addition ligne à ligne.",
+            "Pertes limitées à zéro sauf engagements."
+          ],
+          "trap_fr": "Piège : comptabiliser le dividende en produit au lieu de réduire la participation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Cost $150,000 for 20%; associate profit $90,000; no dividends. Closing carrying amount?",
+              "question_fr": "Coût 150 000 $ pour 20 % ; résultat 90 000 $ ; pas de dividende. Valeur de clôture ?",
+              "answer": [
+                168000
+              ],
+              "tolerance": 0,
+              "explanation_en": "150,000 + 18,000 = $168,000.",
+              "explanation_fr": "150 000 + 18 000 = 168 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "How is a dividend received from an associate accounted for?",
+              "question_fr": "Comment comptabiliser un dividende reçu d'une associée ?",
+              "options": [
+                "Added to goodwill",
+                "Group income",
+                "Reduction of the investment",
+                "Not recorded"
+              ],
+              "options_fr": [
+                "Ajouté au goodwill",
+                "Produit du groupe",
+                "Réduction de la participation",
+                "Non comptabilisé"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Dr Cash / Cr Investment.",
+              "explanation_fr": "Dr Trésorerie / Cr Participation."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "An associate's assets and liabilities are added line by line to the group.",
+              "question_fr": "Les actifs et passifs d'une associée sont ajoutés ligne à ligne.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "That is full consolidation; the equity method uses one line.",
+              "explanation_fr": "C'est la consolidation intégrale ; ici une seule ligne."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch13-l2",
+      "title": "URP and part-year associates",
+      "title_fr": "PUP et associée acquise en cours d'année",
+      "objective_fr": "Éliminer la quote-part du PUP et prorater une acquisition en cours d'exercice.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "An investor owns 30% of an associate. The associate sells goods to the investor at a profit. How much of the URP is eliminated?",
+          "question_fr": "Un investisseur détient 30 % d'une associée qui lui vend avec profit. Quelle part du PUP est éliminée ?",
+          "options": [
+            "30%",
+            "70%",
+            "None",
+            "100%"
+          ],
+          "options_fr": [
+            "30 %",
+            "70 %",
+            "Aucune",
+            "100 %"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Only the investor's share is eliminated.",
+          "explanation_fr": "Seule la quote-part de l'investisseur est éliminée."
+        },
+        {
+          "type": "concept",
+          "title": "URP with an associate",
+          "title_fr": "Le PUP avec une associée",
+          "body_md": "**URP share = goods still held x margin x P%.**\n\n- **Associate sells to investor:** reduce the **share of profit** and the group **inventory**: Dr Share of profit / Cr Inventory.\n- **Investor sells to associate:** reduce the group profit (cost of sales) and the **investment**: Dr Cost of sales / Cr Investment.",
+          "body_fr_md": "PUP = stock restant x marge x P %. L'associée vend à l'investisseur : réduire la quote-part de résultat et les stocks (Dr Quote-part / Cr Stocks). L'investisseur vend à l'associée : réduire le résultat du groupe et la participation (Dr Coût des ventes / Cr Participation).",
+          "key_terms": [
+            {
+              "en": "Unrealised profit (URP)",
+              "fr": "profit non réalisé"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Associate sells goods to the investor; total profit in goods still held is $24,000; investor owns 25%. URP to eliminate?",
+          "question_fr": "L'associée vend à l'investisseur ; profit dans les stocks restants 24 000 $ ; détention 25 %. PUP à éliminer ?",
+          "answer": [
+            6000
+          ],
+          "tolerance": 0,
+          "explanation_en": "25% x 24,000 = $6,000.",
+          "explanation_fr": "25 % x 24 000 = 6 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Part-year associates",
+          "title_fr": "Acquisition en cours d'année",
+          "body_md": "If significant influence starts part-way through the year, include only the **post-acquisition** share: **P% x associate profit x months/12**.\n\nProfit before the date forms part of the price paid (implicit goodwill).",
+          "body_fr_md": "Si l'influence notable commence en cours d'année, on ne retient que la part post-acquisition : P % x résultat x mois/12. Le résultat antérieur fait partie du prix payé (goodwill implicite)."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "35% acquired 1 April; year end 31 December; associate profit $240,000. Share of profit?",
+          "question_fr": "35 % acquis le 1er avril ; clôture 31/12 ; résultat de l'associée 240 000 $. Quote-part ?",
+          "answer": [
+            63000
+          ],
+          "tolerance": 0,
+          "explanation_en": "35% x 240,000 x 9/12 = $63,000.",
+          "explanation_fr": "35 % x 240 000 x 9/12 = 63 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Associate sells to the investor",
+          "title_fr": "L'associée vend à l'investisseur",
+          "context_md": "Eve Co owns 25% of Fox Co. Fox profit after tax $160,000. Fox sold goods to Eve; the unrealised profit in Eve's closing inventory is $16,000.",
+          "context_fr_md": "Eve Co détient 25 % de Fox Co. Résultat de Fox 160 000 $. Fox a vendu à Eve ; le PUP dans le stock final d'Eve est de 16 000 $.",
+          "rows": [
+            {
+              "label": "Share of profit before URP",
+              "label_fr": "Quote-part avant PUP",
+              "formula": "0.25 x 160,000",
+              "value": 40000,
+              "unit": "$",
+              "explain_fr": "25 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Investor's share of URP",
+              "label_fr": "Part du PUP de l'investisseur",
+              "formula": "0.25 x 16,000",
+              "value": 4000,
+              "unit": "$",
+              "explain_fr": "25 % x PUP.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Share of profit of associate (P&L)",
+              "label_fr": "Quote-part au résultat",
+              "formula": "0.25 x 160,000-0.25 x 16,000",
+              "value": 36000,
+              "unit": "$",
+              "explain_fr": "Dr Share of profit 4,000 / Cr Group inventory 4,000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: part-year and investor sells",
+          "title_fr": "À vous : en cours d'année, l'investisseur vend",
+          "context_md": "Gus Co buys 35% of Hix Co for $400,000 on 1 April (year end 31 December). Hix profit after tax for the full year is $240,000; no dividends. Gus sold goods costing $60,000 to Hix for $90,000; all still held by Hix at year end.",
+          "context_fr_md": "Gus Co achète 35 % de Hix Co pour 400 000 $ le 1er avril (clôture 31/12). Résultat annuel de Hix 240 000 $ ; pas de dividende. Gus a vendu à Hix des biens coûtant 60 000 $ pour 90 000 $, tous encore en stock.",
+          "rows": [
+            {
+              "label": "Share of profit (9 months)",
+              "label_fr": "Quote-part (9 mois)",
+              "formula": "0.35 x 240,000 x 9/12",
+              "value": 63000,
+              "unit": "$",
+              "explain_fr": "35 % x 9/12.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "URP (investor's share)",
+              "label_fr": "PUP (part de l'investisseur)",
+              "formula": "(90,000-60,000) x 0.35",
+              "value": 10500,
+              "unit": "$",
+              "explain_fr": "Profit 30 000 x 35 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing carrying amount",
+              "label_fr": "Valeur de clôture",
+              "formula": "400,000+0.35 x 240,000 x 9/12-(90,000-60,000) x 0.35",
+              "value": 452500,
+              "unit": "$",
+              "explain_fr": "Dr Cost of sales / Cr Investment : le PUP réduit la participation.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Which side takes the URP?",
+          "title_fr": "Quel côté porte le PUP ?",
+          "body_md": "Memory aid: the URP is eliminated where the **unsold goods sit**.\n\nGoods in the investor's inventory: reduce group **inventory**.\nGoods in the associate's inventory: reduce the **investment** (the investor holds only a share of the associate).",
+          "body_fr_md": "Moyen mnémotechnique : on élimine là où les biens invendus se trouvent. Biens chez l'investisseur : stocks du groupe. Biens chez l'associée : participation."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Pia plc. Pia sold inventory to its 30% associate at a $40,000 profit; the associate still holds it all.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Pia plc. Pia a vendu à son associée (30 %) avec 40 000 $ de profit ; l'associée détient encore tout.",
+          "qtype": "mcq",
+          "question": "What is credited when eliminating the URP?",
+          "question_fr": "Quel compte crédite-t-on pour éliminer le PUP ?",
+          "options": [
+            "Group inventory $12,000",
+            "Investment in associate $12,000",
+            "Share of profit $12,000",
+            "Investment in associate $40,000"
+          ],
+          "options_fr": [
+            "Stocks du groupe 12 000 $",
+            "Participation 12 000 $",
+            "Quote-part de résultat 12 000 $",
+            "Participation 40 000 $"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "30% x 40,000 = 12,000, credited to the investment.",
+          "explanation_fr": "30 % x 40 000 = 12 000 $ au crédit de la participation."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "URP share = goods held x margin x P%.",
+            "Associate sells: share of profit and inventory reduced.",
+            "Investor sells: cost of sales and investment reduced.",
+            "Part-year: apply months/12 to the share of profit."
+          ],
+          "bullets_fr": [
+            "PUP = stock x marge x P %.",
+            "L'associée vend : quote-part et stocks réduits.",
+            "L'investisseur vend : coût des ventes et participation réduits.",
+            "En cours d'année : appliquer mois/12."
+          ],
+          "trap_fr": "Piège : éliminer 100 % du PUP au lieu de la quote-part."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Associate (40%) sold to the investor; URP in inventory totals $15,000. Eliminate?",
+              "question_fr": "Associée (40 %) vend à l'investisseur ; PUP en stock 15 000 $. Montant éliminé ?",
+              "answer": [
+                6000
+              ],
+              "tolerance": 0,
+              "explanation_en": "40% x 15,000 = $6,000.",
+              "explanation_fr": "40 % x 15 000 = 6 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "30% acquired 1 October; year end 31 December; associate profit $200,000. Share of profit?",
+              "question_fr": "30 % acquis le 1er octobre ; clôture 31/12 ; résultat 200 000 $. Quote-part ?",
+              "answer": [
+                15000
+              ],
+              "tolerance": 0,
+              "explanation_en": "30% x 200,000 x 3/12 = $15,000.",
+              "explanation_fr": "30 % x 200 000 x 3/12 = 15 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "When the investor sells to the associate, the URP is deducted from group inventory.",
+              "question_fr": "Quand l'investisseur vend à l'associée, le PUP se déduit des stocks du groupe.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It reduces the investment, since the goods are in the associate.",
+              "explanation_fr": "Il réduit la participation, car les biens sont chez l'associée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch13-l3",
+      "title": "Joint arrangements",
+      "title_fr": "Accords conjoints",
+      "objective_fr": "Distinguer activité conjointe et coentreprise et appliquer le traitement comptable de chacune.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Two parties share control of a separate vehicle and each has rights only to its net assets. Which accounting applies?",
+          "question_fr": "Deux parties contrôlent conjointement une entité distincte et n'ont des droits que sur son actif net. Quelle comptabilisation ?",
+          "options": [
+            "Equity method",
+            "Proportionate line by line",
+            "Ignore it",
+            "Full consolidation"
+          ],
+          "options_fr": [
+            "Mise en équivalence",
+            "Ligne à ligne proportionnelle",
+            "L'ignorer",
+            "Consolidation intégrale"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Rights to net assets = joint venture: equity method.",
+          "explanation_fr": "Droits sur l'actif net = coentreprise : mise en équivalence."
+        },
+        {
+          "type": "concept",
+          "title": "Joint control and the two types",
+          "title_fr": "Contrôle conjoint et deux types",
+          "body_md": "**Joint control**: contractually agreed sharing, with **unanimous consent** for key decisions.\n\n- **Joint operation**: parties have rights to **assets** and obligations for **liabilities**. Each recognises its **own share** of assets, liabilities, revenue, expenses.\n- **Joint venture**: rights to **net assets**. **Equity method.**\n\nClassify on legal form, contract terms and other facts.",
+          "body_fr_md": "Contrôle conjoint : partage contractuel, consentement unanime pour les décisions clés. Activité conjointe : droits sur les actifs et obligations sur les passifs ; chacun comptabilise sa quote-part des actifs, passifs, produits, charges. Coentreprise : droits sur l'actif net ; mise en équivalence. Classement : forme juridique, contrat, autres faits.",
+          "key_terms": [
+            {
+              "en": "Joint operation",
+              "fr": "activité conjointe"
+            },
+            {
+              "en": "Joint venture",
+              "fr": "coentreprise"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which treatment applies to a joint operation?",
+          "question_fr": "Quel traitement pour une activité conjointe ?",
+          "options": [
+            "Recognise own share of assets, liabilities, revenue and expenses",
+            "Cost less impairment",
+            "Fair value through OCI",
+            "Equity method"
+          ],
+          "options_fr": [
+            "Quote-part des actifs, passifs, produits et charges",
+            "Coût moins dépréciation",
+            "JV par OCI",
+            "Mise en équivalence"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Each party accounts for its own share line by line.",
+          "explanation_fr": "Chaque partie comptabilise sa quote-part ligne à ligne."
+        },
+        {
+          "type": "concept",
+          "title": "Same arithmetic, different layout",
+          "title_fr": "Même arithmétique, présentation différente",
+          "body_md": "For a **joint operation**, multiply each line by your share (e.g. 40% of revenue 500,000 = 200,000 shown as revenue).\n\nFor a **joint venture**, show one line: **share of profit** and the investment at cost + share of profit - dividends.",
+          "body_fr_md": "Activité conjointe : multiplier chaque ligne par sa quote-part (40 % de 500 000 = 200 000 en CA). Coentreprise : une seule ligne, quote-part de résultat, et participation = coût + quote-part - dividendes."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Joint operation: revenue $800,000, expenses $560,000; you hold 25%. Your share of profit?",
+          "question_fr": "Activité conjointe : CA 800 000 $, charges 560 000 $ ; vous détenez 25 %. Votre quote-part du résultat ?",
+          "answer": [
+            60000
+          ],
+          "tolerance": 0,
+          "explanation_en": "25% x 240,000 = $60,000.",
+          "explanation_fr": "25 % x 240 000 = 60 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "A joint operation",
+          "title_fr": "Une activité conjointe",
+          "context_md": "Lux Co is entitled to 40% of the assets and revenue of a joint operation. The operation's revenue is $500,000 and its expenses are $320,000.",
+          "context_fr_md": "Lux Co a droit à 40 % des actifs et des produits d'une activité conjointe. Produits 500 000 $, charges 320 000 $.",
+          "rows": [
+            {
+              "label": "Lux's revenue",
+              "label_fr": "Produits de Lux",
+              "formula": "0.4 x 500,000",
+              "value": 200000,
+              "unit": "$",
+              "explain_fr": "40 % ligne à ligne.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Lux's expenses",
+              "label_fr": "Charges de Lux",
+              "formula": "0.4 x 320,000",
+              "value": 128000,
+              "unit": "$",
+              "explain_fr": "40 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Lux's profit from the arrangement",
+              "label_fr": "Résultat de Lux",
+              "formula": "0.4 x 500,000-0.4 x 320,000",
+              "value": 72000,
+              "unit": "$",
+              "explain_fr": "Produits - charges.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: a joint venture",
+          "title_fr": "À vous : une coentreprise",
+          "context_md": "Nia Co paid $500,000 for 50% of a joint venture vehicle. Year 1 profit after tax of the vehicle $120,000; dividend paid by the vehicle $40,000.",
+          "context_fr_md": "Nia Co a payé 500 000 $ pour 50 % d'une coentreprise. Résultat annuel 120 000 $ ; dividende versé 40 000 $.",
+          "rows": [
+            {
+              "label": "Share of profit",
+              "label_fr": "Quote-part du résultat",
+              "formula": "0.5 x 120,000",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "50 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Dividend received",
+              "label_fr": "Dividende reçu",
+              "formula": "0.5 x 40,000",
+              "value": 20000,
+              "unit": "$",
+              "explain_fr": "Réduit la participation.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing carrying amount",
+              "label_fr": "Valeur de clôture",
+              "formula": "500,000+0.5 x 120,000-0.5 x 40,000",
+              "value": 540000,
+              "unit": "$",
+              "explain_fr": "Coût + quote-part - dividende.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Associate, JV or financial asset?",
+          "title_fr": "Associée, coentreprise ou actif financier ?",
+          "body_md": "Decision path: **control** = consolidate; **joint control** = joint arrangement; **significant influence** = associate; otherwise **IFRS 9** financial asset.\n\nBoth associates and joint ventures use the **equity method**.",
+          "body_fr_md": "Arbre de décision : contrôle = consolidation ; contrôle conjoint = accord conjoint ; influence notable = associée ; sinon actif financier (IFRS 9). Associées et coentreprises : mise en équivalence."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Taro plc. Taro holds 15% of Opal Co, has no board seat and no influence over its policies.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Taro plc. Taro détient 15 % d'Opal Co, sans siège ni influence sur ses politiques.",
+          "qtype": "mcq",
+          "question": "How is the investment classified?",
+          "question_fr": "Comment classer la participation ?",
+          "options": [
+            "Associate",
+            "Joint venture",
+            "Subsidiary",
+            "Financial asset under IFRS 9"
+          ],
+          "options_fr": [
+            "Associée",
+            "Coentreprise",
+            "Filiale",
+            "Actif financier IFRS 9"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "No significant influence: financial asset.",
+          "explanation_fr": "Pas d'influence notable : actif financier."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Joint control needs unanimous consent.",
+            "Joint operation: share of assets, liabilities, revenue, expenses.",
+            "Joint venture: equity method.",
+            "Classify on contract terms and facts, not legal form alone."
+          ],
+          "bullets_fr": [
+            "Contrôle conjoint : consentement unanime.",
+            "Activité conjointe : quote-part des actifs, passifs, produits, charges.",
+            "Coentreprise : mise en équivalence.",
+            "Classement : contrat et faits, pas seulement la forme juridique."
+          ],
+          "trap_fr": "Piège : mettre en équivalence une activité conjointe."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "You hold 30% of a joint operation with revenue $600,000. Revenue recognised?",
+              "question_fr": "Vous détenez 30 % d'une activité conjointe de CA 600 000 $. Produits comptabilisés ?",
+              "answer": [
+                180000
+              ],
+              "tolerance": 0,
+              "explanation_en": "30% x 600,000 = $180,000.",
+              "explanation_fr": "30 % x 600 000 = 180 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Joint venture: cost $300,000 for 40%; profit $100,000; no dividend. Carrying amount?",
+              "question_fr": "Coentreprise : coût 300 000 $ pour 40 % ; résultat 100 000 $ ; pas de dividende. Valeur ?",
+              "answer": [
+                340000
+              ],
+              "tolerance": 0,
+              "explanation_en": "300,000 + 40,000 = $340,000.",
+              "explanation_fr": "300 000 + 40 000 = 340 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "A joint venture gives the parties rights to...",
+              "question_fr": "Une coentreprise donne aux parties des droits sur...",
+              "options": [
+                "Assets and liabilities",
+                "Revenue only",
+                "Net assets",
+                "Nothing specific"
+              ],
+              "options_fr": [
+                "Actifs et passifs",
+                "Les produits seulement",
+                "L'actif net",
+                "Rien de précis"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Rights to net assets.",
+              "explanation_fr": "Droits sur l'actif net."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

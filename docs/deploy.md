@@ -71,7 +71,7 @@ Les emails de connexion locaux sont visibles sur http://localhost:54324.
 
 ## 3. Configurer la connexion (email + mot de passe)
 
-Depuis la v2, l'app utilise **email + mot de passe**, sans aucun email envoyé (pas de confirmation, pas de magic link). Ces réglages sont dans `supabase/config.toml` et sont appliqués par `supabase config push` (étape 8). Pour vérifier à la main dans le dashboard :
+Depuis la v2, l'app utilise **email + mot de passe**, sans confirmation d'email à l'inscription. Le seul email envoyé est celui de « Mot de passe oublié ? » (section 9). Ces réglages sont dans `supabase/config.toml` et sont appliqués par `supabase config push` (étape 8). Pour vérifier à la main dans le dashboard :
 
 1. **Authentication**, puis **Sign In / Providers**, puis **Email** : activé, **Confirm email** désactivé, longueur minimale du mot de passe **8**.
 2. **Authentication**, puis **URL Configuration** :
@@ -90,9 +90,11 @@ update public.class_codes set active = false where code = '<VOTRE_CODE>';
 
 Le `class_code` d'un profil n'est plus modifiable depuis l'app. Pour changer un élève de classe : **Table Editor**, `profiles`, colonne `class_code`.
 
-### 3.2 Réinitialiser un mot de passe (aucun email n'est envoyé)
+### 3.2 Mot de passe oublié
 
-L'élève vous demande un nouveau mot de passe ; vous le fixez vous-même puis le lui transmettez de vive voix ou par message privé.
+L'élève clique sur **Mot de passe oublié ?** sur l'écran de connexion et reçoit un lien par email (section 9). Connecté, il change son mot de passe depuis **Profil**, puis **Sécurité**.
+
+En secours (SMTP pas encore configuré, élève sans accès à sa boîte), l'admin peut fixer lui-même un mot de passe :
 
 1. **Authentication**, puis **Users** : cherchez l'email et copiez l'**UID** de l'utilisateur.
 2. Dans un terminal (la clé `service_role` reste dans une variable d'environnement le temps de la commande, jamais dans un fichier) :
@@ -106,15 +108,7 @@ curl -X PUT "https://<REF_DU_PROJET>.supabase.co/auth/v1/admin/users/<UID>" \
 unset SERVICE_KEY
 ```
 
-Alternative sans terminal, dans **SQL Editor** :
-
-```sql
-update auth.users
-set encrypted_password = extensions.crypt('<NOUVEAU_MOT_DE_PASSE>', extensions.gen_salt('bf'))
-where email = '<email de l''élève>';
-```
-
-N'utilisez pas le bouton **Send password recovery** : il enverrait un email, ce que l'app n'utilise pas. Demandez ensuite à l'élève de changer ce mot de passe depuis son profil.
+Demandez ensuite à l'élève de changer ce mot de passe depuis son profil.
 
 ---
 
@@ -183,7 +177,7 @@ Le workflow `.github/workflows/deploy.yml` fait tout automatiquement à chaque p
 
 ### Limiter les abus
 
-L'app n'envoie aucun email. Le code de classe bloque les inscriptions extérieures ; `config.toml` limite aussi les connexions/inscriptions par IP (`sign_in_sign_ups`). Si le code de classe a fuité, désactivez-le (étape 3.1) et créez-en un nouveau. Vous pouvez aussi fermer les inscriptions une fois la classe inscrite : **Authentication**, puis **Sign In / Providers**, puis **Allow new users to sign up**.
+Le seul email envoyé est celui de récupération de mot de passe, plafonné par `email_sent` (section 9) et par un délai de 60 s par adresse (`max_frequency`, doublé côté app). Le code de classe bloque les inscriptions extérieures ; `config.toml` limite aussi les connexions/inscriptions par IP (`sign_in_sign_ups`). Si le code de classe a fuité, désactivez-le (étape 3.1) et créez-en un nouveau. Vous pouvez aussi fermer les inscriptions une fois la classe inscrite : **Authentication**, puis **Sign In / Providers**, puis **Allow new users to sign up**.
 
 ### Restreindre les Redirect URLs
 
@@ -210,7 +204,7 @@ Contrat : `docs/DATA_V2.md`. Migration : `supabase/migrations/20261211000000_v2_
 cd ~/Desktop/CIMA
 supabase db push --dry-run     # doit lister 20261210010000 (si absente) et 20261211000000
 supabase db push
-supabase config push           # auth email + mot de passe, sans confirmation, 8 caractères min.
+supabase config push           # auth email + mot de passe, sans confirmation, 8 caractères min. (+ SMTP : voir section 9)
 ```
 
 Puis créez le code de classe (étape 3.1).
@@ -268,3 +262,46 @@ select status_code, created from net._http_response order by created desc limit 
 Puis **Advisors**, **Security Advisor** : aucun avertissement attendu sur `get_streak`, ni table sans RLS.
 
 Le rappel part à l'heure `reminder_hour` (heure de Paris) choisie par l'élève, seulement s'il n'a encore rien révisé ce jour-là. Les abonnements expirés (réponse 404/410 du service push) sont supprimés automatiquement.
+
+---
+
+## 9. Emails (mot de passe oublié)
+
+L'app n'envoie qu'un type d'email : le lien de réinitialisation (`supabase/templates/recovery.html`, en français ; `email_change.html` est prêt si le changement d'adresse est ouvert un jour). Aucune confirmation à l'inscription (`enable_confirmations = false`).
+
+### 9.1 Comment le lien revient dans l'app
+
+Le client Supabase est en flux **PKCE** : le lien de l'email renvoie vers `https://maxenceeroux.github.io/Revision-CIMA/?recovery=1&code=…` (paramètres dans la *query*, pas dans le `#`, donc sans conflit avec le HashRouter). Au chargement, l'app échange le code, retire les paramètres de l'URL et affiche l'écran « Nouveau mot de passe » avant tout routage. Conséquence : le lien ne fonctionne que dans **le navigateur où la demande a été faite** (le vérificateur PKCE y est stocké) ; sinon l'écran invite à redemander un lien. Les Redirect URLs de l'étape 3 (`…/Revision-CIMA/**`) couvrent déjà `?recovery=1`.
+
+### 9.2 SMTP personnalisé (obligatoire en production)
+
+Le SMTP intégré de Supabase est limité à quelques emails par heure et réservé aux adresses de l'équipe du projet : il faut un fournisseur (Resend, Brevo, Postmark, SES…). `supabase/config.toml` contient la section `[auth.email.smtp]` avec `enabled = true`, mais **aucune valeur réelle** (dépôt public) : hôte, identifiant, mot de passe et expéditeur sont lus dans l'environnement par `env(...)` au moment du `supabase config push`. Seuls le port (`587`, STARTTLS) et `sender_name = "Révision CIMA"` sont écrits en clair.
+
+L'orchestrateur pousse la config ainsi, depuis la racine du dépôt, CLI liée (`supabase link`) :
+
+```bash
+cd ~/Desktop/CIMA
+export SUPABASE_SMTP_HOST='smtp.<fournisseur>'          # ex. smtp.resend.com
+export SUPABASE_SMTP_USER='<identifiant SMTP>'
+read -s SUPABASE_SMTP_PASS && export SUPABASE_SMTP_PASS  # collé, jamais affiché ni écrit
+export SUPABASE_SMTP_ADMIN_EMAIL='no-reply@<domaine vérifié>'
+supabase config push        # relisez le diff affiché (SMTP, templates, rate limit) avant de confirmer
+unset SUPABASE_SMTP_HOST SUPABASE_SMTP_USER SUPABASE_SMTP_PASS SUPABASE_SMTP_ADMIN_EMAIL
+```
+
+Règles :
+- ne mettez ces variables ni dans un fichier suivi par git, ni dans `app/.env*` (elles n'ont rien à faire dans le front) ; un `.env` local ignoré ou un gestionnaire de secrets convient ;
+- le domaine de `SUPABASE_SMTP_ADMIN_EMAIL` doit être vérifié chez le fournisseur (SPF/DKIM), sinon les emails partent en spam ;
+- `supabase config push` sans ces variables pousserait des valeurs vides : exportez-les à chaque push (ou passez `enabled = false` le temps du push si le SMTP n'est pas encore prêt) ;
+- en local (`supabase start`), exportez des valeurs factices ou mettez `enabled = false` : les emails sont alors visibles dans Inbucket (port 54324).
+
+### 9.3 Limite d'envoi
+
+Fixez **`auth.rate_limit.email_sent = 30`** (emails par heure, pour tout le projet), déjà dans `config.toml` et appliqué par `supabase config push` ; contrôle dans **Authentication**, puis **Rate Limits**. Ce plafond n'est modifiable qu'une fois le SMTP personnalisé actif. En plus : `max_frequency = "60s"` (un email par adresse par minute) côté serveur, et un délai de 60 s sur le bouton côté app. Le message affiché est toujours neutre (« si un compte existe… ») pour ne pas révéler quelles adresses sont inscrites.
+
+### 9.4 Vérifier
+
+1. Sur l'app, **Mot de passe oublié ?**, saisissez votre email : message neutre, bouton bloqué 60 s.
+2. L'email arrive en français, bouton indigo ; le lien ouvre « Nouveau mot de passe ».
+3. Après enregistrement, vous êtes connecté et l'URL ne contient plus `code` ni `recovery`.
+4. **Authentication**, puis **Logs** : aucune erreur SMTP.

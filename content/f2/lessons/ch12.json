@@ -1,0 +1,790 @@
+{
+  "subject": "F2",
+  "chapter": 12,
+  "section": "C",
+  "title": "Group accounts: subsidiaries (CSPLOCI)",
+  "title_fr": "Comptes de groupe : filiales (résultat consolidé)",
+  "lessons": [
+    {
+      "id": "f2-ch12-l1",
+      "title": "Line by line and time apportionment",
+      "title_fr": "Intégration ligne à ligne et prorata",
+      "objective_fr": "Consolider chiffre d'affaires et coût des ventes d'une filiale acquise en cours d'année.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A parent buys 100% of a subsidiary on 1 April; year end is 31 December. How many months of the subsidiary's income are in group revenue?",
+          "question_fr": "Une mère acquiert 100 % d'une filiale le 1er avril ; clôture 31 décembre. Combien de mois de produits de la filiale dans le CA du groupe ?",
+          "options": [
+            "0",
+            "3",
+            "12",
+            "9"
+          ],
+          "options_fr": [
+            "0",
+            "3",
+            "12",
+            "9"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Only from the date control is gained: April to December = 9 months.",
+          "explanation_fr": "Seulement depuis la prise de contrôle : avril à décembre = 9 mois."
+        },
+        {
+          "type": "concept",
+          "title": "Line-by-line consolidation",
+          "title_fr": "Consolidation ligne à ligne",
+          "body_md": "The consolidated P&L adds **100% of income and expenses** of the parent and subsidiary **from the date control is gained**, time-apportioned in the acquisition year.\n\n**Revenue = P + S x months owned/12 - intra-group sales.**\n\nThe NCI is shown only at the bottom, as an attribution.",
+          "body_fr_md": "Le résultat consolidé additionne 100 % des produits et charges de la mère et de la filiale depuis la prise de contrôle, au prorata l'année d'acquisition. CA = P + S x mois/12 - ventes intragroupe. Le NCI n'apparaît qu'en bas, en répartition.",
+          "key_terms": [
+            {
+              "en": "Time apportionment",
+              "fr": "prorata temporis"
+            },
+            {
+              "en": "Intra-group sales",
+              "fr": "ventes intragroupe"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "P revenue $400,000; S revenue for the year $200,000, acquired 1 July (year end 31 December). Revenue before eliminations?",
+          "question_fr": "CA de P 400 000 $ ; CA annuel de S 200 000 $, acquise le 1er juillet (clôture 31/12). CA avant éliminations ?",
+          "answer": [
+            500000
+          ],
+          "tolerance": 0,
+          "explanation_en": "400,000 + 100,000 = $500,000.",
+          "explanation_fr": "400 000 + 100 000 = 500 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Eliminating intra-group trading",
+          "title_fr": "Éliminer les opérations intragroupe",
+          "body_md": "Intra-group sales are in the seller's revenue and the buyer's purchases. **Eliminate the same amount from revenue and from cost of sales.**\n\n**Dr Revenue / Cr Cost of sales** for the sales value.\n\nOnly the post-acquisition intra-group sales are eliminated.",
+          "body_fr_md": "Les ventes intragroupe sont dans le CA du vendeur et les achats de l'acheteur. On élimine le même montant du CA et du coût des ventes : Dr CA / Cr Coût des ventes. Seules les ventes postérieures à l'acquisition sont éliminées."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Eliminating intra-group sales changes group profit by the sales value.",
+          "question_fr": "L'élimination des ventes intragroupe modifie le résultat groupe du montant des ventes.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Revenue and cost of sales fall by the same amount, so profit is unchanged (unrealised profit aside).",
+          "explanation_fr": "CA et coût des ventes baissent du même montant : le résultat est inchangé (hors PUP)."
+        },
+        {
+          "type": "worked",
+          "title": "Revenue and cost of sales",
+          "title_fr": "CA et coût des ventes",
+          "context_md": "Gale Co acquired Hart Co on 1 April (year end 31 December). Revenue: Gale $800,000; Hart $500,000 for the full year. Cost of sales: Gale $480,000; Hart $300,000 full year. Post-acquisition Gale sold goods to Hart for $60,000; unrealised profit in closing inventory $6,000.",
+          "context_fr_md": "Gale Co a acquis Hart Co le 1er avril (clôture 31/12). CA : Gale 800 000 $ ; Hart 500 000 $ (année). Coût des ventes : Gale 480 000 $ ; Hart 300 000 $ (année). Gale a vendu à Hart pour 60 000 $ après acquisition ; PUP en stock final 6 000 $.",
+          "rows": [
+            {
+              "label": "Hart revenue owned",
+              "label_fr": "CA de Hart consolidé",
+              "formula": "500,000 x 9/12",
+              "value": 375000,
+              "unit": "$",
+              "explain_fr": "9 mois sur 12.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Group revenue",
+              "label_fr": "CA du groupe",
+              "formula": "800,000+500,000 x 9/12-60,000",
+              "value": 1115000,
+              "unit": "$",
+              "explain_fr": "Moins les ventes intragroupe.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Hart cost of sales owned",
+              "label_fr": "Coût des ventes de Hart consolidé",
+              "formula": "300,000 x 9/12",
+              "value": 225000,
+              "unit": "$",
+              "explain_fr": "9 mois.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Group cost of sales",
+              "label_fr": "Coût des ventes du groupe",
+              "formula": "480,000+300,000 x 9/12-60,000+6,000",
+              "value": 651000,
+              "unit": "$",
+              "explain_fr": "Moins intragroupe, plus PUP.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: six months owned",
+          "title_fr": "À vous : six mois détenus",
+          "context_md": "Quill Co acquired Rune Co on 1 July (year end 31 December). Revenue: Quill $900,000; Rune $400,000 full year. Cost of sales: Quill $540,000; Rune $240,000 full year. Intra-group sales (post-acquisition) $40,000; URP in closing inventory $4,000.",
+          "context_fr_md": "Quill Co a acquis Rune Co le 1er juillet (clôture 31/12). CA : Quill 900 000 $ ; Rune 400 000 $ (année). Coût des ventes : Quill 540 000 $ ; Rune 240 000 $ (année). Ventes intragroupe (post-acq.) 40 000 $ ; PUP en stock 4 000 $.",
+          "rows": [
+            {
+              "label": "Rune revenue owned",
+              "label_fr": "CA de Rune consolidé",
+              "formula": "400,000 x 6/12",
+              "value": 200000,
+              "unit": "$",
+              "explain_fr": "6 mois.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Group revenue",
+              "label_fr": "CA du groupe",
+              "formula": "900,000+400,000 x 6/12-40,000",
+              "value": 1060000,
+              "unit": "$",
+              "explain_fr": "Moins intragroupe.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Group cost of sales",
+              "label_fr": "Coût des ventes du groupe",
+              "formula": "540,000+240,000 x 6/12-40,000+4,000",
+              "value": 624000,
+              "unit": "$",
+              "explain_fr": "Moins intragroupe, plus PUP.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Pre-acquisition results",
+          "title_fr": "Résultats pré-acquisition",
+          "body_md": "Income and expenses of the subsidiary **before** acquisition never enter the group P&L. Equally, the post-acquisition period should include goodwill impairment and extra depreciation from the acquisition date.",
+          "body_fr_md": "Les produits et charges de la filiale AVANT l'acquisition n'entrent jamais dans le résultat du groupe. La période post-acquisition inclut les dépréciations de goodwill et amortissements supplémentaires depuis l'acquisition."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Brun plc. A draft consolidated revenue adds a full 12 months of a subsidiary acquired nine months into the year.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Brun plc. Le CA consolidé provisoire additionne 12 mois d'une filiale acquise au bout de neuf mois.",
+          "qtype": "mcq",
+          "question": "How many months should be included?",
+          "question_fr": "Combien de mois inclure ?",
+          "options": [
+            "9",
+            "3",
+            "6",
+            "12"
+          ],
+          "options_fr": [
+            "9",
+            "3",
+            "6",
+            "12"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Only the 3 months after control was gained.",
+          "explanation_fr": "Seulement les 3 mois suivant la prise de contrôle."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Add 100% of the subsidiary from the acquisition date; time-apportion.",
+            "Eliminate intra-group sales from revenue and cost of sales equally.",
+            "Add URP to cost of sales.",
+            "Pre-acquisition results are excluded."
+          ],
+          "bullets_fr": [
+            "Ajouter 100 % de la filiale dès l'acquisition ; prorata.",
+            "Éliminer les ventes intragroupe du CA et du coût des ventes.",
+            "Ajouter le PUP au coût des ventes.",
+            "Exclure le pré-acquisition."
+          ],
+          "trap_fr": "Piège : soustraire le PUP du coût des ventes."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "P revenue $300,000; S revenue $240,000 for the year, acquired 3 months before year end; intra-group sales $20,000 (all post-acquisition). Group revenue?",
+              "question_fr": "CA de P 300 000 $ ; CA annuel de S 240 000 $, acquise 3 mois avant la clôture ; ventes intragroupe 20 000 $ (post-acq.). CA groupe ?",
+              "answer": [
+                340000
+              ],
+              "tolerance": 0,
+              "explanation_en": "300,000 + 60,000 - 20,000 = $340,000.",
+              "explanation_fr": "300 000 + 60 000 - 20 000 = 340 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "P cost of sales $200,000; S $100,000 owned all year; intra-group $30,000; URP $2,000 (new). Group cost of sales?",
+              "question_fr": "Coût des ventes P 200 000 $ ; S 100 000 $ (toute l'année) ; intragroupe 30 000 $ ; PUP 2 000 $. Coût des ventes groupe ?",
+              "answer": [
+                272000
+              ],
+              "tolerance": 0,
+              "explanation_en": "270,000 + 2,000 = $272,000.",
+              "explanation_fr": "270 000 + 2 000 = 272 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The NCI's share of profit is deducted from consolidated revenue.",
+              "question_fr": "La part du NCI est déduite du CA consolidé.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The NCI is only an attribution at the bottom of the statement.",
+              "explanation_fr": "Le NCI n'est qu'une répartition en bas de l'état."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch12-l2",
+      "title": "URP movements, dividends and interest",
+      "title_fr": "Variation du PUP, dividendes et intérêts",
+      "objective_fr": "Ajuster le coût des ventes de la variation de PUP et éliminer dividendes et intérêts.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Opening inventory held unrealised profit of $5,000 which has now been sold outside the group. The group cost of sales should...",
+          "question_fr": "Le stock initial contenait 5 000 $ de profit non réalisé, désormais vendu à l'extérieur. Le coût des ventes du groupe doit...",
+          "options": [
+            "Decrease by 5,000",
+            "Be restated",
+            "Stay unchanged",
+            "Increase by 5,000"
+          ],
+          "options_fr": [
+            "Diminuer de 5 000",
+            "Être retraité",
+            "Rester inchangé",
+            "Augmenter de 5 000"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The profit is now realised: release it, reducing cost of sales.",
+          "explanation_fr": "Le profit est maintenant réalisé : on le libère, ce qui réduit le coût des ventes."
+        },
+        {
+          "type": "concept",
+          "title": "The net URP adjustment",
+          "title_fr": "L'ajustement net du PUP",
+          "body_md": "Adjust cost of sales by the **change** in URP:\n\n**+ closing URP - opening URP.**\n\nClosing URP is added (profit deferred). Opening URP is released (profit realised this year).\n\nNet increase in URP = higher cost of sales; net decrease = lower.",
+          "body_fr_md": "On ajuste le coût des ventes de la variation du PUP : + PUP final - PUP initial. Le PUP final est ajouté (profit différé). Le PUP initial est libéré (profit réalisé cette année).",
+          "key_terms": [
+            {
+              "en": "Opening URP",
+              "fr": "PUP initial"
+            },
+            {
+              "en": "Closing URP",
+              "fr": "PUP final"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Closing URP $9,000; opening URP $4,000. Net adjustment to cost of sales?",
+          "question_fr": "PUP final 9 000 $ ; PUP initial 4 000 $. Ajustement net du coût des ventes ?",
+          "answer": [
+            5000
+          ],
+          "tolerance": 0,
+          "explanation_en": "9,000 - 4,000 = +$5,000.",
+          "explanation_fr": "9 000 - 4 000 = +5 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Dividends and interest",
+          "title_fr": "Dividendes et intérêts",
+          "body_md": "**Intra-group dividends**: eliminate the parent's dividend income and the subsidiary's dividend paid. **Nothing** from them reaches the group P&L.\n\n**Intra-group interest**: eliminate the finance income of the lender and the finance cost of the borrower (same amount).\n\n**Management charges** are eliminated in the same way.",
+          "body_fr_md": "Dividendes intragroupe : éliminer le produit de la mère et le dividende versé par la filiale ; rien au résultat groupe. Intérêts intragroupe : éliminer produit financier et charge financière du même montant. Frais de gestion : idem."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A subsidiary 80% owned pays a $50,000 dividend. Dividend income to remove from the group P&L?",
+          "question_fr": "Une filiale détenue à 80 % verse 50 000 $ de dividende. Produit à éliminer ?",
+          "answer": [
+            40000
+          ],
+          "tolerance": 0,
+          "explanation_en": "80% x 50,000 = $40,000.",
+          "explanation_fr": "80 % x 50 000 = 40 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Cost of sales with opening and closing URP",
+          "title_fr": "Coût des ventes avec PUP initial et final",
+          "context_md": "Cast Co (parent): cost of sales $300,000. Dova Co (subsidiary, owned all year): $180,000. Intra-group purchases $50,000. Closing URP $9,000; opening URP $4,000.",
+          "context_fr_md": "Cast Co (mère) : coût des ventes 300 000 $. Dova Co (filiale, toute l'année) : 180 000 $. Achats intragroupe 50 000 $. PUP final 9 000 $ ; PUP initial 4 000 $.",
+          "rows": [
+            {
+              "label": "Aggregate cost of sales",
+              "label_fr": "Coût des ventes agrégé",
+              "formula": "300,000+180,000",
+              "value": 480000,
+              "unit": "$",
+              "explain_fr": "Addition simple.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "After eliminating intra-group",
+              "label_fr": "Après élimination intragroupe",
+              "formula": "300,000+180,000-50,000",
+              "value": 430000,
+              "unit": "$",
+              "explain_fr": "Moins 50 000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net URP change",
+              "label_fr": "Variation nette du PUP",
+              "formula": "9,000-4,000",
+              "value": 5000,
+              "unit": "$",
+              "explain_fr": "Final - initial.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Group cost of sales",
+              "label_fr": "Coût des ventes du groupe",
+              "formula": "300,000+180,000-50,000+9,000-4,000",
+              "value": 435000,
+              "unit": "$",
+              "explain_fr": "Dr Cost of sales 5,000 / Cr Inventory 5,000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: URP decreasing",
+          "title_fr": "À vous : PUP en baisse",
+          "context_md": "Elm Co (parent) cost of sales $410,000. Fen Co (subsidiary, owned all year) $260,000. Intra-group purchases $70,000. Closing URP $12,000; opening URP $15,000.",
+          "context_fr_md": "Elm Co (mère) : coût des ventes 410 000 $. Fen Co (filiale, toute l'année) : 260 000 $. Achats intragroupe 70 000 $. PUP final 12 000 $ ; PUP initial 15 000 $.",
+          "rows": [
+            {
+              "label": "After eliminating intra-group",
+              "label_fr": "Après élimination intragroupe",
+              "formula": "410,000+260,000-70,000",
+              "value": 600000,
+              "unit": "$",
+              "explain_fr": "Addition puis élimination.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Net URP change",
+              "label_fr": "Variation nette du PUP",
+              "formula": "12,000-15,000",
+              "value": -3000,
+              "unit": "$",
+              "explain_fr": "Final - initial : négatif.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Group cost of sales",
+              "label_fr": "Coût des ventes du groupe",
+              "formula": "410,000+260,000-70,000+12,000-15,000",
+              "value": 597000,
+              "unit": "$",
+              "explain_fr": "Le PUP en baisse diminue le coût.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Intra-group asset transfer",
+          "title_fr": "Cession d'immobilisation intragroupe",
+          "body_md": "If one group company sells a non-current asset to another at a profit, remove the profit and **reduce depreciation** by profit / life.\n\nExample: profit $12,000, 4 years remaining: depreciation reduced by $3,000 a year.",
+          "body_fr_md": "Si une société du groupe vend une immobilisation à une autre avec profit, on élimine le profit et on réduit l'amortissement de profit / durée. Exemple : profit 12 000, 4 ans : amortissement réduit de 3 000 par an."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Solo plc. The parent lent its subsidiary $400,000 at 5%. The parent shows finance income of $20,000 and the subsidiary a finance cost of $20,000 in their own accounts.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Solo plc. La mère a prêté 400 000 $ à sa filiale à 5 %. La mère comptabilise 20 000 $ de produit financier et la filiale 20 000 $ de charge.",
+          "qtype": "mcq",
+          "question": "What is the group treatment?",
+          "question_fr": "Quel est le traitement groupe ?",
+          "options": [
+            "Keep cost only",
+            "Keep both",
+            "Eliminate both",
+            "Keep income only"
+          ],
+          "options_fr": [
+            "Garder la charge",
+            "Garder les deux",
+            "Éliminer les deux",
+            "Garder le produit"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Intra-group interest is eliminated on both sides.",
+          "explanation_fr": "Les intérêts intragroupe sont éliminés des deux côtés."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Cost of sales adjusts by closing URP minus opening URP.",
+            "Dividends and interest between group companies are eliminated.",
+            "Asset transfers: remove profit, reduce depreciation.",
+            "Eliminations change revenue and cost equally, profit is unchanged except URP."
+          ],
+          "bullets_fr": [
+            "Coût des ventes ajusté de PUP final - PUP initial.",
+            "Dividendes et intérêts intragroupe éliminés.",
+            "Cession d'actif : profit retiré, amortissement réduit.",
+            "Éliminations : CA et coût baissent pareil ; seul le PUP touche le résultat."
+          ],
+          "trap_fr": "Piège : oublier de libérer le PUP initial."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Cost of sales: P $150,000, S $90,000, intra-group $25,000, closing URP $8,000, opening URP $3,000. Group cost of sales?",
+              "question_fr": "Coût des ventes : P 150 000 $, S 90 000 $, intragroupe 25 000 $, PUP final 8 000 $, initial 3 000 $. Coût groupe ?",
+              "answer": [
+                220000
+              ],
+              "tolerance": 0,
+              "explanation_en": "215,000 + 5,000 = $220,000.",
+              "explanation_fr": "215 000 + 5 000 = 220 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Profit on an intra-group asset sale $20,000; remaining life 5 years. Annual reduction in depreciation?",
+              "question_fr": "Profit sur cession intragroupe 20 000 $ ; durée restante 5 ans. Réduction annuelle de l'amortissement ?",
+              "answer": [
+                4000
+              ],
+              "tolerance": 0,
+              "explanation_en": "20,000 / 5 = $4,000.",
+              "explanation_fr": "20 000 / 5 = 4 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Dividends from a subsidiary appear as investment income in the group P&L.",
+              "question_fr": "Les dividendes d'une filiale apparaissent en produits financiers du groupe.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They are eliminated on consolidation.",
+              "explanation_fr": "Ils sont éliminés en consolidation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch12-l3",
+      "title": "Attribution to the NCI",
+      "title_fr": "Répartition au NCI",
+      "objective_fr": "Calculer la part du NCI dans le résultat et la répartition propriétaires/NCI.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A subsidiary is 80% owned. Consolidated P&L shows 100% of its income. Where is the 20% belonging to others shown?",
+          "question_fr": "Une filiale est détenue à 80 %. Le résultat consolidé montre 100 % de ses produits. Où figurent les 20 % revenant aux autres ?",
+          "options": [
+            "As profit attributable to NCI",
+            "Deducted from cost of sales",
+            "In revenue",
+            "In tax"
+          ],
+          "options_fr": [
+            "En résultat attribuable au NCI",
+            "Déduits du coût des ventes",
+            "Dans le CA",
+            "Dans l'impôt"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Attribution lines at the bottom split profit between owners and NCI.",
+          "explanation_fr": "Les lignes d'attribution en bas répartissent entre propriétaires et NCI."
+        },
+        {
+          "type": "concept",
+          "title": "NCI share of profit",
+          "title_fr": "La part du NCI dans le résultat",
+          "body_md": "**NCI share = NCI% x (subsidiary profit after tax - extra depreciation - URP if the subsidiary sold - NCI share of impairment under fair value method).**\n\nIf the **parent** sold, the URP is not shared with NCI.\n\nProfit attributable to owners = consolidated profit - NCI share. Same logic for OCI and total comprehensive income.",
+          "body_fr_md": "Part du NCI = NCI % x (résultat net de la filiale - amortissement suppl. - PUP si la filiale vend - part NCI de la dépréciation en méthode JV). Si la mère vend, le PUP n'est pas partagé. Part propriétaires = résultat consolidé - part NCI. Même logique pour l'OCI.",
+          "key_terms": [
+            {
+              "en": "Attributable to",
+              "fr": "revenant à"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Subsidiary profit after tax $150,000, extra depreciation $10,000, NCI 30%. NCI share of profit?",
+          "question_fr": "Résultat net de la filiale 150 000 $, amortissement suppl. 10 000 $, NCI 30 %. Part du NCI ?",
+          "answer": [
+            42000
+          ],
+          "tolerance": 0,
+          "explanation_en": "30% x 140,000 = $42,000.",
+          "explanation_fr": "30 % x 140 000 = 42 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Group profit and attribution",
+          "title_fr": "Résultat groupe et répartition",
+          "context_md": "Rev Co (own profit after tax $350,000, excluding dividends from its subsidiary) owns 75% of Sax Co. Sax profit after tax $200,000. Extra depreciation $12,000. Sax sold goods to Rev with URP $8,000 at year end (no opening URP).",
+          "context_fr_md": "Rev Co (résultat net propre 350 000 $, hors dividendes de sa filiale) détient 75 % de Sax Co. Résultat net de Sax 200 000 $. Amortissement suppl. 12 000 $. Sax a vendu à Rev avec PUP 8 000 $ en fin d'année.",
+          "rows": [
+            {
+              "label": "Adjusted subsidiary profit",
+              "label_fr": "Résultat ajusté de la filiale",
+              "formula": "200,000-12,000-8,000",
+              "value": 180000,
+              "unit": "$",
+              "explain_fr": "Moins amortissement suppl. et PUP (Sax vend).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Group profit for the year",
+              "label_fr": "Résultat consolidé",
+              "formula": "350,000+200,000-12,000-8,000",
+              "value": 530000,
+              "unit": "$",
+              "explain_fr": "Mère + filiale ajustée.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI share (25%)",
+              "label_fr": "Part du NCI (25 %)",
+              "formula": "0.25 x (200,000-12,000-8,000)",
+              "value": 45000,
+              "unit": "$",
+              "explain_fr": "25 % du résultat ajusté.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Attributable to owners",
+              "label_fr": "Revenant aux propriétaires",
+              "formula": "350,000+200,000-12,000-8,000-0.25 x (200,000-12,000-8,000)",
+              "value": 485000,
+              "unit": "$",
+              "explain_fr": "Consolidé - NCI.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: fair value NCI with impairment",
+          "title_fr": "À vous : NCI à la JV avec dépréciation",
+          "context_md": "Tia Co (own profit $280,000) owns 70% of Ule Co. Ule profit after tax $150,000. Extra depreciation $10,000. Tia sold goods to Ule: URP $6,000. Goodwill impairment $20,000; NCI at fair value (NCI bears 30%).",
+          "context_fr_md": "Tia Co (résultat propre 280 000 $) détient 70 % d'Ule Co. Résultat net d'Ule 150 000 $. Amortissement suppl. 10 000 $. Tia a vendu à Ule : PUP 6 000 $. Dépréciation du goodwill 20 000 $ ; NCI à la JV (supporte 30 %).",
+          "rows": [
+            {
+              "label": "Group profit for the year",
+              "label_fr": "Résultat consolidé",
+              "formula": "280,000+150,000-10,000-6,000-20,000",
+              "value": 394000,
+              "unit": "$",
+              "explain_fr": "Tous les ajustements.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI share of profit",
+              "label_fr": "Part du NCI",
+              "formula": "0.3 x (150,000-10,000)-0.3 x 20,000",
+              "value": 36000,
+              "unit": "$",
+              "explain_fr": "30 % de (150 000 - 10 000), moins 30 % de la dépréciation. Le PUP n'est pas partagé (la mère vend).",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Attributable to owners",
+              "label_fr": "Revenant aux propriétaires",
+              "formula": "280,000+150,000-10,000-6,000-20,000-(0.3 x (150,000-10,000)-0.3 x 20,000)",
+              "value": 358000,
+              "unit": "$",
+              "explain_fr": "Consolidé - NCI.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "OCI attribution",
+          "title_fr": "Répartition de l'OCI",
+          "body_md": "Total comprehensive income is split too. A 60%-owned subsidiary with profit $100,000 and OCI $40,000: NCI share of total comprehensive income = 40% x 140,000 = **$56,000**.",
+          "body_fr_md": "Le résultat global est réparti aussi. Filiale à 60 %, résultat 100 000 $, OCI 40 000 $ : part du NCI dans le résultat global = 40 % x 140 000 = 56 000 $."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Mono plc. Mono owns 80% of Nox; Nox profit after tax is $100,000; Mono sold goods to Nox with $5,000 URP still in inventory. The draft deducts the URP before calculating the NCI share.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Mono plc. Mono détient 80 % de Nox ; résultat de Nox 100 000 $ ; Mono a vendu à Nox avec 5 000 $ de PUP en stock. Le projet déduit le PUP avant de calculer le NCI.",
+          "qtype": "mcq",
+          "question": "What is the correct NCI share?",
+          "question_fr": "Quelle est la bonne part du NCI ?",
+          "options": [
+            "$21,000",
+            "$16,000",
+            "$20,000",
+            "$19,000"
+          ],
+          "options_fr": [
+            "21 000 $",
+            "16 000 $",
+            "20 000 $",
+            "19 000 $"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The parent sold, so the URP is not shared: 20% x 100,000 = $20,000.",
+          "explanation_fr": "La mère vend : le PUP n'est pas partagé : 20 % x 100 000 = 20 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "NCI share = NCI% x adjusted subsidiary profit.",
+            "Share the URP with NCI only if the subsidiary sold.",
+            "Under the fair value method the NCI also bears part of the impairment.",
+            "Attribution applies to profit, OCI and total comprehensive income."
+          ],
+          "bullets_fr": [
+            "Part NCI = NCI % x résultat ajusté de la filiale.",
+            "Partager le PUP seulement si la filiale vend.",
+            "En méthode JV, le NCI supporte aussi une part de la dépréciation.",
+            "Répartition du résultat, de l'OCI et du résultat global."
+          ],
+          "trap_fr": "Piège : calculer la part du NCI sur le résultat consolidé."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Subsidiary profit $80,000, extra depreciation $5,000, NCI 40%. NCI share?",
+              "question_fr": "Résultat filiale 80 000 $, amortissement suppl. 5 000 $, NCI 40 %. Part du NCI ?",
+              "answer": [
+                30000
+              ],
+              "tolerance": 0,
+              "explanation_en": "40% x 75,000 = $30,000.",
+              "explanation_fr": "40 % x 75 000 = 30 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Profit $200,000 and OCI $50,000 for a subsidiary with 25% NCI. NCI share of total comprehensive income?",
+              "question_fr": "Résultat 200 000 $ et OCI 50 000 $ pour une filiale avec 25 % de NCI. Part du NCI du résultat global ?",
+              "answer": [
+                62500
+              ],
+              "tolerance": 0,
+              "explanation_en": "25% x 250,000 = $62,500.",
+              "explanation_fr": "25 % x 250 000 = 62 500 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "The subsidiary sells goods to the parent. Is the URP shared with NCI?",
+              "question_fr": "La filiale vend à la mère. Le PUP est-il partagé avec le NCI ?",
+              "options": [
+                "Only if material",
+                "Only for OCI",
+                "Yes",
+                "No"
+              ],
+              "options_fr": [
+                "Si significatif",
+                "Seulement pour l'OCI",
+                "Oui",
+                "Non"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "The subsidiary's profit is reduced, so the NCI bears its share.",
+              "explanation_fr": "Le résultat de la filiale baisse, le NCI en supporte sa part."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

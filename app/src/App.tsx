@@ -6,6 +6,7 @@ import { Shell } from './components/Shell'
 import Home from './pages/Home'
 import Login from './pages/Login'
 import { FirstRunGate } from './components/onboarding/FirstRunGate'
+import { GuestImportDialog } from './components/GuestImportDialog'
 
 const DeckSetup = lazy(() => import('./pages/DeckSetup'))
 const Deck = lazy(() => import('./pages/Deck'))
@@ -36,6 +37,7 @@ function Gate() {
   if (!session && !guest) return <Login />
   return (
     <Suspense fallback={<Splash />}>
+      {session && <GuestImportDialog />}
       <Routes>
         <Route element={<Shell />}>
           <Route index element={<Home />} />

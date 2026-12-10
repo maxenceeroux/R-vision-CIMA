@@ -1,0 +1,1015 @@
+{
+  "subject": "E2",
+  "chapter": 8,
+  "section": "B",
+  "title": "Managing organisational relationships",
+  "title_fr": "Gérer les relations dans l'organisation",
+  "lessons": [
+    {
+      "id": "e2-ch08-l1",
+      "title": "The communication process and noise",
+      "title_fr": "Le processus de communication et le bruit",
+      "objective_fr": "Décrire les étapes de la communication et classer les types de bruit.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A manager uses technical jargon the receiver does not understand. Which type of noise is this?",
+          "question_fr": "Un manager emploie un jargon technique que le destinataire ne comprend pas. Quel type de bruit ?",
+          "options": [
+            "Semantic",
+            "Environmental",
+            "Psychological",
+            "Physiological"
+          ],
+          "options_fr": [
+            "Sémantique",
+            "Environnemental",
+            "Psychologique",
+            "Physiologique"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Semantic noise = jargon or words with unclear meaning.",
+          "explanation_fr": "Bruit sémantique = jargon ou mots au sens flou."
+        },
+        {
+          "type": "concept",
+          "title": "The process",
+          "title_fr": "Le processus",
+          "body_md": "A **sender** encodes a message, sends it through a **channel**, and the **receiver** decodes it. **Feedback** returns to the sender and closes the loop.\n\nCommunication has worked only if the meaning received equals the meaning intended. Feedback is how you check.",
+          "body_fr_md": "Un **émetteur** encode un message, l'envoie par un **canal**, le **récepteur** le décode. Le **feedback** revient à l'émetteur et boucle le cycle.\n\nLa communication a réussi seulement si le sens reçu est le sens voulu. Le feedback sert à le vérifier.",
+          "key_terms": [
+            {
+              "en": "Encoding",
+              "fr": "encodage"
+            },
+            {
+              "en": "Decoding",
+              "fr": "décodage"
+            },
+            {
+              "en": "Feedback",
+              "fr": "rétroaction"
+            }
+          ],
+          "analogy_fr": "Un appel téléphonique où l'on répète « donc si je comprends bien… »."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "What closes the loop in the communication process?",
+          "question_fr": "Qu'est-ce qui boucle le processus de communication ?",
+          "options": [
+            "Encoding",
+            "Noise",
+            "The channel",
+            "Feedback"
+          ],
+          "options_fr": [
+            "L'encodage",
+            "Le bruit",
+            "Le canal",
+            "Le feedback"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Feedback returns to the sender to confirm understanding.",
+          "explanation_fr": "Le feedback revient à l'émetteur pour confirmer la compréhension."
+        },
+        {
+          "type": "concept",
+          "title": "Four kinds of noise",
+          "title_fr": "Quatre types de bruit",
+          "body_md": "**Noise** is anything that distorts or blocks the message.\n\n- **Environmental**: loud room, poor signal.\n- **Physiological**: tiredness, hearing problems.\n- **Semantic**: jargon, ambiguous words.\n- **Psychological**: mood, prejudice, preoccupation.\n\nMehrabian: only about 7% of meaning is carried by the words; 93% is non-verbal (tone, body language).",
+          "body_fr_md": "Le **bruit** est tout ce qui déforme ou bloque le message.\n\n- **Environnemental** : salle bruyante, mauvais réseau.\n- **Physiologique** : fatigue, problème d'audition.\n- **Sémantique** : jargon, mots ambigus.\n- **Psychologique** : humeur, préjugés, préoccupations.\n\nMehrabian : environ 7 % du sens vient des mots ; 93 % est non verbal.",
+          "key_terms": [
+            {
+              "en": "Noise",
+              "fr": "bruit"
+            },
+            {
+              "en": "Semantic noise",
+              "fr": "bruit sémantique"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A receiver is angry about a pay freeze and barely listens. This noise is...",
+          "question_fr": "Un destinataire, furieux d'un gel des salaires, n'écoute presque pas. Ce bruit est...",
+          "options": [
+            "environmental",
+            "physiological",
+            "psychological",
+            "semantic"
+          ],
+          "options_fr": [
+            "environnemental",
+            "physiologique",
+            "psychologique",
+            "sémantique"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Mood and attitude create psychological noise.",
+          "explanation_fr": "L'humeur et l'attitude créent du bruit psychologique."
+        },
+        {
+          "type": "concept",
+          "title": "Tools and meetings",
+          "title_fr": "Outils et réunions",
+          "body_md": "Digital tools (email, messaging, video, cloud, intranet) give real-time sharing and flexibility. Data visualisation tools (Tableau, Qlik) show live KPI dashboards.\n\nMeetings: about **80% preparation, 20% execution**. Send an agenda, let the chair keep focus, issue minutes, and give each action point a named owner.",
+          "body_fr_md": "Les outils numériques (email, messagerie, visio, cloud, intranet) permettent partage en temps réel et flexibilité. Les outils de visualisation (Tableau, Qlik) montrent des tableaux de bord en direct.\n\nRéunions : environ **80 % préparation, 20 % exécution**. Agenda envoyé, président qui cadre, compte rendu, actions avec responsable nommé.",
+          "key_terms": [
+            {
+              "en": "Minutes",
+              "fr": "compte rendu"
+            },
+            {
+              "en": "Action point",
+              "fr": "point d'action"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Effective meetings are mostly about the execution on the day, with little need for preparation.",
+          "question_fr": "Les réunions efficaces reposent surtout sur l'exécution le jour même, avec peu de préparation.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Roughly 80% preparation, 20% execution.",
+          "explanation_fr": "Environ 80 % de préparation, 20 % d'exécution."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Helios Energy**. The monthly report uses the term \"EBITDA bridge\" and 40 slides. Operations managers nod but the same questions return every month, and the call is held in a noisy open-plan area.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Helios Energy**. Le rapport mensuel parle de « EBITDA bridge » sur 40 diapositives. Les managers opérationnels hochent la tête mais les mêmes questions reviennent chaque mois, et l'appel se tient dans un open space bruyant.",
+          "qtype": "mcq",
+          "question": "Which two noise types are present?",
+          "question_fr": "Quels deux types de bruit sont présents ?",
+          "options": [
+            "Physiological and environmental",
+            "Semantic and environmental",
+            "Psychological and physiological",
+            "Semantic and psychological"
+          ],
+          "options_fr": [
+            "Physiologique et environnemental",
+            "Sémantique et environnemental",
+            "Psychologique et physiologique",
+            "Sémantique et psychologique"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Jargon = semantic; the noisy open-plan area = environmental.",
+          "explanation_fr": "Jargon = sémantique ; l'open space bruyant = environnemental."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Sender, encoding, channel, receiver, decoding, feedback.",
+            "Noise: environmental, physiological, semantic, psychological.",
+            "Mehrabian: 7% words, 93% non-verbal.",
+            "Meetings: 80% preparation; minutes and named owners."
+          ],
+          "bullets_fr": [
+            "Émetteur, encodage, canal, récepteur, décodage, feedback.",
+            "Bruit : environnemental, physiologique, sémantique, psychologique.",
+            "Mehrabian : 7 % mots, 93 % non verbal.",
+            "Réunions : 80 % préparation ; compte rendu et responsables nommés."
+          ],
+          "trap_fr": "Piège : ne pas inverser 7 % (mots) et 93 % (non verbal)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Mehrabian's research says the share of meaning conveyed by words is about...",
+              "question_fr": "Selon Mehrabian, la part du sens portée par les mots est d'environ...",
+              "options": [
+                "50%",
+                "7%",
+                "25%",
+                "93%"
+              ],
+              "options_fr": [
+                "50 %",
+                "7 %",
+                "25 %",
+                "93 %"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "About 7% words; 93% non-verbal.",
+              "explanation_fr": "Environ 7 % mots ; 93 % non verbal."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which action turns meeting discussion into accountability?",
+              "question_fr": "Quelle action transforme la discussion en responsabilité ?",
+              "options": [
+                "Fewer attendees only",
+                "A longer agenda",
+                "Action points with a named owner",
+                "Skipping minutes"
+              ],
+              "options_fr": [
+                "Moins de participants seulement",
+                "Un agenda plus long",
+                "Points d'action avec un responsable nommé",
+                "Supprimer le compte rendu"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Named owners make actions accountable.",
+              "explanation_fr": "Un responsable nommé rend l'action traçable."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Physiological noise includes tiredness of the receiver.",
+              "question_fr": "Le bruit physiologique inclut la fatigue du destinataire.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Physiological noise = bodily state such as tiredness.",
+              "explanation_fr": "Bruit physiologique = état du corps, comme la fatigue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch08-l2",
+      "title": "Influence, persuasion and Cialdini",
+      "title_fr": "Influence, persuasion et Cialdini",
+      "objective_fr": "Distinguer influence et persuasion et reconnaître les six principes de Cialdini.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which is a direct and intentional attempt to change someone's attitude or behaviour?",
+          "question_fr": "Laquelle est une tentative directe et intentionnelle de changer l'attitude ou le comportement de quelqu'un ?",
+          "options": [
+            "Feedback",
+            "Influence only",
+            "Noise",
+            "Persuasion"
+          ],
+          "options_fr": [
+            "Le feedback",
+            "L'influence seulement",
+            "Le bruit",
+            "La persuasion"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Persuasion is always direct and intentional.",
+          "explanation_fr": "La persuasion est toujours directe et intentionnelle."
+        },
+        {
+          "type": "concept",
+          "title": "Influence vs persuasion",
+          "title_fr": "Influence ou persuasion",
+          "body_md": "**Influence** = changing attitudes or behaviour. It can be indirect or even unintentional (a role model).\n**Persuasion** = a direct, deliberate attempt to change someone's view; stronger and more targeted.\n**Negotiation** = reaching an agreement when interests differ.\n\nInfluence is the wider idea; persuasion is a subset.",
+          "body_fr_md": "**Influence** = changer attitudes ou comportements ; peut être indirecte, voire involontaire (un modèle).\n**Persuasion** = tentative directe et délibérée de changer l'avis de quelqu'un ; plus forte, plus ciblée.\n**Négociation** = aboutir à un accord quand les intérêts divergent.\n\nL'influence est plus large ; la persuasion en est un sous-ensemble.",
+          "key_terms": [
+            {
+              "en": "Influence",
+              "fr": "influence"
+            },
+            {
+              "en": "Persuasion",
+              "fr": "persuasion"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Influence is always direct and intentional.",
+          "question_fr": "L'influence est toujours directe et intentionnelle.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "That describes persuasion; influence can be indirect or unintended.",
+          "explanation_fr": "Cela décrit la persuasion ; l'influence peut être indirecte ou involontaire."
+        },
+        {
+          "type": "concept",
+          "title": "Cialdini's six principles",
+          "title_fr": "Les six principes de Cialdini",
+          "body_md": "1. **Reciprocity**: we return favours.\n2. **Commitment** (consistency): we honour what we said.\n3. **Social proof**: we copy what others do.\n4. **Liking**: we agree with people we like.\n5. **Authority**: we follow experts.\n6. **Scarcity**: rare things look more valuable.",
+          "body_fr_md": "1. **Réciprocité** : on rend les faveurs.\n2. **Engagement** (cohérence) : on tient ce qu'on a dit.\n3. **Preuve sociale** : on imite les autres.\n4. **Sympathie** : on acquiesce à ceux qu'on apprécie.\n5. **Autorité** : on suit les experts.\n6. **Rareté** : ce qui est rare semble précieux.",
+          "key_terms": [
+            {
+              "en": "Reciprocity",
+              "fr": "réciprocité"
+            },
+            {
+              "en": "Social proof",
+              "fr": "preuve sociale"
+            },
+            {
+              "en": "Scarcity",
+              "fr": "rareté"
+            }
+          ],
+          "analogy_fr": "« Offre limitée, 3 places restantes » : c'est la rareté qui joue."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "\"Nine out of ten departments have already adopted the new system.\" Which principle is used?",
+          "question_fr": "« Neuf services sur dix ont déjà adopté le nouveau système. » Quel principe ?",
+          "options": [
+            "Reciprocity",
+            "Scarcity",
+            "Authority",
+            "Social proof"
+          ],
+          "options_fr": [
+            "Réciprocité",
+            "Rareté",
+            "Autorité",
+            "Preuve sociale"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Pointing to what others do = social proof.",
+          "explanation_fr": "Montrer ce que font les autres = preuve sociale."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A supplier gives a free sample and later asks for a larger order. Which principle?",
+          "question_fr": "Un fournisseur offre un échantillon gratuit puis demande une commande plus grosse. Quel principe ?",
+          "options": [
+            "Reciprocity",
+            "Scarcity",
+            "Authority",
+            "Liking"
+          ],
+          "options_fr": [
+            "Réciprocité",
+            "Rareté",
+            "Autorité",
+            "Sympathie"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A favour creates a felt obligation to return it.",
+          "explanation_fr": "Une faveur crée une obligation ressentie de la rendre."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Kestrel Components**. You must persuade the sales team to adopt a new expense-reporting tool. The finance director has endorsed it, two respected sales managers already use it, and the offer of a free training session ends Friday.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Kestrel Components**. Vous devez convaincre l'équipe commerciale d'adopter un nouvel outil de notes de frais. Le directeur financier l'a approuvé, deux managers commerciaux respectés l'utilisent déjà, et la formation gratuite se termine vendredi.",
+          "qtype": "mcq",
+          "question": "Which three principles are being used, in the order authority, social proof, scarcity?",
+          "question_fr": "Quels principes sont utilisés, dans l'ordre : approbation du directeur, managers qui l'utilisent, offre qui expire ?",
+          "options": [
+            "Liking, reciprocity, commitment",
+            "Commitment, social proof, authority",
+            "Authority, social proof, scarcity",
+            "Scarcity, authority, liking"
+          ],
+          "options_fr": [
+            "Sympathie, réciprocité, engagement",
+            "Engagement, preuve sociale, autorité",
+            "Autorité, preuve sociale, rareté",
+            "Rareté, autorité, sympathie"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Director endorsement = authority; peers using it = social proof; deadline = scarcity.",
+          "explanation_fr": "Approbation du directeur = autorité ; pairs = preuve sociale ; échéance = rareté."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Influence = change attitudes, may be indirect.",
+            "Persuasion = direct, intentional, stronger.",
+            "Cialdini: reciprocity, commitment, social proof, liking, authority, scarcity.",
+            "Negotiation = reaching agreement."
+          ],
+          "bullets_fr": [
+            "Influence = changer les attitudes, peut être indirecte.",
+            "Persuasion = directe, intentionnelle, plus forte.",
+            "Cialdini : réciprocité, engagement, preuve sociale, sympathie, autorité, rareté.",
+            "Négociation = parvenir à un accord."
+          ],
+          "trap_fr": "Piège : la persuasion est toujours intentionnelle, l'influence pas forcément."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "\"Only five seats left on the course.\" Which principle?",
+              "question_fr": "« Plus que cinq places pour la formation. » Quel principe ?",
+              "options": [
+                "Liking",
+                "Authority",
+                "Commitment",
+                "Scarcity"
+              ],
+              "options_fr": [
+                "Sympathie",
+                "Autorité",
+                "Engagement",
+                "Rareté"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Limited availability = scarcity.",
+              "explanation_fr": "Disponibilité limitée = rareté."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Persuasion is a deliberate attempt to change someone's view.",
+              "question_fr": "La persuasion est une tentative délibérée de changer l'avis de quelqu'un.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Persuasion is direct and intentional.",
+              "explanation_fr": "La persuasion est directe et intentionnelle."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A person who previously agreed in writing to a goal feels pressure to act consistently. Which principle?",
+              "question_fr": "Une personne ayant accepté un objectif par écrit se sent poussée à agir de façon cohérente. Quel principe ?",
+              "options": [
+                "Reciprocity",
+                "Social proof",
+                "Authority",
+                "Commitment"
+              ],
+              "options_fr": [
+                "Réciprocité",
+                "Preuve sociale",
+                "Autorité",
+                "Engagement"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Commitment and consistency.",
+              "explanation_fr": "Engagement et cohérence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch08-l3",
+      "title": "Negotiation and the bargaining range",
+      "title_fr": "Négociation et zone de marchandage",
+      "objective_fr": "Décrire les étapes de la négociation et calculer la zone d'accord.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A buyer will pay at most $20 per unit and the seller needs at least $14. What is the bargaining range per unit ($)?",
+          "question_fr": "Un acheteur paiera au plus 20 $ l'unité et le vendeur veut au moins 14 $. Quelle est la zone de marchandage par unité ($) ?",
+          "answer": [
+            6
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "20 - 14 = $6.",
+          "explanation_fr": "20 - 14 = 6 $."
+        },
+        {
+          "type": "concept",
+          "title": "Four stages and three outcomes",
+          "title_fr": "Quatre étapes et trois issues",
+          "body_md": "Stages: **preparation** (know your limits), **opening** (state positions), **bargaining** (trade concessions) and **closing** (agree and confirm).\n\nOutcomes: **win-win** (both gain; most stable), **win-lose** and **lose-lose** (both damage the relationship).",
+          "body_fr_md": "Étapes : **préparation** (connaître ses limites), **ouverture** (annoncer ses positions), **marchandage** (échanger des concessions) et **conclusion** (accord confirmé).\n\nIssues : **gagnant-gagnant** (les deux gagnent ; le plus stable), **gagnant-perdant** et **perdant-perdant** (abîment la relation).",
+          "key_terms": [
+            {
+              "en": "Bargaining",
+              "fr": "marchandage"
+            },
+            {
+              "en": "Win-win",
+              "fr": "gagnant-gagnant"
+            }
+          ],
+          "analogy_fr": "Au marché : on prépare son prix limite, on discute, on se rapproche, on se serre la main."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which outcome is the most stable for long-term relationships?",
+          "question_fr": "Quelle issue est la plus stable pour une relation durable ?",
+          "options": [
+            "Win-lose",
+            "Lose-lose",
+            "Win-win",
+            "None"
+          ],
+          "options_fr": [
+            "Gagnant-perdant",
+            "Perdant-perdant",
+            "Gagnant-gagnant",
+            "Aucune"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Both sides gain, so both keep the agreement.",
+          "explanation_fr": "Les deux gagnent, donc les deux respectent l'accord."
+        },
+        {
+          "type": "concept",
+          "title": "The bargaining range",
+          "title_fr": "La zone de marchandage",
+          "body_md": "Bargaining range per unit = **buyer's maximum price - seller's minimum price**.\n\nA zone of agreement exists only if the buyer's maximum is **at least** the seller's minimum. Multiply by quantity for the total surplus to be shared.",
+          "body_fr_md": "Zone par unité = **prix maximum de l'acheteur - prix minimum du vendeur**.\n\nUne zone d'accord n'existe que si le maximum de l'acheteur est **au moins égal** au minimum du vendeur. Multipliez par la quantité pour le surplus total à partager."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "A deal is possible if the buyer's maximum is below the seller's minimum.",
+          "question_fr": "Un accord est possible si le maximum de l'acheteur est inférieur au minimum du vendeur.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "No overlap means no zone of agreement.",
+          "explanation_fr": "Sans chevauchement, il n'y a pas de zone d'accord."
+        },
+        {
+          "type": "worked",
+          "title": "Range and total surplus",
+          "title_fr": "Zone et surplus total",
+          "context_md": "A buyer will pay at most $75 per unit; the seller needs at least $63. The order is 800 units.",
+          "context_fr_md": "Un acheteur paie au plus 75 $ l'unité ; le vendeur veut au moins 63 $. Commande de 800 unités.",
+          "rows": [
+            {
+              "label": "Range per unit",
+              "label_fr": "Zone par unité",
+              "formula": "75 - 63",
+              "value": 12,
+              "unit": "$",
+              "explain_fr": "Maximum de l'acheteur moins minimum du vendeur.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total range",
+              "label_fr": "Zone totale",
+              "formula": "12 x 800",
+              "value": 9600,
+              "unit": "$",
+              "explain_fr": "Zone unitaire x quantité.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Midpoint price",
+              "label_fr": "Prix médian",
+              "formula": "(75 + 63) / 2",
+              "value": 69,
+              "unit": "$",
+              "explain_fr": "Un partage égal du surplus donne le milieu de la zone.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "A buyer will pay at most $31 per unit; the seller needs at least $24.50. The order is 2,500 units.",
+          "context_fr_md": "Un acheteur paie au plus 31 $ l'unité ; le vendeur veut au moins 24,50 $. Commande de 2 500 unités.",
+          "rows": [
+            {
+              "label": "Range per unit",
+              "label_fr": "Zone par unité",
+              "formula": "31 - 24.50",
+              "value": 6.5,
+              "unit": "$",
+              "explain_fr": "Maximum moins minimum.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total range",
+              "label_fr": "Zone totale",
+              "formula": "6.50 x 2,500",
+              "value": 16250,
+              "unit": "$",
+              "explain_fr": "Zone unitaire x quantité.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Midpoint price",
+              "label_fr": "Prix médian",
+              "formula": "(31 + 24.50) / 2",
+              "value": 27.75,
+              "unit": "$",
+              "explain_fr": "Milieu de la zone.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Tarn Packaging**. A client will pay up to $9.40 per box; your production floor says the lowest acceptable price is $8.10. The order is 5,000 boxes. A colleague proposes opening at $8.10 to \"win the deal\".",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Tarn Packaging**. Un client paiera jusqu'à 9,40 $ la boîte ; l'atelier dit que le prix minimum acceptable est 8,10 $. Commande de 5 000 boîtes. Un collègue propose d'ouvrir à 8,10 $ pour « emporter l'affaire ».",
+          "qtype": "numeric",
+          "question": "What total surplus ($) is available to share?",
+          "question_fr": "Quel surplus total ($) est à partager ?",
+          "answer": [
+            6500
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "(9.40 - 8.10) x 5,000 = 1.30 x 5,000 = $6,500.",
+          "explanation_fr": "(9,40 - 8,10) x 5 000 = 1,30 x 5 000 = 6 500 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Four stages: preparation, opening, bargaining, closing.",
+            "Win-win is the most stable outcome.",
+            "Range = buyer's maximum - seller's minimum.",
+            "No zone if buyer's maximum < seller's minimum."
+          ],
+          "bullets_fr": [
+            "Quatre étapes : préparation, ouverture, marchandage, conclusion.",
+            "Gagnant-gagnant = le plus stable.",
+            "Zone = maximum de l'acheteur - minimum du vendeur.",
+            "Pas de zone si maximum acheteur < minimum vendeur."
+          ],
+          "trap_fr": "Piège : multipliez par la quantité pour obtenir le surplus total."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Buyer maximum $52, seller minimum $44, 1,500 units. Total range ($)?",
+              "question_fr": "Maximum acheteur 52 $, minimum vendeur 44 $, 1 500 unités. Zone totale ($) ?",
+              "answer": [
+                12000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "(52 - 44) x 1,500 = $12,000.",
+              "explanation_fr": "(52 - 44) x 1 500 = 12 000 $."
+            },
+            {
+              "qtype": "mcq",
+              "question": "In which stage do you prepare your walk-away point?",
+              "question_fr": "À quelle étape préparez-vous votre limite de retrait ?",
+              "options": [
+                "Closing",
+                "Bargaining",
+                "Preparation",
+                "Opening"
+              ],
+              "options_fr": [
+                "Conclusion",
+                "Marchandage",
+                "Préparation",
+                "Ouverture"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Preparation: know limits and alternatives.",
+              "explanation_fr": "Préparation : connaître ses limites et ses alternatives."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Preparation takes roughly 80% of the effort of a well-run meeting.",
+              "question_fr": "La préparation représente environ 80 % de l'effort d'une réunion bien menée.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Meetings: 80% preparation, 20% execution.",
+              "explanation_fr": "Réunions : 80 % préparation, 20 % exécution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch08-l4",
+      "title": "Conflict: causes and Thomas-Kilmann",
+      "title_fr": "Conflit : causes et Thomas-Kilmann",
+      "objective_fr": "Classer un style de conflit selon l'affirmation et la coopération et choisir une stratégie.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which conflict style is high on assertiveness and high on cooperation, producing a win-win?",
+          "question_fr": "Quel style de conflit est élevé en affirmation et en coopération et produit un gagnant-gagnant ?",
+          "options": [
+            "Compromising",
+            "Avoiding",
+            "Collaborating",
+            "Accommodating"
+          ],
+          "options_fr": [
+            "Compromis",
+            "Évitement",
+            "Collaboration",
+            "Accommodation"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Collaborating = joint problem solving.",
+          "explanation_fr": "Collaboration = résolution conjointe."
+        },
+        {
+          "type": "concept",
+          "title": "Causes and types",
+          "title_fr": "Causes et types",
+          "body_md": "Mainwaring's causes: history, differences, limited resources, win/lose attitudes, interdependence, misunderstandings, beliefs, stress, change.\n\n**Horizontal** conflict: same level (goals, reward systems). **Vertical**: power, status, distance.\n**Constructive** conflict is not personal and brings problems out; **destructive** conflict damages relationships.",
+          "body_fr_md": "Causes (Mainwaring) : histoire, différences, ressources limitées, logique gagnant/perdant, interdépendance, malentendus, croyances, stress, changement.\n\nConflit **horizontal** : même niveau (objectifs, rémunération). **Vertical** : pouvoir, statut, distance.\nConflit **constructif** : non personnel, fait émerger les problèmes ; **destructif** : abîme les relations.",
+          "key_terms": [
+            {
+              "en": "Horizontal conflict",
+              "fr": "conflit horizontal"
+            },
+            {
+              "en": "Vertical conflict",
+              "fr": "conflit vertical"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Two departments on the same level disagree because their bonuses depend on conflicting targets. This is...",
+          "question_fr": "Deux services de même niveau s'opposent car leurs primes reposent sur des objectifs contradictoires. C'est un conflit...",
+          "options": [
+            "vertical",
+            "constructive by definition",
+            "horizontal",
+            "always destructive"
+          ],
+          "options_fr": [
+            "vertical",
+            "constructif par définition",
+            "horizontal",
+            "toujours destructif"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Same level and reward systems = horizontal.",
+          "explanation_fr": "Même niveau et systèmes de récompense = horizontal."
+        },
+        {
+          "type": "concept",
+          "title": "Thomas-Kilmann styles",
+          "title_fr": "Les styles de Thomas-Kilmann",
+          "body_md": "Two axes: assertiveness (own goals) and cooperation (others' goals).\n\n- **Competing**: high assertive, low cooperative.\n- **Avoiding**: low, low.\n- **Collaborating**: high, high (win-win).\n- **Accommodating**: low assertive, high cooperative (yield).\n- **Compromising**: middle on both; both lose something.",
+          "body_fr_md": "Deux axes : affirmation (ses objectifs) et coopération (ceux des autres).\n\n- **Competing** : affirmation forte, coopération faible.\n- **Avoiding** : faible, faible.\n- **Collaborating** : forte, forte (gagnant-gagnant).\n- **Accommodating** : affirmation faible, coopération forte (céder).\n- **Compromising** : milieu ; chacun perd un peu.",
+          "key_terms": [
+            {
+              "en": "Competing",
+              "fr": "compétition"
+            },
+            {
+              "en": "Avoiding",
+              "fr": "évitement"
+            },
+            {
+              "en": "Accommodating",
+              "fr": "accommodation"
+            },
+            {
+              "en": "Compromising",
+              "fr": "compromis"
+            }
+          ],
+          "analogy_fr": "Une orange : l'un la prend (competing), l'autre la laisse (accommodating), on la coupe en deux (compromising), ou on cherche ce que chacun veut vraiment : le zeste et le jus (collaborating)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A manager sidesteps the issue, pursuing neither own nor others' goals. Which style?",
+          "question_fr": "Un manager esquive le problème, sans poursuivre ni ses objectifs ni ceux des autres. Quel style ?",
+          "options": [
+            "Competing",
+            "Accommodating",
+            "Avoiding",
+            "Compromising"
+          ],
+          "options_fr": [
+            "Compétition",
+            "Accommodation",
+            "Évitement",
+            "Compromis"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Avoiding is low on both axes.",
+          "explanation_fr": "L'évitement est faible sur les deux axes."
+        },
+        {
+          "type": "concept",
+          "title": "Mainwaring's strategies",
+          "title_fr": "Les stratégies de Mainwaring",
+          "body_md": "- **Stimulation**: raise conflict to wake up a complacent team.\n- **Suppression**: force the conflict down; short term only.\n- **Reduction**: find common ground, use third parties.\n- **Resolution**: tackle root causes.\n\nSuppression leaves causes untouched; the conflict often returns.",
+          "body_fr_md": "- **Stimulation** : provoquer le conflit pour réveiller une équipe complaisante.\n- **Suppression** : étouffer le conflit ; court terme seulement.\n- **Réduction** : terrain d'entente, tiers.\n- **Résolution** : traiter les causes profondes.\n\nLa suppression ne touche pas aux causes ; le conflit revient souvent.",
+          "key_terms": [
+            {
+              "en": "Suppression",
+              "fr": "suppression"
+            },
+            {
+              "en": "Resolution",
+              "fr": "résolution"
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Vantage Print**. Production and Sales split constantly over rush orders. Your director orders both heads to \"stop arguing\" and bans the topic in meetings.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Vantage Print**. Production et Ventes s'opposent sans cesse sur les commandes urgentes. Votre directeur ordonne aux deux chefs d'arrêter de se disputer et interdit le sujet en réunion.",
+          "qtype": "mcq",
+          "question": "Which Mainwaring strategy is this and what is its weakness?",
+          "question_fr": "Quelle stratégie de Mainwaring est-ce, et quelle est sa faiblesse ?",
+          "options": [
+            "Resolution; too slow",
+            "Reduction; needs a third party",
+            "Stimulation; creates more conflict on purpose",
+            "Suppression; root causes remain"
+          ],
+          "options_fr": [
+            "Résolution ; trop lente",
+            "Réduction ; exige un tiers",
+            "Stimulation ; crée volontairement plus de conflit",
+            "Suppression ; les causes demeurent"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Forcing the conflict down is suppression: short term, causes untouched.",
+          "explanation_fr": "Étouffer le conflit = suppression : court terme, causes intactes."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Horizontal = same level; vertical = power and status.",
+            "TKI: competing, avoiding, collaborating, accommodating, compromising.",
+            "Collaboration is win-win; compromise = both give something up.",
+            "Suppression is short term; resolution tackles root causes."
+          ],
+          "bullets_fr": [
+            "Horizontal = même niveau ; vertical = pouvoir et statut.",
+            "TKI : compétition, évitement, collaboration, accommodation, compromis.",
+            "Collaboration = gagnant-gagnant ; compromis = chacun cède un peu.",
+            "La suppression est court terme ; la résolution traite les causes."
+          ],
+          "trap_fr": "Piège : évitement = faible/faible ; accommodation = coopération forte seulement."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which style gives way to the other party's wishes?",
+              "question_fr": "Quel style cède aux souhaits de l'autre partie ?",
+              "options": [
+                "Competing",
+                "Avoiding",
+                "Collaborating",
+                "Accommodating"
+              ],
+              "options_fr": [
+                "Compétition",
+                "Évitement",
+                "Collaboration",
+                "Accommodation"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Low assertive, high cooperative = yield.",
+              "explanation_fr": "Affirmation faible, coopération forte = céder."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Compromising and collaborating are the same style.",
+              "question_fr": "Compromis et collaboration sont le même style.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Compromise = both lose something; collaboration = joint problem solving.",
+              "explanation_fr": "Compromis = chacun perd un peu ; collaboration = résolution conjointe."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which strategy seeks common ground using third parties?",
+              "question_fr": "Quelle stratégie cherche un terrain d'entente avec des tiers ?",
+              "options": [
+                "Stimulation",
+                "Reduction",
+                "Competing",
+                "Suppression"
+              ],
+              "options_fr": [
+                "Stimulation",
+                "Réduction",
+                "Compétition",
+                "Suppression"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Reduction = common ground, third parties.",
+              "explanation_fr": "Réduction = terrain d'entente, tiers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

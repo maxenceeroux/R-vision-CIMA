@@ -9,23 +9,23 @@
     "difficulty": 1,
     "question": "In the communication process, which element is the process through which the receiver sends a response back to the sender?",
     "options": [
-      "Feedback",
+      "Channel",
       "Encoding",
       "Decoding",
-      "Channel"
+      "Feedback"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "The stages are sender, encoding, channel, receiver, decoding and feedback. Feedback confirms whether the message was received and understood.",
     "explanation_fr": "Les étapes : émetteur, codage, canal, récepteur, décodage, rétroaction. La rétroaction confirme la réception et la compréhension.",
     "trap": "Décodage : c'est la traduction du message par le récepteur, pas sa réponse.",
     "question_fr": "Dans le processus de communication, quel élément correspond à la réponse que le récepteur renvoie à l'émetteur ?",
     "options_fr": [
-      "Rétroaction (feedback)",
+      "Canal (channel)",
       "Codage (encoding)",
       "Décodage (decoding)",
-      "Canal (channel)"
+      "Rétroaction (feedback)"
     ]
   },
   {
@@ -38,23 +38,23 @@
     "difficulty": 2,
     "question": "A finance manager fills a presentation to the board with technical accounting jargon. The non-finance directors do not understand several terms.\nWhat type of noise is this?",
     "options": [
-      "Semantic noise",
       "Physiological noise",
+      "Psychological noise",
       "Environmental noise",
-      "Psychological noise"
+      "Semantic noise"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Semantic noise arises when sender and receiver understand words differently, for example through jargon, dialects or ambiguous words. Psychological noise concerns attitudes or emotions such as anger or prejudice.",
     "explanation_fr": "Le bruit sémantique naît d'une compréhension différente des mots (jargon, dialectes). Le bruit psychologique concerne émotions et attitudes.",
     "trap": "Psychological noise : ici ce n'est pas l'état d'esprit mais le vocabulaire qui bloque.",
     "question_fr": "Un responsable financier remplit sa présentation au conseil de jargon comptable technique. Les administrateurs non financiers ne comprennent pas plusieurs termes.\nDe quel type de bruit (noise) s'agit-il ?",
     "options_fr": [
-      "Bruit sémantique (semantic noise)",
       "Bruit physiologique (physiological noise)",
+      "Bruit psychologique (psychological noise)",
       "Bruit environnemental (environmental noise)",
-      "Bruit psychologique (psychological noise)"
+      "Bruit sémantique (semantic noise)"
     ]
   },
   {
@@ -67,22 +67,22 @@
     "difficulty": 2,
     "question": "During a call, the receiver is preoccupied by a family worry and cannot concentrate on what the manager is saying.\nWhat type of noise is interfering with communication?",
     "options": [
-      "Psychological noise",
-      "Semantic noise",
+      "Environmental noise",
       "Physiological noise",
-      "Environmental noise"
+      "Semantic noise",
+      "Psychological noise"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Psychological noise comes from the attitude or state of mind of the sender or receiver: anger, sadness, preoccupation or prejudice. Physiological noise relates to physical impairments such as hearing loss.",
     "explanation_fr": "Le bruit psychologique vient de l'état d'esprit : colère, tristesse, préoccupation, préjugés. Le bruit physiologique concerne les déficiences physiques.",
     "question_fr": "Pendant un appel, le récepteur est préoccupé par un souci familial et n'arrive pas à se concentrer sur les propos du manager.\nQuel type de bruit perturbe la communication ?",
     "options_fr": [
-      "Bruit psychologique (psychological noise)",
-      "Bruit sémantique (semantic noise)",
+      "Bruit environnemental (environmental noise)",
       "Bruit physiologique (physiological noise)",
-      "Bruit environnemental (environmental noise)"
+      "Bruit sémantique (semantic noise)",
+      "Bruit psychologique (psychological noise)"
     ]
   },
   {
@@ -120,26 +120,26 @@
     "difficulty": 2,
     "question": "Which of the following are recognised benefits of digital collaboration tools for teams working remotely?\nSelect ALL that apply.",
     "options": [
+      "Removal of the need to agree who is responsible for each task",
+      "Greater flexibility about where members can work",
       "Real-time information sharing across locations",
       "Easier sharing of ideas and faster feedback",
-      "Greater flexibility about where members can work",
-      "Removal of the need to agree who is responsible for each task",
       "Guaranteed elimination of misunderstandings between members"
     ],
     "answer": [
-      0,
       1,
-      2
+      2,
+      3
     ],
     "explanation_en": "Digital tools improve communication, efficiency, idea sharing and flexibility. They do not remove the need for clear responsibilities or guarantee that messages are understood.",
     "explanation_fr": "Les outils numériques améliorent la communication, l'efficacité, le partage d'idées et la flexibilité, mais ne dispensent pas de clarifier les responsabilités ni ne garantissent la compréhension.",
     "trap": "Croire que l'outil remplace la clarté des rôles.",
     "question_fr": "Lesquels des éléments suivants sont des avantages reconnus des outils de collaboration numérique pour des équipes à distance ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
+      "Suppression de la nécessité de définir qui est responsable de chaque tâche",
+      "Plus de flexibilité sur le lieu de travail",
       "Partage d'informations en temps réel entre sites",
       "Partage d'idées facilité et retours plus rapides",
-      "Plus de flexibilité sur le lieu de travail",
-      "Suppression de la nécessité de définir qui est responsable de chaque tâche",
       "Élimination garantie des malentendus entre membres"
     ]
   },
@@ -153,22 +153,22 @@
     "difficulty": 1,
     "question": "What is the most common use of data visualisation tools such as Tableau and Qlik in organisations?",
     "options": [
-      "Creating live dashboards showing key performance indicators",
       "Replacing the need for any data analysis by managers",
-      "Producing statutory financial statements",
-      "Recording and filing meeting minutes"
+      "Recording and filing meeting minutes",
+      "Creating live dashboards showing key performance indicators",
+      "Producing statutory financial statements"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "Dashboards of KPIs in live format allow immediate understanding of performance and prompt corrective action. Visualisation puts data access into the hands of end users.",
     "explanation_fr": "Les tableaux de bord d'indicateurs en temps réel permettent de comprendre immédiatement la performance et de réagir.",
     "question_fr": "Quel est l'usage le plus courant des outils de visualisation de données comme Tableau et Qlik dans les organisations ?",
     "options_fr": [
-      "Créer des tableaux de bord en direct présentant les indicateurs clés de performance",
       "Supprimer le besoin de toute analyse de données par les managers",
-      "Produire les états financiers légaux",
-      "Enregistrer et archiver les comptes rendus de réunion"
+      "Enregistrer et archiver les comptes rendus de réunion",
+      "Créer des tableaux de bord en direct présentant les indicateurs clés de performance",
+      "Produire les états financiers légaux"
     ]
   },
   {
@@ -182,8 +182,8 @@
     "question": "A manager chairs a monthly meeting that regularly runs off-topic because the objectives are unclear.\nWhich action would BEST address this problem?",
     "options": [
       "Circulate an agenda in advance and restate the objective at the start",
-      "Invite more attendees so that every view is heard",
       "Remove the minutes so the meeting runs faster",
+      "Invite more attendees so that every view is heard",
       "Replace the chairperson at every meeting"
     ],
     "answer": [
@@ -195,8 +195,8 @@
     "question_fr": "Un manager préside une réunion mensuelle qui s'écarte régulièrement du sujet parce que les objectifs sont flous.\nQuelle action résoudrait LE MIEUX ce problème ?",
     "options_fr": [
       "Diffuser un ordre du jour à l'avance et rappeler l'objectif au début",
-      "Inviter davantage de participants pour que chaque point de vue soit entendu",
       "Supprimer le compte rendu pour gagner du temps",
+      "Inviter davantage de participants pour que chaque point de vue soit entendu",
       "Changer de président à chaque réunion"
     ]
   },
@@ -257,23 +257,23 @@
     "difficulty": 2,
     "question": "A project leader gets a colleague to agree early to a small piece of work for a new initiative, knowing that people dislike changing their minds once they have shown interest.\nWhich of Cialdini's principles is this?",
     "options": [
-      "Commitment",
-      "Liking",
+      "Reciprocity",
       "Authority",
-      "Reciprocity"
+      "Liking",
+      "Commitment"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Commitment relies on the human desire for consistency: obtaining early support makes it harder for people to withdraw later. Reciprocity relies on returning favours.",
     "explanation_fr": "L'engagement repose sur le besoin de cohérence : un accord initial rend le retrait plus difficile. La réciprocité repose sur le fait de rendre des faveurs.",
     "trap": "Reciprocity : ici on ne rend aucune faveur.",
     "question_fr": "Un chef de projet obtient d'un collègue qu'il accepte tôt une petite tâche pour une nouvelle initiative, sachant que l'on n'aime pas se dédire après avoir manifesté un intérêt.\nQuel principe de Cialdini cela illustre-t-il ?",
     "options_fr": [
-      "Engagement (commitment)",
-      "Sympathie (liking)",
+      "Réciprocité (reciprocity)",
       "Autorité (authority)",
-      "Réciprocité (reciprocity)"
+      "Sympathie (liking)",
+      "Engagement (commitment)"
     ]
   },
   {
@@ -286,26 +286,26 @@
     "difficulty": 2,
     "question": "Which of the following are among Cialdini's six principles of influence?\nSelect ALL that apply.",
     "options": [
-      "Reciprocity",
       "Liking",
-      "Authority",
+      "Reciprocity",
       "Coercion",
+      "Authority",
       "Compromise"
     ],
     "answer": [
       0,
       1,
-      2
+      3
     ],
     "explanation_en": "The six principles are reciprocity, commitment, social proof, liking, authority and scarcity. Coercion and compromise are not among them.",
     "explanation_fr": "Les six principes : réciprocité, engagement, preuve sociale, sympathie, autorité, rareté.",
     "trap": "Coercion : la persuasion peut s'en approcher, mais ce n'est pas un principe de Cialdini.",
     "question_fr": "Lesquels des éléments suivants font partie des six principes d'influence de Cialdini ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Réciprocité (reciprocity)",
       "Sympathie (liking)",
-      "Autorité (authority)",
+      "Réciprocité (reciprocity)",
       "Coercition (coercion)",
+      "Autorité (authority)",
       "Compromis (compromise)"
     ]
   },
@@ -319,22 +319,22 @@
     "difficulty": 1,
     "question": "Which of the following correctly lists the four stages of the negotiation process in order?",
     "options": [
-      "Preparation, opening, bargaining, closing",
-      "Opening, preparation, bargaining, closing",
+      "Opening, bargaining, closing, review",
       "Preparation, bargaining, opening, closing",
-      "Opening, bargaining, closing, review"
+      "Opening, preparation, bargaining, closing",
+      "Preparation, opening, bargaining, closing"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Negotiation starts with preparation (information gathering), then opening (starting positions), bargaining (narrowing the gap) and closing (agreement).",
     "explanation_fr": "On prépare d'abord (information), puis ouverture (positions de départ), marchandage (réduire l'écart) et conclusion (accord).",
     "question_fr": "Laquelle des propositions suivantes énumère correctement, dans l'ordre, les quatre étapes du processus de négociation ?",
     "options_fr": [
-      "Préparation, ouverture, marchandage, conclusion",
-      "Ouverture, préparation, marchandage, conclusion",
+      "Ouverture, marchandage, conclusion, bilan",
       "Préparation, marchandage, ouverture, conclusion",
-      "Ouverture, marchandage, conclusion, bilan"
+      "Ouverture, préparation, marchandage, conclusion",
+      "Préparation, ouverture, marchandage, conclusion"
     ]
   },
   {
@@ -347,21 +347,21 @@
     "difficulty": 2,
     "question": "Each party in a negotiation seeks the maximum gain and tries to impose maximum losses on the other, so one side wins what the other loses.\nWhich type of negotiation outcome is this?",
     "options": [
-      "Win-lose",
       "Win-win",
       "Lose-lose",
+      "Win-lose",
       "Compromise"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "Win-lose negotiations see each side maximise its own gain at the other's expense. Win-win solutions are more likely to be stable and to preserve the long-term relationship.",
     "explanation_fr": "Négociation gagnant-perdant : chacun maximise son gain au détriment de l'autre. Le gagnant-gagnant est plus stable à long terme.",
     "question_fr": "Dans une négociation, chaque partie cherche le gain maximal et tente d'imposer des pertes maximales à l'autre : ce que l'un gagne, l'autre le perd.\nDe quel type de résultat de négociation s'agit-il ?",
     "options_fr": [
-      "Gagnant-perdant (win-lose)",
       "Gagnant-gagnant (win-win)",
       "Perdant-perdant (lose-lose)",
+      "Gagnant-perdant (win-lose)",
       "Compromis"
     ]
   },
@@ -394,23 +394,23 @@
     "difficulty": 2,
     "question": "Production and Sales departments clash because Sales wants a broad product range, which means short production runs and higher unit costs for Production.\nWhich source of conflict is this MOST clearly?",
     "options": [
-      "Goal incompatibility (horizontal conflict)",
+      "Ideology (vertical conflict)",
       "Psychological distance (vertical conflict)",
       "Power and status (vertical conflict)",
-      "Ideology (vertical conflict)"
+      "Goal incompatibility (horizontal conflict)"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Departments at the same level whose operating goals interfere with each other show horizontal conflict arising from goal incompatibility, probably the greatest cause of inter-group conflict.",
     "explanation_fr": "Deux services de même niveau aux objectifs incompatibles : conflit horizontal par incompatibilité des objectifs.",
     "trap": "Choisir un conflit vertical alors que les deux services sont au même niveau hiérarchique.",
     "question_fr": "Les services Production et Ventes s'opposent : les Ventes veulent une gamme large, donc des séries courtes et des coûts unitaires plus élevés pour la Production.\nQuelle source de conflit est-ce LE PLUS clairement ?",
     "options_fr": [
-      "Incompatibilité des objectifs (conflit horizontal)",
+      "Idéologie (conflit vertical)",
       "Distance psychologique (conflit vertical)",
       "Pouvoir et statut (conflit vertical)",
-      "Idéologie (conflit vertical)"
+      "Incompatibilité des objectifs (conflit horizontal)"
     ]
   },
   {
@@ -447,23 +447,23 @@
     "difficulty": 2,
     "question": "Two managers disagree about a budget. Each gives up part of what they wanted and they settle at a middle position, although a better outcome for both may have been possible.\nWhich Thomas-Kilmann mode is this?",
     "options": [
+      "Avoiding",
       "Compromising",
-      "Collaborating",
       "Accommodating",
-      "Avoiding"
+      "Collaborating"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "Compromising means moderate assertiveness and cooperativeness: each party gives something up and meets halfway. Collaborating seeks a creative win-win through joint problem solving.",
     "explanation_fr": "Le compromis : assertivité et coopération moyennes, chacun cède un peu. La collaboration cherche un vrai gagnant-gagnant.",
     "trap": "Collaborating : on confond le compromis avec le gagnant-gagnant.",
     "question_fr": "Deux managers sont en désaccord sur un budget. Chacun renonce à une partie de ses demandes et ils s'accordent sur une position intermédiaire, alors qu'un meilleur résultat pour les deux était peut-être possible.\nQuel mode de Thomas-Kilmann est-ce ?",
     "options_fr": [
+      "Évitement (avoiding)",
       "Compromis (compromising)",
-      "Collaboration (collaborating)",
       "Accommodation (accommodating)",
-      "Évitement (avoiding)"
+      "Collaboration (collaborating)"
     ]
   },
   {
@@ -476,23 +476,23 @@
     "difficulty": 2,
     "question": "A manager has a strong interest in the outcome of a dispute, but chooses to put the other party's interests first and yields.\nOn the Thomas-Kilmann grid, this is low assertiveness and high cooperativeness. Which mode is it?",
     "options": [
-      "Accommodating",
+      "Collaborating",
       "Avoiding",
-      "Competing",
-      "Collaborating"
+      "Accommodating",
+      "Competing"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "Accommodating means yielding: low assertiveness, high cooperativeness. Avoiding is low on both dimensions, simply delaying or ignoring the conflict.",
     "explanation_fr": "Accommodation = céder (faible assertivité, forte coopération). L'évitement est faible sur les deux axes.",
     "trap": "Avoiding : on y retrouve la faible assertivité, mais sans coopération.",
     "question_fr": "Un manager a un fort intérêt dans l'issue d'un différend, mais choisit de faire passer les intérêts de l'autre partie en premier et cède.\nSur la grille de Thomas-Kilmann, il s'agit d'une faible assertivité et d'une forte coopération. De quel mode s'agit-il ?",
     "options_fr": [
-      "Accommodation (accommodating)",
+      "Collaboration (collaborating)",
       "Évitement (avoiding)",
-      "Compétition (competing)",
-      "Collaboration (collaborating)"
+      "Accommodation (accommodating)",
+      "Compétition (competing)"
     ]
   },
   {
@@ -505,10 +505,10 @@
     "difficulty": 2,
     "question": "Which of the following are among Mainwaring's four broad strategies for managing conflict?\nSelect ALL that apply.",
     "options": [
-      "Conflict stimulation and orchestration",
-      "Conflict suppression",
-      "Conflict reduction",
       "Conflict resolution",
+      "Conflict stimulation and orchestration",
+      "Conflict reduction",
+      "Conflict suppression",
       "Conflict outsourcing"
     ],
     "answer": [
@@ -522,10 +522,10 @@
     "trap": "Cocher 'outsourcing' : n'existe pas dans le modèle.",
     "question_fr": "Lesquelles des stratégies suivantes font partie des quatre grandes stratégies de gestion du conflit de Mainwaring ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Stimulation et orchestration du conflit",
-      "Suppression du conflit",
-      "Réduction du conflit",
       "Résolution du conflit",
+      "Stimulation et orchestration du conflit",
+      "Réduction du conflit",
+      "Suppression du conflit",
       "Externalisation du conflit"
     ]
   },
@@ -540,9 +540,9 @@
     "question": "A manager threatens disciplinary action to end a dispute between two team members and tells them to stop discussing the matter.\nWhich of Mainwaring's strategies is this, and how effective is it likely to be long term?",
     "options": [
       "Suppression: essentially short term",
-      "Resolution: removes the root causes",
+      "Stimulation: encourages constructive conflict",
       "Reduction: builds common objectives",
-      "Stimulation: encourages constructive conflict"
+      "Resolution: removes the root causes"
     ],
     "answer": [
       0
@@ -552,9 +552,9 @@
     "question_fr": "Un manager menace de sanctions disciplinaires pour mettre fin à un différend entre deux membres de son équipe et leur ordonne de ne plus en parler.\nDe quelle stratégie de Mainwaring s'agit-il et quelle est son efficacité probable à long terme ?",
     "options_fr": [
       "Suppression : essentiellement de court terme",
-      "Résolution : élimine les causes profondes",
+      "Stimulation : encourage le conflit constructif",
       "Réduction : construit des objectifs communs",
-      "Stimulation : encourage le conflit constructif"
+      "Résolution : élimine les causes profondes"
     ]
   }
 ]

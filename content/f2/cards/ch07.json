@@ -38,22 +38,22 @@
     "difficulty": 2,
     "question": "A retailer has a widely publicised policy of refunding dissatisfied customers beyond its legal obligations. Which statement is correct at the reporting date?",
     "options": [
-      "No provision is possible because there is no legal obligation",
       "A provision is required for expected refunds because a constructive obligation exists",
       "Only a contingent liability is disclosed",
-      "A provision is required only after the refunds are claimed"
+      "A provision is required only after the refunds are claimed",
+      "No provision is possible because there is no legal obligation"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "A published policy or established practice creates a valid expectation among customers, hence a constructive obligation. Refunds can be estimated across the class of sales, so a provision is recognised.",
     "explanation_fr": "Une politique publiée ou une pratique établie crée une attente légitime chez les clients, donc une obligation implicite. Les remboursements s'estiment sur l'ensemble des ventes : une provision est comptabilisée.",
     "question_fr": "Un distributeur a une politique largement publiée de remboursement des clients insatisfaits au-delà de ses obligations légales. Quelle affirmation est exacte à la date de clôture ?",
     "options_fr": [
-      "Aucune provision n'est possible faute d'obligation légale",
       "Une provision est requise pour les remboursements attendus car il existe une obligation implicite",
       "Seul un passif éventuel est mentionné",
-      "Une provision n'est requise qu'après les demandes de remboursement"
+      "Une provision n'est requise qu'après les demandes de remboursement",
+      "Aucune provision n'est possible faute d'obligation légale"
     ],
     "trap": "Exiger une obligation légale."
   },
@@ -86,22 +86,22 @@
     "difficulty": 2,
     "question": "Sorrel Co sells goods with a 2-year warranty. Past experience indicates 8% of goods sold will need repair during the warranty period. At the year end, which treatment is correct?",
     "options": [
-      "No provision, as each sale is more than 90% likely to need no repair",
-      "A provision for the expected repair cost of 8% of goods sold, based on the class of sales",
       "A provision for 4% of sales, spreading the cost over two years",
-      "Disclosure as a contingent liability only"
+      "Disclosure as a contingent liability only",
+      "A provision for the expected repair cost of 8% of goods sold, based on the class of sales",
+      "No provision, as each sale is more than 90% likely to need no repair"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Probability is assessed across the whole class of obligations. The sale is the past event, so the full expected cost of repairs on goods sold to date is provided, not spread over the warranty period.",
     "explanation_fr": "La probabilité s'apprécie sur l'ensemble de la catégorie d'obligations. La vente est l'événement passé : on provisionne tout le coût de réparation attendu sur les biens vendus, sans l'étaler sur la période de garantie.",
     "question_fr": "Sorrel Co vend des biens avec une garantie de 2 ans. L'expérience indique que 8 % des biens vendus nécessiteront une réparation pendant la garantie. À la clôture, quel traitement est correct ?",
     "options_fr": [
-      "Aucune provision, chaque vente ayant plus de 90 % de chances de ne pas nécessiter de réparation",
-      "Une provision pour le coût attendu des réparations de 8 % des biens vendus, évaluée sur l'ensemble des ventes",
       "Une provision de 4 % des ventes, en étalant le coût sur deux ans",
-      "Une simple mention en passif éventuel"
+      "Une simple mention en passif éventuel",
+      "Une provision pour le coût attendu des réparations de 8 % des biens vendus, évaluée sur l'ensemble des ventes",
+      "Aucune provision, chaque vente ayant plus de 90 % de chances de ne pas nécessiter de réparation"
     ],
     "trap": "Étaler la provision sur la durée de la garantie."
   },
@@ -153,22 +153,22 @@
     "difficulty": 2,
     "question": "On 20 December the board of Orlo plc approves a detailed plan to close a factory. At the 31 December year end no announcement has been made and no steps have been taken. Expected closure costs are $900,000. What should Orlo do?",
     "options": [
-      "Recognise a provision of $900,000",
       "Recognise nothing: no constructive obligation exists until the plan is announced or implemented",
       "Recognise half the provision",
-      "Disclose a contingent asset"
+      "Disclose a contingent asset",
+      "Recognise a provision of $900,000"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "A board decision is not enough. A detailed formal plan plus a valid expectation raised in those affected (by announcement or starting implementation) is needed.",
     "explanation_fr": "Une décision du conseil ne suffit pas. Il faut un plan formel détaillé et une attente légitime créée chez les personnes concernées (annonce ou début d'exécution).",
     "question_fr": "Le 20 décembre, le conseil d'Orlo plc approuve un plan détaillé de fermeture d'une usine. À la clôture du 31 décembre, rien n'a été annoncé et aucune mesure n'a été prise. Les coûts de fermeture attendus sont de 900 000 $. Que doit faire Orlo ?",
     "options_fr": [
-      "Comptabiliser une provision de 900 000 $",
       "Ne rien comptabiliser : aucune obligation implicite n'existe tant que le plan n'est pas annoncé ou mis en oeuvre",
       "Comptabiliser la moitié de la provision",
-      "Mentionner un actif éventuel"
+      "Mentionner un actif éventuel",
+      "Comptabiliser une provision de 900 000 $"
     ],
     "trap": "Provisionner dès la décision du conseil."
   },
@@ -239,10 +239,10 @@
     "difficulty": 1,
     "question": "A customer is suing Vyne Co. Vyne's lawyers think it is possible, but not probable, that Vyne will lose. How should Vyne account for the claim?",
     "options": [
-      "Recognise a provision",
-      "Disclose a contingent liability in the notes",
       "Recognise a contingent asset",
-      "Do nothing, as no disclosure is ever needed"
+      "Disclose a contingent liability in the notes",
+      "Do nothing, as no disclosure is ever needed",
+      "Recognise a provision"
     ],
     "answer": [
       1
@@ -251,10 +251,10 @@
     "explanation_fr": "Une sortie possible correspond à un passif éventuel : non comptabilisé mais mentionné, sauf si la probabilité est faible (alors rien). Une sortie probable avec estimation fiable serait une provision.",
     "question_fr": "Un client poursuit Vyne Co en justice. Les avocats de Vyne estiment qu'il est possible, mais pas probable, que Vyne perde. Comment Vyne doit-elle traiter ce litige ?",
     "options_fr": [
-      "Comptabiliser une provision",
-      "Mentionner un passif éventuel dans l'annexe",
       "Comptabiliser un actif éventuel",
-      "Ne rien faire, aucune mention n'étant jamais requise"
+      "Mentionner un passif éventuel dans l'annexe",
+      "Ne rien faire, aucune mention n'étant jamais requise",
+      "Comptabiliser une provision"
     ],
     "trap": "Provisionner dès que le litige est possible."
   },
@@ -268,22 +268,22 @@
     "difficulty": 2,
     "question": "Which statement about contingent assets under IAS 37 is correct?",
     "options": [
+      "They are recognised at half their expected value",
       "They are recognised when an inflow is probable",
-      "They are disclosed when an inflow is probable and recognised only when it is virtually certain",
       "They are always disclosed, even when the inflow is remote",
-      "They are recognised at half their expected value"
+      "They are disclosed when an inflow is probable and recognised only when it is virtually certain"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "The threshold for assets is higher than for liabilities: probable means disclose, virtually certain means recognise as an asset, and possible or remote means nothing.",
     "explanation_fr": "Le seuil pour les actifs est plus élevé que pour les passifs : probable = mention, quasi certain = comptabilisation en actif, possible ou improbable = rien.",
     "question_fr": "Quelle affirmation sur les actifs éventuels selon IAS 37 est exacte ?",
     "options_fr": [
+      "Ils sont comptabilisés à la moitié de leur valeur attendue",
       "Ils sont comptabilisés lorsqu'une entrée est probable",
-      "Ils sont mentionnés lorsqu'une entrée est probable et comptabilisés seulement lorsqu'elle est quasi certaine",
       "Ils sont toujours mentionnés, même si l'entrée est improbable",
-      "Ils sont comptabilisés à la moitié de leur valeur attendue"
+      "Ils sont mentionnés lorsqu'une entrée est probable et comptabilisés seulement lorsqu'elle est quasi certaine"
     ],
     "trap": "Comptabiliser un actif dès que l'entrée est probable."
   },
@@ -297,23 +297,23 @@
     "difficulty": 2,
     "question": "Which TWO of the following treatments are correct under IAS 37?",
     "options": [
-      "Probable outflow of a liability: recognise a provision",
-      "Possible outflow of a liability: recognise a provision",
+      "Probable inflow of an asset: recognise it",
       "Probable inflow of an asset: disclose it by note",
-      "Probable inflow of an asset: recognise it"
+      "Possible outflow of a liability: recognise a provision",
+      "Probable outflow of a liability: recognise a provision"
     ],
     "answer": [
-      0,
-      2
+      1,
+      3
     ],
     "explanation_en": "Liabilities: virtually certain or probable means recognise, possible means disclose. Assets: virtually certain means recognise, probable means disclose, otherwise nothing.",
     "explanation_fr": "Passifs : quasi certain ou probable = comptabiliser, possible = mentionner. Actifs : quasi certain = comptabiliser, probable = mentionner, sinon rien.",
     "question_fr": "Lesquels des traitements suivants sont corrects selon IAS 37 (deux réponses) ?",
     "options_fr": [
-      "Sortie probable d'un passif : comptabiliser une provision",
-      "Sortie possible d'un passif : comptabiliser une provision",
+      "Entrée probable d'un actif : la comptabiliser",
       "Entrée probable d'un actif : la mentionner en annexe",
-      "Entrée probable d'un actif : la comptabiliser"
+      "Sortie possible d'un passif : comptabiliser une provision",
+      "Sortie probable d'un passif : comptabiliser une provision"
     ],
     "trap": "Appliquer aux actifs le seuil des passifs."
   },
@@ -377,10 +377,10 @@
     "difficulty": 2,
     "question": "On 30 November 20X0 new legislation requires an entity to fit smoke filters to its factories by 30 June 20X1. The year end is 31 December 20X0 and the work has not started. Which is correct?",
     "options": [
-      "A provision is recognised for the cost of the filters",
-      "No provision: there is no obligating past event, as the entity could avoid the cost by changing its operations",
       "A provision is recognised for half the cost",
-      "The cost is capitalised as an asset now"
+      "No provision: there is no obligating past event, as the entity could avoid the cost by changing its operations",
+      "The cost is capitalised as an asset now",
+      "A provision is recognised for the cost of the filters"
     ],
     "answer": [
       1
@@ -389,10 +389,10 @@
     "explanation_fr": "Le coût correspond à une dépense future pour exercer l'activité d'une certaine manière. L'entité pourrait l'éviter, par exemple en fermant l'usine : il n'y a pas d'obligation actuelle à la clôture.",
     "question_fr": "Le 30 novembre 20X0, une nouvelle loi oblige une entité à équiper ses usines de filtres anti-fumée avant le 30 juin 20X1. La clôture est le 31 décembre 20X0 et les travaux n'ont pas commencé. Quelle affirmation est exacte ?",
     "options_fr": [
-      "Une provision est comptabilisée pour le coût des filtres",
-      "Aucune provision : il n'y a pas d'événement passé générateur d'obligation, l'entité pouvant éviter le coût en modifiant ses activités",
       "Une provision est comptabilisée pour la moitié du coût",
-      "Le coût est immobilisé dès maintenant"
+      "Aucune provision : il n'y a pas d'événement passé générateur d'obligation, l'entité pouvant éviter le coût en modifiant ses activités",
+      "Le coût est immobilisé dès maintenant",
+      "Une provision est comptabilisée pour le coût des filtres"
     ],
     "trap": "Provisionner une dépense future inévitable seulement par la loi."
   },
@@ -406,22 +406,22 @@
     "difficulty": 2,
     "question": "An oil rig has damaged the environment. At the reporting date new legislation, applied retrospectively, requires the entity to clean up the damage. Previously there was no law and no published policy. What is the treatment?",
     "options": [
-      "No provision, because no law existed when the damage occurred",
-      "Recognise a provision for the best estimate of the clean-up cost, as a legal obligation now exists for past damage",
+      "Capitalise the cost without a liability",
       "Disclose a contingent asset",
-      "Capitalise the cost without a liability"
+      "No provision, because no law existed when the damage occurred",
+      "Recognise a provision for the best estimate of the clean-up cost, as a legal obligation now exists for past damage"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "The damage is the past event and the new law creates the present legal obligation, retrospectively. An outflow is probable and can be estimated, so a provision is recognised.",
     "explanation_fr": "Les dommages sont l'événement passé et la loi crée l'obligation juridique actuelle, de façon rétroactive. Une sortie est probable et estimable : une provision est comptabilisée.",
     "question_fr": "Une plateforme pétrolière a endommagé l'environnement. À la date de clôture, une nouvelle loi à effet rétroactif oblige l'entité à dépolluer. Auparavant, il n'y avait ni loi ni politique publiée. Quel est le traitement ?",
     "options_fr": [
-      "Aucune provision, car aucune loi n'existait lors des dommages",
-      "Comptabiliser une provision pour la meilleure estimation du coût de dépollution, une obligation légale existant désormais pour des dommages passés",
+      "Immobiliser le coût sans passif",
       "Mentionner un actif éventuel",
-      "Immobiliser le coût sans passif"
+      "Aucune provision, car aucune loi n'existait lors des dommages",
+      "Comptabiliser une provision pour la meilleure estimation du coût de dépollution, une obligation légale existant désormais pour des dommages passés"
     ],
     "trap": "Se fonder sur l'absence de loi à la date des dommages."
   },
@@ -435,22 +435,22 @@
     "difficulty": 3,
     "question": "Yarrow Co recognises a provision of $500,000 for a lawsuit. Its insurer has confirmed that reimbursement of $350,000 is virtually certain. How is this presented?",
     "options": [
-      "Provision of $150,000 only",
       "Provision of $500,000 and a separate reimbursement asset of $350,000",
-      "Provision of $500,000 and a contingent asset disclosure of $350,000",
-      "Provision of $350,000"
+      "Provision of $150,000 only",
+      "Provision of $350,000",
+      "Provision of $500,000 and a contingent asset disclosure of $350,000"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "A reimbursement is recognised as a separate asset only when its receipt is virtually certain, and it is not netted against the provision in the statement of financial position.",
     "explanation_fr": "Un remboursement est comptabilisé comme un actif distinct seulement s'il est quasi certain, et il n'est pas compensé avec la provision dans l'état de la situation financière.",
     "question_fr": "Yarrow Co comptabilise une provision de 500 000 $ pour un litige. Son assureur a confirmé que le remboursement de 350 000 $ est quasi certain. Comment cela est-il présenté ?",
     "options_fr": [
-      "Provision de 150 000 $ uniquement",
       "Provision de 500 000 $ et actif de remboursement distinct de 350 000 $",
-      "Provision de 500 000 $ et mention d'un actif éventuel de 350 000 $",
-      "Provision de 350 000 $"
+      "Provision de 150 000 $ uniquement",
+      "Provision de 350 000 $",
+      "Provision de 500 000 $ et mention d'un actif éventuel de 350 000 $"
     ],
     "trap": "Compenser l'assurance directement avec la provision."
   },
@@ -464,22 +464,22 @@
     "difficulty": 2,
     "question": "Entity B's lawyers expect B to have to pay damages but cannot yet give a reliable estimate of the amount. How should B account for it?",
     "options": [
+      "Recognise a contingent asset",
       "Recognise a provision using a prudent guess",
       "Disclose a contingent liability, as a reliable estimate is not possible",
-      "Recognise nothing and disclose nothing",
-      "Recognise a contingent asset"
+      "Recognise nothing and disclose nothing"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "A present obligation that cannot be measured reliably is a contingent liability. It is disclosed unless the outflow is remote.",
     "explanation_fr": "Une obligation actuelle non évaluable de façon fiable est un passif éventuel. Elle est mentionnée sauf si la sortie est improbable.",
     "question_fr": "Les avocats de l'entité B s'attendent à ce que B doive verser des dommages et intérêts mais ne peuvent pas encore fournir d'estimation fiable du montant. Comment B doit-elle le traiter ?",
     "options_fr": [
+      "Comptabiliser un actif éventuel",
       "Comptabiliser une provision à partir d'une estimation prudente au hasard",
       "Mentionner un passif éventuel, faute d'estimation fiable",
-      "Ne rien comptabiliser ni mentionner",
-      "Comptabiliser un actif éventuel"
+      "Ne rien comptabiliser ni mentionner"
     ],
     "trap": "Provisionner malgré l'absence d'estimation fiable."
   },
@@ -493,10 +493,10 @@
     "difficulty": 2,
     "question": "Brook Co signs a contract to buy plant for $4m. The plant is not delivered by the year end and nothing has been paid. How should Brook account for it at the year end?",
     "options": [
-      "Recognise the plant and a liability of $4m",
+      "Recognise a contingent asset of $4m",
       "Recognise a provision of $4m",
       "Recognise nothing: the contract is unperformed on both sides and the cost is not an onerous obligation",
-      "Recognise a contingent asset of $4m"
+      "Recognise the plant and a liability of $4m"
     ],
     "answer": [
       2
@@ -505,10 +505,10 @@
     "explanation_fr": "Avant la livraison, l'entité n'a ni actif ni passif actuel : c'est un engagement. Aucune provision, sauf si le contrat devient onéreux.",
     "question_fr": "Brook Co signe un contrat d'achat d'une installation pour 4 M$. L'installation n'est pas livrée à la clôture et rien n'a été payé. Comment Brook doit-elle le comptabiliser à la clôture ?",
     "options_fr": [
-      "Comptabiliser l'installation et un passif de 4 M$",
+      "Comptabiliser un actif éventuel de 4 M$",
       "Comptabiliser une provision de 4 M$",
       "Ne rien comptabiliser : le contrat n'est exécuté par aucune des parties et n'est pas onéreux",
-      "Comptabiliser un actif éventuel de 4 M$"
+      "Comptabiliser l'installation et un passif de 4 M$"
     ],
     "trap": "Comptabiliser un passif dès la signature d'un contrat non exécuté."
   }

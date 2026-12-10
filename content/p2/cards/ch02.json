@@ -9,22 +9,22 @@
     "difficulty": 1,
     "question": "Which statement best describes a just-in-time (JIT) system?",
     "options": [
-      "A push system in which inventory buffers separate purchasing, production and sales",
-      "A pull system in which production and purchasing respond to actual demand rather than building inventory",
+      "A system that buys materials in bulk to obtain quantity discounts",
       "A system that produces to a forecast and holds safety inventory at every stage",
-      "A system that buys materials in bulk to obtain quantity discounts"
+      "A push system in which inventory buffers separate purchasing, production and sales",
+      "A pull system in which production and purchasing respond to actual demand rather than building inventory"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "JIT is a pull system: customer demand triggers final assembly, which triggers earlier stages and purchases. In a push system, inventory acts as a buffer between purchasing, production and sales.",
     "explanation_fr": "Le JIT est un système tiré (pull) : la demande déclenche l'assemblage, qui déclenche les étapes amont et les achats. Le système poussé (push) utilise les stocks comme tampon.",
     "question_fr": "Quelle affirmation décrit le mieux un système juste-à-temps (just-in-time, JIT) ?",
     "options_fr": [
-      "Un système en flux poussé dans lequel des stocks tampons séparent les achats, la production et les ventes",
-      "Un système en flux tiré dans lequel la production et les achats répondent à la demande réelle au lieu de constituer des stocks",
+      "Un système qui achète les matières en grandes quantités pour obtenir des remises sur quantité",
       "Un système qui produit sur prévision et détient un stock de sécurité à chaque étape",
-      "Un système qui achète les matières en grandes quantités pour obtenir des remises sur quantité"
+      "Un système en flux poussé dans lequel des stocks tampons séparent les achats, la production et les ventes",
+      "Un système en flux tiré dans lequel la production et les achats répondent à la demande réelle au lieu de constituer des stocks"
     ]
   },
   {
@@ -37,26 +37,26 @@
     "difficulty": 2,
     "question": "Which of the following are requirements for a JIT system to work? Select ALL that apply.",
     "options": [
-      "A multi-skilled, versatile workforce",
       "Production grouped by function (all lathes together, all presses together)",
-      "Close long-term relationships with fewer, reliable suppliers",
       "A 'right first time', zero-defect approach",
+      "Close long-term relationships with fewer, reliable suppliers",
+      "A multi-skilled, versatile workforce",
       "Large safety inventories of raw materials"
     ],
     "answer": [
-      0,
+      1,
       2,
       3
     ],
     "explanation_en": "JIT needs flexible workers, cells grouped by product line (not by function), a simple signal system such as kanban, zero defects and strong supplier relationships. Large safety inventories contradict JIT.",
     "explanation_fr": "Le JIT exige une main-d'oeuvre polyvalente, une organisation par ligne de produits (pas par fonction), un système simple type kanban, le zéro défaut et des fournisseurs peu nombreux et fiables.",
-    "trap": "Option B : en JIT on regroupe par ligne de produits pour supprimer les déplacements de stocks entre ateliers.",
+    "trap": "Piège : en JIT on regroupe par ligne de produits pour supprimer les déplacements de stocks entre ateliers.",
     "question_fr": "Parmi les éléments suivants, lesquels sont nécessaires au fonctionnement d'un système JIT ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Une main-d'œuvre polyvalente et multi-compétente",
       "Une production regroupée par fonction (tous les tours ensemble, toutes les presses ensemble)",
-      "Des relations étroites et durables avec des fournisseurs moins nombreux et fiables",
       "Une approche « bon du premier coup », zéro défaut",
+      "Des relations étroites et durables avec des fournisseurs moins nombreux et fiables",
+      "Une main-d'œuvre polyvalente et multi-compétente",
       "D'importants stocks de sécurité de matières premières"
     ]
   },
@@ -71,9 +71,9 @@
     "question": "A company introduces JIT. Which cost is most likely to INCREASE as a result?",
     "options": [
       "Warehouse rent for finished goods",
-      "Cost of obsolete inventory",
+      "Interest on capital tied up in inventory",
       "Set-up costs",
-      "Interest on capital tied up in inventory"
+      "Cost of obsolete inventory"
     ],
     "answer": [
       2
@@ -83,9 +83,9 @@
     "question_fr": "Une entreprise met en place le JIT. Quel coût est le plus susceptible d'AUGMENTER en conséquence ?",
     "options_fr": [
       "Le loyer de l'entrepôt de produits finis",
-      "Le coût des stocks obsolètes",
+      "Les intérêts sur les capitaux immobilisés dans les stocks",
       "Les coûts de lancement",
-      "Les intérêts sur les capitaux immobilisés dans les stocks"
+      "Le coût des stocks obsolètes"
     ]
   },
   {
@@ -141,22 +141,22 @@
     "difficulty": 2,
     "question": "How would a quality-cost report classify these three costs?\n\n1. Quality training for new operators\n2. Replacing goods returned by customers under warranty\n3. Testing samples during production",
     "options": [
-      "1 Prevention, 2 External failure, 3 Appraisal",
       "1 Appraisal, 2 Internal failure, 3 Prevention",
+      "1 Appraisal, 2 External failure, 3 Internal failure",
       "1 Prevention, 2 Internal failure, 3 Appraisal",
-      "1 Appraisal, 2 External failure, 3 Internal failure"
+      "1 Prevention, 2 External failure, 3 Appraisal"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Training stops defects happening (prevention). Warranty replacements arise after the product reaches the customer (external failure). Testing measures conformity (appraisal).",
     "explanation_fr": "Formation = prévention. Remplacement sous garantie après livraison = défaillance externe. Tests en cours de production = évaluation (appraisal).",
     "question_fr": "Comment un rapport sur les coûts de la qualité classerait-il ces trois coûts ?\n\n1. Formation qualité des nouveaux opérateurs\n2. Remplacement de produits retournés par les clients sous garantie\n3. Contrôle d'échantillons en cours de production",
     "options_fr": [
-      "1 Prévention, 2 Défaillance externe, 3 Évaluation",
       "1 Évaluation, 2 Défaillance interne, 3 Prévention",
+      "1 Évaluation, 2 Défaillance externe, 3 Défaillance interne",
       "1 Prévention, 2 Défaillance interne, 3 Évaluation",
-      "1 Évaluation, 2 Défaillance externe, 3 Défaillance interne"
+      "1 Prévention, 2 Défaillance externe, 3 Évaluation"
     ]
   },
   {
@@ -189,8 +189,8 @@
     "question": "Using Dremont Ltd's costs:\n\n| Monthly cost | $ |\n|---|---|\n| Quality training for machine operators | 6,400 |\n| Inspecting incoming materials | 2,300 |\n| Reworking defective units found in the factory | 8,900 |\n| Warranty repairs at customers' premises | 5,600 |\n| Calibrating test equipment | 3,100 |\n| Supplier quality audits | 1,800 |\n| Scrap | 4,200 |\n\nWhich option gives the prevention, appraisal and non-conformance costs?",
     "options": [
       "Prevention $8,200; Appraisal $5,400; Non-conformance $18,700",
-      "Prevention $6,400; Appraisal $5,400; Non-conformance $13,100",
       "Prevention $8,200; Appraisal $2,300; Non-conformance $21,800",
+      "Prevention $6,400; Appraisal $5,400; Non-conformance $13,100",
       "Prevention $11,300; Appraisal $2,300; Non-conformance $18,700"
     ],
     "answer": [
@@ -202,8 +202,8 @@
     "question_fr": "En reprenant les coûts de Dremont Ltd :\n\n| Coût mensuel | $ |\n|---|---|\n| Formation qualité des opérateurs machines | 6 400 |\n| Contrôle des matières à réception | 2 300 |\n| Retouche des unités défectueuses détectées à l'usine | 8 900 |\n| Réparations sous garantie chez les clients | 5 600 |\n| Étalonnage des équipements de test | 3 100 |\n| Audits qualité des fournisseurs | 1 800 |\n| Rebuts | 4 200 |\n\nQuelle option donne les coûts de prévention, d'évaluation et de non-conformité (prevention, appraisal, non-conformance costs) ?",
     "options_fr": [
       "Prévention 8 200 $ ; Évaluation 5 400 $ ; Non-conformité 18 700 $",
-      "Prévention 6 400 $ ; Évaluation 5 400 $ ; Non-conformité 13 100 $",
       "Prévention 8 200 $ ; Évaluation 2 300 $ ; Non-conformité 21 800 $",
+      "Prévention 6 400 $ ; Évaluation 5 400 $ ; Non-conformité 13 100 $",
       "Prévention 11 300 $ ; Évaluation 2 300 $ ; Non-conformité 18 700 $"
     ]
   },
@@ -217,24 +217,24 @@
     "difficulty": 2,
     "question": "Which of the following are PREVENTION costs? Select ALL that apply.",
     "options": [
+      "Designing quality into a new product",
       "Routine preventive maintenance of equipment",
       "Inspection of goods on arrival from suppliers",
-      "Designing quality into a new product",
       "Cost of a customer service team handling faults",
       "Running quality circles"
     ],
     "answer": [
       0,
-      2,
+      1,
       4
     ],
     "explanation_en": "Prevention costs stop defects happening: preventive maintenance, quality design, training and quality circles. Incoming inspection is appraisal; a customer service team dealing with faults is external failure.",
     "explanation_fr": "Prévention : maintenance préventive, conception orientée qualité, formation, cercles de qualité. Inspection à réception = évaluation ; service client pour pannes = défaillance externe.",
     "question_fr": "Parmi les suivants, lesquels sont des coûts de PRÉVENTION (prevention costs) ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
+      "L'intégration de la qualité dès la conception d'un nouveau produit",
       "La maintenance préventive courante des équipements",
       "Le contrôle des marchandises à leur arrivée des fournisseurs",
-      "L'intégration de la qualité dès la conception d'un nouveau produit",
       "Le coût d'une équipe de service client traitant les pannes",
       "L'animation de cercles de qualité"
     ]
@@ -249,22 +249,22 @@
     "difficulty": 2,
     "question": "Supporters of TQM say that 'quality is free'. What does this mean?",
     "options": [
-      "Quality costs should not be recorded in the accounts",
       "Savings in failure costs can pay for the whole quality programme",
-      "Suppliers bear all quality costs under JIT",
-      "Prevention costs are zero once zero defects is reached"
+      "Quality costs should not be recorded in the accounts",
+      "Prevention costs are zero once zero defects is reached",
+      "Suppliers bear all quality costs under JIT"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Internal and external failure costs are often so large that the savings from cutting them finance the extra prevention and appraisal spending.",
     "explanation_fr": "Les économies sur les coûts de défaillance financent l'investissement en prévention et en évaluation.",
     "question_fr": "Les partisans de la qualité totale (total quality management, TQM) affirment que « la qualité est gratuite ». Qu'est-ce que cela signifie ?",
     "options_fr": [
-      "Les coûts de la qualité ne doivent pas être enregistrés en comptabilité",
       "Les économies sur les coûts de défaillance peuvent financer l'ensemble du programme qualité",
-      "Les fournisseurs supportent tous les coûts de la qualité en JIT",
-      "Les coûts de prévention deviennent nuls une fois le zéro défaut atteint"
+      "Les coûts de la qualité ne doivent pas être enregistrés en comptabilité",
+      "Les coûts de prévention deviennent nuls une fois le zéro défaut atteint",
+      "Les fournisseurs supportent tous les coûts de la qualité en JIT"
     ]
   },
   {
@@ -301,22 +301,22 @@
     "difficulty": 1,
     "question": "Which of the following best describes a quality circle?",
     "options": [
-      "An external audit team certifying ISO standards",
       "A small voluntary group of employees from the same area who meet regularly to solve work-related problems",
-      "A management committee that sets pay and conditions",
-      "A chain of suppliers that each inspect their own output"
+      "An external audit team certifying ISO standards",
+      "A chain of suppliers that each inspect their own output",
+      "A management committee that sets pay and conditions"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "A quality circle is a voluntary group of about 4 to 12 people from the same work area. It identifies and solves work problems and helps implement solutions. Pay and conditions are normally excluded.",
     "explanation_fr": "Groupe volontaire de 4 à 12 personnes d'une même zone qui analyse et résout les problèmes de travail. Salaires et conditions de travail exclus.",
     "question_fr": "Laquelle des propositions suivantes décrit le mieux un cercle de qualité (quality circle) ?",
     "options_fr": [
-      "Une équipe d'audit externe certifiant les normes ISO",
       "Un petit groupe volontaire de salariés d'un même secteur qui se réunit régulièrement pour résoudre des problèmes liés au travail",
-      "Un comité de direction qui fixe les salaires et les conditions de travail",
-      "Une chaîne de fournisseurs qui contrôlent chacun leur propre production"
+      "Une équipe d'audit externe certifiant les normes ISO",
+      "Une chaîne de fournisseurs qui contrôlent chacun leur propre production",
+      "Un comité de direction qui fixe les salaires et les conditions de travail"
     ]
   },
   {
@@ -329,22 +329,22 @@
     "difficulty": 2,
     "question": "Which of the following is a potential DRAWBACK of adopting TQM?",
     "options": [
-      "Higher non-conformance costs",
+      "Reduced employee involvement",
       "Lower customer satisfaction",
-      "Conformance costs may rise so much that total quality costs are not minimised",
-      "Reduced employee involvement"
+      "Higher non-conformance costs",
+      "Conformance costs may rise so much that total quality costs are not minimised"
     ],
     "answer": [
-      2
+      3
     ],
     "explanation_en": "TQM's drawbacks include higher conformance costs to reach zero defects, a delay before benefits appear, and resistance to change. Non-conformance costs fall and satisfaction rises.",
     "explanation_fr": "Inconvénients : hausse des coûts de conformité, délai avant les bénéfices, résistance au changement. Les coûts de non-conformité baissent.",
     "question_fr": "Lequel des éléments suivants est un INCONVÉNIENT potentiel de l'adoption de la TQM ?",
     "options_fr": [
-      "Des coûts de non-conformité plus élevés",
+      "Une implication réduite des salariés",
       "Une satisfaction client plus faible",
-      "Les coûts de conformité peuvent augmenter au point que le coût total de la qualité n'est pas minimisé",
-      "Une implication réduite des salariés"
+      "Des coûts de non-conformité plus élevés",
+      "Les coûts de conformité peuvent augmenter au point que le coût total de la qualité n'est pas minimisé"
     ]
   },
   {
@@ -394,22 +394,22 @@
     "difficulty": 1,
     "question": "In throughput accounting, which cost is treated as varying with output?",
     "options": [
-      "Direct labour",
       "Direct materials only",
-      "Direct materials and direct labour",
-      "Variable production overheads"
+      "Direct labour",
+      "Variable production overheads",
+      "Direct materials and direct labour"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Throughput = sales revenue - direct material cost. All other costs, including labour, are treated as fixed total factory costs.",
     "explanation_fr": "Throughput = ventes - matières directes. Tous les autres coûts, main-d'oeuvre comprise, sont des coûts fixes d'usine.",
     "question_fr": "En comptabilité du débit (throughput accounting), quel coût est considéré comme variable avec la production ?",
     "options_fr": [
-      "La main-d'œuvre directe",
       "Les matières directes uniquement",
-      "Les matières directes et la main-d'œuvre directe",
-      "Les frais indirects de production variables"
+      "La main-d'œuvre directe",
+      "Les frais indirects de production variables",
+      "Les matières directes et la main-d'œuvre directe"
     ]
   },
   {
@@ -422,21 +422,21 @@
     "difficulty": 2,
     "question": "In Goldratt's five focusing steps of the theory of constraints, which step comes immediately after 'decide how to exploit the bottleneck'?",
     "options": [
-      "Elevate the bottleneck",
       "Subordinate everything else to the exploitation decision",
+      "Elevate the bottleneck",
       "Identify the bottleneck",
       "Return to step 1"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Order: 1 identify, 2 exploit, 3 subordinate, 4 elevate, 5 if a bottleneck is broken go back to step 1. Subordinating means non-bottleneck resources work only at the pace the bottleneck can absorb.",
     "explanation_fr": "Ordre : identifier, exploiter, subordonner, élever, recommencer. Subordonner = les ressources non goulets travaillent au rythme du goulet.",
     "trap": "Élever avant de subordonner : on investit avant d'avoir tiré le maximum du goulet existant.",
     "question_fr": "Dans les cinq étapes de focalisation de Goldratt de la théorie des contraintes (theory of constraints), quelle étape suit immédiatement « décider comment exploiter le goulot d'étranglement » ?",
     "options_fr": [
-      "Élever (augmenter la capacité du) goulot d'étranglement",
       "Subordonner tout le reste à la décision d'exploitation",
+      "Élever (augmenter la capacité du) goulot d'étranglement",
       "Identifier le goulot d'étranglement",
       "Revenir à l'étape 1"
     ]
@@ -453,8 +453,8 @@
     "options": [
       "Cutting, at 24,000 pairs",
       "Market demand, at 21,000 pairs",
-      "Stitching, at 27,000 pairs",
-      "Finishing, at 30,000 pairs"
+      "Finishing, at 30,000 pairs",
+      "Stitching, at 27,000 pairs"
     ],
     "answer": [
       1
@@ -466,8 +466,8 @@
     "options_fr": [
       "La découpe, à 24 000 paires",
       "La demande du marché, à 21 000 paires",
-      "La piqûre, à 27 000 paires",
-      "La finition, à 30 000 paires"
+      "La finition, à 30 000 paires",
+      "La piqûre, à 27 000 paires"
     ]
   },
   {
@@ -480,22 +480,22 @@
     "difficulty": 2,
     "question": "A product has a throughput accounting ratio of 0.85. What does this indicate?",
     "options": [
-      "Each bottleneck hour used on it earns less than the factory cost of that hour, so it loses money",
       "It earns 85% more than the factory cost per hour",
-      "It should be given priority on the bottleneck",
-      "Its direct material cost is 85% of the selling price"
+      "Each bottleneck hour used on it earns less than the factory cost of that hour, so it loses money",
+      "Its direct material cost is 85% of the selling price",
+      "It should be given priority on the bottleneck"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "TPAR = return per factory hour / cost per factory hour. Below 1, the throughput from a bottleneck hour does not cover the factory cost of that hour. Management should raise price, cut material cost, cut bottleneck time or cut factory costs.",
     "explanation_fr": "TPAR < 1 : le throughput généré par heure de goulet ne couvre pas le coût d'usine de cette heure. Il faut agir sur prix, matières, temps goulet ou coûts fixes.",
     "question_fr": "Un produit a un ratio de comptabilité du débit (TPAR) de 0,85. Qu'est-ce que cela indique ?",
     "options_fr": [
-      "Chaque heure de goulot qui lui est consacrée rapporte moins que le coût d'usine de cette heure, donc il perd de l'argent",
       "Il rapporte 85 % de plus que le coût d'usine par heure",
-      "Il doit être prioritaire sur le goulot d'étranglement",
-      "Son coût de matières directes représente 85 % du prix de vente"
+      "Chaque heure de goulot qui lui est consacrée rapporte moins que le coût d'usine de cette heure, donc il perd de l'argent",
+      "Son coût de matières directes représente 85 % du prix de vente",
+      "Il doit être prioritaire sur le goulot d'étranglement"
     ]
   },
   {
@@ -508,22 +508,22 @@
     "difficulty": 1,
     "question": "Which statement contrasts Kaizen costing with standard costing correctly?",
     "options": [
+      "Both set targets once a year and investigate adverse variances",
       "Kaizen costing is a cost control system; standard costing is a cost reduction system",
       "Kaizen costing assumes continuous improvement and sets reduction targets often (e.g. monthly); standard costing assumes current conditions and sets standards annually",
-      "Both set targets once a year and investigate adverse variances",
       "Kaizen costing is used only at the design stage of a product"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Standard costing is cost control under current conditions, with standards revised annually or half-yearly. Kaizen costing is cost reduction assuming continuous improvement, with targets set and reviewed frequently, typically monthly.",
     "explanation_fr": "Coût standard = maîtrise des coûts, conditions actuelles, révision annuelle. Kaizen = réduction des coûts, amélioration continue, objectifs mensuels.",
     "trap": "Inverser contrôle et réduction : le Kaizen réduit, le standard contrôle.",
     "question_fr": "Quelle affirmation oppose correctement le coût Kaizen (Kaizen costing) et le coût standard (standard costing) ?",
     "options_fr": [
+      "Les deux fixent des objectifs une fois par an et analysent les écarts défavorables",
       "Le coût Kaizen est un système de maîtrise des coûts ; le coût standard est un système de réduction des coûts",
       "Le coût Kaizen suppose une amélioration continue et fixe souvent des objectifs de réduction (p. ex. mensuels) ; le coût standard suppose les conditions actuelles et fixe des standards annuellement",
-      "Les deux fixent des objectifs une fois par an et analysent les écarts défavorables",
       "Le coût Kaizen n'est utilisé qu'au stade de la conception d'un produit"
     ]
   },
@@ -556,26 +556,26 @@
     "difficulty": 2,
     "question": "Which of the following statements about Kaizen are TRUE? Select ALL that apply.",
     "options": [
-      "Improvements are small, numerous and continuous rather than occasional and radical",
+      "It focuses on housekeeping, waste elimination and standardisation",
       "Change is driven top-down by senior management",
       "The person doing a job is seen as best placed to improve it",
-      "Kaizen activities should be tied to short-term KPIs",
-      "It focuses on housekeeping, waste elimination and standardisation"
+      "Improvements are small, numerous and continuous rather than occasional and radical",
+      "Kaizen activities should be tied to short-term KPIs"
     ],
     "answer": [
       0,
       2,
-      4
+      3
     ],
     "explanation_en": "Kaizen means small incremental improvements made by everyone. The operator is seen as the expert, and the three areas are housekeeping, waste elimination and standardisation. It is bottom-up, and it should not be tied to short-term KPIs or tightly controlled by management.",
     "explanation_fr": "Kaizen = petites améliorations continues, par tous, l'opérateur étant l'expert. Trois axes : rangement (housekeeping), élimination du gaspillage, standardisation. Démarche ascendante, non liée aux KPI de court terme.",
     "question_fr": "Parmi les affirmations suivantes sur le Kaizen, lesquelles sont VRAIES ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Les améliorations sont petites, nombreuses et continues plutôt qu'occasionnelles et radicales",
+      "Il met l'accent sur l'ordre et le rangement, l'élimination des gaspillages et la standardisation",
       "Le changement est impulsé du haut vers le bas par la direction générale",
       "La personne qui effectue un travail est considérée comme la mieux placée pour l'améliorer",
-      "Les activités Kaizen doivent être liées à des KPI de court terme",
-      "Il met l'accent sur l'ordre et le rangement, l'élimination des gaspillages et la standardisation"
+      "Les améliorations sont petites, nombreuses et continues plutôt qu'occasionnelles et radicales",
+      "Les activités Kaizen doivent être liées à des KPI de court terme"
     ]
   },
   {
@@ -588,10 +588,10 @@
     "difficulty": 1,
     "question": "Which of the following best describes business process re-engineering (BPR)?",
     "options": [
-      "Small, continuous improvements made by employees",
-      "The fundamental rethinking and radical redesign of business processes to achieve dramatic improvements in cost, quality, service and speed",
       "Automating existing processes without changing them",
-      "A one-off headcount reduction programme"
+      "The fundamental rethinking and radical redesign of business processes to achieve dramatic improvements in cost, quality, service and speed",
+      "A one-off headcount reduction programme",
+      "Small, continuous improvements made by employees"
     ],
     "answer": [
       1
@@ -600,10 +600,10 @@
     "explanation_fr": "BPR = remise en cause fondamentale et refonte radicale des processus (Hammer et Champy). C'est l'opposé de l'amélioration incrémentale du Kaizen.",
     "question_fr": "Laquelle des propositions suivantes décrit le mieux la réingénierie des processus (business process re-engineering, BPR) ?",
     "options_fr": [
-      "De petites améliorations continues apportées par les salariés",
-      "La remise en cause fondamentale et la refonte radicale des processus de l'entreprise pour obtenir des améliorations spectaculaires en termes de coût, de qualité, de service et de rapidité",
       "L'automatisation des processus existants sans les modifier",
-      "Un programme ponctuel de réduction des effectifs"
+      "La remise en cause fondamentale et la refonte radicale des processus de l'entreprise pour obtenir des améliorations spectaculaires en termes de coût, de qualité, de service et de rapidité",
+      "Un programme ponctuel de réduction des effectifs",
+      "De petites améliorations continues apportées par les salariés"
     ]
   },
   {
@@ -617,14 +617,14 @@
     "question": "Which of the following statements about BPR are TRUE? Select ALL that apply.",
     "options": [
       "BPR aims at incremental improvements in performance",
-      "BPR can use technology to find new ways of doing business",
-      "BPR increases organisational complexity",
       "BPR has sometimes been used as a pretext for staff reductions",
-      "BPR improves the organisation's ability to meet customer needs"
+      "BPR improves the organisation's ability to meet customer needs",
+      "BPR increases organisational complexity",
+      "BPR can use technology to find new ways of doing business"
     ],
     "answer": [
       1,
-      3,
+      2,
       4
     ],
     "explanation_en": "BPR uses IT levers, improves customer focus and reduces complexity by removing unnecessary activities. A common criticism is its misuse as a pretext for staff cuts or a quick fix. It is radical, not incremental.",
@@ -632,10 +632,10 @@
     "question_fr": "Parmi les affirmations suivantes sur la BPR, lesquelles sont VRAIES ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
       "La BPR vise des améliorations progressives de la performance",
-      "La BPR peut utiliser la technologie pour trouver de nouvelles façons de faire des affaires",
-      "La BPR accroît la complexité de l'organisation",
       "La BPR a parfois servi de prétexte à des réductions d'effectifs",
-      "La BPR améliore la capacité de l'organisation à répondre aux besoins des clients"
+      "La BPR améliore la capacité de l'organisation à répondre aux besoins des clients",
+      "La BPR accroît la complexité de l'organisation",
+      "La BPR peut utiliser la technologie pour trouver de nouvelles façons de faire des affaires"
     ]
   },
   {
@@ -648,22 +648,22 @@
     "difficulty": 2,
     "question": "In a BPR project, at which stage is a prototype of the new process designed and built, involving customers where possible?",
     "options": [
-      "Process identification",
-      "Process rationalisation",
       "Process re-design",
-      "Process re-assembly"
+      "Process re-assembly",
+      "Process rationalisation",
+      "Process identification"
     ],
     "answer": [
-      2
+      0
     ],
     "explanation_en": "The four stages are: identification (choose the processes), rationalisation (measure the existing process, set a baseline, find IT levers), re-design (build a prototype) and re-assembly (implement).",
     "explanation_fr": "Quatre étapes : identification, rationalisation (mesure de l'existant, leviers IT), re-conception (prototype), ré-assemblage (mise en oeuvre).",
     "question_fr": "Dans un projet de BPR, à quelle étape un prototype du nouveau processus est-il conçu et construit, en impliquant les clients si possible ?",
     "options_fr": [
-      "Identification du processus (process identification)",
-      "Rationalisation du processus (process rationalisation)",
       "Refonte du processus (process re-design)",
-      "Réassemblage du processus (process re-assembly)"
+      "Réassemblage du processus (process re-assembly)",
+      "Rationalisation du processus (process rationalisation)",
+      "Identification du processus (process identification)"
     ]
   },
   {
@@ -676,10 +676,10 @@
     "difficulty": 2,
     "question": "In value-added analysis, which of the following activities is value-adding for a furniture maker?",
     "options": [
+      "Re-working chairs returned by customers",
       "Moving chairs between two distant workstations",
-      "Inspecting finished chairs for defects",
       "Varnishing the chairs",
-      "Re-working chairs returned by customers"
+      "Inspecting finished chairs for defects"
     ],
     "answer": [
       2
@@ -689,10 +689,10 @@
     "trap": "L'inspection : utile mais sans valeur ajoutée. Les activités indispensables comme le réglage sont dites « value-enabling ».",
     "question_fr": "Dans l'analyse de la valeur ajoutée (value-added analysis), laquelle des activités suivantes crée de la valeur pour un fabricant de meubles ?",
     "options_fr": [
+      "Retoucher les chaises retournées par les clients",
       "Déplacer des chaises entre deux postes de travail éloignés",
-      "Contrôler les chaises finies pour détecter des défauts",
       "Vernir les chaises",
-      "Retoucher les chaises retournées par les clients"
+      "Contrôler les chaises finies pour détecter des défauts"
     ]
   }
 ]

@@ -1,406 +1,406 @@
 [
- {
-  "id": "mcs-ch08-001",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "The top reason answers lose marks is:",
-  "options": [
-   "Generic content not linked to the case",
-   "Too much detail from the case",
-   "Too short a title",
-   "Using bold"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Markers reward application, not theory.",
-  "explanation_fr": "Le correcteur récompense l'application, pas la théorie.",
-  "question_fr": "La première cause de perte de points est :",
-  "options_fr": [
-   "Contenu générique non lié au cas",
-   "Trop de détails du cas",
-   "Titre trop court",
-   "Usage du gras"
-  ]
- },
- {
-  "id": "mcs-ch08-002",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "multi",
-  "difficulty": 2,
-  "question": "Which are classic MCS mistakes?",
-  "options": [
-   "No recommendation",
-   "Wrong document format",
-   "Using case figures",
-   "Ignoring ethical hints"
-  ],
-  "answer": [
-   0,
-   1,
-   3
-  ],
-  "explanation_en": "Using case figures is a strength, not a mistake.",
-  "explanation_fr": "Utiliser les chiffres du cas est une force.",
-  "question_fr": "Quelles sont des erreurs classiques du MCS ?",
-  "options_fr": [
-   "Aucune recommandation",
-   "Mauvais format de document",
-   "Utiliser les chiffres du cas",
-   "Ignorer les indices éthiques"
-  ]
- },
- {
-  "id": "mcs-ch08-003",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Copy-pasting from the pre-seen earns marks.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   1
-  ],
-  "explanation_en": "Markers want your own analysis.",
-  "explanation_fr": "Le correcteur veut votre analyse.",
-  "question_fr": "Copier-coller du pre-seen rapporte des points.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch08-004",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Unseen email hints the CEO wants a favourable figure suppressed. Priority?",
-  "options": [
-   "Address the ethical issue and keep accurate reporting",
-   "Do as asked",
-   "Ignore",
-   "Quietly change the report"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Integrity and objectivity override pressure.",
-  "explanation_fr": "Intégrité et objectivité priment sur la pression.",
-  "question_fr": "L'email unseen laisse entendre que le DG veut masquer un chiffre. Priorité ?",
-  "options_fr": [
-   "Traiter l'enjeu éthique et conserver un reporting exact",
-   "Obéir",
-   "Ignorer",
-   "Modifier discrètement le rapport"
-  ]
- },
- {
-  "id": "mcs-ch08-005",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "What should you do the night before the exam?",
-  "options": [
-   "Light review of fact sheet, then rest",
-   "Learn new theory all night",
-   "Skip sleep",
-   "Write mock answers until dawn"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Fresh minds write better answers.",
-  "explanation_fr": "Un esprit reposé rédige mieux.",
-  "question_fr": "Que faire la veille de l'examen ?",
-  "options_fr": [
-   "Revoir légèrement la fiche puis se reposer",
-   "Apprendre de la nouvelle théorie toute la nuit",
-   "Ne pas dormir",
-   "Rédiger des blancs jusqu'à l'aube"
-  ]
- },
- {
-  "id": "mcs-ch08-006",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "multi",
-  "difficulty": 2,
-  "question": "Exam-day checklist items:",
-  "options": [
-   "Valid ID",
-   "Tutorial and system check",
-   "New formulas learned that morning",
-   "Water and a calm start"
-  ],
-  "answer": [
-   0,
-   1,
-   3
-  ],
-  "explanation_en": "Logistics and calm over last-minute cramming.",
-  "explanation_fr": "Logistique et calme plutôt que bachotage.",
-  "question_fr": "Éléments de la checklist du jour J :",
-  "options_fr": [
-   "Pièce d'identité valide",
-   "Tutoriel et vérification système",
-   "Nouvelles formules apprises le matin",
-   "Eau et départ serein"
-  ]
- },
- {
-  "id": "mcs-ch08-007",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "If task 1 went badly, you can improve it with leftover time at the end.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   1
-  ],
-  "explanation_en": "Tasks are locked; focus on the current one.",
-  "explanation_fr": "Tâches verrouillées ; se concentrer sur la tâche en cours.",
-  "question_fr": "Si la tâche 1 s'est mal passée, on peut l'améliorer avec le temps restant à la fin.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch08-008",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "A candidate writes 8 bullet fragments with no explanation. Main weakness?",
-  "options": [
-   "Points not developed",
-   "Too many numbers",
-   "Too persuasive",
-   "Too formal"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Marks come from developed, justified points.",
-  "explanation_fr": "Les points viennent d'idées développées et justifiées.",
-  "question_fr": "Un candidat écrit 8 fragments sans explication. Faiblesse principale ?",
-  "options_fr": [
-   "Points non développés",
-   "Trop de chiffres",
-   "Trop persuasif",
-   "Trop formel"
-  ]
- },
- {
-  "id": "mcs-ch08-009",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Which answer handles a calculation best?",
-  "options": [
-   "States assumptions, shows working, comments on result",
-   "Shows only the final number",
-   "Gives no number",
-   "Rounds wildly"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Working earns method marks; commentary earns insight.",
-  "explanation_fr": "Le détail rapporte des points de méthode, le commentaire des points d'analyse.",
-  "question_fr": "Quelle réponse traite le mieux un calcul ?",
-  "options_fr": [
-   "Pose des hypothèses, montre le détail, commente",
-   "Donne le seul résultat",
-   "Ne donne aucun chiffre",
-   "Arrondit n'importe comment"
-  ]
- },
- {
-  "id": "mcs-ch08-010",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "numeric",
-  "difficulty": 1,
-  "question": "Pass mark 80 out of 150: what percentage (to the nearest whole)?",
-  "answer": [
-   53
-  ],
-  "tolerance": 0.5,
-  "unit": "%",
-  "explanation_en": "80/150 = 53.3 %.",
-  "explanation_fr": "80/150 = 53,3 %.",
-  "question_fr": "Seuil 80 sur 150 : quel pourcentage (entier) ?"
- },
- {
-  "id": "mcs-ch08-011",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "Which mindset wins marks?",
-  "options": [
-   "Think as the Finance Manager advising the business",
-   "Think as a student reciting notes",
-   "Think as a critic of the examiner",
-   "Think as a spectator"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Role-play the job.",
-  "explanation_fr": "Jouer le rôle professionnel.",
-  "question_fr": "Quel état d'esprit rapporte des points ?",
-  "options_fr": [
-   "Penser en Finance Manager qui conseille l'entreprise",
-   "Penser en étudiant qui récite",
-   "Penser en critique de l'examinateur",
-   "Penser en spectateur"
-  ]
- },
- {
-  "id": "mcs-ch08-012",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Time spent on formatting beyond the basics usually earns more than adding a case-based point.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   1
-  ],
-  "explanation_en": "Content beats decoration.",
-  "explanation_fr": "Le contenu prime sur la décoration.",
-  "question_fr": "Mettre en forme au-delà de l'essentiel rapporte plus qu'un point appuyé sur le cas.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch08-013",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "Frozen on an unfamiliar topic, you should:",
-  "options": [
-   "Apply general principles and case facts, state assumptions",
-   "Leave blank",
-   "Write about another topic",
-   "Panic"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Partial credit is available for reasoned attempts.",
-  "explanation_fr": "Un essai raisonné peut rapporter des points.",
-  "question_fr": "Bloqué sur un sujet inconnu, il faut :",
-  "options_fr": [
-   "Appliquer principes généraux et faits du cas, poser des hypothèses",
-   "Laisser vide",
-   "Écrire sur un autre sujet",
-   "Paniquer"
-  ]
- },
- {
-  "id": "mcs-ch08-014",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "multi",
-  "difficulty": 2,
-  "question": "Good habits when you read unseen material:",
-  "options": [
-   "Underline the verb and format",
-   "Note any new facts",
-   "Ignore the deadline",
-   "Note ethical hints"
-  ],
-  "answer": [
-   0,
-   1,
-   3
-  ],
-  "explanation_en": "Check requirements, news and ethics before writing.",
-  "explanation_fr": "Vérifier consignes, nouveautés et éthique avant d'écrire.",
-  "question_fr": "Bonnes habitudes à la lecture de l'unseen :",
-  "options_fr": [
-   "Souligner le verbe et le format",
-   "Noter les faits nouveaux",
-   "Ignorer l'échéance",
-   "Noter les indices éthiques"
-  ]
- },
- {
-  "id": "mcs-ch08-015",
-  "subject": "MCS",
-  "chapter": 8,
-  "section": "D",
-  "topic": "Common mistakes and exam-day checklist",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "Which statement is best on sources of marks?",
-  "options": [
-   "Case-linked reasoning with a clear recommendation",
-   "The longest answer",
-   "The most formulas",
-   "The fanciest vocabulary"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Application and decision matter most.",
-  "explanation_fr": "Application et décision comptent le plus.",
-  "question_fr": "Quelle affirmation sur l'origine des points est la meilleure ?",
-  "options_fr": [
-   "Raisonnement lié au cas avec recommandation claire",
-   "La réponse la plus longue",
-   "Le plus de formules",
-   "Le vocabulaire le plus recherché"
-  ]
- }
+  {
+    "id": "mcs-ch08-001",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "The top reason answers lose marks is:",
+    "options": [
+      "Generic content not linked to the case",
+      "Too short a title",
+      "Too much detail from the case",
+      "Using bold"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Markers reward application, not theory.",
+    "explanation_fr": "Le correcteur récompense l'application, pas la théorie.",
+    "question_fr": "La première cause de perte de points est :",
+    "options_fr": [
+      "Contenu générique non lié au cas",
+      "Titre trop court",
+      "Trop de détails du cas",
+      "Usage du gras"
+    ]
+  },
+  {
+    "id": "mcs-ch08-002",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Which are classic MCS mistakes?",
+    "options": [
+      "No recommendation",
+      "Using case figures",
+      "Wrong document format",
+      "Ignoring ethical hints"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Using case figures is a strength, not a mistake.",
+    "explanation_fr": "Utiliser les chiffres du cas est une force.",
+    "question_fr": "Quelles sont des erreurs classiques du MCS ?",
+    "options_fr": [
+      "Aucune recommandation",
+      "Utiliser les chiffres du cas",
+      "Mauvais format de document",
+      "Ignorer les indices éthiques"
+    ]
+  },
+  {
+    "id": "mcs-ch08-003",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Copy-pasting from the pre-seen earns marks.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Markers want your own analysis.",
+    "explanation_fr": "Le correcteur veut votre analyse.",
+    "question_fr": "Copier-coller du pre-seen rapporte des points.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch08-004",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Unseen email hints the CEO wants a favourable figure suppressed. Priority?",
+    "options": [
+      "Do as asked",
+      "Address the ethical issue and keep accurate reporting",
+      "Quietly change the report",
+      "Ignore"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Integrity and objectivity override pressure.",
+    "explanation_fr": "Intégrité et objectivité priment sur la pression.",
+    "question_fr": "L'email unseen laisse entendre que le DG veut masquer un chiffre. Priorité ?",
+    "options_fr": [
+      "Obéir",
+      "Traiter l'enjeu éthique et conserver un reporting exact",
+      "Modifier discrètement le rapport",
+      "Ignorer"
+    ]
+  },
+  {
+    "id": "mcs-ch08-005",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What should you do the night before the exam?",
+    "options": [
+      "Light review of fact sheet, then rest",
+      "Learn new theory all night",
+      "Skip sleep",
+      "Write mock answers until dawn"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Fresh minds write better answers.",
+    "explanation_fr": "Un esprit reposé rédige mieux.",
+    "question_fr": "Que faire la veille de l'examen ?",
+    "options_fr": [
+      "Revoir légèrement la fiche puis se reposer",
+      "Apprendre de la nouvelle théorie toute la nuit",
+      "Ne pas dormir",
+      "Rédiger des blancs jusqu'à l'aube"
+    ]
+  },
+  {
+    "id": "mcs-ch08-006",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Exam-day checklist items:",
+    "options": [
+      "Valid ID",
+      "New formulas learned that morning",
+      "Tutorial and system check",
+      "Water and a calm start"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Logistics and calm over last-minute cramming.",
+    "explanation_fr": "Logistique et calme plutôt que bachotage.",
+    "question_fr": "Éléments de la checklist du jour J :",
+    "options_fr": [
+      "Pièce d'identité valide",
+      "Nouvelles formules apprises le matin",
+      "Tutoriel et vérification système",
+      "Eau et départ serein"
+    ]
+  },
+  {
+    "id": "mcs-ch08-007",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "If task 1 went badly, you can improve it with leftover time at the end.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Tasks are locked; focus on the current one.",
+    "explanation_fr": "Tâches verrouillées ; se concentrer sur la tâche en cours.",
+    "question_fr": "Si la tâche 1 s'est mal passée, on peut l'améliorer avec le temps restant à la fin.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch08-008",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "A candidate writes 8 bullet fragments with no explanation. Main weakness?",
+    "options": [
+      "Too formal",
+      "Too persuasive",
+      "Too many numbers",
+      "Points not developed"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Marks come from developed, justified points.",
+    "explanation_fr": "Les points viennent d'idées développées et justifiées.",
+    "question_fr": "Un candidat écrit 8 fragments sans explication. Faiblesse principale ?",
+    "options_fr": [
+      "Trop formel",
+      "Trop persuasif",
+      "Trop de chiffres",
+      "Points non développés"
+    ]
+  },
+  {
+    "id": "mcs-ch08-009",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Which answer handles a calculation best?",
+    "options": [
+      "Rounds wildly",
+      "Shows only the final number",
+      "States assumptions, shows working, comments on result",
+      "Gives no number"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Working earns method marks; commentary earns insight.",
+    "explanation_fr": "Le détail rapporte des points de méthode, le commentaire des points d'analyse.",
+    "question_fr": "Quelle réponse traite le mieux un calcul ?",
+    "options_fr": [
+      "Arrondit n'importe comment",
+      "Donne le seul résultat",
+      "Pose des hypothèses, montre le détail, commente",
+      "Ne donne aucun chiffre"
+    ]
+  },
+  {
+    "id": "mcs-ch08-010",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "Pass mark 80 out of 150: what percentage (to the nearest whole)?",
+    "answer": [
+      53
+    ],
+    "tolerance": 0.5,
+    "unit": "%",
+    "explanation_en": "80/150 = 53.3 %.",
+    "explanation_fr": "80/150 = 53,3 %.",
+    "question_fr": "Seuil 80 sur 150 : quel pourcentage (entier) ?"
+  },
+  {
+    "id": "mcs-ch08-011",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which mindset wins marks?",
+    "options": [
+      "Think as a student reciting notes",
+      "Think as the Finance Manager advising the business",
+      "Think as a critic of the examiner",
+      "Think as a spectator"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Role-play the job.",
+    "explanation_fr": "Jouer le rôle professionnel.",
+    "question_fr": "Quel état d'esprit rapporte des points ?",
+    "options_fr": [
+      "Penser en étudiant qui récite",
+      "Penser en Finance Manager qui conseille l'entreprise",
+      "Penser en critique de l'examinateur",
+      "Penser en spectateur"
+    ]
+  },
+  {
+    "id": "mcs-ch08-012",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Time spent on formatting beyond the basics usually earns more than adding a case-based point.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Content beats decoration.",
+    "explanation_fr": "Le contenu prime sur la décoration.",
+    "question_fr": "Mettre en forme au-delà de l'essentiel rapporte plus qu'un point appuyé sur le cas.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch08-013",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Frozen on an unfamiliar topic, you should:",
+    "options": [
+      "Leave blank",
+      "Panic",
+      "Apply general principles and case facts, state assumptions",
+      "Write about another topic"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Partial credit is available for reasoned attempts.",
+    "explanation_fr": "Un essai raisonné peut rapporter des points.",
+    "question_fr": "Bloqué sur un sujet inconnu, il faut :",
+    "options_fr": [
+      "Laisser vide",
+      "Paniquer",
+      "Appliquer principes généraux et faits du cas, poser des hypothèses",
+      "Écrire sur un autre sujet"
+    ]
+  },
+  {
+    "id": "mcs-ch08-014",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Good habits when you read unseen material:",
+    "options": [
+      "Underline the verb and format",
+      "Ignore the deadline",
+      "Note any new facts",
+      "Note ethical hints"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Check requirements, news and ethics before writing.",
+    "explanation_fr": "Vérifier consignes, nouveautés et éthique avant d'écrire.",
+    "question_fr": "Bonnes habitudes à la lecture de l'unseen :",
+    "options_fr": [
+      "Souligner le verbe et le format",
+      "Ignorer l'échéance",
+      "Noter les faits nouveaux",
+      "Noter les indices éthiques"
+    ]
+  },
+  {
+    "id": "mcs-ch08-015",
+    "subject": "MCS",
+    "chapter": 8,
+    "section": "D",
+    "topic": "Common mistakes and exam-day checklist",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which statement is best on sources of marks?",
+    "options": [
+      "The most formulas",
+      "The fanciest vocabulary",
+      "The longest answer",
+      "Case-linked reasoning with a clear recommendation"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Application and decision matter most.",
+    "explanation_fr": "Application et décision comptent le plus.",
+    "question_fr": "Quelle affirmation sur l'origine des points est la meilleure ?",
+    "options_fr": [
+      "Le plus de formules",
+      "Le vocabulaire le plus recherché",
+      "La réponse la plus longue",
+      "Raisonnement lié au cas avec recommandation claire"
+    ]
+  }
 ]

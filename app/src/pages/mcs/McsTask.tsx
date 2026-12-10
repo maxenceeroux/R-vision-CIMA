@@ -4,6 +4,7 @@ import { Markdown } from '../../components/Markdown'
 import { Dialog } from '../../components/Dialog'
 import { Button, Chip, PageHeader, Panel, ProgressBar, toneFor } from '../../components/ui'
 import { Icon } from '../../components/Icon'
+import { subscribeMcsDrafts } from '../../state/store'
 import { MCS_TASKS, loadAttempt, saveAttempt, selfScore, wordCount, type McsAttempt, type McsTask } from './tasks'
 
 function fmt(ms: number): string {
@@ -36,6 +37,9 @@ function TaskView({ task }: { task: McsTask }) {
       }),
     [task.id],
   )
+
+  // Version plus récente arrivée d'un autre appareil (pull, le plus récent gagne) ou changement de compte.
+  useEffect(() => subscribeMcsDrafts(() => setA(loadAttempt(task.id))), [task.id])
 
   const phase = a.submittedAt ? 'review' : a.startedAt ? 'writing' : 'brief'
   const durationMs = task.minutes * 60_000
@@ -116,7 +120,7 @@ function TaskView({ task }: { task: McsTask }) {
               placeholder="Rédige en anglais, comme le jour J : titres courts, paragraphes appliqués au cas, recommandation claire."
               className="w-full rounded-3xl border border-line bg-surface p-4 leading-relaxed shadow-card outline-none focus:border-accent"
             />
-            <span className="mt-1 block text-xs text-muted">Sauvegarde automatique sur cet appareil.</span>
+            <span className="mt-1 block text-xs text-muted">Sauvegarde automatique, synchronisée avec ton compte.</span>
           </label>
           <Button className="w-full" onClick={() => setConfirm(true)}>
             Soumettre et voir le corrigé

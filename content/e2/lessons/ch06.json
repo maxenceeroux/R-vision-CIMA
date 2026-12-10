@@ -1,0 +1,624 @@
+{
+  "subject": "E2",
+  "chapter": 6,
+  "section": "B",
+  "title": "Controlling performance - part 2",
+  "title_fr": "Contrôler la performance - partie 2",
+  "lessons": [
+    {
+      "id": "e2-ch06-l1",
+      "title": "Types of control and trust",
+      "title_fr": "Types de contrôle et confiance",
+      "objective_fr": "Reconnaître les quatre types de contrôle et équilibrer confiance et contrôle.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A ten-person workshop where the owner decides everything and supervises daily. Which control type?",
+          "question_fr": "Un atelier de dix personnes où le propriétaire décide de tout et supervise chaque jour. Quel type de contrôle ?",
+          "options": [
+            "Output",
+            "Personal centralised",
+            "Clan"
+          ],
+          "options_fr": [
+            "Par les résultats",
+            "Personnel centralisé",
+            "Clanique"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Small owner-managed = personal centralised.",
+          "explanation_fr": "Petite structure dirigée par son propriétaire = personnel centralisé."
+        },
+        {
+          "type": "concept",
+          "title": "Four types of control",
+          "title_fr": "Quatre types de contrôle",
+          "body_md": "**Personal centralised**: owner supervises. **Bureaucratic**: rules and hierarchy. **Output**: measurable targets, freedom in method. **Clan/cultural**: shared values, typical of professional firms.\n\nMechanisms also include budgets, supervision, and **management by exception**.",
+          "body_fr_md": "**Personnel centralisé** : le propriétaire supervise. **Bureaucratique** : règles et hiérarchie. **Par les résultats** : objectifs mesurables, liberté de méthode. **Clanique/culturel** : valeurs partagées, typique des cabinets professionnels.\n\nMécanismes : budgets, supervision, **management par exception**.",
+          "key_terms": [
+            {
+              "en": "output control",
+              "fr": "contrôle par les résultats"
+            },
+            {
+              "en": "management by exception",
+              "fr": "management par exception"
+            }
+          ],
+          "analogy_fr": "Chef d'atelier, règlement intérieur, objectif de ventes, esprit d'équipe."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A consultancy relies on shared values and professional identity, few formal controls. Type?",
+          "question_fr": "Un cabinet de conseil repose sur valeurs partagées et identité professionnelle, peu de contrôles formels. Type ?",
+          "options": [
+            "Clan",
+            "Personal centralised",
+            "Bureaucratic"
+          ],
+          "options_fr": [
+            "Clanique",
+            "Personnel centralisé",
+            "Bureaucratique"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Culture-based.",
+          "explanation_fr": "Fondé sur la culture."
+        },
+        {
+          "type": "concept",
+          "title": "Trust and control",
+          "title_fr": "Confiance et contrôle",
+          "body_md": "Trust and control must be **balanced**. Trust works if skills exist, objectives are agreed and staff are motivated. Over-formal control can hurt motivation and creativity.\n\n**Management by exception**: review actual vs budget, act only on the big variances.",
+          "body_fr_md": "Confiance et contrôle doivent être **équilibrés**. La confiance fonctionne si les compétences existent, les objectifs sont acceptés et le personnel est motivé. Un contrôle trop formel nuit à la motivation et à la créativité.\n\n**Management par exception** : comparer réel et budget, n'agir que sur les gros écarts.",
+          "key_terms": [
+            {
+              "en": "variance",
+              "fr": "écart"
+            }
+          ],
+          "analogy_fr": "Surveiller le tableau de bord, pas chaque kilomètre."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Monthly actual-vs-budget review with focus only on large variances illustrates...",
+          "question_fr": "Une revue mensuelle réel/budget centrée sur les gros écarts illustre...",
+          "options": [
+            "360 feedback",
+            "Management by exception",
+            "Clan control"
+          ],
+          "options_fr": [
+            "Le feedback 360",
+            "Le management par exception",
+            "Le contrôle clanique"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Only exceptions get attention.",
+          "explanation_fr": "Seules les exceptions retiennent l'attention."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are operations manager at Quickline, a call centre. Agents get measurable targets (calls handled, resolution rate) and organise their own day.",
+          "scenario_fr_md": "Vous êtes responsable des opérations chez Quickline, centre d'appels. Les agents ont des objectifs mesurables (appels traités, taux de résolution) et organisent leur journée.",
+          "qtype": "mcq",
+          "question": "Which control is mainly used?",
+          "question_fr": "Quel contrôle est surtout utilisé ?",
+          "options": [
+            "Bureaucratic",
+            "Personal centralised",
+            "Output control"
+          ],
+          "options_fr": [
+            "Bureaucratique",
+            "Personnel centralisé",
+            "Contrôle par les résultats"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Targets measured, method free.",
+          "explanation_fr": "Objectifs mesurés, méthode libre."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Four types: personal, bureaucratic, output, clan.",
+            "Balance trust and control.",
+            "Management by exception focuses on big variances."
+          ],
+          "bullets_fr": [
+            "Quatre types : personnel, bureaucratique, résultats, clanique.",
+            "Équilibrer confiance et contrôle.",
+            "Management par exception : gros écarts seulement."
+          ],
+          "trap_fr": "Trop de contrôle formel tue motivation et créativité."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Rules, procedures and hierarchy define...",
+              "question_fr": "Règles, procédures et hiérarchie définissent...",
+              "options": [
+                "Bureaucratic control",
+                "Clan control",
+                "Output control"
+              ],
+              "options_fr": [
+                "Le contrôle bureaucratique",
+                "Le contrôle clanique",
+                "Le contrôle par les résultats"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Rules-based.",
+              "explanation_fr": "Fondé sur les règles."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "High trust may allow less formal control.",
+              "question_fr": "Une grande confiance peut permettre moins de contrôle formel.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "If skills and agreed objectives exist.",
+              "explanation_fr": "Si compétences et objectifs convenus existent."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which condition supports control through trust?",
+              "question_fr": "Quelle condition soutient le contrôle par la confiance ?",
+              "options": [
+                "Hidden targets",
+                "Agreed objectives",
+                "No skills needed"
+              ],
+              "options_fr": [
+                "Objectifs cachés",
+                "Objectifs convenus",
+                "Aucune compétence nécessaire"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Objectives agreed.",
+              "explanation_fr": "Objectifs convenus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch06-l2",
+      "title": "Appraisal, rewards and targets",
+      "title_fr": "Évaluation, récompenses et objectifs",
+      "objective_fr": "Appliquer TARA, distinguer récompenses intrinsèques/extrinsèques et schémas d'incitation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A firm holds appraisals once a year; they are confrontational and out of date. Best remedy?",
+          "question_fr": "Une entreprise fait un entretien annuel, conflictuel et dépassé. Meilleur remède ?",
+          "options": [
+            "Regular follow-up, recorded agreements, alternative methods",
+            "Make it more formal",
+            "Scrap appraisal"
+          ],
+          "options_fr": [
+            "Suivi régulier, accords écrits, méthodes alternatives",
+            "La rendre plus formelle",
+            "Supprimer l'évaluation"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Fix barriers with follow-up.",
+          "explanation_fr": "On corrige par un suivi."
+        },
+        {
+          "type": "concept",
+          "title": "TARA appraisal",
+          "title_fr": "L'évaluation TARA",
+          "body_md": "**T**argets agreed, **A**ctual results monitored, **R**eview, **A**ction plan. Approaches: ranking, unstructured essay, self-rating, **360-degree** (anonymous feedback from colleagues).\n\nBarriers: annual, confrontational, paper exercise.",
+          "body_fr_md": "**T**argets convenus, **A**ctual results suivis, **R**eview, **A**ction plan. Approches : classement, récit libre, auto-évaluation, **360 degrés** (retours anonymes de collègues).\n\nObstacles : annuel, conflictuel, exercice de papier.",
+          "key_terms": [
+            {
+              "en": "360-degree feedback",
+              "fr": "évaluation à 360 degrés"
+            }
+          ],
+          "analogy_fr": "Bulletin scolaire : objectifs, notes, conseil de classe, plan de progrès."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "In TARA, when are next period's targets agreed?",
+          "question_fr": "Dans TARA, quand fixe-t-on les objectifs de la période suivante ?",
+          "options": [
+            "At Review",
+            "At the start (Targets)",
+            "Never"
+          ],
+          "options_fr": [
+            "Au Review",
+            "Au début (Targets)",
+            "Jamais"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "T is the first step.",
+          "explanation_fr": "T est la première étape."
+        },
+        {
+          "type": "concept",
+          "title": "Rewards and targets",
+          "title_fr": "Récompenses et objectifs",
+          "body_md": "**Intrinsic** rewards (job satisfaction, trust) link to Herzberg's motivators; **extrinsic** (pay, conditions) to hygiene.\n\n**Commission** = % of individual sales; **PRP** links pay to company performance. Targets must be **fair, measurable, achievable, controllable** and agreed.",
+          "body_fr_md": "Les récompenses **intrinsèques** (satisfaction, confiance) relèvent des motivateurs de Herzberg ; les **extrinsèques** (salaire, conditions) de l'hygiène.\n\n**Commission** = % des ventes individuelles ; **PRP** relie la paie à la performance de l'entreprise. Les objectifs doivent être **justes, mesurables, atteignables, maîtrisables** et acceptés.",
+          "key_terms": [
+            {
+              "en": "intrinsic reward",
+              "fr": "récompense intrinsèque"
+            },
+            {
+              "en": "commission",
+              "fr": "commission"
+            }
+          ],
+          "analogy_fr": "Aimer son travail contre être payé pour le faire."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Sales staff receive 3% of total sales they make on top of salary. Scheme?",
+          "question_fr": "Des vendeurs reçoivent 3 % de leurs ventes en plus du salaire. Schéma ?",
+          "options": [
+            "Commission",
+            "Profit sharing",
+            "PRP"
+          ],
+          "options_fr": [
+            "Commission",
+            "Participation aux bénéfices",
+            "PRP"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Individual sales = commission.",
+          "explanation_fr": "Ventes individuelles = commission."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are HR lead at Stylo, a design studio. A designer says her best reward is the satisfaction of a challenging project and trusted decisions.",
+          "scenario_fr_md": "Vous êtes RH chez Stylo, studio de design. Une designer dit que sa meilleure récompense est la satisfaction d'un projet difficile et des décisions de confiance.",
+          "qtype": "mcq",
+          "question": "How is this reward classified?",
+          "question_fr": "Comment classer cette récompense ?",
+          "options": [
+            "Intrinsic, linked to Herzberg's motivators",
+            "Extrinsic, hygiene",
+            "Extrinsic, motivator"
+          ],
+          "options_fr": [
+            "Intrinsèque, liée aux motivateurs de Herzberg",
+            "Extrinsèque, hygiène",
+            "Extrinsèque, motivateur"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Comes from the job itself.",
+          "explanation_fr": "Vient du travail lui-même."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "TARA: Targets, Actual, Review, Action plan.",
+            "Intrinsic = motivators; extrinsic = hygiene.",
+            "Commission = individual sales; PRP = company performance."
+          ],
+          "bullets_fr": [
+            "TARA : objectifs, réel, revue, plan d'action.",
+            "Intrinsèque = motivateurs ; extrinsèque = hygiène.",
+            "Commission = ventes individuelles ; PRP = performance de l'entreprise."
+          ],
+          "trap_fr": "Les agents doivent adhérer aux objectifs, sinon démotivation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which approach uses anonymous feedback from colleagues too?",
+              "question_fr": "Quelle approche inclut des retours anonymes de collègues ?",
+              "options": [
+                "Ranking",
+                "Self-rating",
+                "360-degree"
+              ],
+              "options_fr": [
+                "Classement",
+                "Auto-évaluation",
+                "360 degrés"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "360 = many raters.",
+              "explanation_fr": "360 = plusieurs évaluateurs."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which TWO must targets be seen as for acceptance?",
+              "question_fr": "Quelles deux qualités doivent avoir les objectifs pour être acceptés ?",
+              "options": [
+                "Achievable",
+                "Secret",
+                "Fair"
+              ],
+              "options_fr": [
+                "Atteignables",
+                "Secrets",
+                "Justes"
+              ],
+              "answer": [
+                0,
+                2
+              ],
+              "explanation_en": "Fair and achievable.",
+              "explanation_fr": "Justes et atteignables."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A group bonus can let weak performers free-ride.",
+              "question_fr": "Une prime de groupe peut permettre aux moins performants de se laisser porter.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Individual effort is less visible.",
+              "explanation_fr": "L'effort individuel est moins visible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch06-l3",
+      "title": "MBO, balanced scorecard, coaching",
+      "title_fr": "MBO, tableau de bord prospectif, coaching",
+      "objective_fr": "Associer mesures et perspectives du scorecard ; distinguer coaching et mentorat.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A call centre pays agents on calls handled only. What is the most likely risk?",
+          "question_fr": "Un centre d'appels ne paie que les appels traités. Quel risque principal ?",
+          "options": [
+            "Quality drops as agents rush calls",
+            "Costs rise because calls are slower",
+            "No risk"
+          ],
+          "options_fr": [
+            "La qualité baisse, les agents bâclent les appels",
+            "Les coûts montent car les appels sont plus longs",
+            "Aucun risque"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Single measure distorts behaviour.",
+          "explanation_fr": "Une seule mesure fausse les comportements."
+        },
+        {
+          "type": "concept",
+          "title": "MBO and balanced scorecard",
+          "title_fr": "MBO et tableau de bord prospectif",
+          "body_md": "**Drucker's MBO**: output control with measurable objectives, integrated with the plan; eight key areas (e.g. profitability, innovation, market standing, productivity).\n\n**Balanced scorecard** (Kaplan and Norton): **financial, customer, internal business process, learning and growth**, cascaded down.",
+          "body_fr_md": "**MBO de Drucker** : contrôle par les résultats avec objectifs mesurables, intégré au plan ; huit domaines clés (rentabilité, innovation, position marché, productivité...).\n\n**Tableau de bord prospectif** (Kaplan et Norton) : **financier, client, processus internes, apprentissage et croissance**, décliné en cascade.",
+          "key_terms": [
+            {
+              "en": "balanced scorecard",
+              "fr": "tableau de bord prospectif"
+            },
+            {
+              "en": "MBO",
+              "fr": "management par objectifs"
+            }
+          ],
+          "analogy_fr": "Tableau de bord d'une voiture : vitesse, carburant, température, entretien."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Training hours and suggestion adoption belong to which perspective?",
+          "question_fr": "Heures de formation et suggestions adoptées relèvent de quelle perspective ?",
+          "options": [
+            "Customer",
+            "Learning and growth",
+            "Financial"
+          ],
+          "options_fr": [
+            "Client",
+            "Apprentissage et croissance",
+            "Financière"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Capability building.",
+          "explanation_fr": "Développement des capacités."
+        },
+        {
+          "type": "concept",
+          "title": "Coaching vs mentoring",
+          "title_fr": "Coaching et mentorat",
+          "body_md": "**Coaching**: specific objectives, defined time, often by a manager. **Mentoring**: broad, impartial guidance, rarely by the line manager.\n\nScorecard drawbacks: no single overall measure; signals can conflict.",
+          "body_fr_md": "**Coaching** : objectifs précis, durée définie, souvent par un manager. **Mentorat** : conseil large et impartial, rarement par le supérieur direct.\n\nLimites du scorecard : pas de mesure globale unique ; signaux possiblement contradictoires.",
+          "key_terms": [
+            {
+              "en": "coaching",
+              "fr": "coaching"
+            },
+            {
+              "en": "mentoring",
+              "fr": "mentorat"
+            }
+          ],
+          "analogy_fr": "L'entraîneur prépare le match ; le sage donne des conseils de vie."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "A mentor is normally the mentee's direct line manager.",
+          "question_fr": "Un mentor est normalement le supérieur direct du mentoré.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Mentors are usually outside the line.",
+          "explanation_fr": "Le mentor est généralement hors ligne hiérarchique."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You advise Callwise, whose agents are paid per call handled. Add measures for customer satisfaction, first-call resolution, training hours and cost per call.",
+          "scenario_fr_md": "Vous conseillez Callwise, dont les agents sont payés par appel traité. Ajoutez satisfaction client, résolution au premier appel, heures de formation et coût par appel.",
+          "qtype": "mcq",
+          "question": "First-call resolution fits which perspective?",
+          "question_fr": "La résolution au premier appel relève de quelle perspective ?",
+          "options": [
+            "Customer",
+            "Internal business process",
+            "Financial"
+          ],
+          "options_fr": [
+            "Client",
+            "Processus internes",
+            "Financière"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "How well the process works.",
+          "explanation_fr": "Efficacité du processus."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "MBO: measurable objectives, output control.",
+            "Scorecard: financial, customer, internal process, learning and growth.",
+            "Coach = specific, often manager; mentor = broad, rarely manager."
+          ],
+          "bullets_fr": [
+            "MBO : objectifs mesurables, contrôle par les résultats.",
+            "Scorecard : financier, client, processus, apprentissage.",
+            "Coach = précis, souvent manager ; mentor = large, rarement manager."
+          ],
+          "trap_fr": "Customer satisfaction et employee satisfaction ne figurent pas parmi les huit objectifs de Drucker."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is a drawback of the balanced scorecard?",
+              "question_fr": "Quel est un inconvénient du scorecard ?",
+              "options": [
+                "No single overall measure; conflicting signals",
+                "Ignores customers",
+                "Only financial data"
+              ],
+              "options_fr": [
+                "Pas de mesure globale ; signaux contradictoires",
+                "Ignore les clients",
+                "Données financières seulement"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Multiple measures may conflict.",
+              "explanation_fr": "Plusieurs mesures peuvent se contredire."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Cost per call sits under which perspective?",
+              "question_fr": "Le coût par appel relève de quelle perspective ?",
+              "options": [
+                "Learning",
+                "Financial",
+                "Customer"
+              ],
+              "options_fr": [
+                "Apprentissage",
+                "Financière",
+                "Client"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Cost = financial.",
+              "explanation_fr": "Coût = financier."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Coaching is usually done with defined objectives over a defined period.",
+              "question_fr": "Le coaching vise des objectifs définis sur une période définie.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Specific and time-bound.",
+              "explanation_fr": "Précis et borné dans le temps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

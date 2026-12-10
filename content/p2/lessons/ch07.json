@@ -50,15 +50,15 @@
           "question_fr": "La demande d'un produit est élastique (PED = 1,8). L'entreprise veut plus de chiffre d'affaires. Que doit-elle faire ?",
           "options": [
             "Cut the price",
-            "Raise the price",
+            "Nothing can be said",
             "Keep the price unchanged",
-            "Nothing can be said"
+            "Raise the price"
           ],
           "options_fr": [
             "Baisser le prix",
-            "Augmenter le prix",
+            "On ne peut rien dire",
             "Garder le prix",
-            "On ne peut rien dire"
+            "Augmenter le prix"
           ],
           "answer": [
             0
@@ -228,15 +228,15 @@
           "question": "Which TWO factors make demand more inelastic?",
           "question_fr": "Quels DEUX facteurs rendent la demande plus inélastique ?",
           "options": [
-            "Many close substitutes",
-            "Strong brand loyalty",
             "Buyers compare prices instantly online",
+            "Strong brand loyalty",
+            "Many close substitutes",
             "Few alternatives exist"
           ],
           "options_fr": [
-            "Beaucoup de substituts proches",
-            "Forte fidélité à la marque",
             "Les acheteurs comparent les prix instantanément en ligne",
+            "Forte fidélité à la marque",
+            "Beaucoup de substituts proches",
             "Peu d'alternatives existent"
           ],
           "answer": [
@@ -297,19 +297,19 @@
               "question": "A firm with PED = 0.4 raises its price. What happens to revenue?",
               "question_fr": "Une entreprise dont la PED est de 0,4 augmente son prix. Que devient le chiffre d'affaires ?",
               "options": [
+                "It cannot be known",
                 "It rises",
                 "It falls",
-                "It stays the same",
-                "It cannot be known"
+                "It stays the same"
               ],
               "options_fr": [
+                "On ne peut pas le savoir",
                 "Il augmente",
                 "Il baisse",
-                "Il reste identique",
-                "On ne peut pas le savoir"
+                "Il reste identique"
               ],
               "answer": [
-                0
+                1
               ],
               "explanation_en": "Inelastic demand: the % loss in quantity is smaller than the % gain in price.",
               "explanation_fr": "Demande inélastique : la perte de quantité en % est inférieure au gain de prix en %."
@@ -350,15 +350,15 @@
           "question_fr": "La demande est P = 50 - 0,01Q. Quelle est la droite de recette marginale (MR) ?",
           "options": [
             "MR = 50 - 0.02Q",
-            "MR = 50 - 0.01Q",
             "MR = 25 - 0.01Q",
-            "MR = 50"
+            "MR = 50",
+            "MR = 50 - 0.01Q"
           ],
           "options_fr": [
             "MR = 50 - 0,02Q",
-            "MR = 50 - 0,01Q",
             "MR = 25 - 0,01Q",
-            "MR = 50"
+            "MR = 50",
+            "MR = 50 - 0,01Q"
           ],
           "answer": [
             0
@@ -602,19 +602,19 @@
               "question": "Which is a limitation of the MR = MC model?",
               "question_fr": "Quelle est une limite du modèle RM = CM ?",
               "options": [
-                "The demand curve is hard to estimate",
                 "It ignores variable costs",
+                "It maximises revenue, not profit",
                 "It only works for loss-making firms",
-                "It maximises revenue, not profit"
+                "The demand curve is hard to estimate"
               ],
               "options_fr": [
-                "La courbe de demande est difficile à estimer",
                 "Il ignore les coûts variables",
+                "Il maximise le CA, pas le profit",
                 "Il ne vaut que pour les entreprises en perte",
-                "Il maximise le CA, pas le profit"
+                "La courbe de demande est difficile à estimer"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Real firms rarely know their demand curve with precision.",
               "explanation_fr": "Une entreprise connaît rarement sa courbe de demande avec précision."
@@ -625,15 +625,15 @@
               "question_fr": "Une entreprise fixe Q là où RM = CM. Pour le prix, elle doit :",
               "options": [
                 "Use the demand line at that Q",
+                "Add a mark-up to MC",
                 "Use MR at that Q",
-                "Set price = MC",
-                "Add a mark-up to MC"
+                "Set price = MC"
               ],
               "options_fr": [
                 "Lire la droite de demande à ce Q",
+                "Ajouter une marge au CM",
                 "Lire RM à ce Q",
-                "Poser prix = CM",
-                "Ajouter une marge au CM"
+                "Poser prix = CM"
               ],
               "answer": [
                 0
@@ -689,19 +689,19 @@
           "question": "Why is full cost-plus pricing 'circular'?",
           "question_fr": "Pourquoi le coût complet majoré est-il « circulaire » ?",
           "options": [
-            "Unit cost needs a volume, which depends on the price",
+            "It is used only once a year",
             "It uses a circle of competitors",
-            "It ignores variable cost",
-            "It is used only once a year"
+            "Unit cost needs a volume, which depends on the price",
+            "It ignores variable cost"
           ],
           "options_fr": [
-            "Le coût unitaire demande un volume, qui dépend du prix",
+            "Il n'est utilisé qu'une fois par an",
             "Il s'appuie sur un cercle de concurrents",
-            "Il ignore le coût variable",
-            "Il n'est utilisé qu'une fois par an"
+            "Le coût unitaire demande un volume, qui dépend du prix",
+            "Il ignore le coût variable"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Fixed cost per unit = fixed cost / volume, and volume depends on the price chosen.",
           "explanation_fr": "Charge fixe par unité = charges fixes / volume, et le volume dépend du prix choisi."
@@ -886,19 +886,19 @@
               "question": "A firm uses a 25% mark-up. What margin on price is this?",
               "question_fr": "Une entreprise applique un mark-up de 25 %. Quelle marge sur le prix cela représente-t-il ?",
               "options": [
-                "20%",
-                "25%",
                 "33%",
-                "75%"
+                "75%",
+                "20%",
+                "25%"
               ],
               "options_fr": [
-                "20 %",
-                "25 %",
                 "33 %",
-                "75 %"
+                "75 %",
+                "20 %",
+                "25 %"
               ],
               "answer": [
-                0
+                2
               ],
               "explanation_en": "0.25 / 1.25 = 0.20.",
               "explanation_fr": "0,25 / 1,25 = 0,20."
@@ -908,20 +908,20 @@
               "question": "Which TWO statements about cost-plus pricing are correct?",
               "question_fr": "Quelles DEUX affirmations sur le prix de revient majoré sont exactes ?",
               "options": [
-                "It ignores customer demand",
                 "Full cost-plus makes the price independent of volume",
-                "Marginal cost-plus may fail to cover fixed costs",
-                "It always maximises profit"
+                "It ignores customer demand",
+                "It always maximises profit",
+                "Marginal cost-plus may fail to cover fixed costs"
               ],
               "options_fr": [
-                "Il ignore la demande des clients",
                 "Le coût complet rend le prix indépendant du volume",
-                "Le coût marginal majoré peut ne pas couvrir les charges fixes",
-                "Il maximise toujours le profit"
+                "Il ignore la demande des clients",
+                "Il maximise toujours le profit",
+                "Le coût marginal majoré peut ne pas couvrir les charges fixes"
               ],
               "answer": [
-                0,
-                2
+                1,
+                3
               ],
               "explanation_en": "Cost-plus is simple but demand-blind; marginal cost-plus can under-recover fixed costs.",
               "explanation_fr": "Méthode simple mais aveugle à la demande ; le coût marginal majoré peut sous-couvrir les charges fixes."
@@ -943,19 +943,19 @@
           "question": "A firm launches a new, patented gadget that early adopters will pay a lot for. Which pricing fits best?",
           "question_fr": "Une entreprise lance un gadget breveté que les premiers adopteurs paieront cher. Quel prix convient le mieux ?",
           "options": [
-            "Market skimming",
-            "Penetration",
             "Loss leader",
-            "Cost of production only"
+            "Penetration",
+            "Cost of production only",
+            "Market skimming"
           ],
           "options_fr": [
-            "Écrémage",
-            "Pénétration",
             "Produit d'appel",
-            "Coût de production seul"
+            "Pénétration",
+            "Coût de production seul",
+            "Écrémage"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "New product plus barriers to entry: start high and cut later (skimming).",
           "explanation_fr": "Produit nouveau avec barrières à l'entrée : commencer haut puis baisser (écrémage)."
@@ -1025,20 +1025,20 @@
           "question": "Which TWO conditions are needed for price discrimination to work?",
           "question_fr": "Quelles DEUX conditions sont nécessaires à la discrimination par les prix ?",
           "options": [
-            "Customers cannot resell between segments",
+            "A monopoly on raw materials",
             "The same elasticity in every segment",
-            "Separate market segments",
-            "A monopoly on raw materials"
+            "Customers cannot resell between segments",
+            "Separate market segments"
           ],
           "options_fr": [
-            "Les clients ne peuvent pas revendre d'un segment à l'autre",
+            "Un monopole sur les matières premières",
             "La même élasticité dans chaque segment",
-            "Des segments de marché séparés",
-            "Un monopole sur les matières premières"
+            "Les clients ne peuvent pas revendre d'un segment à l'autre",
+            "Des segments de marché séparés"
           ],
           "answer": [
-            0,
-            2
+            2,
+            3
           ],
           "explanation_en": "You need separable segments and no arbitrage. Different elasticities are the reason it pays.",
           "explanation_fr": "Il faut des segments séparables et pas d'arbitrage. Ce sont les élasticités différentes qui rendent la pratique rentable."
@@ -1066,19 +1066,19 @@
           "question": "In which stage is a firm most likely to differentiate its product so that demand becomes less elastic?",
           "question_fr": "À quelle phase une entreprise différencie-t-elle surtout son produit pour rendre la demande moins élastique ?",
           "options": [
+            "Pre-launch",
             "Maturity",
             "Introduction",
-            "Decline",
-            "Pre-launch"
+            "Decline"
           ],
           "options_fr": [
+            "Pré-lancement",
             "Maturité",
             "Lancement",
-            "Déclin",
-            "Pré-lancement"
+            "Déclin"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "In a crowded mature market, differentiation protects the price.",
           "explanation_fr": "Sur un marché mature encombré, la différenciation protège le prix."
@@ -1092,15 +1092,15 @@
           "question_fr": "Quelle stratégie de lancement est la plus adaptée ?",
           "options": [
             "Penetration pricing",
+            "Loss leader on the console only, with no other sales",
             "Skimming",
-            "Premium pricing",
-            "Loss leader on the console only, with no other sales"
+            "Premium pricing"
           ],
           "options_fr": [
             "Prix de pénétration",
+            "Produit d'appel sans autre vente",
             "Écrémage",
-            "Prix premium",
-            "Produit d'appel sans autre vente"
+            "Prix premium"
           ],
           "answer": [
             0
@@ -1132,19 +1132,19 @@
               "question": "A cheap razor with expensive blades is an example of:",
               "question_fr": "Un rasoir bon marché avec des lames chères illustre :",
               "options": [
-                "Captive product pricing",
-                "Skimming",
                 "Penetration",
-                "Price discrimination by time"
+                "Price discrimination by time",
+                "Captive product pricing",
+                "Skimming"
               ],
               "options_fr": [
-                "La tarification de produits captifs",
-                "L'écrémage",
                 "La pénétration",
-                "La discrimination par le moment"
+                "La discrimination par le moment",
+                "La tarification de produits captifs",
+                "L'écrémage"
               ],
               "answer": [
-                0
+                2
               ],
               "explanation_en": "The customer is tied to the blades once they own the razor.",
               "explanation_fr": "Une fois le rasoir acheté, le client est captif des lames."

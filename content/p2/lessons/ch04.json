@@ -1,970 +1,970 @@
 {
- "subject": "P2",
- "chapter": 4,
- "section": "B",
- "title": "Data required for decision-making",
- "title_fr": "Les données pour la décision",
- "lessons": [
-  {
-   "id": "p2-ch04-l1",
-   "title": "What makes a cost relevant?",
-   "title_fr": "Qu'est-ce qu'un coût pertinent ?",
-   "objective_fr": "Trier coûts pertinents et non pertinents, calculer un coût d'opportunité.",
-   "minutes": 5,
-   "steps": [
+  "subject": "P2",
+  "chapter": 4,
+  "section": "B",
+  "title": "Data required for decision-making",
+  "title_fr": "Les données pour la décision",
+  "lessons": [
     {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A firm bought a machine last year for $50,000. It now considers a new project that could use the machine. Is the $50,000 relevant to the decision?",
-     "question_fr": "Une entreprise a acheté une machine 50 000 $ l'an dernier. Elle étudie un projet qui pourrait l'utiliser. Les 50 000 $ sont-ils pertinents ?",
-     "options": [
-      "Yes, it is the cost of the asset",
-      "No, it is a sunk cost",
-      "Yes, if depreciation is charged",
-      "Only if the project is large"
-     ],
-     "options_fr": [
-      "Oui, c'est le coût de l'actif",
-      "Non, c'est un coût irrécupérable",
-      "Oui, si l'amortissement est imputé",
-      "Seulement si le projet est grand"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "The purchase is past and cannot be changed by the decision: sunk.",
-     "explanation_fr": "L'achat est passé et la décision ne peut pas le modifier : coût irrécupérable."
+      "id": "p2-ch04-l1",
+      "title": "What makes a cost relevant?",
+      "title_fr": "Qu'est-ce qu'un coût pertinent ?",
+      "objective_fr": "Trier coûts pertinents et non pertinents, calculer un coût d'opportunité.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A firm bought a machine last year for $50,000. It now considers a new project that could use the machine. Is the $50,000 relevant to the decision?",
+          "question_fr": "Une entreprise a acheté une machine 50 000 $ l'an dernier. Elle étudie un projet qui pourrait l'utiliser. Les 50 000 $ sont-ils pertinents ?",
+          "options": [
+            "Only if the project is large",
+            "Yes, if depreciation is charged",
+            "Yes, it is the cost of the asset",
+            "No, it is a sunk cost"
+          ],
+          "options_fr": [
+            "Seulement si le projet est grand",
+            "Oui, si l'amortissement est imputé",
+            "Oui, c'est le coût de l'actif",
+            "Non, c'est un coût irrécupérable"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The purchase is past and cannot be changed by the decision: sunk.",
+          "explanation_fr": "L'achat est passé et la décision ne peut pas le modifier : coût irrécupérable."
+        },
+        {
+          "type": "concept",
+          "title": "Future, incremental, cash",
+          "title_fr": "Futur, différentiel, monétaire",
+          "body_md": "A **relevant cost** is a **future, incremental, cash** cost: it only arises if the decision is taken.\n\n**Not relevant**: sunk costs, committed costs (already contracted), depreciation (not cash), apportioned fixed overheads that do not change, notional costs.\n\nAsk: 'Will this cash flow differ if I say yes rather than no?'",
+          "body_fr_md": "Un coût pertinent est futur, différentiel et monétaire : il n'apparaît que si la décision est prise. Non pertinents : coûts irrécupérables, coûts engagés (déjà contractés), amortissement (non monétaire), frais fixes répartis qui ne changent pas, coûts notionnels. Question à se poser : ce flux de trésorerie sera-t-il différent si je dis oui plutôt que non ?",
+          "key_terms": [
+            {
+              "en": "Sunk cost",
+              "fr": "coût irrécupérable"
+            },
+            {
+              "en": "Committed cost",
+              "fr": "coût engagé"
+            }
+          ],
+          "analogy_fr": "Un billet de cinéma déjà payé ne doit pas vous faire rester devant un mauvais film."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which are NOT relevant to a decision? (select all that apply)",
+          "question_fr": "Lesquels ne sont PAS pertinents pour une décision ? (plusieurs réponses)",
+          "options": [
+            "Extra cash wages for overtime",
+            "Money already spent on a feasibility study",
+            "A supplier contract already signed with no cancellation right",
+            "Depreciation of existing equipment"
+          ],
+          "options_fr": [
+            "Salaires supplémentaires pour heures sup.",
+            "Argent déjà dépensé pour une étude",
+            "Contrat fournisseur déjà signé, sans possibilité d'annulation",
+            "Amortissement d'équipements existants"
+          ],
+          "answer": [
+            1,
+            2,
+            3
+          ],
+          "explanation_en": "Sunk, non-cash and committed costs are irrelevant. Overtime wages are a future incremental cash cost.",
+          "explanation_fr": "Irrécupérable, non monétaire et engagé : non pertinents. Les heures sup. sont futures, différentielles et monétaires."
+        },
+        {
+          "type": "concept",
+          "title": "Opportunity cost",
+          "title_fr": "Le coût d'opportunité",
+          "body_md": "**Opportunity cost** = the benefit lost from the **best rejected alternative**. Add it whenever a resource has another use.\n\nExample: using a machine for a new job that could earn $500 elsewhere gives opportunity cost $500, on top of any extra cash costs.\n\nRelated: **avoidable cost** (saved if the activity stops) and **differential cost** (difference between two options).",
+          "body_fr_md": "Le coût d'opportunité est le bénéfice perdu de la meilleure alternative abandonnée. On l'ajoute dès qu'une ressource a un autre usage. Exemple : utiliser une machine pour un travail qui pourrait rapporter 500 $ ailleurs coûte 500 $ d'opportunité, en plus des coûts monétaires. À connaître aussi : coût évitable (économisé si l'activité cesse) et coût différentiel (écart entre deux options).",
+          "key_terms": [
+            {
+              "en": "Opportunity cost",
+              "fr": "coût d'opportunité"
+            },
+            {
+              "en": "Avoidable cost",
+              "fr": "coût évitable"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A van could be hired out for $3,000 or used on a new contract needing $800 of extra fuel and wages. What is the relevant cost of the new contract?",
+          "question_fr": "Une camionnette pourrait être louée 3 000 $ ou servir à un nouveau contrat demandant 800 $ de carburant et salaires. Quel est le coût pertinent du contrat ?",
+          "answer": [
+            3800
+          ],
+          "tolerance": 0,
+          "explanation_en": "Extra cash $800 + opportunity cost $3,000 = $3,800.",
+          "explanation_fr": "Coûts monétaires 800 $ + coût d'opportunité 3 000 $ = 3 800 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Qualitative factors",
+          "title_fr": "Les facteurs qualitatifs",
+          "body_md": "Numbers are not enough. **Qualitative factors** can override them: staff morale, reputation, supplier reliability, confidentiality, legal issues, long-term relationships.\n\nIn an exam, give the numerical answer, then name 1-2 qualitative factors that could change the decision.",
+          "body_fr_md": "Les chiffres ne suffisent pas. Des facteurs qualitatifs peuvent l'emporter : moral du personnel, réputation, fiabilité du fournisseur, confidentialité, aspects juridiques, relations de long terme. À l'examen : donnez la réponse chiffrée, puis citez 1 ou 2 facteurs qualitatifs pouvant la modifier."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Greyson Engineering. A one-off order needs a machine that was bought for $80,000 (depreciation $16,000 a year). The machine is idle, and running it costs $1,200 of electricity for this order. Fixed overheads of $5,000 are apportioned to the order.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Greyson Engineering. Une commande ponctuelle nécessite une machine achetée 80 000 $ (amortissement 16 000 $ par an). Elle est inutilisée ; la faire tourner coûte 1 200 $ d'électricité pour cette commande. 5 000 $ de frais fixes sont répartis sur la commande.",
+          "qtype": "numeric",
+          "question": "What is the relevant cost of the order's machine use?",
+          "question_fr": "Quel est le coût pertinent de l'utilisation de la machine pour cette commande ?",
+          "answer": [
+            1200
+          ],
+          "tolerance": 0,
+          "explanation_en": "Only the $1,200 electricity is incremental cash. Purchase price, depreciation and apportioned overheads are irrelevant.",
+          "explanation_fr": "Seuls les 1 200 $ d'électricité sont différentiels et monétaires. Prix d'achat, amortissement et frais répartis sont non pertinents.",
+          "unit": "$"
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Relevant = future + incremental + cash.",
+            "Ignore sunk, committed, depreciation, unchanged apportioned overheads.",
+            "Opportunity cost = best rejected alternative; add it.",
+            "Qualitative factors can override the numbers."
+          ],
+          "bullets_fr": [
+            "Pertinent = futur + différentiel + monétaire.",
+            "Ignorer irrécupérable, engagé, amortissement, frais répartis inchangés.",
+            "Coût d'opportunité = meilleure alternative abandonnée ; à ajouter.",
+            "Les facteurs qualitatifs peuvent l'emporter."
+          ],
+          "trap_fr": "Piège : un coût engagé est futur mais déjà décidé, donc non pertinent."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A cost that is future but already contractually committed is...",
+              "question_fr": "Un coût futur mais déjà engagé par contrat est...",
+              "options": [
+                "an opportunity cost",
+                "not relevant",
+                "a differential cost",
+                "relevant"
+              ],
+              "options_fr": [
+                "un coût d'opportunité",
+                "non pertinent",
+                "un coût différentiel",
+                "pertinent"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It will be paid whatever you decide.",
+              "explanation_fr": "Il sera payé quelle que soit la décision."
+            },
+            {
+              "qtype": "numeric",
+              "question": "A manager could earn $2,000 on another job. Using her time on a new one costs $300 of extra expenses. Relevant cost?",
+              "question_fr": "Une manager pourrait gagner 2 000 $ sur un autre travail. Un nouveau travail demande 300 $ de frais supplémentaires. Coût pertinent ?",
+              "answer": [
+                2300
+              ],
+              "tolerance": 0,
+              "explanation_en": "300 + 2,000 opportunity cost = $2,300.",
+              "explanation_fr": "300 + 2 000 de coût d'opportunité = 2 300 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Depreciation is relevant because it is a real cost of using the asset.",
+              "question_fr": "L'amortissement est pertinent car c'est un vrai coût d'usage de l'actif.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Depreciation is not a cash flow caused by the decision.",
+              "explanation_fr": "L'amortissement n'est pas un flux de trésorerie causé par la décision."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "concept",
-     "title": "Future, incremental, cash",
-     "title_fr": "Futur, différentiel, monétaire",
-     "body_md": "A **relevant cost** is a **future, incremental, cash** cost: it only arises if the decision is taken.\n\n**Not relevant**: sunk costs, committed costs (already contracted), depreciation (not cash), apportioned fixed overheads that do not change, notional costs.\n\nAsk: 'Will this cash flow differ if I say yes rather than no?'",
-     "body_fr_md": "Un coût pertinent est futur, différentiel et monétaire : il n'apparaît que si la décision est prise. Non pertinents : coûts irrécupérables, coûts engagés (déjà contractés), amortissement (non monétaire), frais fixes répartis qui ne changent pas, coûts notionnels. Question à se poser : ce flux de trésorerie sera-t-il différent si je dis oui plutôt que non ?",
-     "key_terms": [
-      {
-       "en": "Sunk cost",
-       "fr": "coût irrécupérable"
-      },
-      {
-       "en": "Committed cost",
-       "fr": "coût engagé"
-      }
-     ],
-     "analogy_fr": "Un billet de cinéma déjà payé ne doit pas vous faire rester devant un mauvais film."
+      "id": "p2-ch04-l2",
+      "title": "Relevant cost of materials and labour",
+      "title_fr": "Coût pertinent des matières et de la main-d'œuvre",
+      "objective_fr": "Évaluer matières et main-d'œuvre d'un travail ponctuel.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A job needs material you already hold in inventory. You bought it at $9 a kilo; today it would cost $11 to replace; it is used regularly. Which price is relevant?",
+          "question_fr": "Un travail nécessite une matière déjà en stock. Achetée 9 $ le kilo ; elle coûterait 11 $ à remplacer aujourd'hui ; elle est utilisée régulièrement. Quel prix est pertinent ?",
+          "options": [
+            "Zero",
+            "$9, the historical cost",
+            "$2, the difference",
+            "$11, the replacement cost"
+          ],
+          "options_fr": [
+            "Zéro",
+            "9 $, le coût historique",
+            "2 $, l'écart",
+            "11 $, le coût de remplacement"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "If the material is used regularly, using it means buying more: replacement cost.",
+          "explanation_fr": "Si la matière sert régulièrement, l'utiliser oblige à en racheter : coût de remplacement."
+        },
+        {
+          "type": "concept",
+          "title": "Materials: three cases",
+          "title_fr": "Matières : trois cas",
+          "body_md": "- **Regularly used**: replacement cost (you will buy more).\n- **Not used again**: the **higher** of resale value and the saving from an alternative use.\n- **Disposal cost avoided** if used: a **negative** relevant cost (a benefit).\n\nIf some is in stock and some must be bought, split the quantity.",
+          "body_fr_md": "Matière utilisée régulièrement : coût de remplacement. Matière qui ne servira plus : le plus élevé entre valeur de revente et économie d'un autre usage. Coût d'élimination évité si on l'utilise : coût pertinent négatif (un gain). Si une partie est en stock et le reste à acheter, on scinde la quantité.",
+          "key_terms": [
+            {
+              "en": "Replacement cost",
+              "fr": "coût de remplacement"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "200 kg of an obsolete chemical in stock (cost $4/kg, scrap value $1/kg, replacement $6/kg, no other use). It is needed for a job. Relevant cost of using it?",
+          "question_fr": "200 kg d'un produit chimique obsolète en stock (coût 4 $/kg, valeur de rebut 1 $/kg, remplacement 6 $/kg, aucun autre usage). Il sert à un travail. Coût pertinent ?",
+          "answer": [
+            200
+          ],
+          "tolerance": 0,
+          "explanation_en": "No other use: higher of scrap value and alternative use. 200 x $1 = $200.",
+          "explanation_fr": "Aucun autre usage : valeur de rebut. 200 x 1 $ = 200 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Labour",
+          "title_fr": "La main-d'œuvre",
+          "body_md": "- **Spare capacity**, paid anyway: **zero**.\n- **Overtime or new hire**: the extra cash paid.\n- **Scarce labour moved from other work**: wage **plus** the contribution lost.\n\nThe contribution quoted in the question is usually **after** labour cost, so add it to the wage.",
+          "body_fr_md": "Capacité inutilisée payée de toute façon : zéro. Heures supplémentaires ou embauche : le supplément payé. Main-d'œuvre rare détournée d'un autre travail : salaire plus contribution perdue. La contribution donnée est en général après coût de main-d'œuvre : on l'ajoute au salaire."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Idle workers are paid $15 an hour whether or not they work. Using them for 40 hours on a new job has a relevant labour cost of...",
+          "question_fr": "Des ouvriers inactifs sont payés 15 $ par heure qu'ils travaillent ou non. Les utiliser 40 h sur un nouveau travail a un coût pertinent de...",
+          "options": [
+            "$300",
+            "$600",
+            "$15",
+            "$0"
+          ],
+          "options_fr": [
+            "300 $",
+            "600 $",
+            "15 $",
+            "0 $"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "No extra cash flow arises.",
+          "explanation_fr": "Aucun flux supplémentaire."
+        },
+        {
+          "type": "worked",
+          "title": "Relevant cost of a job",
+          "title_fr": "Coût pertinent d'un travail",
+          "context_md": "A job needs 500 kg of material M and 80 labour hours. Stock: 300 kg of M, bought at $4, scrap value $1.20, no other use; replacement price $5. Labour is fully used on product Q: contribution $8/hour after labour at $14/hour.",
+          "context_fr_md": "Un travail demande 500 kg de matière M et 80 h de main-d'œuvre. Stock : 300 kg de M, achetés 4 $, valeur de rebut 1,20 $, pas d'autre usage ; prix de remplacement 5 $. La main-d'œuvre est saturée sur le produit Q : contribution 8 $/h après main-d'œuvre à 14 $/h.",
+          "rows": [
+            {
+              "label": "Stock material",
+              "label_fr": "Matière en stock",
+              "formula": "300 x 1.20",
+              "value": 360,
+              "unit": "$",
+              "explain_fr": "Pas d'autre usage : valeur de rebut.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Material to buy",
+              "label_fr": "Matière à acheter",
+              "formula": "200 x 5",
+              "value": 1000,
+              "unit": "$",
+              "explain_fr": "Les 200 kg manquants au prix de remplacement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Labour",
+              "label_fr": "Main-d'œuvre",
+              "formula": "80 x (14 + 8)",
+              "value": 1760,
+              "unit": "$",
+              "explain_fr": "Salaire + contribution perdue.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total relevant cost",
+              "label_fr": "Coût pertinent total",
+              "formula": "360 + 1,000 + 1,760",
+              "value": 3120,
+              "unit": "$",
+              "explain_fr": "Le prix historique de 4 $ est ignoré.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: a second job",
+          "title_fr": "À vous : un second travail",
+          "context_md": "A job needs 200 kg of material N (regular use, replacement $7/kg; 150 kg in stock at historical cost $6). Labour: 40 hours from idle workers (paid anyway) plus 20 hours of overtime at $24 an hour.",
+          "context_fr_md": "Un travail demande 200 kg de matière N (usage régulier, remplacement 7 $/kg ; 150 kg en stock, coût historique 6 $). Main-d'œuvre : 40 h d'ouvriers inactifs (payés de toute façon) plus 20 h supplémentaires à 24 $/h.",
+          "rows": [
+            {
+              "label": "Material N",
+              "label_fr": "Matière N",
+              "formula": "200 x 7",
+              "value": 1400,
+              "unit": "$",
+              "explain_fr": "Usage régulier : tout au prix de remplacement.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Idle labour",
+              "label_fr": "Main-d'œuvre inactive",
+              "formula": "40 x 0",
+              "value": 0,
+              "unit": "$",
+              "explain_fr": "Déjà payée.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Overtime",
+              "label_fr": "Heures supplémentaires",
+              "formula": "20 x 24",
+              "value": 480,
+              "unit": "$",
+              "explain_fr": "Supplément monétaire.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Total relevant cost",
+              "label_fr": "Coût pertinent total",
+              "formula": "1,400 + 0 + 480",
+              "value": 1880,
+              "unit": "$",
+              "explain_fr": "Somme.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Quillon Chemicals. 100 kg of solvent in stock has no other use, and disposing of it would cost $1.50 per kg. A new batch would use all 100 kg.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Quillon Chemicals. 100 kg de solvant en stock n'ont aucun autre usage ; leur élimination coûterait 1,50 $ par kg. Un nouveau lot les utiliserait tous.",
+          "qtype": "numeric",
+          "question": "What is the relevant cost of using the solvent? (give a negative value for a benefit)",
+          "question_fr": "Quel est le coût pertinent d'utiliser le solvant ? (valeur négative pour un gain)",
+          "answer": [
+            -150
+          ],
+          "tolerance": 0,
+          "explanation_en": "Using it avoids a $150 disposal cost: relevant cost = -$150.",
+          "explanation_fr": "L'utiliser évite 150 $ d'élimination : coût pertinent = -150 $.",
+          "unit": "$"
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Material used regularly: replacement cost.",
+            "Material with no other use: higher of resale and alternative-use value; avoided disposal is a benefit.",
+            "Labour: idle = 0; overtime = extra pay; scarce = wage + contribution lost.",
+            "Ignore historical cost."
+          ],
+          "bullets_fr": [
+            "Matière d'usage régulier : coût de remplacement.",
+            "Sans autre usage : max(revente, usage alternatif) ; l'élimination évitée est un gain.",
+            "Main-d'œuvre : inactive = 0 ; heures sup. = supplément ; rare = salaire + contribution perdue.",
+            "Ignorer le coût historique."
+          ],
+          "trap_fr": "Piège : ne pas oublier le salaire quand la main-d'œuvre est rare."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "A job needs 50 kg of material in regular use. Replacement price $12/kg, historical cost $9/kg. Relevant cost?",
+              "question_fr": "Un travail utilise 50 kg d'une matière d'usage régulier. Remplacement 12 $/kg, historique 9 $/kg. Coût pertinent ?",
+              "answer": [
+                600
+              ],
+              "tolerance": 0,
+              "explanation_en": "50 x $12 = $600.",
+              "explanation_fr": "50 x 12 $ = 600 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Scarce labour: 10 hours at wage $20/hour; contribution lost $12/hour (after wage). Relevant labour cost?",
+              "question_fr": "Main-d'œuvre rare : 10 h à 20 $/h ; contribution perdue 12 $/h (après salaire). Coût pertinent ?",
+              "answer": [
+                320
+              ],
+              "tolerance": 0,
+              "explanation_en": "10 x (20 + 12) = $320.",
+              "explanation_fr": "10 x (20 + 12) = 320 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Using historical cost for inventory that is regularly replaced is correct.",
+              "question_fr": "Utiliser le coût historique pour un stock régulièrement renouvelé est correct.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Historical cost is sunk; use replacement cost.",
+              "explanation_fr": "Le coût historique est irrécupérable ; on utilise le coût de remplacement."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "check",
-     "qtype": "multi",
-     "question": "Which are NOT relevant to a decision? (select all that apply)",
-     "question_fr": "Lesquels ne sont PAS pertinents pour une décision ? (plusieurs réponses)",
-     "options": [
-      "Money already spent on a feasibility study",
-      "Extra cash wages for overtime",
-      "Depreciation of existing equipment",
-      "A supplier contract already signed with no cancellation right"
-     ],
-     "options_fr": [
-      "Argent déjà dépensé pour une étude",
-      "Salaires supplémentaires pour heures sup.",
-      "Amortissement d'équipements existants",
-      "Contrat fournisseur déjà signé, sans possibilité d'annulation"
-     ],
-     "answer": [
-      0,
-      2,
-      3
-     ],
-     "explanation_en": "Sunk, non-cash and committed costs are irrelevant. Overtime wages are a future incremental cash cost.",
-     "explanation_fr": "Irrécupérable, non monétaire et engagé : non pertinents. Les heures sup. sont futures, différentielles et monétaires."
+      "id": "p2-ch04-l3",
+      "title": "Avoidable costs and closure decisions",
+      "title_fr": "Coûts évitables et décisions de fermeture",
+      "objective_fr": "Décider de fermer ou non un segment en se fondant sur les coûts évitables.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A division shows a loss after head-office costs are apportioned. If it closes, those head-office costs will remain. What should we compare to decide?",
+          "question_fr": "Une division est déficitaire après répartition des frais du siège. Si elle ferme, ces frais subsisteront. Que faut-il comparer ?",
+          "options": [
+            "Full-cost loss only",
+            "Contribution lost against avoidable fixed costs saved",
+            "Sales revenue against total assets",
+            "Apportioned costs only"
+          ],
+          "options_fr": [
+            "La perte en coût complet seulement",
+            "La contribution perdue et les frais fixes évitables économisés",
+            "Le CA et le total des actifs",
+            "Les frais répartis seulement"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Only costs that disappear with the division matter.",
+          "explanation_fr": "Seuls les coûts qui disparaissent avec la division comptent."
+        },
+        {
+          "type": "concept",
+          "title": "The closure rule",
+          "title_fr": "La règle de fermeture",
+          "body_md": "**Change in profit if we close = - contribution lost + avoidable fixed costs saved.**\n\nIf the result is negative, keep the segment. Unavoidable and apportioned costs stay either way and must be ignored.\n\nTip: a segment that shows an accounting loss may still contribute to covering common costs.",
+          "body_fr_md": "Variation de profit si on ferme = - contribution perdue + frais fixes évitables économisés. Si le résultat est négatif, on garde le segment. Les coûts inévitables et les frais répartis restent dans les deux cas : on les ignore. Un segment déficitaire en comptabilité peut encore contribuer à couvrir des coûts communs.",
+          "key_terms": [
+            {
+              "en": "Avoidable fixed costs",
+              "fr": "frais fixes évitables"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which cost is ignored in a closure decision?",
+          "question_fr": "Quel coût ignore-t-on dans une décision de fermeture ?",
+          "options": [
+            "Head office rent apportioned and unchanged",
+            "Redundancy pay",
+            "Lost contribution",
+            "A manager's salary that disappears if closed"
+          ],
+          "options_fr": [
+            "Loyer du siège réparti et inchangé",
+            "Indemnités de licenciement",
+            "Contribution perdue",
+            "Salaire d'un manager qui disparaît à la fermeture"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The rent stays whatever happens.",
+          "explanation_fr": "Le loyer reste quoi qu'il arrive."
+        },
+        {
+          "type": "worked",
+          "title": "Close or keep?",
+          "title_fr": "Fermer ou garder ?",
+          "context_md": "Segment S: contribution $90,000; avoidable specific fixed costs $60,000; apportioned head-office costs $50,000 (would remain).",
+          "context_fr_md": "Segment S : contribution 90 000 $ ; frais fixes spécifiques évitables 60 000 $ ; frais de siège répartis 50 000 $ (subsisteraient).",
+          "rows": [
+            {
+              "label": "Contribution lost",
+              "label_fr": "Contribution perdue",
+              "formula": "-90,000",
+              "value": -90000,
+              "unit": "$",
+              "explain_fr": "Fermer fait perdre la contribution.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Avoidable fixed costs saved",
+              "label_fr": "Frais évitables économisés",
+              "formula": "+60,000",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "Seuls les frais spécifiques disparaissent.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Change in profit",
+              "label_fr": "Variation de profit",
+              "formula": "-90,000 + 60,000",
+              "value": -30000,
+              "unit": "$",
+              "explain_fr": "Négatif : garder S.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: segment T",
+          "title_fr": "À vous : segment T",
+          "context_md": "Segment T: contribution $40,000; avoidable specific fixed costs $55,000; apportioned head-office costs $20,000 (would remain).",
+          "context_fr_md": "Segment T : contribution 40 000 $ ; frais fixes évitables 55 000 $ ; frais de siège répartis 20 000 $ (subsisteraient).",
+          "rows": [
+            {
+              "label": "Contribution lost",
+              "label_fr": "Contribution perdue",
+              "formula": "-40,000",
+              "value": -40000,
+              "unit": "$",
+              "explain_fr": "Perte de la contribution.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Avoidable fixed costs saved",
+              "label_fr": "Frais évitables économisés",
+              "formula": "+55,000",
+              "value": 55000,
+              "unit": "$",
+              "explain_fr": "Économie.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Change in profit",
+              "label_fr": "Variation de profit",
+              "formula": "-40,000 + 55,000",
+              "value": 15000,
+              "unit": "$",
+              "explain_fr": "Positif : fermer améliore le profit.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Numbers vs judgement",
+          "title_fr": "Chiffres et jugement",
+          "body_md": "After the calculation, think about **qualitative factors**: effect on staff morale and reputation, other products sold to the same customers, legal duties on redundancy, strategic fit.\n\nA closure that adds $15,000 of profit may still be wrong if it damages a key customer relationship.",
+          "body_fr_md": "Après le calcul, pensez aux facteurs qualitatifs : moral et réputation, autres produits vendus aux mêmes clients, obligations légales de licenciement, cohérence stratégique. Une fermeture qui rapporte 15 000 $ peut rester une erreur si elle abîme une relation clé."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Bayview Retail. The garden section loses $20,000 on a full-cost basis. Its contribution is $35,000; $18,000 of fixed costs are specific to it and avoidable, and $37,000 are apportioned store costs that will remain.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Bayview Retail. Le rayon jardin perd 20 000 $ en coût complet. Sa contribution est de 35 000 $ ; 18 000 $ de frais fixes lui sont propres et évitables, et 37 000 $ sont des frais de magasin répartis qui resteraient.",
+          "qtype": "numeric",
+          "question": "What is the change in company profit if the section closes?",
+          "question_fr": "Quelle est la variation du profit de l'entreprise si le rayon ferme ?",
+          "answer": [
+            -17000
+          ],
+          "tolerance": 0,
+          "explanation_en": "-35,000 + 18,000 = -$17,000. Keep the section.",
+          "explanation_fr": "-35 000 + 18 000 = -17 000 $. Garder le rayon.",
+          "unit": "$"
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Closure: - contribution lost + avoidable fixed costs saved.",
+            "Ignore apportioned costs that remain.",
+            "Negative result: keep the segment.",
+            "Then weigh qualitative factors."
+          ],
+          "bullets_fr": [
+            "Fermeture : - contribution perdue + frais évitables économisés.",
+            "Ignorer les frais répartis qui restent.",
+            "Résultat négatif : garder le segment.",
+            "Puis peser les facteurs qualitatifs."
+          ],
+          "trap_fr": "Piège : fermer un segment « déficitaire » à cause de frais de siège inévitables."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Contribution $50,000; avoidable fixed costs $65,000. Change in profit if closed?",
+              "question_fr": "Contribution 50 000 $ ; frais évitables 65 000 $. Variation du profit si fermeture ?",
+              "answer": [
+                15000
+              ],
+              "tolerance": 0,
+              "explanation_en": "-50,000 + 65,000 = +$15,000.",
+              "explanation_fr": "-50 000 + 65 000 = +15 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "A differential cost is...",
+              "question_fr": "Un coût différentiel est...",
+              "options": [
+                "an apportioned cost",
+                "the difference in total cost between two options",
+                "a sunk cost",
+                "a notional cost"
+              ],
+              "options_fr": [
+                "un coût réparti",
+                "l'écart de coût total entre deux options",
+                "un coût irrécupérable",
+                "un coût notionnel"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Compare totals under each option.",
+              "explanation_fr": "On compare les totaux selon chaque option."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which are qualitative factors in a closure decision? (select all that apply)",
+              "question_fr": "Lesquels sont des facteurs qualitatifs ? (plusieurs réponses)",
+              "options": [
+                "Contribution lost",
+                "Staff morale",
+                "Company reputation",
+                "Avoidable fixed costs"
+              ],
+              "options_fr": [
+                "Contribution perdue",
+                "Moral du personnel",
+                "Réputation de l'entreprise",
+                "Frais fixes évitables"
+              ],
+              "answer": [
+                1,
+                2
+              ],
+              "explanation_en": "The other two are quantified.",
+              "explanation_fr": "Les deux autres sont chiffrés."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "concept",
-     "title": "Opportunity cost",
-     "title_fr": "Le coût d'opportunité",
-     "body_md": "**Opportunity cost** = the benefit lost from the **best rejected alternative**. Add it whenever a resource has another use.\n\nExample: using a machine for a new job that could earn $500 elsewhere gives opportunity cost $500, on top of any extra cash costs.\n\nRelated: **avoidable cost** (saved if the activity stops) and **differential cost** (difference between two options).",
-     "body_fr_md": "Le coût d'opportunité est le bénéfice perdu de la meilleure alternative abandonnée. On l'ajoute dès qu'une ressource a un autre usage. Exemple : utiliser une machine pour un travail qui pourrait rapporter 500 $ ailleurs coûte 500 $ d'opportunité, en plus des coûts monétaires. À connaître aussi : coût évitable (économisé si l'activité cesse) et coût différentiel (écart entre deux options).",
-     "key_terms": [
-      {
-       "en": "Opportunity cost",
-       "fr": "coût d'opportunité"
-      },
-      {
-       "en": "Avoidable cost",
-       "fr": "coût évitable"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "numeric",
-     "question": "A van could be hired out for $3,000 or used on a new contract needing $800 of extra fuel and wages. What is the relevant cost of the new contract?",
-     "question_fr": "Une camionnette pourrait être louée 3 000 $ ou servir à un nouveau contrat demandant 800 $ de carburant et salaires. Quel est le coût pertinent du contrat ?",
-     "answer": [
-      3800
-     ],
-     "tolerance": 0,
-     "explanation_en": "Extra cash $800 + opportunity cost $3,000 = $3,800.",
-     "explanation_fr": "Coûts monétaires 800 $ + coût d'opportunité 3 000 $ = 3 800 $.",
-     "unit": "$"
-    },
-    {
-     "type": "concept",
-     "title": "Qualitative factors",
-     "title_fr": "Les facteurs qualitatifs",
-     "body_md": "Numbers are not enough. **Qualitative factors** can override them: staff morale, reputation, supplier reliability, confidentiality, legal issues, long-term relationships.\n\nIn an exam, give the numerical answer, then name 1-2 qualitative factors that could change the decision.",
-     "body_fr_md": "Les chiffres ne suffisent pas. Des facteurs qualitatifs peuvent l'emporter : moral du personnel, réputation, fiabilité du fournisseur, confidentialité, aspects juridiques, relations de long terme. À l'examen : donnez la réponse chiffrée, puis citez 1 ou 2 facteurs qualitatifs pouvant la modifier."
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Greyson Engineering. A one-off order needs a machine that was bought for $80,000 (depreciation $16,000 a year). The machine is idle, and running it costs $1,200 of electricity for this order. Fixed overheads of $5,000 are apportioned to the order.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Greyson Engineering. Une commande ponctuelle nécessite une machine achetée 80 000 $ (amortissement 16 000 $ par an). Elle est inutilisée ; la faire tourner coûte 1 200 $ d'électricité pour cette commande. 5 000 $ de frais fixes sont répartis sur la commande.",
-     "qtype": "numeric",
-     "question": "What is the relevant cost of the order's machine use?",
-     "question_fr": "Quel est le coût pertinent de l'utilisation de la machine pour cette commande ?",
-     "answer": [
-      1200
-     ],
-     "tolerance": 0,
-     "explanation_en": "Only the $1,200 electricity is incremental cash. Purchase price, depreciation and apportioned overheads are irrelevant.",
-     "explanation_fr": "Seuls les 1 200 $ d'électricité sont différentiels et monétaires. Prix d'achat, amortissement et frais répartis sont non pertinents.",
-     "unit": "$"
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Relevant = future + incremental + cash.",
-      "Ignore sunk, committed, depreciation, unchanged apportioned overheads.",
-      "Opportunity cost = best rejected alternative; add it.",
-      "Qualitative factors can override the numbers."
-     ],
-     "bullets_fr": [
-      "Pertinent = futur + différentiel + monétaire.",
-      "Ignorer irrécupérable, engagé, amortissement, frais répartis inchangés.",
-      "Coût d'opportunité = meilleure alternative abandonnée ; à ajouter.",
-      "Les facteurs qualitatifs peuvent l'emporter."
-     ],
-     "trap_fr": "Piège : un coût engagé est futur mais déjà décidé, donc non pertinent."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "mcq",
-       "question": "A cost that is future but already contractually committed is...",
-       "question_fr": "Un coût futur mais déjà engagé par contrat est...",
-       "options": [
-        "relevant",
-        "not relevant",
-        "an opportunity cost",
-        "a differential cost"
-       ],
-       "options_fr": [
-        "pertinent",
-        "non pertinent",
-        "un coût d'opportunité",
-        "un coût différentiel"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "It will be paid whatever you decide.",
-       "explanation_fr": "Il sera payé quelle que soit la décision."
-      },
-      {
-       "qtype": "numeric",
-       "question": "A manager could earn $2,000 on another job. Using her time on a new one costs $300 of extra expenses. Relevant cost?",
-       "question_fr": "Une manager pourrait gagner 2 000 $ sur un autre travail. Un nouveau travail demande 300 $ de frais supplémentaires. Coût pertinent ?",
-       "answer": [
-        2300
-       ],
-       "tolerance": 0,
-       "explanation_en": "300 + 2,000 opportunity cost = $2,300.",
-       "explanation_fr": "300 + 2 000 de coût d'opportunité = 2 300 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "truefalse",
-       "question": "Depreciation is relevant because it is a real cost of using the asset.",
-       "question_fr": "L'amortissement est pertinent car c'est un vrai coût d'usage de l'actif.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "Depreciation is not a cash flow caused by the decision.",
-       "explanation_fr": "L'amortissement n'est pas un flux de trésorerie causé par la décision."
-      }
-     ]
+      "id": "p2-ch04-l4",
+      "title": "Data, information, BI and analytics",
+      "title_fr": "Données, information, BI et analytique",
+      "objective_fr": "Distinguer donnée et information, comprendre BI, analytique et fouille de données.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A spreadsheet lists 10,000 sales transactions. A report shows sales by region with the best-performing region highlighted. Which is 'information'?",
+          "question_fr": "Un tableur liste 10 000 ventes. Un rapport présente les ventes par région avec la meilleure région en évidence. Lequel est de l'« information » ?",
+          "options": [
+            "The 10,000 transactions",
+            "Neither",
+            "The regional report",
+            "Both"
+          ],
+          "options_fr": [
+            "Les 10 000 ventes",
+            "Aucun",
+            "Le rapport par région",
+            "Les deux"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Information is data processed to be meaningful for a decision.",
+          "explanation_fr": "L'information est une donnée traitée pour être utile à une décision."
+        },
+        {
+          "type": "concept",
+          "title": "Data, information, sources",
+          "title_fr": "Donnée, information, sources",
+          "body_md": "**Data** = raw facts. **Information** = data processed so it is meaningful and useful.\n\n**Internal sources**: ledgers, payroll, timesheets, inventory records.\n**External sources**: competitors, suppliers, government statistics, market reports.\n\nHigh-quality data brings collaboration, customer insight, risk management and governance; it costs licences, maintenance, training and integration.",
+          "body_fr_md": "Données = faits bruts. Information = données traitées, utiles. Sources internes : grands livres, paie, feuilles de temps, stocks. Sources externes : concurrents, fournisseurs, statistiques publiques, études de marché. Des données de qualité apportent collaboration, connaissance client, maîtrise des risques et gouvernance ; elles coûtent licences, maintenance, formation et intégration.",
+          "key_terms": [
+            {
+              "en": "Data",
+              "fr": "données"
+            },
+            {
+              "en": "Information",
+              "fr": "information"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Government statistics are a(n)...",
+          "question_fr": "Les statistiques publiques sont une source...",
+          "options": [
+            "external source",
+            "internal source",
+            "control",
+            "private ledger"
+          ],
+          "options_fr": [
+            "externe",
+            "interne",
+            "de contrôle",
+            "de grand livre privé"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Outside the organisation.",
+          "explanation_fr": "Extérieure à l'organisation."
+        },
+        {
+          "type": "concept",
+          "title": "Data quality and controls",
+          "title_fr": "Qualité des données et contrôles",
+          "body_md": "Poor data leads to poor decisions. Typical **controls**: access rights and passwords, encryption, back-ups, completeness and validity checks on input.\n\nThe cost of controls must be weighed against the risk of wrong or leaked data.",
+          "body_fr_md": "De mauvaises données entraînent de mauvaises décisions. Contrôles typiques : droits d'accès et mots de passe, chiffrement, sauvegardes, contrôles d'exhaustivité et de validité à la saisie. Le coût des contrôles se compare au risque de données fausses ou divulguées."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is a validity check on data entry?",
+          "question_fr": "Quel est un contrôle de validité à la saisie ?",
+          "options": [
+            "Rejecting a month value of 14",
+            "Password",
+            "Encryption",
+            "Back-up copy"
+          ],
+          "options_fr": [
+            "Rejeter un mois égal à 14",
+            "Mot de passe",
+            "Chiffrement",
+            "Copie de sauvegarde"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A validity check tests whether a value is acceptable.",
+          "explanation_fr": "Un contrôle de validité vérifie qu'une valeur est acceptable."
+        },
+        {
+          "type": "concept",
+          "title": "BI, analytics, data mining",
+          "title_fr": "BI, analytique, fouille de données",
+          "body_md": "**Business intelligence** = systems and culture that collect, clean and store data for reports and dashboards. Stack: source systems → ETL → **data warehouse** → BI layer → dashboards and scorecards.\n\n**Data analytics**: analysing large financial and non-financial data sets to find trends and predict.\n**Data mining**: finding hidden patterns and relationships.\n\nMany BI benefits are intangible, so hard to put in an NPV.",
+          "body_fr_md": "L'informatique décisionnelle (BI) rassemble systèmes et culture qui collectent, nettoient et stockent les données pour rapports et tableaux de bord. Chaîne : systèmes sources → ETL → entrepôt de données → couche BI → tableaux de bord. Analyse de données : trouver des tendances et prévoir. Fouille de données : trouver des motifs cachés. Beaucoup de bénéfices de la BI sont intangibles, donc difficiles à intégrer dans une VAN.",
+          "key_terms": [
+            {
+              "en": "Data warehouse",
+              "fr": "entrepôt de données"
+            },
+            {
+              "en": "Data mining",
+              "fr": "fouille de données"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Data mining is best described as...",
+          "question_fr": "La fouille de données se décrit au mieux comme...",
+          "options": [
+            "storing data safely",
+            "entering data",
+            "printing reports",
+            "finding hidden patterns and relationships"
+          ],
+          "options_fr": [
+            "stocker les données en sécurité",
+            "saisir les données",
+            "imprimer des rapports",
+            "trouver des motifs et relations cachés"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Mining digs for hidden patterns.",
+          "explanation_fr": "Elle cherche des motifs cachés."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Marlow Stores. A supplier offers a BI system costing $200,000. It would let you spot which loyalty-card customers are likely to leave, and cut reporting time.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Marlow Stores. Un fournisseur propose un système BI à 200 000 $. Il permettrait de repérer les clients de la carte de fidélité susceptibles de partir et de réduire le temps de reporting.",
+          "qtype": "mcq",
+          "question": "Why might the NPV of this investment be hard to compute?",
+          "question_fr": "Pourquoi la VAN de cet investissement peut-elle être difficile à calculer ?",
+          "options": [
+            "BI has no cost",
+            "Interest rates are unknown",
+            "Cash flows are certain",
+            "Benefits such as better customer insight are intangible"
+          ],
+          "options_fr": [
+            "La BI n'a pas de coût",
+            "Les taux sont inconnus",
+            "Les flux sont certains",
+            "Les bénéfices (meilleure connaissance client) sont intangibles"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Intangible benefits are hard to quantify in cash terms.",
+          "explanation_fr": "Les bénéfices intangibles sont difficiles à chiffrer en flux."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Data = raw facts; information = processed data useful for decisions.",
+            "Quality data costs money but supports better decisions; use access, back-up and validity controls.",
+            "BI: sources → ETL → data warehouse → dashboards.",
+            "Analytics predicts; data mining finds hidden patterns."
+          ],
+          "bullets_fr": [
+            "Données = faits bruts ; information = données traitées utiles.",
+            "Des données de qualité coûtent mais améliorent les décisions ; contrôles d'accès, sauvegarde, validité.",
+            "BI : sources → ETL → entrepôt → tableaux de bord.",
+            "L'analytique prédit ; la fouille trouve des motifs cachés."
+          ],
+          "trap_fr": "Piège : les bénéfices de la BI sont souvent intangibles."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "The data warehouse in a BI stack is...",
+              "question_fr": "L'entrepôt de données d'une chaîne BI est...",
+              "options": [
+                "a cost driver",
+                "a printer",
+                "where cleaned data is stored for analysis",
+                "a source ledger"
+              ],
+              "options_fr": [
+                "un inducteur",
+                "une imprimante",
+                "l'endroit où les données nettoyées sont stockées",
+                "un grand livre source"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Warehouse = central store after ETL.",
+              "explanation_fr": "L'entrepôt est le stockage central après ETL."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which are internal sources of information? (select all that apply)",
+              "question_fr": "Lesquelles sont des sources internes ? (plusieurs réponses)",
+              "options": [
+                "Competitor price lists",
+                "Timesheets",
+                "Government statistics",
+                "Payroll records"
+              ],
+              "options_fr": [
+                "Tarifs concurrents",
+                "Feuilles de temps",
+                "Statistiques publiques",
+                "Fichiers de paie"
+              ],
+              "answer": [
+                1,
+                3
+              ],
+              "explanation_en": "The other two come from outside.",
+              "explanation_fr": "Les deux autres viennent de l'extérieur."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Data and information mean the same thing.",
+              "question_fr": "Donnée et information signifient la même chose.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Information is processed data that is meaningful.",
+              "explanation_fr": "L'information est une donnée traitée et utile."
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "p2-ch04-l2",
-   "title": "Relevant cost of materials and labour",
-   "title_fr": "Coût pertinent des matières et de la main-d'œuvre",
-   "objective_fr": "Évaluer matières et main-d'œuvre d'un travail ponctuel.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A job needs material you already hold in inventory. You bought it at $9 a kilo; today it would cost $11 to replace; it is used regularly. Which price is relevant?",
-     "question_fr": "Un travail nécessite une matière déjà en stock. Achetée 9 $ le kilo ; elle coûterait 11 $ à remplacer aujourd'hui ; elle est utilisée régulièrement. Quel prix est pertinent ?",
-     "options": [
-      "$9, the historical cost",
-      "$11, the replacement cost",
-      "$2, the difference",
-      "Zero"
-     ],
-     "options_fr": [
-      "9 $, le coût historique",
-      "11 $, le coût de remplacement",
-      "2 $, l'écart",
-      "Zéro"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "If the material is used regularly, using it means buying more: replacement cost.",
-     "explanation_fr": "Si la matière sert régulièrement, l'utiliser oblige à en racheter : coût de remplacement."
-    },
-    {
-     "type": "concept",
-     "title": "Materials: three cases",
-     "title_fr": "Matières : trois cas",
-     "body_md": "- **Regularly used**: replacement cost (you will buy more).\n- **Not used again**: the **higher** of resale value and the saving from an alternative use.\n- **Disposal cost avoided** if used: a **negative** relevant cost (a benefit).\n\nIf some is in stock and some must be bought, split the quantity.",
-     "body_fr_md": "Matière utilisée régulièrement : coût de remplacement. Matière qui ne servira plus : le plus élevé entre valeur de revente et économie d'un autre usage. Coût d'élimination évité si on l'utilise : coût pertinent négatif (un gain). Si une partie est en stock et le reste à acheter, on scinde la quantité.",
-     "key_terms": [
-      {
-       "en": "Replacement cost",
-       "fr": "coût de remplacement"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "numeric",
-     "question": "200 kg of an obsolete chemical in stock (cost $4/kg, scrap value $1/kg, replacement $6/kg, no other use). It is needed for a job. Relevant cost of using it?",
-     "question_fr": "200 kg d'un produit chimique obsolète en stock (coût 4 $/kg, valeur de rebut 1 $/kg, remplacement 6 $/kg, aucun autre usage). Il sert à un travail. Coût pertinent ?",
-     "answer": [
-      200
-     ],
-     "tolerance": 0,
-     "explanation_en": "No other use: higher of scrap value and alternative use. 200 x $1 = $200.",
-     "explanation_fr": "Aucun autre usage : valeur de rebut. 200 x 1 $ = 200 $.",
-     "unit": "$"
-    },
-    {
-     "type": "concept",
-     "title": "Labour",
-     "title_fr": "La main-d'œuvre",
-     "body_md": "- **Spare capacity**, paid anyway: **zero**.\n- **Overtime or new hire**: the extra cash paid.\n- **Scarce labour moved from other work**: wage **plus** the contribution lost.\n\nThe contribution quoted in the question is usually **after** labour cost, so add it to the wage.",
-     "body_fr_md": "Capacité inutilisée payée de toute façon : zéro. Heures supplémentaires ou embauche : le supplément payé. Main-d'œuvre rare détournée d'un autre travail : salaire plus contribution perdue. La contribution donnée est en général après coût de main-d'œuvre : on l'ajoute au salaire."
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Idle workers are paid $15 an hour whether or not they work. Using them for 40 hours on a new job has a relevant labour cost of...",
-     "question_fr": "Des ouvriers inactifs sont payés 15 $ par heure qu'ils travaillent ou non. Les utiliser 40 h sur un nouveau travail a un coût pertinent de...",
-     "options": [
-      "$600",
-      "$0",
-      "$300",
-      "$15"
-     ],
-     "options_fr": [
-      "600 $",
-      "0 $",
-      "300 $",
-      "15 $"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "No extra cash flow arises.",
-     "explanation_fr": "Aucun flux supplémentaire."
-    },
-    {
-     "type": "worked",
-     "title": "Relevant cost of a job",
-     "title_fr": "Coût pertinent d'un travail",
-     "context_md": "A job needs 500 kg of material M and 80 labour hours. Stock: 300 kg of M, bought at $4, scrap value $1.20, no other use; replacement price $5. Labour is fully used on product Q: contribution $8/hour after labour at $14/hour.",
-     "context_fr_md": "Un travail demande 500 kg de matière M et 80 h de main-d'œuvre. Stock : 300 kg de M, achetés 4 $, valeur de rebut 1,20 $, pas d'autre usage ; prix de remplacement 5 $. La main-d'œuvre est saturée sur le produit Q : contribution 8 $/h après main-d'œuvre à 14 $/h.",
-     "rows": [
-      {
-       "label": "Stock material",
-       "label_fr": "Matière en stock",
-       "formula": "300 x 1.20",
-       "value": 360,
-       "unit": "$",
-       "explain_fr": "Pas d'autre usage : valeur de rebut.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Material to buy",
-       "label_fr": "Matière à acheter",
-       "formula": "200 x 5",
-       "value": 1000,
-       "unit": "$",
-       "explain_fr": "Les 200 kg manquants au prix de remplacement.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Labour",
-       "label_fr": "Main-d'œuvre",
-       "formula": "80 x (14 + 8)",
-       "value": 1760,
-       "unit": "$",
-       "explain_fr": "Salaire + contribution perdue.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Total relevant cost",
-       "label_fr": "Coût pertinent total",
-       "formula": "360 + 1,000 + 1,760",
-       "value": 3120,
-       "unit": "$",
-       "explain_fr": "Le prix historique de 4 $ est ignoré.",
-       "blank": false,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: a second job",
-     "title_fr": "À vous : un second travail",
-     "context_md": "A job needs 200 kg of material N (regular use, replacement $7/kg; 150 kg in stock at historical cost $6). Labour: 40 hours from idle workers (paid anyway) plus 20 hours of overtime at $24 an hour.",
-     "context_fr_md": "Un travail demande 200 kg de matière N (usage régulier, remplacement 7 $/kg ; 150 kg en stock, coût historique 6 $). Main-d'œuvre : 40 h d'ouvriers inactifs (payés de toute façon) plus 20 h supplémentaires à 24 $/h.",
-     "rows": [
-      {
-       "label": "Material N",
-       "label_fr": "Matière N",
-       "formula": "200 x 7",
-       "value": 1400,
-       "unit": "$",
-       "explain_fr": "Usage régulier : tout au prix de remplacement.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Idle labour",
-       "label_fr": "Main-d'œuvre inactive",
-       "formula": "40 x 0",
-       "value": 0,
-       "unit": "$",
-       "explain_fr": "Déjà payée.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Overtime",
-       "label_fr": "Heures supplémentaires",
-       "formula": "20 x 24",
-       "value": 480,
-       "unit": "$",
-       "explain_fr": "Supplément monétaire.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Total relevant cost",
-       "label_fr": "Coût pertinent total",
-       "formula": "1,400 + 0 + 480",
-       "value": 1880,
-       "unit": "$",
-       "explain_fr": "Somme.",
-       "blank": true,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Quillon Chemicals. 100 kg of solvent in stock has no other use, and disposing of it would cost $1.50 per kg. A new batch would use all 100 kg.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Quillon Chemicals. 100 kg de solvant en stock n'ont aucun autre usage ; leur élimination coûterait 1,50 $ par kg. Un nouveau lot les utiliserait tous.",
-     "qtype": "numeric",
-     "question": "What is the relevant cost of using the solvent? (give a negative value for a benefit)",
-     "question_fr": "Quel est le coût pertinent d'utiliser le solvant ? (valeur négative pour un gain)",
-     "answer": [
-      -150
-     ],
-     "tolerance": 0,
-     "explanation_en": "Using it avoids a $150 disposal cost: relevant cost = -$150.",
-     "explanation_fr": "L'utiliser évite 150 $ d'élimination : coût pertinent = -150 $.",
-     "unit": "$"
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Material used regularly: replacement cost.",
-      "Material with no other use: higher of resale and alternative-use value; avoided disposal is a benefit.",
-      "Labour: idle = 0; overtime = extra pay; scarce = wage + contribution lost.",
-      "Ignore historical cost."
-     ],
-     "bullets_fr": [
-      "Matière d'usage régulier : coût de remplacement.",
-      "Sans autre usage : max(revente, usage alternatif) ; l'élimination évitée est un gain.",
-      "Main-d'œuvre : inactive = 0 ; heures sup. = supplément ; rare = salaire + contribution perdue.",
-      "Ignorer le coût historique."
-     ],
-     "trap_fr": "Piège : ne pas oublier le salaire quand la main-d'œuvre est rare."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "A job needs 50 kg of material in regular use. Replacement price $12/kg, historical cost $9/kg. Relevant cost?",
-       "question_fr": "Un travail utilise 50 kg d'une matière d'usage régulier. Remplacement 12 $/kg, historique 9 $/kg. Coût pertinent ?",
-       "answer": [
-        600
-       ],
-       "tolerance": 0,
-       "explanation_en": "50 x $12 = $600.",
-       "explanation_fr": "50 x 12 $ = 600 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "numeric",
-       "question": "Scarce labour: 10 hours at wage $20/hour; contribution lost $12/hour (after wage). Relevant labour cost?",
-       "question_fr": "Main-d'œuvre rare : 10 h à 20 $/h ; contribution perdue 12 $/h (après salaire). Coût pertinent ?",
-       "answer": [
-        320
-       ],
-       "tolerance": 0,
-       "explanation_en": "10 x (20 + 12) = $320.",
-       "explanation_fr": "10 x (20 + 12) = 320 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "truefalse",
-       "question": "Using historical cost for inventory that is regularly replaced is correct.",
-       "question_fr": "Utiliser le coût historique pour un stock régulièrement renouvelé est correct.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "Historical cost is sunk; use replacement cost.",
-       "explanation_fr": "Le coût historique est irrécupérable ; on utilise le coût de remplacement."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p2-ch04-l3",
-   "title": "Avoidable costs and closure decisions",
-   "title_fr": "Coûts évitables et décisions de fermeture",
-   "objective_fr": "Décider de fermer ou non un segment en se fondant sur les coûts évitables.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A division shows a loss after head-office costs are apportioned. If it closes, those head-office costs will remain. What should we compare to decide?",
-     "question_fr": "Une division est déficitaire après répartition des frais du siège. Si elle ferme, ces frais subsisteront. Que faut-il comparer ?",
-     "options": [
-      "Full-cost loss only",
-      "Contribution lost against avoidable fixed costs saved",
-      "Sales revenue against total assets",
-      "Apportioned costs only"
-     ],
-     "options_fr": [
-      "La perte en coût complet seulement",
-      "La contribution perdue et les frais fixes évitables économisés",
-      "Le CA et le total des actifs",
-      "Les frais répartis seulement"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Only costs that disappear with the division matter.",
-     "explanation_fr": "Seuls les coûts qui disparaissent avec la division comptent."
-    },
-    {
-     "type": "concept",
-     "title": "The closure rule",
-     "title_fr": "La règle de fermeture",
-     "body_md": "**Change in profit if we close = - contribution lost + avoidable fixed costs saved.**\n\nIf the result is negative, keep the segment. Unavoidable and apportioned costs stay either way and must be ignored.\n\nTip: a segment that shows an accounting loss may still contribute to covering common costs.",
-     "body_fr_md": "Variation de profit si on ferme = - contribution perdue + frais fixes évitables économisés. Si le résultat est négatif, on garde le segment. Les coûts inévitables et les frais répartis restent dans les deux cas : on les ignore. Un segment déficitaire en comptabilité peut encore contribuer à couvrir des coûts communs.",
-     "key_terms": [
-      {
-       "en": "Avoidable fixed costs",
-       "fr": "frais fixes évitables"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Which cost is ignored in a closure decision?",
-     "question_fr": "Quel coût ignore-t-on dans une décision de fermeture ?",
-     "options": [
-      "A manager's salary that disappears if closed",
-      "Head office rent apportioned and unchanged",
-      "Lost contribution",
-      "Redundancy pay"
-     ],
-     "options_fr": [
-      "Salaire d'un manager qui disparaît à la fermeture",
-      "Loyer du siège réparti et inchangé",
-      "Contribution perdue",
-      "Indemnités de licenciement"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "The rent stays whatever happens.",
-     "explanation_fr": "Le loyer reste quoi qu'il arrive."
-    },
-    {
-     "type": "worked",
-     "title": "Close or keep?",
-     "title_fr": "Fermer ou garder ?",
-     "context_md": "Segment S: contribution $90,000; avoidable specific fixed costs $60,000; apportioned head-office costs $50,000 (would remain).",
-     "context_fr_md": "Segment S : contribution 90 000 $ ; frais fixes spécifiques évitables 60 000 $ ; frais de siège répartis 50 000 $ (subsisteraient).",
-     "rows": [
-      {
-       "label": "Contribution lost",
-       "label_fr": "Contribution perdue",
-       "formula": "-90,000",
-       "value": -90000,
-       "unit": "$",
-       "explain_fr": "Fermer fait perdre la contribution.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Avoidable fixed costs saved",
-       "label_fr": "Frais évitables économisés",
-       "formula": "+60,000",
-       "value": 60000,
-       "unit": "$",
-       "explain_fr": "Seuls les frais spécifiques disparaissent.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Change in profit",
-       "label_fr": "Variation de profit",
-       "formula": "-90,000 + 60,000",
-       "value": -30000,
-       "unit": "$",
-       "explain_fr": "Négatif : garder S.",
-       "blank": false,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: segment T",
-     "title_fr": "À vous : segment T",
-     "context_md": "Segment T: contribution $40,000; avoidable specific fixed costs $55,000; apportioned head-office costs $20,000 (would remain).",
-     "context_fr_md": "Segment T : contribution 40 000 $ ; frais fixes évitables 55 000 $ ; frais de siège répartis 20 000 $ (subsisteraient).",
-     "rows": [
-      {
-       "label": "Contribution lost",
-       "label_fr": "Contribution perdue",
-       "formula": "-40,000",
-       "value": -40000,
-       "unit": "$",
-       "explain_fr": "Perte de la contribution.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Avoidable fixed costs saved",
-       "label_fr": "Frais évitables économisés",
-       "formula": "+55,000",
-       "value": 55000,
-       "unit": "$",
-       "explain_fr": "Économie.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Change in profit",
-       "label_fr": "Variation de profit",
-       "formula": "-40,000 + 55,000",
-       "value": 15000,
-       "unit": "$",
-       "explain_fr": "Positif : fermer améliore le profit.",
-       "blank": true,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "concept",
-     "title": "Numbers vs judgement",
-     "title_fr": "Chiffres et jugement",
-     "body_md": "After the calculation, think about **qualitative factors**: effect on staff morale and reputation, other products sold to the same customers, legal duties on redundancy, strategic fit.\n\nA closure that adds $15,000 of profit may still be wrong if it damages a key customer relationship.",
-     "body_fr_md": "Après le calcul, pensez aux facteurs qualitatifs : moral et réputation, autres produits vendus aux mêmes clients, obligations légales de licenciement, cohérence stratégique. Une fermeture qui rapporte 15 000 $ peut rester une erreur si elle abîme une relation clé."
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Bayview Retail. The garden section loses $20,000 on a full-cost basis. Its contribution is $35,000; $18,000 of fixed costs are specific to it and avoidable, and $37,000 are apportioned store costs that will remain.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Bayview Retail. Le rayon jardin perd 20 000 $ en coût complet. Sa contribution est de 35 000 $ ; 18 000 $ de frais fixes lui sont propres et évitables, et 37 000 $ sont des frais de magasin répartis qui resteraient.",
-     "qtype": "numeric",
-     "question": "What is the change in company profit if the section closes?",
-     "question_fr": "Quelle est la variation du profit de l'entreprise si le rayon ferme ?",
-     "answer": [
-      -17000
-     ],
-     "tolerance": 0,
-     "explanation_en": "-35,000 + 18,000 = -$17,000. Keep the section.",
-     "explanation_fr": "-35 000 + 18 000 = -17 000 $. Garder le rayon.",
-     "unit": "$"
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Closure: - contribution lost + avoidable fixed costs saved.",
-      "Ignore apportioned costs that remain.",
-      "Negative result: keep the segment.",
-      "Then weigh qualitative factors."
-     ],
-     "bullets_fr": [
-      "Fermeture : - contribution perdue + frais évitables économisés.",
-      "Ignorer les frais répartis qui restent.",
-      "Résultat négatif : garder le segment.",
-      "Puis peser les facteurs qualitatifs."
-     ],
-     "trap_fr": "Piège : fermer un segment « déficitaire » à cause de frais de siège inévitables."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "Contribution $50,000; avoidable fixed costs $65,000. Change in profit if closed?",
-       "question_fr": "Contribution 50 000 $ ; frais évitables 65 000 $. Variation du profit si fermeture ?",
-       "answer": [
-        15000
-       ],
-       "tolerance": 0,
-       "explanation_en": "-50,000 + 65,000 = +$15,000.",
-       "explanation_fr": "-50 000 + 65 000 = +15 000 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "mcq",
-       "question": "A differential cost is...",
-       "question_fr": "Un coût différentiel est...",
-       "options": [
-        "the difference in total cost between two options",
-        "a sunk cost",
-        "an apportioned cost",
-        "a notional cost"
-       ],
-       "options_fr": [
-        "l'écart de coût total entre deux options",
-        "un coût irrécupérable",
-        "un coût réparti",
-        "un coût notionnel"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "Compare totals under each option.",
-       "explanation_fr": "On compare les totaux selon chaque option."
-      },
-      {
-       "qtype": "multi",
-       "question": "Which are qualitative factors in a closure decision? (select all that apply)",
-       "question_fr": "Lesquels sont des facteurs qualitatifs ? (plusieurs réponses)",
-       "options": [
-        "Staff morale",
-        "Contribution lost",
-        "Company reputation",
-        "Avoidable fixed costs"
-       ],
-       "options_fr": [
-        "Moral du personnel",
-        "Contribution perdue",
-        "Réputation de l'entreprise",
-        "Frais fixes évitables"
-       ],
-       "answer": [
-        0,
-        2
-       ],
-       "explanation_en": "The other two are quantified.",
-       "explanation_fr": "Les deux autres sont chiffrés."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p2-ch04-l4",
-   "title": "Data, information, BI and analytics",
-   "title_fr": "Données, information, BI et analytique",
-   "objective_fr": "Distinguer donnée et information, comprendre BI, analytique et fouille de données.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A spreadsheet lists 10,000 sales transactions. A report shows sales by region with the best-performing region highlighted. Which is 'information'?",
-     "question_fr": "Un tableur liste 10 000 ventes. Un rapport présente les ventes par région avec la meilleure région en évidence. Lequel est de l'« information » ?",
-     "options": [
-      "The 10,000 transactions",
-      "The regional report",
-      "Both",
-      "Neither"
-     ],
-     "options_fr": [
-      "Les 10 000 ventes",
-      "Le rapport par région",
-      "Les deux",
-      "Aucun"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Information is data processed to be meaningful for a decision.",
-     "explanation_fr": "L'information est une donnée traitée pour être utile à une décision."
-    },
-    {
-     "type": "concept",
-     "title": "Data, information, sources",
-     "title_fr": "Donnée, information, sources",
-     "body_md": "**Data** = raw facts. **Information** = data processed so it is meaningful and useful.\n\n**Internal sources**: ledgers, payroll, timesheets, inventory records.\n**External sources**: competitors, suppliers, government statistics, market reports.\n\nHigh-quality data brings collaboration, customer insight, risk management and governance; it costs licences, maintenance, training and integration.",
-     "body_fr_md": "Données = faits bruts. Information = données traitées, utiles. Sources internes : grands livres, paie, feuilles de temps, stocks. Sources externes : concurrents, fournisseurs, statistiques publiques, études de marché. Des données de qualité apportent collaboration, connaissance client, maîtrise des risques et gouvernance ; elles coûtent licences, maintenance, formation et intégration.",
-     "key_terms": [
-      {
-       "en": "Data",
-       "fr": "données"
-      },
-      {
-       "en": "Information",
-       "fr": "information"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Government statistics are a(n)...",
-     "question_fr": "Les statistiques publiques sont une source...",
-     "options": [
-      "internal source",
-      "external source",
-      "private ledger",
-      "control"
-     ],
-     "options_fr": [
-      "interne",
-      "externe",
-      "de grand livre privé",
-      "de contrôle"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Outside the organisation.",
-     "explanation_fr": "Extérieure à l'organisation."
-    },
-    {
-     "type": "concept",
-     "title": "Data quality and controls",
-     "title_fr": "Qualité des données et contrôles",
-     "body_md": "Poor data leads to poor decisions. Typical **controls**: access rights and passwords, encryption, back-ups, completeness and validity checks on input.\n\nThe cost of controls must be weighed against the risk of wrong or leaked data.",
-     "body_fr_md": "De mauvaises données entraînent de mauvaises décisions. Contrôles typiques : droits d'accès et mots de passe, chiffrement, sauvegardes, contrôles d'exhaustivité et de validité à la saisie. Le coût des contrôles se compare au risque de données fausses ou divulguées."
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Which is a validity check on data entry?",
-     "question_fr": "Quel est un contrôle de validité à la saisie ?",
-     "options": [
-      "Back-up copy",
-      "Rejecting a month value of 14",
-      "Password",
-      "Encryption"
-     ],
-     "options_fr": [
-      "Copie de sauvegarde",
-      "Rejeter un mois égal à 14",
-      "Mot de passe",
-      "Chiffrement"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "A validity check tests whether a value is acceptable.",
-     "explanation_fr": "Un contrôle de validité vérifie qu'une valeur est acceptable."
-    },
-    {
-     "type": "concept",
-     "title": "BI, analytics, data mining",
-     "title_fr": "BI, analytique, fouille de données",
-     "body_md": "**Business intelligence** = systems and culture that collect, clean and store data for reports and dashboards. Stack: source systems → ETL → **data warehouse** → BI layer → dashboards and scorecards.\n\n**Data analytics**: analysing large financial and non-financial data sets to find trends and predict.\n**Data mining**: finding hidden patterns and relationships.\n\nMany BI benefits are intangible, so hard to put in an NPV.",
-     "body_fr_md": "L'informatique décisionnelle (BI) rassemble systèmes et culture qui collectent, nettoient et stockent les données pour rapports et tableaux de bord. Chaîne : systèmes sources → ETL → entrepôt de données → couche BI → tableaux de bord. Analyse de données : trouver des tendances et prévoir. Fouille de données : trouver des motifs cachés. Beaucoup de bénéfices de la BI sont intangibles, donc difficiles à intégrer dans une VAN.",
-     "key_terms": [
-      {
-       "en": "Data warehouse",
-       "fr": "entrepôt de données"
-      },
-      {
-       "en": "Data mining",
-       "fr": "fouille de données"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Data mining is best described as...",
-     "question_fr": "La fouille de données se décrit au mieux comme...",
-     "options": [
-      "storing data safely",
-      "finding hidden patterns and relationships",
-      "entering data",
-      "printing reports"
-     ],
-     "options_fr": [
-      "stocker les données en sécurité",
-      "trouver des motifs et relations cachés",
-      "saisir les données",
-      "imprimer des rapports"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Mining digs for hidden patterns.",
-     "explanation_fr": "Elle cherche des motifs cachés."
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Marlow Stores. A supplier offers a BI system costing $200,000. It would let you spot which loyalty-card customers are likely to leave, and cut reporting time.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Marlow Stores. Un fournisseur propose un système BI à 200 000 $. Il permettrait de repérer les clients de la carte de fidélité susceptibles de partir et de réduire le temps de reporting.",
-     "qtype": "mcq",
-     "question": "Why might the NPV of this investment be hard to compute?",
-     "question_fr": "Pourquoi la VAN de cet investissement peut-elle être difficile à calculer ?",
-     "options": [
-      "Benefits such as better customer insight are intangible",
-      "BI has no cost",
-      "Cash flows are certain",
-      "Interest rates are unknown"
-     ],
-     "options_fr": [
-      "Les bénéfices (meilleure connaissance client) sont intangibles",
-      "La BI n'a pas de coût",
-      "Les flux sont certains",
-      "Les taux sont inconnus"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation_en": "Intangible benefits are hard to quantify in cash terms.",
-     "explanation_fr": "Les bénéfices intangibles sont difficiles à chiffrer en flux."
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Data = raw facts; information = processed data useful for decisions.",
-      "Quality data costs money but supports better decisions; use access, back-up and validity controls.",
-      "BI: sources → ETL → data warehouse → dashboards.",
-      "Analytics predicts; data mining finds hidden patterns."
-     ],
-     "bullets_fr": [
-      "Données = faits bruts ; information = données traitées utiles.",
-      "Des données de qualité coûtent mais améliorent les décisions ; contrôles d'accès, sauvegarde, validité.",
-      "BI : sources → ETL → entrepôt → tableaux de bord.",
-      "L'analytique prédit ; la fouille trouve des motifs cachés."
-     ],
-     "trap_fr": "Piège : les bénéfices de la BI sont souvent intangibles."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "mcq",
-       "question": "The data warehouse in a BI stack is...",
-       "question_fr": "L'entrepôt de données d'une chaîne BI est...",
-       "options": [
-        "where cleaned data is stored for analysis",
-        "a printer",
-        "a source ledger",
-        "a cost driver"
-       ],
-       "options_fr": [
-        "l'endroit où les données nettoyées sont stockées",
-        "une imprimante",
-        "un grand livre source",
-        "un inducteur"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "Warehouse = central store after ETL.",
-       "explanation_fr": "L'entrepôt est le stockage central après ETL."
-      },
-      {
-       "qtype": "multi",
-       "question": "Which are internal sources of information? (select all that apply)",
-       "question_fr": "Lesquelles sont des sources internes ? (plusieurs réponses)",
-       "options": [
-        "Payroll records",
-        "Competitor price lists",
-        "Timesheets",
-        "Government statistics"
-       ],
-       "options_fr": [
-        "Fichiers de paie",
-        "Tarifs concurrents",
-        "Feuilles de temps",
-        "Statistiques publiques"
-       ],
-       "answer": [
-        0,
-        2
-       ],
-       "explanation_en": "The other two come from outside.",
-       "explanation_fr": "Les deux autres viennent de l'extérieur."
-      },
-      {
-       "qtype": "truefalse",
-       "question": "Data and information mean the same thing.",
-       "question_fr": "Donnée et information signifient la même chose.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "Information is processed data that is meaningful.",
-       "explanation_fr": "L'information est une donnée traitée et utile."
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

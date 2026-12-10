@@ -12,7 +12,7 @@
  *     "model_answer_md": "..." (model_answer, model, answer), "model_answer_fr_md"? } ]
  * Le fichier peut aussi être { "tasks": [...] }.
  */
-import { currentUser } from '../../state/store'
+import { loadMcsDraft, saveMcsDraft, type McsDraft } from '../../state/store'
 
 export interface McsPoint {
   text: string
@@ -110,34 +110,20 @@ export function parseTasks(data: unknown): McsTask[] {
 
 export const MCS_TASKS: McsTask[] = Object.values(mods).flatMap(parseTasks)
 
-// ---------- brouillon et auto-évaluation (local uniquement) ----------
+// ---------- brouillon et auto-évaluation (compte : table mcs_drafts, via le store) ----------
 
-export interface McsAttempt {
-  draft: string
-  startedAt: number | null
-  submittedAt: number | null
-  checked: number[]
-}
+export type McsAttempt = McsDraft
 
-const key = (id: string) => `cima:v1:${currentUser()}:mcs:${id}`
 const EMPTY: McsAttempt = { draft: '', startedAt: null, submittedAt: null, checked: [] }
 
 export function loadAttempt(id: string): McsAttempt {
-  try {
-    const raw = localStorage.getItem(key(id))
-    return raw ? { ...EMPTY, ...(JSON.parse(raw) as Partial<McsAttempt>) } : { ...EMPTY }
-  } catch {
-    return { ...EMPTY }
-  }
+  const d = loadMcsDraft(id)
+  return d ? { ...EMPTY, ...d } : { ...EMPTY }
 }
 
+/** Sauvegarde locale immédiate, envoi au compte groupé. `null` = recommencer l'exercice. */
 export function saveAttempt(id: string, a: McsAttempt | null): void {
-  try {
-    if (a) localStorage.setItem(key(id), JSON.stringify(a))
-    else localStorage.removeItem(key(id))
-  } catch {
-    /* stockage indisponible */
-  }
+  saveMcsDraft(id, a)
 }
 
 /** Score auto-évalué : somme des points cochés. */

@@ -1,0 +1,709 @@
+{
+  "subject": "MCS",
+  "chapter": 2,
+  "section": "A",
+  "title": "Analysing the pre-seen material",
+  "title_fr": "Analyser le pre-seen",
+  "lessons": [
+    {
+      "id": "mcs-ch02-l1",
+      "title": "Read the pre-seen in layers",
+      "title_fr": "Lire le pre-seen par couches",
+      "objective_fr": "Appliquer la lecture en 4 passes et construire une fiche d'une page.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "You receive a 30-page pre-seen. What is the most effective first step?",
+          "question_fr": "Vous recevez un pre-seen de 30 pages. Quelle première étape est la plus efficace ?",
+          "options": [
+            "Calculate every ratio immediately",
+            "Memorise page 1 word for word",
+            "Wait for the exam to read it",
+            "Skim it all quickly to grasp the story"
+          ],
+          "options_fr": [
+            "Calculer tout de suite tous les ratios",
+            "Mémoriser la page 1 mot pour mot",
+            "Attendre l'examen pour le lire",
+            "Le parcourir rapidement pour saisir l'histoire"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Skim first for the story, then go deeper in layers.",
+          "explanation_fr": "On survole d'abord pour l'histoire, puis on approfondit par couches."
+        },
+        {
+          "type": "concept",
+          "title": "Four passes",
+          "title_fr": "Quatre passes",
+          "body_md": "1. **Skim** for the story: who, what, where.\n2. **Read** for facts and numbers.\n3. **Annotate** issues: risks, gaps, odd figures, conflicts of interest.\n4. **Summarise** in your own words on one page.\n\nThe one-page **fact sheet** holds: business model, products, markets, competitors, key ratios, strategy, risks, people.\n\nRe-reading without annotating wastes time.",
+          "body_fr_md": "1. **Survoler** l'histoire. 2. **Lire** faits et chiffres. 3. **Annoter** problèmes, risques, trous, conflits d'intérêts. 4. **Résumer** en une page avec vos mots. La **fiche d'une page** : modèle d'affaires, produits, marchés, concurrents, ratios clés, stratégie, risques, personnes. Relire sans annoter fait perdre du temps.",
+          "key_terms": [
+            {
+              "en": "fact sheet",
+              "fr": "fiche de synthèse"
+            },
+            {
+              "en": "annotate",
+              "fr": "annoter"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is the best use of your third reading pass?",
+          "question_fr": "Quel est le meilleur usage de la troisième lecture ?",
+          "options": [
+            "Skip the finance sections",
+            "Copy paragraphs into your notes",
+            "Annotate risks, inconsistencies and ethics flags",
+            "Count the words"
+          ],
+          "options_fr": [
+            "Sauter les sections financières",
+            "Copier des paragraphes dans vos notes",
+            "Annoter risques, incohérences et signaux éthiques",
+            "Compter les mots"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Pass 3 is for issues and flags.",
+          "explanation_fr": "La passe 3 sert aux problèmes et signaux."
+        },
+        {
+          "type": "concept",
+          "title": "Facts that tell a story",
+          "title_fr": "Des faits qui racontent",
+          "body_md": "A good fact sheet is not a copy. It links facts to likely questions.\n\n- Revenue up but margin down: cost control issue (P2, F2).\n- A new plant being planned: investment appraisal (E2, P2).\n- A director with a personal link to a supplier: ethics flag.\n\nWrite the **so what** next to each fact.",
+          "body_fr_md": "Une bonne fiche n'est pas une copie : elle relie les faits aux questions probables. CA en hausse mais marge en baisse : maîtrise des coûts (P2, F2). Projet d'usine : appréciation d'investissement (E2, P2). Un dirigeant lié à un fournisseur : alerte éthique. Notez le **so what** à côté de chaque fait."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which fact-sheet line is most useful?",
+          "question_fr": "Quelle ligne de fiche est la plus utile ?",
+          "options": [
+            "\"Page 12 has a graph\"",
+            "\"Margins are important\"",
+            "\"Batteries is a division of KD\"",
+            "\"Batteries margin 14% -> 11%: cost pressure, possible pricing or sourcing task\""
+          ],
+          "options_fr": [
+            "« La page 12 contient un graphique »",
+            "« Les marges sont importantes »",
+            "« Batteries est une division de KD »",
+            "« Marge Batteries 14 % -> 11 % : pression sur les coûts, tâche possible sur prix ou achats »"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "It states the fact, the trend and the likely task.",
+          "explanation_fr": "Elle donne le fait, la tendance et la tâche probable."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). Your colleague has drafted a fact sheet.\n\nVersion 1: eight pages copied from the pre-seen with highlights.\nVersion 2: one page, with ratios, risks, people, and three predicted unseen events (e.g. a supplier dispute, a cost overrun, a bid request).\n\nWhich helps most on exam day?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Un collègue a préparé une fiche.\n\nVersion 1 : huit pages copiées du pre-seen avec surlignage.\nVersion 2 : une page, avec ratios, risques, personnes et trois événements inédits prévus (litige fournisseur, dépassement de coût, appel d'offres).\n\nLaquelle aide le plus le jour J ?",
+          "qtype": "mcq",
+          "question": "Which fact sheet is better?",
+          "question_fr": "Quelle fiche est meilleure ?",
+          "options": [
+            "Neither: do not prepare",
+            "Version 1: it is complete",
+            "Both equal",
+            "Version 2: short, synthesised and forward-looking"
+          ],
+          "options_fr": [
+            "Aucune : ne pas préparer",
+            "Version 1 : elle est complète",
+            "Les deux se valent",
+            "Version 2 : courte, synthétique et tournée vers l'avenir"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A fact sheet is for fast retrieval, not storage. The pre-seen is available on screen in the exam anyway.",
+          "explanation_fr": "La fiche sert à retrouver vite, pas à stocker. Le pre-seen est de toute façon à l'écran pendant l'examen."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). In your notes you listed: 'Operations Director Priya Nair owns the Dunmore plant. Plant utilisation 68%.'\n\nHow should you extend this line to make it exam-useful?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Dans vos notes : « La directrice des opérations Priya Nair dirige l'usine de Dunmore. Taux d'utilisation 68 %. »\n\nComment compléter cette ligne pour qu'elle serve à l'examen ?",
+          "qtype": "mcq",
+          "question": "Best extension?",
+          "question_fr": "Meilleure extension ?",
+          "options": [
+            "Add a definition of capacity",
+            "Nothing",
+            "Add Priya's date of birth",
+            "Add the trend, the driver and the likely tasks: 'down from 75%; fixed costs spread thinly; possible cost, make-or-buy or capacity-investment task'"
+          ],
+          "options_fr": [
+            "Ajouter une définition de la capacité",
+            "Rien",
+            "Ajouter la date de naissance de Priya",
+            "Ajouter tendance, cause et tâches probables : « en baisse depuis 75 % ; coûts fixes mal absorbés ; tâche possible coût, make-or-buy ou capacité »"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Trend + cause + likely use turns a fact into exam fuel.",
+          "explanation_fr": "Tendance + cause + usage probable font du fait un atout d'examen."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Read in four layers: skim, read, annotate, summarise.",
+            "One-page fact sheet: model, products, markets, ratios, strategy, risks, people.",
+            "Add a 'so what' to each fact.",
+            "Do not copy the pre-seen: it is on screen anyway."
+          ],
+          "bullets_fr": [
+            "Quatre couches : survol, lecture, annotation, synthèse.",
+            "Fiche d'une page : modèle, produits, marchés, ratios, stratégie, risques, personnes.",
+            "Ajoutez un « so what » à chaque fait.",
+            "Ne recopiez pas le pre-seen : il est à l'écran de toute façon."
+          ],
+          "trap_fr": "Piège : relire sans annoter, puis figer sur un terme inconnu."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "How many reading passes does the recommended method use?",
+              "question_fr": "Combien de passes la méthode recommandée utilise-t-elle ?",
+              "options": [
+                "1",
+                "4",
+                "2",
+                "7"
+              ],
+              "options_fr": [
+                "1",
+                "4",
+                "2",
+                "7"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Skim, read, annotate, summarise.",
+              "explanation_fr": "Survol, lecture, annotation, synthèse."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: you should memorise pre-seen numbers rather than understand their drivers.",
+              "question_fr": "Vrai ou faux : il faut mémoriser les chiffres du pre-seen plutôt que comprendre leurs causes.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Drivers let you adapt to unseen twists.",
+              "explanation_fr": "Comprendre les causes permet de s'adapter aux nouveautés."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO items that belong on a fact sheet.",
+              "question_fr": "Choisissez DEUX éléments de la fiche.",
+              "options": [
+                "A glossary of textbook theories",
+                "Key ratios and trends",
+                "Full paragraphs copied",
+                "Risks and ethics flags"
+              ],
+              "options_fr": [
+                "Un glossaire de théories de manuel",
+                "Ratios clés et tendances",
+                "Paragraphes entiers copiés",
+                "Risques et alertes éthiques"
+              ],
+              "answer": [
+                1,
+                3
+              ],
+              "explanation_en": "Synthesis of facts and flags is the aim.",
+              "explanation_fr": "Il faut synthétiser faits et alertes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch02-l2",
+      "title": "Ratios before the exam",
+      "title_fr": "Les ratios avant l'examen",
+      "objective_fr": "Calculer croissance, marge et ROCE à partir du pre-seen et en tirer un message.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Revenue rises 12% but operating profit falls. What does that suggest?",
+          "question_fr": "Le CA augmente de 12 % mais le résultat d'exploitation baisse. Qu'est-ce que cela suggère ?",
+          "options": [
+            "The firm is healthier",
+            "Costs grew faster than revenue",
+            "Nothing can be said",
+            "Profit must be measured wrongly"
+          ],
+          "options_fr": [
+            "L'entreprise va mieux",
+            "Les coûts ont crû plus vite que le CA",
+            "On ne peut rien dire",
+            "Le résultat est mal mesuré"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Margin is squeezed when costs rise faster than sales.",
+          "explanation_fr": "La marge se contracte quand les coûts montent plus vite que les ventes."
+        },
+        {
+          "type": "concept",
+          "title": "Three starter ratios",
+          "title_fr": "Trois ratios de départ",
+          "body_md": "- **Growth** = (current - previous) / previous\n- **Operating margin** = operating profit / revenue\n- **ROCE** = operating profit / capital employed\n\nCompute them *before* the exam for every year in the pre-seen. In the exam you only update them with the unseen figures.\n\nAlways add a one-line message: what is the trend and why does it matter?",
+          "body_fr_md": "Croissance = (actuel - précédent) / précédent. Marge d'exploitation = résultat d'exploitation / CA. ROCE = résultat d'exploitation / capitaux engagés. Calculez-les **avant** l'examen pour chaque année ; le jour J vous les mettez à jour. Ajoutez toujours une ligne de message : tendance et enjeu.",
+          "key_terms": [
+            {
+              "en": "operating margin",
+              "fr": "marge d'exploitation"
+            },
+            {
+              "en": "capital employed",
+              "fr": "capitaux engagés"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Kestrel ratios in one minute",
+          "title_fr": "Les ratios de Kestrel en une minute",
+          "context_md": "Kestrel Drives: Year 1 revenue 100.0m, operating profit 11.0m, capital employed 80.0m. Year 2: 112.0m, 10.08m, 96.0m.",
+          "context_fr_md": "Kestrel : année 1 CA 100,0 m, résultat 11,0 m, capitaux 80,0 m. Année 2 : 112,0 m, 10,08 m, 96,0 m.",
+          "rows": [
+            {
+              "label": "Revenue growth",
+              "label_fr": "Croissance du CA",
+              "formula": "(112.0 - 100.0) / 100.0 x 100",
+              "value": 12,
+              "unit": "%",
+              "explain_fr": "Hausse de 12 m sur une base de 100 m.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Margin Year 1",
+              "label_fr": "Marge année 1",
+              "formula": "11.0 / 100.0 x 100",
+              "value": 11,
+              "unit": "%",
+              "explain_fr": "Résultat divisé par CA.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Margin Year 2",
+              "label_fr": "Marge année 2",
+              "formula": "10.08 / 112.0 x 100",
+              "value": 9,
+              "unit": "%",
+              "explain_fr": "10,08 / 112 = 9,0 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "ROCE Year 1",
+              "label_fr": "ROCE année 1",
+              "formula": "11.0 / 80.0 x 100",
+              "value": 13.75,
+              "unit": "%",
+              "explain_fr": "11 / 80 = 13,75 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "ROCE Year 2",
+              "label_fr": "ROCE année 2",
+              "formula": "10.08 / 96.0 x 100",
+              "value": 10.5,
+              "unit": "%",
+              "explain_fr": "10,08 / 96 = 10,5 %. Le capital a crû plus vite que le profit.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Kestrel's Year 2 operating margin is 9.0%. Revenue grows 5% next year while operating profit stays at 10.08m. What is the new margin (1 decimal place)?",
+          "question_fr": "La marge d'exploitation de Kestrel est de 9,0 %. Le CA croît de 5 % l'an prochain et le résultat reste à 10,08 m. Nouvelle marge (1 décimale) ?",
+          "answer": [
+            8.6
+          ],
+          "tolerance": 0.1,
+          "unit": "%",
+          "explanation_en": "Revenue 112 x 1.05 = 117.6. 10.08 / 117.6 = 8.57%, so 8.6%.",
+          "explanation_fr": "CA 112 x 1,05 = 117,6. 10,08 / 117,6 = 8,57 %, soit 8,6 %."
+        },
+        {
+          "type": "concept",
+          "title": "From ratio to message",
+          "title_fr": "Du ratio au message",
+          "body_md": "A ratio on its own earns little. Use the 4i ladder.\n\n- **Information**: margin fell from 11.0% to 9.0%.\n- **Insight**: costs rose faster than revenue; capital employed grew 20% against profit down 8%.\n- **Influence**: ROCE of 10.5% may fall below the cost of capital.\n- **Impact**: ask Operations for a cost review before approving more investment.",
+          "body_fr_md": "Un ratio seul rapporte peu. Utilisez l'échelle 4i. Information : marge de 11,0 % à 9,0 %. Insight : coûts plus rapides que le CA ; capital +20 % alors que le profit -8 %. Influence : un ROCE de 10,5 % peut passer sous le coût du capital. Impact : demander une revue des coûts avant d'investir davantage."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). The FD, Marcus Hale, asks: 'Why are we worried about performance if revenue grew 12%?'\n\nWhich reply would score most?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Le DF, Marcus Hale, demande : « Pourquoi s'inquiéter de la performance alors que le CA a progressé de 12 % ? »\n\nQuelle réponse rapporterait le plus ?",
+          "qtype": "mcq",
+          "question": "Which reply scores best?",
+          "question_fr": "Quelle réponse est la meilleure ?",
+          "options": [
+            "\"Revenue growth is good news, so there is no concern.\"",
+            "\"Growth is not profit. Margin fell from 11.0% to 9.0% and ROCE from 13.75% to 10.5%, so each pound invested earns less. I recommend a cost review before further capex.\"",
+            "\"ROCE is operating profit over capital employed.\"",
+            "\"Performance can be measured in many ways.\""
+          ],
+          "options_fr": [
+            "« La croissance est une bonne nouvelle, aucune inquiétude. »",
+            "« Croissance n'est pas profit. La marge est passée de 11,0 % à 9,0 % et le ROCE de 13,75 % à 10,5 % : chaque livre investie rapporte moins. Je recommande une revue des coûts avant tout capex. »",
+            "« Le ROCE est le résultat d'exploitation sur les capitaux engagés. »",
+            "« La performance se mesure de plusieurs façons. »"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It uses two ratios from the case, explains the meaning and ends with an action.",
+          "explanation_fr": "Elle utilise deux ratios du cas, explique le sens et finit par une action."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "You calculated the margins in advance. In the exam the unseen gives new Year 3 figures. What do you do first?",
+          "question_fr": "Vous avez calculé les marges à l'avance. À l'examen l'unseen donne des chiffres de l'année 3. Que faites-vous d'abord ?",
+          "options": [
+            "Quote the old trend unchanged",
+            "Ignore Year 3",
+            "Update the trend with Year 3 and check whether the story changes",
+            "Recalculate years 1 and 2 from scratch"
+          ],
+          "options_fr": [
+            "Citer l'ancienne tendance telle quelle",
+            "Ignorer l'année 3",
+            "Mettre à jour la tendance avec l'année 3 et voir si l'histoire change",
+            "Recalculer les années 1 et 2 de zéro"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Preparation saves time; unseen data may change the message.",
+          "explanation_fr": "La préparation fait gagner du temps ; l'unseen peut changer le message."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Prepare growth, margin and ROCE for each pre-seen year.",
+            "Margin 11.0% -> 9.0% and ROCE 13.75% -> 10.5% at Kestrel.",
+            "Always add the message, not just the figure.",
+            "Update the ratios with unseen data."
+          ],
+          "bullets_fr": [
+            "Préparez croissance, marge et ROCE pour chaque année.",
+            "Chez Kestrel : marge 11,0 % -> 9,0 %, ROCE 13,75 % -> 10,5 %.",
+            "Ajoutez toujours le message, pas seulement le chiffre.",
+            "Mettez à jour les ratios avec l'unseen."
+          ],
+          "trap_fr": "Piège : mémoriser les chiffres au lieu de comprendre leurs moteurs."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Operating profit 6.3m, capital employed 70m. ROCE (%)?",
+              "question_fr": "Résultat 6,3 m, capitaux engagés 70 m. ROCE (%) ?",
+              "answer": [
+                9
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "6.3 / 70 = 9%.",
+              "explanation_fr": "6,3 / 70 = 9 %."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Revenue 48.0m rises to 52.8m. Growth (%)?",
+              "question_fr": "CA de 48,0 m à 52,8 m. Croissance (%) ?",
+              "answer": [
+                10
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "4.8 / 48.0 = 10%.",
+              "explanation_fr": "4,8 / 48,0 = 10 %."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Margin falls while revenue grows. Which is the best insight?",
+              "question_fr": "La marge baisse alors que le CA croît. Quel est le meilleur insight ?",
+              "options": [
+                "Costs are growing faster than sales",
+                "Prices must have risen",
+                "Sales are fake",
+                "Margin is irrelevant"
+              ],
+              "options_fr": [
+                "Les coûts croissent plus vite que les ventes",
+                "Les prix ont forcément monté",
+                "Les ventes sont fausses",
+                "La marge est sans importance"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "This is the natural explanation to test.",
+              "explanation_fr": "C'est l'explication naturelle à tester."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch02-l3",
+      "title": "Tag, predict, flag",
+      "title_fr": "Étiqueter, prévoir, alerter",
+      "objective_fr": "Étiqueter les faits par pilier, repérer les alertes et prédire l'unseen.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A pre-seen says Kestrel's Sales Director gets a bonus on revenue only. Which concern might an examiner build on?",
+          "question_fr": "Le pre-seen indique que le directeur commercial de Kestrel touche un bonus sur le seul CA. Quelle piste un examinateur peut-il exploiter ?",
+          "options": [
+            "Behaviour: it may encourage discounting that harms margin",
+            "None: bonuses never matter",
+            "Only a depreciation question",
+            "Only a tax question"
+          ],
+          "options_fr": [
+            "Comportement : cela peut pousser aux remises qui nuisent à la marge",
+            "Aucune : les bonus ne comptent jamais",
+            "Seulement une question d'amortissement",
+            "Seulement une question fiscale"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Incentives drive behaviour: a classic performance-management hook.",
+          "explanation_fr": "Les incitations orientent les comportements : un classique du pilotage."
+        },
+        {
+          "type": "concept",
+          "title": "Tag each fact with a pillar",
+          "title_fr": "Étiqueter chaque fait par pilier",
+          "body_md": "Next to each fact write which pillar it may trigger:\n\n- **E2**: strategy, projects, risk, digital\n- **P2**: costing, pricing, budgets, performance\n- **F2**: statements, ratios, funding, consolidation\n\nOne fact can carry two tags. This prepares you to recognise the toolbox quickly, since tasks arrive unlabelled.",
+          "body_fr_md": "À côté de chaque fait, notez le pilier possible. E2 : stratégie, projets, risque, digital. P2 : coûts, prix, budgets, performance. F2 : états financiers, ratios, financement, consolidation. Un fait peut avoir deux étiquettes. Les tâches n'étant pas étiquetées, cela entraîne à reconnaître vite la bonne boîte à outils."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Kestrel plans a 6m battery plant, funded by a new bond.' Best tags?",
+          "question_fr": "« Kestrel prévoit une usine de batteries de 6 m, financée par une obligation. » Meilleures étiquettes ?",
+          "options": [
+            "E2/P2 (project appraisal) and F2 (funding)",
+            "None",
+            "P2 only for costing",
+            "F2 only"
+          ],
+          "options_fr": [
+            "E2/P2 (appréciation de projet) et F2 (financement)",
+            "Aucune",
+            "P2 seul pour le coût",
+            "F2 seul"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Project appraisal plus funding choice.",
+          "explanation_fr": "Appréciation de projet plus choix de financement."
+        },
+        {
+          "type": "concept",
+          "title": "Gaps, conflicts, ethics",
+          "title_fr": "Trous, conflits, éthique",
+          "body_md": "Examiners plant clues:\n\n- **Gaps**: data you would need but lack. State assumptions.\n- **Inconsistencies**: a forecast far rosier than history.\n- **Conflicts of interest**: a director who owns shares in a supplier.\n\nList the likely unseen events (cost overrun, bid, stakeholder dispute) and prepare a **skeleton** answer for each. Do not memorise full essays.",
+          "body_fr_md": "Les examinateurs sèment des indices : **trous** (données manquantes : énoncez vos hypothèses), **incohérences** (prévision bien plus rose que l'historique), **conflits d'intérêts** (un dirigeant actionnaire d'un fournisseur). Listez les événements inédits probables et préparez un **squelette** de réponse pour chacun, pas des rédactions apprises."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "True or false: you should memorise full model answers for every predicted event.",
+          "question_fr": "Vrai ou faux : il faut mémoriser des réponses complètes pour chaque événement prédit.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Prepared skeletons must adapt to the actual facts; recited answers lose marks.",
+          "explanation_fr": "Les squelettes doivent s'adapter aux faits réels ; les réponses récitées font perdre des points."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). The pre-seen says: 'Priya Nair's brother owns Northway Castings, KD's main casing supplier. Northway's price is 8% above the market quote received last year.'\n\nWhich note on your fact sheet is best?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Le pre-seen dit : « Le frère de Priya Nair possède Northway Castings, principal fournisseur de boîtiers de KD. Le prix de Northway est 8 % au-dessus du devis de marché de l'an dernier. »\n\nQuelle note de fiche est la meilleure ?",
+          "qtype": "mcq",
+          "question": "Best fact-sheet note?",
+          "question_fr": "Meilleure note de fiche ?",
+          "options": [
+            "\"Casings are important\"",
+            "\"Conflict of interest + 8% price premium: ethics flag (objectivity); possible make-or-buy / sourcing task; need independent quote\"",
+            "\"Northway is a supplier\"",
+            "\"Priya has a brother\""
+          ],
+          "options_fr": [
+            "« Les boîtiers sont importants »",
+            "« Conflit d'intérêts + surcoût de 8 % : alerte éthique (objectivité) ; tâche possible make-or-buy / achats ; devis indépendant nécessaire »",
+            "« Northway est un fournisseur »",
+            "« Priya a un frère »"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It tags the ethics and costing hooks and names the evidence needed.",
+          "explanation_fr": "Elle étiquette les pistes éthique et coûts et nomme la preuve à obtenir."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). Your list of predicted unseen events for Kestrel includes: (1) a key customer demands a 5% price cut; (2) a project overspends; (3) the board asks about sustainability reporting.\n\nHow should you use this list?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Votre liste d'événements inédits prévus pour Kestrel : (1) un client clé exige 5 % de baisse de prix ; (2) un projet dépasse son budget ; (3) le conseil interroge sur le reporting de durabilité.\n\nComment utiliser cette liste ?",
+          "qtype": "mcq",
+          "question": "Best use of the list?",
+          "question_fr": "Meilleur usage de la liste ?",
+          "options": [
+            "Ignore it: events are random",
+            "Prepare only event 1",
+            "Draft skeletons (recommendation, 3 reasons with case data, risks, next steps) and adapt them on the day",
+            "Learn three full essays by heart"
+          ],
+          "options_fr": [
+            "L'ignorer : les événements sont aléatoires",
+            "Préparer seulement l'événement 1",
+            "Préparer des squelettes (recommandation, 3 raisons avec données, risques, suites) et les adapter le jour J",
+            "Apprendre trois rédactions par cœur"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Skeletons are flexible; essays are brittle.",
+          "explanation_fr": "Les squelettes sont souples ; les rédactions apprises sont fragiles."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Tag facts E2 / P2 / F2 (more than one is fine).",
+            "Hunt for gaps, inconsistencies and conflicts of interest.",
+            "Predict unseen events and prepare skeletons, not essays.",
+            "Name the evidence you would need."
+          ],
+          "bullets_fr": [
+            "Étiquetez les faits E2 / P2 / F2 (plusieurs possible).",
+            "Cherchez trous, incohérences et conflits d'intérêts.",
+            "Prévoyez les événements inédits : squelettes, pas rédactions.",
+            "Nommez la preuve qu'il vous faudrait."
+          ],
+          "trap_fr": "Piège : réciter une réponse préparée sans tenir compte du nouveau contexte."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which pillar covers 'choose between two funding options'?",
+              "question_fr": "Quel pilier couvre « choisir entre deux financements » ?",
+              "options": [
+                "P2 only",
+                "None",
+                "E2 only",
+                "F2"
+              ],
+              "options_fr": [
+                "P2 seul",
+                "Aucun",
+                "E2 seul",
+                "F2"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Funding and cost of capital belong to F2.",
+              "explanation_fr": "Financement et coût du capital relèvent de F2."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: a director's personal link to a supplier is only background detail.",
+              "question_fr": "Vrai ou faux : le lien personnel d'un dirigeant avec un fournisseur n'est qu'un détail de contexte.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It is a classic ethics flag.",
+              "explanation_fr": "C'est un signal éthique classique."
+            },
+            {
+              "qtype": "mcq",
+              "question": "What should you do when data is missing in a task?",
+              "question_fr": "Que faire quand une donnée manque dans une tâche ?",
+              "options": [
+                "Stop and leave the task",
+                "State a reasonable assumption and continue",
+                "Complain to the marker",
+                "Invent figures silently"
+              ],
+              "options_fr": [
+                "S'arrêter et abandonner la tâche",
+                "Poser une hypothèse raisonnable et continuer",
+                "Se plaindre au correcteur",
+                "Inventer des chiffres sans le dire"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Stated assumptions earn credit and keep you moving.",
+              "explanation_fr": "Une hypothèse annoncée rapporte des points et permet d'avancer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

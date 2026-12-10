@@ -19,7 +19,13 @@
  *   plus récente n'est jamais écrasée (le pull la ramènera).
  * - attempts : idempotents via `client_id` (= `card_id|created_at ms`, cf. attemptKey) : upsert
  *   ON CONFLICT (user_id, client_id) DO NOTHING, contrainte unique côté serveur.
- * - exam_sessions : idempotents via leur uuid (upsert ignoreDuplicates).
+ * - exam_sessions : idempotents via leur uuid (upsert ignoreDuplicates) ; `details` (réponses) part avec
+ *   l'examen, ou plus tard via `exam_details` (UPDATE de la seule colonne details) pour les anciens examens.
+ * - lesson_progress (v3) : upsert par leçon ; fusion « meilleur résultat » côté client (mergeLessonRow) ET
+ *   côté serveur (trigger), donc un appareil en retard ne fait jamais baisser étoiles / score.
+ * - profile_settings (v3) : profiles.settings, objet entier, le plus récent (`updated_at`) gagne (trigger serveur).
+ * - mcs_drafts (v3) : brouillons MCS, le plus récent gagne (trigger serveur : écriture plus ancienne ignorée).
+ * - Pull complet à chaque connexion (y compris reconnexion du même compte après déconnexion).
  * - Retry avec backoff exponentiel + gigue ; flush à l'événement `online` et au retour au premier plan.
  */
 import { useSyncExternalStore } from 'react'
@@ -43,7 +49,7 @@ export interface AttemptRow {
   chapter?: number | null
   section?: string | null
   correct: boolean
-  mode?: 'swipe' | 'exam' | null
+  mode?: 'swipe' | 'exam' | 'lesson' | null
   ms?: number | null
   created_at: string
   /** Confiance 1-5 déclarée avant de répondre (null si échelle désactivée ou examen). */
@@ -60,12 +66,52 @@ export interface ExamSessionRow {
   by_section?: unknown
   duration_s?: number | null
   created_at: string
+  /** Réponses détaillées {card_ids, responses, flags, translated} (v3), null si inconnues. */
+  details?: unknown
+}
+
+/** Progression d'une leçon (table lesson_progress, v3). */
+export interface LessonProgressRow {
+  lesson_id: string
+  subject?: string | null
+  chapter?: number | null
+  stars: number
+  best_score: number
+  quiz_total?: number | null
+  xp?: number | null
+  attempts_count: number
+  completed_at: string | null
+  updated_at: string
+}
+
+/** profiles.settings (v3) : objet libre, horodaté par `updated_at` (ISO). */
+export type SettingsRow = { updated_at: string } & Record<string, unknown>
+
+/** Brouillon MCS (table mcs_drafts, v3). `self_marks` = indices des points du barème cochés. */
+export interface McsDraftRow {
+  task_id: string
+  text: string
+  self_marks: number[]
+  elapsed_s: number
+  started_at: string | null
+  submitted_at: string | null
+  updated_at: string
+}
+
+/** Complément tardif des réponses d'un examen déjà envoyé (UPDATE exam_sessions.details). */
+export interface ExamDetailsRow {
+  id: string
+  details: unknown
 }
 
 export type SyncItem =
   | { table: 'card_states'; row: CardStateRow }
   | { table: 'attempts'; row: AttemptRow }
   | { table: 'exam_sessions'; row: ExamSessionRow }
+  | { table: 'exam_details'; row: ExamDetailsRow }
+  | { table: 'lesson_progress'; row: LessonProgressRow }
+  | { table: 'profile_settings'; row: SettingsRow }
+  | { table: 'mcs_drafts'; row: McsDraftRow }
 
 /** Élément de file persisté : `qid` identifie l'entrée, `key` l'objet métier (idempotence). */
 export type QueueEntry = SyncItem & { qid: string; key: string }
@@ -77,8 +123,16 @@ export interface SyncStore {
   currentUser(): string
   getCardStates?(): Record<string, CardStateRow>
   applyRemoteStates?(rows: CardStateRow[]): void
-  /** Historique distant (autre appareil) : le store fusionne en dédupliquant. */
+  /** Historique distant (autre appareil) : le store fusionne en dédupliquant (examens avec `details`). */
   applyRemoteHistory?(attempts: AttemptRow[], exams: ExamSessionRow[]): void
+  /** Réponses détaillées connues localement, par id d'examen (complément des examens distants sans détails). */
+  getExamDetails?(): Record<string, unknown>
+  getLessonRows?(): Record<string, LessonProgressRow>
+  applyRemoteLessons?(rows: LessonProgressRow[]): void
+  getSettingsRow?(): SettingsRow | null
+  applyRemoteSettings?(row: SettingsRow): void
+  getMcsDrafts?(): Record<string, McsDraftRow>
+  applyRemoteMcsDrafts?(rows: McsDraftRow[]): void
   /** Notifie les changements d'utilisateur ; s'il existe, il fait foi (sinon : session Supabase). */
   subscribeUser?(listener: () => void): () => void
 }
@@ -105,7 +159,11 @@ export interface EngineOptions {
 
 const STATE_COLS = ['card_id', 'subject', 'state', 'due', 'flagged', 'mastered', 'updated_at'] as const
 const ATTEMPT_COLS = ['card_id', 'subject', 'chapter', 'section', 'correct', 'mode', 'ms', 'created_at', 'confidence'] as const
-const EXAM_COLS = ['id', 'subject', 'total', 'correct', 'by_section', 'duration_s', 'created_at'] as const
+const EXAM_COLS = ['id', 'subject', 'total', 'correct', 'by_section', 'duration_s', 'created_at', 'details'] as const
+const LESSON_COLS = [
+  'lesson_id', 'subject', 'chapter', 'stars', 'best_score', 'quiz_total', 'xp', 'attempts_count', 'completed_at', 'updated_at',
+] as const
+const MCS_COLS = ['task_id', 'text', 'self_marks', 'elapsed_s', 'started_at', 'submitted_at', 'updated_at'] as const
 
 const ms = (iso: string | null | undefined): number => {
   const t = iso ? Date.parse(iso) : NaN
@@ -118,9 +176,120 @@ export function attemptKey(a: { card_id: string; created_at: string }): string {
 }
 
 export function itemKey(it: SyncItem): string {
-  if (it.table === 'card_states') return `cs:${it.row.card_id}`
-  if (it.table === 'attempts') return `at:${attemptKey(it.row)}`
-  return `ex:${it.row.id}`
+  switch (it.table) {
+    case 'card_states':
+      return `cs:${it.row.card_id}`
+    case 'attempts':
+      return `at:${attemptKey(it.row)}`
+    case 'exam_sessions':
+      return `ex:${it.row.id}`
+    case 'exam_details':
+      return `exd:${it.row.id}`
+    case 'lesson_progress':
+      return `lp:${it.row.lesson_id}`
+    case 'profile_settings':
+      return 'settings'
+    case 'mcs_drafts':
+      return `mcs:${it.row.task_id}`
+  }
+}
+
+/* ─── Fusions v3 ──────────────────────────────────────────────────────────── */
+
+const maxIso = (a: string | null | undefined, b: string | null | undefined): string | null => {
+  if (!a) return b ?? null
+  if (!b) return a
+  return ms(b) > ms(a) ? b : a
+}
+
+/**
+ * Fusion de deux résultats d'une même leçon : meilleur score et étoiles max, nombre de passages max
+ * (jamais additionné : deux appareils peuvent compter le même passage), dates les plus récentes.
+ * Même règle que le trigger serveur `lesson_progress_keep_best`.
+ */
+export function mergeLessonRow(a: LessonProgressRow | undefined, b: LessonProgressRow | undefined): LessonProgressRow {
+  if (!a) return b!
+  if (!b) return a
+  const newer = ms(b.updated_at) >= ms(a.updated_at) ? b : a
+  return {
+    lesson_id: a.lesson_id,
+    subject: newer.subject ?? a.subject ?? b.subject ?? null,
+    chapter: newer.chapter ?? a.chapter ?? b.chapter ?? null,
+    stars: Math.max(a.stars ?? 0, b.stars ?? 0),
+    best_score: Math.max(a.best_score ?? 0, b.best_score ?? 0),
+    quiz_total: newer.quiz_total ?? a.quiz_total ?? b.quiz_total ?? null,
+    xp: Math.max(a.xp ?? 0, b.xp ?? 0),
+    attempts_count: Math.max(a.attempts_count ?? 0, b.attempts_count ?? 0),
+    completed_at: maxIso(a.completed_at, b.completed_at),
+    updated_at: maxIso(a.updated_at, b.updated_at) ?? a.updated_at,
+  }
+}
+
+function sameLesson(a: LessonProgressRow | undefined, b: LessonProgressRow | undefined): boolean {
+  if (!a || !b) return false
+  return (
+    a.stars === b.stars &&
+    a.best_score === b.best_score &&
+    (a.xp ?? 0) === (b.xp ?? 0) &&
+    a.attempts_count === b.attempts_count &&
+    ms(a.completed_at) === ms(b.completed_at) &&
+    ms(a.updated_at) === ms(b.updated_at)
+  )
+}
+
+/**
+ * Fusion des progressions de leçons locale et distante :
+ * - `toApply` : résultat fusionné à écrire localement (différent du local) ;
+ * - `toPush`  : résultat fusionné à envoyer (différent du distant).
+ */
+export function mergeLessons(
+  local: Record<string, LessonProgressRow>,
+  remote: LessonProgressRow[],
+): { toApply: LessonProgressRow[]; toPush: LessonProgressRow[] } {
+  const remoteBy = new Map(remote.map((r) => [r.lesson_id, r]))
+  const ids = new Set([...Object.keys(local), ...remoteBy.keys()])
+  const toApply: LessonProgressRow[] = []
+  const toPush: LessonProgressRow[] = []
+  for (const id of ids) {
+    const l = local[id]
+    const r = remoteBy.get(id)
+    const m = mergeLessonRow(l, r)
+    if (!sameLesson(m, l)) toApply.push(m)
+    if (!sameLesson(m, r)) toPush.push(m)
+  }
+  return { toApply, toPush }
+}
+
+/** « Le plus récent gagne » générique sur une clé (card_states, mcs_drafts). Égalité : rien ne bouge. */
+export function mergeLww<T extends { updated_at: string }>(
+  local: Record<string, T>,
+  remote: T[],
+  keyOf: (row: T) => string,
+): { toApply: T[]; toPush: T[] } {
+  const toApply: T[] = []
+  const toPush: T[] = []
+  const seen = new Set<string>()
+  for (const r of remote) {
+    const k = keyOf(r)
+    seen.add(k)
+    const l = local[k]
+    if (!l || ms(r.updated_at) > ms(l.updated_at)) toApply.push(r)
+    else if (ms(l.updated_at) > ms(r.updated_at)) toPush.push(l)
+  }
+  for (const [k, l] of Object.entries(local)) if (!seen.has(k)) toPush.push(l)
+  return { toApply, toPush }
+}
+
+/** Réglages du compte : le plus récent gagne. Un objet sans `updated_at` (défauts, `{}`) perd toujours. */
+export function mergeSettings(
+  local: SettingsRow | null,
+  remote: Record<string, unknown> | null,
+): { apply: SettingsRow | null; push: SettingsRow | null } {
+  const l = ms(local?.updated_at)
+  const r = ms(remote?.updated_at as string | undefined)
+  if (r > l) return { apply: remote as SettingsRow, push: null }
+  if (l > r && local) return { apply: null, push: local }
+  return { apply: null, push: null }
 }
 
 /** Confiance valide (entier 1-5) ou null : la contrainte CHECK serveur rejetterait tout le lot. */
@@ -148,8 +317,10 @@ export function pickCols(row: object, cols: readonly string[]): Record<string, u
 
 /**
  * Ajoute des éléments à la file en dédupliquant :
- * - card_states : une seule entrée par carte, la plus récente (updated_at) ;
- * - attempts / exam_sessions : une seule entrée par clé métier.
+ * - card_states, mcs_drafts, profile_settings : une seule entrée par clé, la plus récente (updated_at) ;
+ * - lesson_progress : une seule entrée par leçon, fusionnée (meilleur résultat) ;
+ * - exam_details : la dernière version ;
+ * - attempts / exam_sessions : une seule entrée par clé métier (la première).
  */
 export function mergeQueue(queue: QueueEntry[], items: SyncItem[], newId: () => string): QueueEntry[] {
   const out = queue.slice()
@@ -160,9 +331,16 @@ export function mergeQueue(queue: QueueEntry[], items: SyncItem[], newId: () => 
     if (i === undefined) {
       index.set(key, out.length)
       out.push({ ...it, key, qid: newId() } as QueueEntry)
-    } else if (it.table === 'card_states') {
-      const prev = out[i] as QueueEntry & { table: 'card_states' }
-      if (ms(it.row.updated_at) >= ms(prev.row.updated_at)) out[i] = { ...prev, row: it.row }
+      continue
+    }
+    const prev = out[i]
+    if (it.table === 'card_states' || it.table === 'mcs_drafts' || it.table === 'profile_settings') {
+      const p = prev.row as { updated_at: string }
+      if (ms(it.row.updated_at) >= ms(p.updated_at)) out[i] = { ...prev, row: it.row } as QueueEntry
+    } else if (it.table === 'lesson_progress') {
+      out[i] = { ...prev, row: mergeLessonRow(prev.row as LessonProgressRow, it.row) } as QueueEntry
+    } else if (it.table === 'exam_details') {
+      out[i] = { ...prev, row: it.row } as QueueEntry
     }
   }
   return out
@@ -177,17 +355,7 @@ export function mergeLatest(
   local: Record<string, CardStateRow>,
   remote: CardStateRow[],
 ): { toApply: CardStateRow[]; toPush: CardStateRow[] } {
-  const toApply: CardStateRow[] = []
-  const toPush: CardStateRow[] = []
-  const seen = new Set<string>()
-  for (const r of remote) {
-    seen.add(r.card_id)
-    const l = local[r.card_id]
-    if (!l || ms(r.updated_at) > ms(l.updated_at)) toApply.push(r)
-    else if (ms(l.updated_at) > ms(r.updated_at)) toPush.push(l)
-  }
-  for (const [id, l] of Object.entries(local)) if (!seen.has(id)) toPush.push(l)
-  return { toApply, toPush }
+  return mergeLww(local, remote, (r) => r.card_id)
 }
 
 export function backoffDelay(failures: number, base: number, max: number, random: () => number): number {
@@ -358,6 +526,56 @@ export function createSyncEngine(opts: EngineOptions) {
     }
   }
 
+  async function pushExamDetails(sb: SupabaseClient, u: string, entries: QueueEntry[], sent: Set<string>) {
+    for (const e of entries) {
+      const row = e.row as ExamDetailsRow
+      // Seule la colonne details est modifiable par le client (grant colonne, migration v3).
+      const { error } = await sb.from('exam_sessions').update({ details: row.details }).eq('id', row.id).eq('user_id', u)
+      if (error) throw error
+      sent.add(e.qid)
+      removeSent(u, sent)
+    }
+  }
+
+  async function pushLessons(sb: SupabaseClient, u: string, entries: QueueEntry[], sent: Set<string>) {
+    for (const batch of chunks(entries, batchSize)) {
+      // Le trigger serveur garde le meilleur résultat : un renvoi ou un appareil en retard est sans risque.
+      const { error } = await sb
+        .from('lesson_progress')
+        .upsert(
+          batch.map((e) => ({ ...pickCols(e.row, LESSON_COLS), user_id: u })),
+          { onConflict: 'user_id,lesson_id' },
+        )
+      if (error) throw error
+      batch.forEach((e) => sent.add(e.qid))
+      removeSent(u, sent)
+    }
+  }
+
+  async function pushSettings(sb: SupabaseClient, u: string, entries: QueueEntry[], sent: Set<string>) {
+    const last = entries[entries.length - 1]
+    if (!last) return
+    // Le trigger serveur ignore un objet plus ancien que celui en base (autre appareil).
+    const { error } = await sb.from('profiles').update({ settings: last.row }).eq('id', u)
+    if (error) throw error
+    entries.forEach((e) => sent.add(e.qid))
+    removeSent(u, sent)
+  }
+
+  async function pushMcs(sb: SupabaseClient, u: string, entries: QueueEntry[], sent: Set<string>) {
+    for (const batch of chunks(entries, batchSize)) {
+      const { error } = await sb
+        .from('mcs_drafts')
+        .upsert(
+          batch.map((e) => ({ ...pickCols(e.row, MCS_COLS), user_id: u })),
+          { onConflict: 'user_id,task_id' },
+        )
+      if (error) throw error
+      batch.forEach((e) => sent.add(e.qid))
+      removeSent(u, sent)
+    }
+  }
+
   async function runFlush(): Promise<void> {
     const u = user()
     if (!supabase || !u) return setStatus('idle')
@@ -372,7 +590,11 @@ export function createSyncEngine(opts: EngineOptions) {
     try {
       await pushStates(supabase, u, q.filter((e) => e.table === 'card_states'), sent)
       await pushExams(supabase, u, q.filter((e) => e.table === 'exam_sessions'), sent)
+      await pushExamDetails(supabase, u, q.filter((e) => e.table === 'exam_details'), sent)
       await pushAttempts(supabase, u, q.filter((e) => e.table === 'attempts'), sent)
+      await pushLessons(supabase, u, q.filter((e) => e.table === 'lesson_progress'), sent)
+      await pushSettings(supabase, u, q.filter((e) => e.table === 'profile_settings'), sent)
+      await pushMcs(supabase, u, q.filter((e) => e.table === 'mcs_drafts'), sent)
       failures = 0
       setStatus('idle')
       if (readQueue(u).length) again = true // ajouts pendant l'envoi
@@ -401,12 +623,60 @@ export function createSyncEngine(opts: EngineOptions) {
     return running
   }
 
-  /** Pull initial : card_states (le plus récent gagne) puis historique attempts/examens. */
+  /**
+   * Pull complet : card_states, historique (attempts, examens + détails), leçons, réglages, brouillons MCS.
+   * Chaque partie est indépendante : une erreur n'empêche pas les autres, mais le pull sera rejoué.
+   */
   async function pull(): Promise<void> {
     const u = user()
     if (!supabase || !u || !isOnline()) return
-    if (store.applyRemoteStates) await pullStates(supabase, u, store.applyRemoteStates)
-    if (store.applyRemoteHistory) await pullHistory(supabase, u, store.applyRemoteHistory)
+    const parts: (() => Promise<void>)[] = []
+    if (store.applyRemoteStates) parts.push(() => pullStates(supabase, u, store.applyRemoteStates!))
+    if (store.applyRemoteHistory) parts.push(() => pullHistory(supabase, u, store.applyRemoteHistory!))
+    if (store.applyRemoteLessons) parts.push(() => pullLessons(supabase, u, store.applyRemoteLessons!))
+    if (store.applyRemoteSettings) parts.push(() => pullSettings(supabase, u, store.applyRemoteSettings!))
+    if (store.applyRemoteMcsDrafts) parts.push(() => pullMcs(supabase, u, store.applyRemoteMcsDrafts!))
+    let failed: unknown = null
+    for (const part of parts) {
+      try {
+        await part()
+      } catch (err) {
+        failed = failed ?? err
+      }
+    }
+    if (failed) throw failed
+  }
+
+  const queueItems = (u: string, items: SyncItem[]) => {
+    if (items.length) writeQueue(u, mergeQueue(readQueue(u), items, newId))
+  }
+
+  async function pullLessons(sb: SupabaseClient, u: string, apply: NonNullable<SyncStore['applyRemoteLessons']>) {
+    const { data, error } = await sb.from('lesson_progress').select(LESSON_COLS.join(',')).eq('user_id', u).limit(10000)
+    if (error) throw error
+    if (user() !== u) return
+    const { toApply, toPush } = mergeLessons(store.getLessonRows?.() ?? {}, (data ?? []) as unknown as LessonProgressRow[])
+    if (toApply.length) apply(toApply)
+    queueItems(u, toPush.map((row) => ({ table: 'lesson_progress', row })))
+  }
+
+  async function pullSettings(sb: SupabaseClient, u: string, apply: NonNullable<SyncStore['applyRemoteSettings']>) {
+    const { data, error } = await sb.from('profiles').select('settings').eq('id', u)
+    if (error) throw error
+    if (user() !== u) return
+    const remote = ((data ?? []) as { settings?: Record<string, unknown> | null }[])[0]?.settings ?? null
+    const { apply: next, push } = mergeSettings(store.getSettingsRow?.() ?? null, remote)
+    if (next) apply(next)
+    if (push) queueItems(u, [{ table: 'profile_settings', row: push }])
+  }
+
+  async function pullMcs(sb: SupabaseClient, u: string, apply: NonNullable<SyncStore['applyRemoteMcsDrafts']>) {
+    const { data, error } = await sb.from('mcs_drafts').select(MCS_COLS.join(',')).eq('user_id', u).limit(1000)
+    if (error) throw error
+    if (user() !== u) return
+    const { toApply, toPush } = mergeLww(store.getMcsDrafts?.() ?? {}, (data ?? []) as unknown as McsDraftRow[], (r) => r.task_id)
+    if (toApply.length) apply(toApply)
+    queueItems(u, toPush.map((row) => ({ table: 'mcs_drafts', row })))
   }
 
   async function pullHistory(sb: SupabaseClient, u: string, apply: NonNullable<SyncStore['applyRemoteHistory']>) {
@@ -418,7 +688,16 @@ export function createSyncEngine(opts: EngineOptions) {
     if (e.error) throw e.error
     if (a.error) throw a.error
     if (user() !== u) return
-    apply((a.data ?? []) as unknown as AttemptRow[], (e.data ?? []) as unknown as ExamSessionRow[])
+    const exams = (e.data ?? []) as unknown as ExamSessionRow[]
+    apply((a.data ?? []) as unknown as AttemptRow[], exams)
+    // Examens envoyés avant la v3 (sans détails) : on complète avec la copie locale.
+    const local = store.getExamDetails?.() ?? {}
+    queueItems(
+      u,
+      exams
+        .filter((x) => x.details == null && local[x.id] != null)
+        .map((x) => ({ table: 'exam_details' as const, row: { id: x.id, details: local[x.id] } })),
+    )
   }
 
   async function pullStates(sb: SupabaseClient, u: string, apply: NonNullable<SyncStore['applyRemoteStates']>) {
@@ -439,7 +718,7 @@ export function createSyncEngine(opts: EngineOptions) {
     if (user() !== u) return // changement de compte pendant le pull
     const { toApply, toPush } = mergeLatest(store.getCardStates?.() ?? {}, remote)
     if (toApply.length) apply(toApply)
-    if (toPush.length) writeQueue(u, mergeQueue(readQueue(u), toPush.map((row) => ({ table: 'card_states', row })), newId))
+    queueItems(u, toPush.map((row) => ({ table: 'card_states', row })))
   }
 
   /** À appeler quand la session change : pull une fois par utilisateur puis flush. */
@@ -449,7 +728,10 @@ export function createSyncEngine(opts: EngineOptions) {
     const u = user()
     const buffered = pending
     pending = []
-    if (!u) return setStatus('idle')
+    if (!u) {
+      pulledFor = '' // déconnexion : la prochaine connexion (même compte) refait un pull complet
+      return setStatus('idle')
+    }
     if (buffered.length) writeQueue(u, mergeQueue(readQueue(u), buffered, newId))
     if (pulledFor !== u) {
       try {

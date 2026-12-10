@@ -1,0 +1,666 @@
+{
+  "subject": "E2",
+  "chapter": 1,
+  "section": "A",
+  "title": "The concept of business ecosystems",
+  "title_fr": "Le concept d'écosystème d'affaires",
+  "lessons": [
+    {
+      "id": "e2-ch01-l1",
+      "title": "What is a business ecosystem?",
+      "title_fr": "Qu'est-ce qu'un écosystème d'affaires ?",
+      "objective_fr": "Définir un écosystème et ses deux traits : orchestration et mutualité.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A taxi firm, a bank, a map app and a city council all depend on one ride-hailing platform. What best describes this group?",
+          "question_fr": "Une société de taxis, une banque, une appli de cartes et une mairie dépendent d'une même plateforme de VTC. Qu'est-ce qui décrit le mieux ce groupe ?",
+          "options": [
+            "A cartel that has removed all competition",
+            "A single company with several departments",
+            "A network of interdependent organisations that both compete and cooperate"
+          ],
+          "options_fr": [
+            "Un cartel qui a supprimé toute concurrence",
+            "Une seule entreprise avec plusieurs départements",
+            "Un réseau d'organisations interdépendantes qui rivalisent et coopèrent à la fois"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "It is an ecosystem: interdependent players creating and sharing value.",
+          "explanation_fr": "C'est un écosystème : des acteurs interdépendants qui créent et partagent de la valeur."
+        },
+        {
+          "type": "concept",
+          "title": "The ecosystem idea",
+          "title_fr": "L'idée d'écosystème",
+          "body_md": "A **business ecosystem** is a network of interdependent organisations (suppliers, customers, competitors, regulators). Members **compete and cooperate** to create and share value.\n\nThe whole is worth more than the parts. One firm can belong to several ecosystems, with a different role in each.",
+          "body_fr_md": "Un **écosystème d'affaires** est un réseau d'organisations interdépendantes (fournisseurs, clients, concurrents, régulateurs). Les membres **rivalisent et coopèrent** pour créer et partager de la valeur.\n\nLe tout vaut plus que la somme des parties. Une entreprise peut appartenir à plusieurs écosystèmes, avec un rôle différent dans chacun.",
+          "key_terms": [
+            {
+              "en": "business ecosystem",
+              "fr": "écosystème d'affaires"
+            },
+            {
+              "en": "interdependent",
+              "fr": "interdépendant"
+            }
+          ],
+          "analogy_fr": "Comme un quartier : boulanger, boucher et marché se concurrencent mais attirent tous la même clientèle."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "In an ecosystem, cooperation completely replaces competition.",
+          "question_fr": "Dans un écosystème, la coopération remplace entièrement la concurrence.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Cooperation is added to competition, it does not replace it.",
+          "explanation_fr": "La coopération s'ajoute à la concurrence, elle ne la remplace pas."
+        },
+        {
+          "type": "concept",
+          "title": "Two defining traits",
+          "title_fr": "Deux traits définissants",
+          "body_md": "**Orchestration**: formal or informal coordination of participants, often by one lead firm.\n\n**Mutuality**: shared ideals, standards and goals.\n\nMemory: orchestration = *who coordinates*; mutuality = *what we share*.",
+          "body_fr_md": "**Orchestration** : coordination formelle ou informelle des participants, souvent par une entreprise pilote.\n\n**Mutualité** : idéaux, normes et objectifs partagés.\n\nRepère : orchestration = *qui coordonne* ; mutualité = *ce qu'on partage*.",
+          "key_terms": [
+            {
+              "en": "orchestration",
+              "fr": "orchestration"
+            },
+            {
+              "en": "mutuality",
+              "fr": "mutualité"
+            }
+          ],
+          "analogy_fr": "Chef d'orchestre (orchestration) et partition commune (mutualité)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which trait refers to shared goals and standards among participants?",
+          "question_fr": "Quel trait désigne les objectifs et normes partagés entre participants ?",
+          "options": [
+            "Mutuality",
+            "Segmentation",
+            "Orchestration"
+          ],
+          "options_fr": [
+            "La mutualité",
+            "La segmentation",
+            "L'orchestration"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Mutuality = shared ideals and goals.",
+          "explanation_fr": "Mutualité = idéaux et objectifs partagés."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are an adviser to Voltix, which runs an app that sets the rules, schedules and payments linking electric-car drivers, charging-point owners and insurers. Voltix decides who may join and how.",
+          "scenario_fr_md": "Vous conseillez Voltix, qui gère une appli fixant règles, horaires et paiements entre conducteurs de voitures électriques, propriétaires de bornes et assureurs. Voltix décide qui peut participer et comment.",
+          "qtype": "mcq",
+          "question": "Which defining trait does Voltix's role illustrate?",
+          "question_fr": "Quel trait définissant le rôle de Voltix illustre-t-il ?",
+          "options": [
+            "Linear value creation",
+            "Mutuality",
+            "Orchestration"
+          ],
+          "options_fr": [
+            "Création de valeur linéaire",
+            "Mutualité",
+            "Orchestration"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "One lead firm coordinates participants formally: orchestration.",
+          "explanation_fr": "Une entreprise pilote coordonne formellement : c'est l'orchestration."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "An ecosystem = interdependent organisations that compete AND cooperate.",
+            "Two traits: orchestration (coordination) and mutuality (shared goals).",
+            "A firm may sit in several ecosystems with different roles."
+          ],
+          "bullets_fr": [
+            "Écosystème = organisations interdépendantes qui rivalisent ET coopèrent.",
+            "Deux traits : orchestration (coordination) et mutualité (buts partagés).",
+            "Une entreprise peut être dans plusieurs écosystèmes avec des rôles différents."
+          ],
+          "trap_fr": "Ne pas intervertir orchestration (coordination) et mutualité (objectifs partagés)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A hospital, a drug maker and an insurer coordinate through one formal body. Which trait is this?",
+              "question_fr": "Un hôpital, un laboratoire et un assureur se coordonnent via un organisme formel unique. Quel trait ?",
+              "options": [
+                "Orchestration",
+                "Mutuality",
+                "Competition"
+              ],
+              "options_fr": [
+                "Orchestration",
+                "Mutualité",
+                "Concurrence"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Formal coordination = orchestration.",
+              "explanation_fr": "Coordination formelle = orchestration."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A company can take part in more than one ecosystem at the same time.",
+              "question_fr": "Une entreprise peut participer à plusieurs écosystèmes en même temps.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Yes, with a different role in each.",
+              "explanation_fr": "Oui, avec un rôle différent dans chacun."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is NOT normally a participant of an ecosystem?",
+              "question_fr": "Lequel n'est normalement PAS un participant d'un écosystème ?",
+              "options": [
+                "A supplier",
+                "A fictional firm with no links to anyone",
+                "A regulator"
+              ],
+              "options_fr": [
+                "Un fournisseur",
+                "Une entreprise sans aucun lien avec personne",
+                "Un régulateur"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Participants are interdependent; an unconnected firm is not part of it.",
+              "explanation_fr": "Les participants sont interdépendants ; une entreprise sans lien n'en fait pas partie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch01-l2",
+      "title": "Value creation and capture",
+      "title_fr": "Création et captation de valeur",
+      "objective_fr": "Distinguer création en réseau, captation directe et indirecte.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A city sells one pass valid on trams, buses and metro, then shares the revenue among operators. How does a tram operator get paid?",
+          "question_fr": "Une ville vend un pass unique valable sur tram, bus et métro, puis répartit les recettes entre opérateurs. Comment l'opérateur de tram est-il payé ?",
+          "options": [
+            "Indirectly, through the platform that collects from riders",
+            "Directly by each rider at the tram door",
+            "It is not paid at all"
+          ],
+          "options_fr": [
+            "Indirectement, via la plateforme qui encaisse auprès des usagers",
+            "Directement par chaque usager à la porte du tram",
+            "Il n'est pas payé"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The platform collects, then shares: indirect capture.",
+          "explanation_fr": "La plateforme encaisse puis redistribue : captation indirecte."
+        },
+        {
+          "type": "concept",
+          "title": "Networked value creation",
+          "title_fr": "Création de valeur en réseau",
+          "body_md": "In a traditional market value moves in a **line**: supplier to firm to customer.\n\nIn an ecosystem value is **networked and mutual**: many participants add to each other's offer, and customers can add value too.",
+          "body_fr_md": "Sur un marché traditionnel la valeur suit une **ligne** : fournisseur, entreprise, client.\n\nDans un écosystème la valeur est **en réseau et mutuelle** : de nombreux participants enrichissent l'offre des autres, et les clients aussi.",
+          "key_terms": [
+            {
+              "en": "value creation",
+              "fr": "création de valeur"
+            },
+            {
+              "en": "linear",
+              "fr": "linéaire"
+            }
+          ],
+          "analogy_fr": "Une chaîne de montage (ligne) contre un marché de village où chacun renforce l'attrait des autres (réseau)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "How does ecosystem value creation differ from a traditional market?",
+          "question_fr": "En quoi la création de valeur en écosystème diffère-t-elle d'un marché traditionnel ?",
+          "options": [
+            "It ignores customers",
+            "It is networked and mutual, not linear",
+            "It is always cheaper"
+          ],
+          "options_fr": [
+            "Elle ignore les clients",
+            "Elle est en réseau et mutuelle, non linéaire",
+            "Elle est toujours moins chère"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Many participants co-create value.",
+          "explanation_fr": "De nombreux participants co-créent la valeur."
+        },
+        {
+          "type": "concept",
+          "title": "Direct vs indirect capture",
+          "title_fr": "Captation directe et indirecte",
+          "body_md": "**Direct capture**: the participant is paid by the customer in the transaction.\n\n**Indirect capture**: paid through an orchestrator, sometimes a fee to take part (**pay to play**).\n\nKey test: *who collects the money from the customer?*",
+          "body_fr_md": "**Captation directe** : le participant est payé par le client lors de la transaction.\n\n**Captation indirecte** : payé via un orchestrateur, parfois contre un droit d'entrée (**pay to play**).\n\nTest clé : *qui encaisse l'argent du client ?*",
+          "key_terms": [
+            {
+              "en": "value capture",
+              "fr": "captation de valeur"
+            },
+            {
+              "en": "pay to play",
+              "fr": "payer pour participer"
+            }
+          ],
+          "analogy_fr": "Restaurant en direct, ou plat vendu via une appli de livraison qui reverse sa part."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A freelance cook sells meals through a delivery app that pays her weekly. Value capture is...",
+          "question_fr": "Une cuisinière indépendante vend via une appli de livraison qui la paie chaque semaine. La captation est...",
+          "options": [
+            "Direct",
+            "Impossible",
+            "Indirect"
+          ],
+          "options_fr": [
+            "Directe",
+            "Impossible",
+            "Indirecte"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The app collects from the customer, so capture is indirect.",
+          "explanation_fr": "L'appli encaisse auprès du client : captation indirecte."
+        },
+        {
+          "type": "concept",
+          "title": "Owning less, using more",
+          "title_fr": "Posséder moins, utiliser plus",
+          "body_md": "Firms can now **use assets without owning them** (rent, share, platform). Owning key assets matters less; access to the network matters more.\n\nSupply chains turn into **value webs**, and the logic moves from **push** (make then sell) to **pull** (make on demand).",
+          "body_fr_md": "Les entreprises peuvent **utiliser des actifs sans les posséder** (location, partage, plateforme). Posséder compte moins ; l'accès au réseau compte plus.\n\nLes chaînes logistiques deviennent des **réseaux de valeur**, et on passe du **flux poussé** (produire puis vendre) au **flux tiré** (produire à la demande).",
+          "key_terms": [
+            {
+              "en": "value web",
+              "fr": "réseau de valeur"
+            },
+            {
+              "en": "pull-based",
+              "fr": "flux tiré"
+            }
+          ],
+          "analogy_fr": "Louer une voiture quand on en a besoin plutôt que d'en acheter une."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You advise Printa, which manufactures a big batch of posters from a forecast and pushes them to shops. A rival prints nothing until a customer order arrives through its website.",
+          "scenario_fr_md": "Vous conseillez Printa, qui fabrique un gros lot d'affiches selon une prévision et le pousse vers les magasins. Un concurrent n'imprime rien avant qu'une commande arrive via son site.",
+          "qtype": "mcq",
+          "question": "How should the rival's approach be described?",
+          "question_fr": "Comment décrire l'approche du concurrent ?",
+          "options": [
+            "Push-based",
+            "Pull-based",
+            "Direct capture"
+          ],
+          "options_fr": [
+            "À flux poussé",
+            "À flux tiré",
+            "Captation directe"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Production triggered by real demand is pull.",
+          "explanation_fr": "Production déclenchée par la demande réelle : flux tiré."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Ecosystem value is created in a network, not a line.",
+            "Direct capture = paid by the customer; indirect = via an orchestrator.",
+            "Assets can be used without owning them; push becomes pull."
+          ],
+          "bullets_fr": [
+            "La valeur d'écosystème naît en réseau, pas en ligne.",
+            "Direct = payé par le client ; indirect = via un orchestrateur.",
+            "On utilise des actifs sans les posséder ; le flux poussé devient tiré."
+          ],
+          "trap_fr": "Direct ou indirect dépend de QUI encaisse le client, pas du montant."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A seller pays a marketplace for the right to appear on it. This is...",
+              "question_fr": "Un vendeur paie une place de marché pour y figurer. C'est...",
+              "options": [
+                "Linear value",
+                "Pay to play",
+                "A push strategy"
+              ],
+              "options_fr": [
+                "De la valeur linéaire",
+                "Pay to play",
+                "Une stratégie de flux poussé"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "A fee to take part is pay to play.",
+              "explanation_fr": "Un droit d'entrée = pay to play."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Owning key assets has become less critical in ecosystems.",
+              "question_fr": "Posséder les actifs clés est devenu moins critique dans les écosystèmes.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Access and sharing replace ownership in many cases.",
+              "explanation_fr": "L'accès et le partage remplacent souvent la propriété."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A firm makes goods only after receiving real orders. It is...",
+              "question_fr": "Une entreprise ne fabrique qu'après réception de vraies commandes. Elle est...",
+              "options": [
+                "Push-based",
+                "Pull-based",
+                "Orchestrated"
+              ],
+              "options_fr": [
+                "À flux poussé",
+                "À flux tiré",
+                "Orchestrée"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Demand-triggered = pull.",
+              "explanation_fr": "Déclenché par la demande = flux tiré."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch01-l3",
+      "title": "Archetypes, technology and regulation",
+      "title_fr": "Archétypes, technologies et régulation",
+      "objective_fr": "Classer un écosystème selon l'orchestration et la complexité.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Many sellers, simple products, easy entry and no one in charge. Which ecosystem is this closest to?",
+          "question_fr": "Beaucoup de vendeurs, produits simples, entrée facile, personne aux commandes. De quel écosystème est-ce le plus proche ?",
+          "options": [
+            "Loose and low complexity",
+            "Tight and high complexity",
+            "Tight and low complexity"
+          ],
+          "options_fr": [
+            "Souple et peu complexe",
+            "Serré et très complexe",
+            "Serré et peu complexe"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Nobody coordinates (loose) and activities are simple (low).",
+          "explanation_fr": "Personne ne coordonne (souple) et activités simples (faible)."
+        },
+        {
+          "type": "concept",
+          "title": "The 2x2 grid",
+          "title_fr": "La grille 2x2",
+          "body_md": "Archetypes combine **orchestration** (loose/tight) and **complexity** (low/high):\n\n| | Low | High |\n|---|---|---|\n| Loose | Shark Tank | Hornet's Nest |\n| Tight | Wolf Pack | Lion's Pride |\n\nHigh complexity = high barriers to entry = more secure roles.",
+          "body_fr_md": "Les archétypes croisent **orchestration** (souple/serrée) et **complexité** (faible/élevée) :\n\n| | Faible | Élevée |\n|---|---|---|\n| Souple | Shark Tank | Hornet's Nest |\n| Serrée | Wolf Pack | Lion's Pride |\n\nComplexité élevée = barrières élevées = rôles plus sûrs.",
+          "key_terms": [
+            {
+              "en": "barriers to entry",
+              "fr": "barrières à l'entrée"
+            },
+            {
+              "en": "complexity",
+              "fr": "complexité"
+            }
+          ],
+          "analogy_fr": "Un marché aux puces (souple, simple) face à un réseau hospitalier (serré, complexe)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which archetype has tight orchestration and high complexity?",
+          "question_fr": "Quel archétype a une orchestration serrée et une complexité élevée ?",
+          "options": [
+            "Wolf Pack",
+            "Shark Tank",
+            "Lion's Pride"
+          ],
+          "options_fr": [
+            "Wolf Pack",
+            "Shark Tank",
+            "Lion's Pride"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Tight + high = Lion's Pride.",
+          "explanation_fr": "Serrée + élevée = Lion's Pride."
+        },
+        {
+          "type": "concept",
+          "title": "Technology and customers",
+          "title_fr": "Technologies et clients",
+          "body_md": "Drivers: cloud, big data and analytics, AI, blockchain, IoT, 3-D printing, mobile, social media.\n\nCustomers now expect **personalised, seamless, anytime, transparent** service, and trust **peer reviews** over brochures.\n\nTo stay ahead: design thinking, pilots, prototypes about 80% ready.",
+          "body_fr_md": "Moteurs : cloud, big data et analytique, IA, blockchain, IoT, impression 3D, mobile, réseaux sociaux.\n\nLes clients attendent un service **personnalisé, fluide, permanent, transparent** et font plus confiance aux **avis de pairs** qu'aux brochures.\n\nPour garder une longueur d'avance : design thinking, pilotes, prototypes prêts à environ 80 %.",
+          "key_terms": [
+            {
+              "en": "peer reviews",
+              "fr": "avis de pairs"
+            },
+            {
+              "en": "prototype",
+              "fr": "prototype"
+            }
+          ],
+          "analogy_fr": "On lit les avis avant de réserver un restaurant, pas sa plaquette."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A firm launches an app about 80% complete to learn fast from users. This is...",
+          "question_fr": "Une entreprise lance une appli prête à environ 80 % pour apprendre vite des utilisateurs. C'est...",
+          "options": [
+            "A push strategy",
+            "Prototyping / pilot approach",
+            "Brand atomisation"
+          ],
+          "options_fr": [
+            "Une stratégie de flux poussé",
+            "Une approche prototype / pilote",
+            "L'atomisation de marque"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Early prototypes feed fast learning.",
+          "explanation_fr": "Des prototypes précoces nourrissent un apprentissage rapide."
+        },
+        {
+          "type": "concept",
+          "title": "Why regulation is hard",
+          "title_fr": "Pourquoi la régulation est difficile",
+          "body_md": "Regulators struggle because:\n- change is **faster** than their understanding\n- firms find **workarounds**\n- business models are **diverse**\n- boundaries and **jurisdictions blur**\n\nTwo extra points: digital infrastructure *enables* platforms but is not a prerequisite, and platforms need governance plus protocols.",
+          "body_fr_md": "Les régulateurs peinent car :\n- le changement est **plus rapide** que leur compréhension\n- les entreprises trouvent des **contournements**\n- les modèles sont **variés**\n- frontières et **juridictions** s'estompent\n\nDeux compléments : l'infrastructure numérique *permet* les plateformes sans être un prérequis, et les plateformes exigent gouvernance et protocoles.",
+          "key_terms": [
+            {
+              "en": "jurisdiction",
+              "fr": "juridiction"
+            },
+            {
+              "en": "governance",
+              "fr": "gouvernance"
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are an analyst at a tourism ministry. A home-sharing site lists rooms across ten countries, mixing hotels, private hosts and long lets. No existing authority clearly covers it.",
+          "scenario_fr_md": "Vous êtes analyste au ministère du tourisme. Un site de location entre particuliers propose des chambres dans dix pays, mêlant hôtels, hôtes privés et longues locations. Aucune autorité existante ne le couvre clairement.",
+          "qtype": "mcq",
+          "question": "Which regulatory challenge is mainly shown?",
+          "question_fr": "Quel défi de régulation est principalement illustré ?",
+          "options": [
+            "Blurred boundaries and unclear jurisdiction",
+            "Ecosystems are too small to matter",
+            "Data rules are no longer needed"
+          ],
+          "options_fr": [
+            "Frontières floues et juridiction incertaine",
+            "Les écosystèmes sont trop petits pour compter",
+            "Les règles de données ne sont plus nécessaires"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Mixed markets and countries blur who regulates.",
+          "explanation_fr": "Marchés et pays mêlés : on ne sait plus qui régule."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Archetype = orchestration x complexity (Shark Tank, Hornet's Nest, Wolf Pack, Lion's Pride).",
+            "High complexity = high barriers = secure role.",
+            "Regulation is hard: speed, workarounds, diversity, blurred jurisdictions."
+          ],
+          "bullets_fr": [
+            "Archétype = orchestration x complexité.",
+            "Complexité élevée = barrières élevées = rôle sûr.",
+            "Régulation difficile : vitesse, contournements, diversité, juridictions floues."
+          ],
+          "trap_fr": "Shark Tank et Hornet's Nest sont tous deux souples : Shark Tank est celui à FAIBLE complexité."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Loose orchestration and high complexity gives...",
+              "question_fr": "Orchestration souple et complexité élevée donne...",
+              "options": [
+                "Wolf Pack",
+                "Shark Tank",
+                "Hornet's Nest"
+              ],
+              "options_fr": [
+                "Wolf Pack",
+                "Shark Tank",
+                "Hornet's Nest"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Loose + high = Hornet's Nest.",
+              "explanation_fr": "Souple + élevée = Hornet's Nest."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Customers increasingly trust peer reviews more than a firm's own marketing.",
+              "question_fr": "Les clients se fient de plus en plus aux avis de pairs plutôt qu'au marketing de l'entreprise.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Transparency and peer reviews drive demand.",
+              "explanation_fr": "La transparence et les avis de pairs guident la demande."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A role is most secure when participants' capabilities are...",
+              "question_fr": "Un rôle est le plus sûr quand les compétences des participants sont...",
+              "options": [
+                "Easy to copy",
+                "Hard for others to copy",
+                "Unknown to customers"
+              ],
+              "options_fr": [
+                "Faciles à copier",
+                "Difficiles à copier",
+                "Inconnues des clients"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Hard to copy = high barriers.",
+              "explanation_fr": "Difficile à copier = barrières élevées."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

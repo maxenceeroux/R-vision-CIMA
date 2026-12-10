@@ -1,0 +1,631 @@
+{
+  "subject": "E2",
+  "chapter": 5,
+  "section": "B",
+  "title": "Controlling performance - part 1",
+  "title_fr": "Contrôler la performance - partie 1",
+  "lessons": [
+    {
+      "id": "e2-ch05-l1",
+      "title": "Health and safety, discipline, grievance",
+      "title_fr": "Santé-sécurité, discipline, réclamation",
+      "objective_fr": "Appliquer la procédure disciplinaire et distinguer discipline et grief.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A manager sees a serious breach, waits six months, then punishes harshly. Which hot stove rule element is broken first?",
+          "question_fr": "Un manager voit une faute grave, attend six mois puis sanctionne durement. Quel élément de la règle du poêle chaud est violé ?",
+          "options": [
+            "Immediacy (and consistency)",
+            "None",
+            "Impersonality"
+          ],
+          "options_fr": [
+            "L'immédiateté (et la cohérence)",
+            "Aucun",
+            "L'impersonnalité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Discipline must be immediate and consistent.",
+          "explanation_fr": "La sanction doit être immédiate et cohérente."
+        },
+        {
+          "type": "concept",
+          "title": "Hot stove rule",
+          "title_fr": "Règle du poêle chaud",
+          "body_md": "McGregor: discipline should be like touching a hot stove: **immediate**, **consistent**, **impersonal**, with **warning**.\n\nThe purpose is to **change behaviour**, not to punish.",
+          "body_fr_md": "McGregor : la discipline ressemble au poêle brûlant : **immédiate**, **cohérente**, **impersonnelle**, avec **avertissement**.\n\nLe but est de **changer le comportement**, pas de punir.",
+          "key_terms": [
+            {
+              "en": "hot stove rule",
+              "fr": "règle du poêle chaud"
+            }
+          ],
+          "analogy_fr": "On sait d'avance que le poêle brûle, tout de suite, pour tout le monde."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is NOT part of the hot stove rule?",
+          "question_fr": "Lequel ne fait PAS partie de la règle ?",
+          "options": [
+            "Delayed action",
+            "Consistency",
+            "Warning"
+          ],
+          "options_fr": [
+            "Action différée",
+            "Cohérence",
+            "Avertissement"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Action must be immediate.",
+          "explanation_fr": "L'action doit être immédiate."
+        },
+        {
+          "type": "concept",
+          "title": "Stages and grievance",
+          "title_fr": "Étapes et réclamation",
+          "body_md": "Stages: informal talk, oral warning, written warning, suspension, demotion, dismissal. Minimum statutory steps: **written allegation, meeting, right of appeal**.\n\n**Discipline** starts with the employer; **grievance** starts with the employee. Health and safety: written policy for five or more employees; HSE inspects.",
+          "body_fr_md": "Étapes : entretien informel, avertissement oral, écrit, mise à pied, rétrogradation, licenciement. Minimum légal : **grief écrit, entretien, droit d'appel**.\n\n La **discipline** vient de l'employeur ; la **réclamation** (grievance) du salarié. Santé-sécurité : politique écrite à partir de cinq salariés ; le HSE contrôle.",
+          "key_terms": [
+            {
+              "en": "grievance",
+              "fr": "réclamation"
+            },
+            {
+              "en": "disciplinary procedure",
+              "fr": "procédure disciplinaire"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "An employee thinks her appraisal was unfair and gender-biased. She should use...",
+          "question_fr": "Une salariée juge son évaluation injuste et sexiste. Elle doit utiliser...",
+          "options": [
+            "Redundancy consultation",
+            "The disciplinary procedure",
+            "The grievance procedure"
+          ],
+          "options_fr": [
+            "La consultation sur le licenciement économique",
+            "La procédure disciplinaire",
+            "La procédure de réclamation"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Employee-initiated complaint.",
+          "explanation_fr": "Plainte à l'initiative du salarié."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are HR officer at Marlow Foods. Sam was demoted after a 10-minute meeting with no prior warning, no written allegation and no knowledge of the disciplinary code.",
+          "scenario_fr_md": "Vous êtes RH chez Marlow Foods. Sam a été rétrogradé après une réunion de 10 minutes, sans avertissement, sans grief écrit et sans connaître le code disciplinaire.",
+          "qtype": "mcq",
+          "question": "What is the main conclusion?",
+          "question_fr": "Quelle est la conclusion principale ?",
+          "options": [
+            "The minimum fair procedure was breached",
+            "The process was fair because it was quick",
+            "Demotion needs no procedure"
+          ],
+          "options_fr": [
+            "La procédure équitable minimale n'a pas été respectée",
+            "La procédure était équitable car rapide",
+            "La rétrogradation n'exige pas de procédure"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "No allegation, proper meeting or appeal.",
+          "explanation_fr": "Ni grief écrit, ni vrai entretien, ni appel."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Hot stove: immediate, consistent, impersonal, with warning.",
+            "Minimum steps: written allegation, meeting, appeal.",
+            "Discipline = employer; grievance = employee."
+          ],
+          "bullets_fr": [
+            "Poêle chaud : immédiat, cohérent, impersonnel, avec avertissement.",
+            "Minimum : grief écrit, entretien, appel.",
+            "Discipline = employeur ; réclamation = salarié."
+          ],
+          "trap_fr": "Confondre discipline (employeur) et grievance (salarié)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Purpose of discipline?",
+              "question_fr": "But de la discipline ?",
+              "options": [
+                "Change behaviour",
+                "Reduce headcount",
+                "Punish"
+              ],
+              "options_fr": [
+                "Changer le comportement",
+                "Réduire les effectifs",
+                "Punir"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Behaviour change.",
+              "explanation_fr": "Changer le comportement."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Health and safety training needs regular refreshers.",
+              "question_fr": "La formation santé-sécurité exige des rappels réguliers.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Effects fade over time.",
+              "explanation_fr": "Les effets s'estompent."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Who inspects and enforces health and safety in the UK?",
+              "question_fr": "Qui contrôle la santé-sécurité au Royaume-Uni ?",
+              "options": [
+                "ACAS only",
+                "The tribunal",
+                "The HSE"
+              ],
+              "options_fr": [
+                "L'ACAS seul",
+                "Le tribunal",
+                "Le HSE"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Health and Safety Executive.",
+              "explanation_fr": "Health and Safety Executive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch05-l2",
+      "title": "Disputes, dismissal and redundancy",
+      "title_fr": "Litiges, licenciement et réduction d'effectifs",
+      "objective_fr": "Choisir arbitrage, médiation, conciliation et reconnaître les motifs de licenciement.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "An independent person hears both sides and gives a legally binding decision. Which technique?",
+          "question_fr": "Un tiers indépendant entend les deux parties et rend une décision juridiquement contraignante. Quelle technique ?",
+          "options": [
+            "Conciliation",
+            "Arbitration",
+            "Mediation"
+          ],
+          "options_fr": [
+            "Conciliation",
+            "Arbitrage",
+            "Médiation"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Binding = arbitration.",
+          "explanation_fr": "Contraignant = arbitrage."
+        },
+        {
+          "type": "concept",
+          "title": "Resolving disputes",
+          "title_fr": "Résoudre les litiges",
+          "body_md": "**Employment tribunal**: formal legal route. **Arbitration**: binding decision. **Mediation** and **conciliation**: a neutral helps the parties agree; **no decision is imposed**.",
+          "body_fr_md": "**Tribunal du travail** : voie juridique formelle. **Arbitrage** : décision contraignante. **Médiation** et **conciliation** : un tiers neutre aide les parties à s'accorder ; **aucune décision n'est imposée**.",
+          "key_terms": [
+            {
+              "en": "arbitration",
+              "fr": "arbitrage"
+            },
+            {
+              "en": "mediation",
+              "fr": "médiation"
+            }
+          ],
+          "analogy_fr": "Un juge qui tranche contre un ami qui aide à s'entendre."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which technique does NOT impose a decision?",
+          "question_fr": "Quelle technique n'impose PAS de décision ?",
+          "options": [
+            "Arbitration",
+            "Tribunal ruling",
+            "Mediation"
+          ],
+          "options_fr": [
+            "Arbitrage",
+            "Jugement du tribunal",
+            "Médiation"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The parties decide.",
+          "explanation_fr": "Les parties décident."
+        },
+        {
+          "type": "concept",
+          "title": "Fair dismissal and redundancy",
+          "title_fr": "Licenciement et suppression de postes",
+          "body_md": "Fair reasons: **conduct, capability, statutory bar, redundancy, some other substantial reason**.\n\n**Constructive dismissal**: the employee resigns because of the employer's conduct. **Redundancy**: the job disappears; consult if 20 or more cuts in 90 days.",
+          "body_fr_md": "Motifs valables : **conduite, capacité, interdiction légale, suppression de poste, autre motif sérieux**.\n\n**Licenciement implicite** : le salarié démissionne à cause du comportement de l'employeur. **Suppression de poste** : le poste disparaît ; consultation si 20 ou plus en 90 jours.",
+          "key_terms": [
+            {
+              "en": "constructive dismissal",
+              "fr": "licenciement implicite"
+            },
+            {
+              "en": "redundancy",
+              "fr": "licenciement économique"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "An employer cuts pay without agreement and humiliates an employee, who resigns. This is...",
+          "question_fr": "Un employeur baisse le salaire sans accord et humilie une salariée, qui démissionne. C'est...",
+          "options": [
+            "Constructive dismissal",
+            "Redundancy",
+            "Fair dismissal"
+          ],
+          "options_fr": [
+            "Un licenciement implicite",
+            "Une suppression de poste",
+            "Un licenciement valable"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Resignation caused by employer conduct.",
+          "explanation_fr": "Démission causée par l'employeur."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You advise Brenner Ltd. A manager wants to dismiss an employee because she is 'a troublemaker' who joined a union.",
+          "scenario_fr_md": "Vous conseillez Brenner Ltd. Un manager veut licencier une salariée « fauteuse de troubles » qui a rejoint un syndicat.",
+          "qtype": "mcq",
+          "question": "Is this a fair reason?",
+          "question_fr": "Est-ce un motif valable ?",
+          "options": [
+            "Yes: redundancy",
+            "No: neither is a recognised fair reason",
+            "Yes: conduct"
+          ],
+          "options_fr": [
+            "Oui : suppression de poste",
+            "Non : aucun n'est un motif reconnu",
+            "Oui : conduite"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Union membership is not a fair ground.",
+          "explanation_fr": "L'adhésion syndicale n'est pas un motif valable."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Arbitration binds; mediation and conciliation do not.",
+            "Five fair reasons: conduct, capability, statutory bar, redundancy, SOSR.",
+            "Constructive dismissal = employee resigns."
+          ],
+          "bullets_fr": [
+            "L'arbitrage contraint ; médiation et conciliation non.",
+            "Cinq motifs : conduite, capacité, interdiction légale, suppression de poste, autre motif.",
+            "Licenciement implicite = le salarié démissionne."
+          ],
+          "trap_fr": "Ne pas confondre licenciement implicite et suppression de poste."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Consultation is required for redundancies of...",
+              "question_fr": "La consultation est exigée à partir de...",
+              "options": [
+                "1 in a year",
+                "5 in a day",
+                "20 or more in 90 days"
+              ],
+              "options_fr": [
+                "1 par an",
+                "5 en un jour",
+                "20 ou plus en 90 jours"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "20+ in 90 days.",
+              "explanation_fr": "20+ en 90 jours."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Redundancy is justified when the job still exists and needs filling.",
+              "question_fr": "Un licenciement économique se justifie quand le poste existe toujours et doit être pourvu.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The job must disappear.",
+              "explanation_fr": "Le poste doit disparaître."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which THREE are fair reasons?",
+              "question_fr": "Lesquels sont trois motifs valables ?",
+              "options": [
+                "Conduct",
+                "Union membership",
+                "Capability",
+                "Redundancy"
+              ],
+              "options_fr": [
+                "Conduite",
+                "Adhésion syndicale",
+                "Capacité",
+                "Suppression de poste"
+              ],
+              "answer": [
+                0,
+                2,
+                3
+              ],
+              "explanation_en": "Union membership is not fair.",
+              "explanation_fr": "L'adhésion syndicale ne l'est pas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch05-l3",
+      "title": "Equity, diversity and culture",
+      "title_fr": "Équité, diversité et culture",
+      "objective_fr": "Distinguer équité/égalité et analyser les niveaux de culture de Schein.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which statement correctly separates equity from equality?",
+          "question_fr": "Quelle affirmation distingue correctement équité et égalité ?",
+          "options": [
+            "Equity adjusts treatment to reach fair outcomes; equality gives the same treatment",
+            "They mean the same",
+            "Equality adjusts, equity does not"
+          ],
+          "options_fr": [
+            "L'équité adapte le traitement pour un résultat juste ; l'égalité traite pareil",
+            "Elles signifient la même chose",
+            "L'égalité adapte, pas l'équité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Equity is not equality.",
+          "explanation_fr": "Équité n'est pas égalité."
+        },
+        {
+          "type": "concept",
+          "title": "Equity, equality, diversity",
+          "title_fr": "Équité, égalité, diversité",
+          "body_md": "**Equity**: fair treatment adjusted to circumstances. **Equality**: same treatment regardless of protected characteristics (Equality Act 2010). **Diversity**: valuing differences.\n\nPsychological contract: **coercive, calculative, cooperative**.",
+          "body_fr_md": "**Équité** : traitement juste adapté aux circonstances. **Égalité** : même traitement quelles que soient les caractéristiques protégées (Equality Act 2010). **Diversité** : valoriser les différences.\n\nContrat psychologique : **coercitif, calculateur, coopératif**.",
+          "key_terms": [
+            {
+              "en": "psychological contract",
+              "fr": "contrat psychologique"
+            },
+            {
+              "en": "protected characteristics",
+              "fr": "caractéristiques protégées"
+            }
+          ],
+          "analogy_fr": "Tendre des chaussures à tous (égalité) ou à la bonne pointure (équité)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "An employee works voluntarily for identifiable rewards; more reward, more commitment. Contract type?",
+          "question_fr": "Un salarié travaille volontairement contre des récompenses identifiables ; plus de récompenses, plus d'engagement. Type de contrat ?",
+          "options": [
+            "Cooperative",
+            "Coercive",
+            "Calculative"
+          ],
+          "options_fr": [
+            "Coopératif",
+            "Coercitif",
+            "Calculateur"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Exchange-based = calculative.",
+          "explanation_fr": "Fondé sur l'échange = calculateur."
+        },
+        {
+          "type": "concept",
+          "title": "Culture: Handy and Schein",
+          "title_fr": "Culture : Handy et Schein",
+          "body_md": "Handy: culture is \"the way we do things around here\". **Schein**: artefacts (visible) > espoused values > basic assumptions (hidden, hardest to change).\n\nIceberg: goals, procedures, skills above water; attitudes, values, beliefs below.\n\nStrong culture helps cohesion but hurts if values are wrong or it resists change.",
+          "body_fr_md": "Handy : la culture, « notre façon de faire ». **Schein** : artefacts (visibles) > valeurs affichées > postulats de base (cachés, les plus durs à changer).\n\nIceberg : buts, procédures, compétences au-dessus ; attitudes, valeurs, croyances en dessous.\n\nUne culture forte aide la cohésion mais nuit si les valeurs sont mauvaises ou si elle freine le changement.",
+          "key_terms": [
+            {
+              "en": "artefacts",
+              "fr": "artefacts"
+            },
+            {
+              "en": "basic assumptions",
+              "fr": "postulats de base"
+            }
+          ],
+          "analogy_fr": "Les panneaux d'une ville (artefacts) et ses habitudes profondes (postulats)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Dress codes, logos and office layout sit at which Schein level?",
+          "question_fr": "Codes vestimentaires, logos et agencement des bureaux : quel niveau de Schein ?",
+          "options": [
+            "Artefacts",
+            "Espoused values",
+            "Basic assumptions"
+          ],
+          "options_fr": [
+            "Artefacts",
+            "Valeurs affichées",
+            "Postulats de base"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Visible = artefacts.",
+          "explanation_fr": "Visible = artefacts."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You consult for Zenit, a firm proud of its strong, uniform culture. It keeps rejecting outsiders' ideas and resists a move to digital services.",
+          "scenario_fr_md": "Vous conseillez Zenit, fière de sa culture forte et uniforme. Elle rejette les idées extérieures et résiste au passage aux services numériques.",
+          "qtype": "mcq",
+          "question": "What does this show?",
+          "question_fr": "Que montre cette situation ?",
+          "options": [
+            "Culture is irrelevant",
+            "A strong culture can hinder change",
+            "Strong culture always improves performance"
+          ],
+          "options_fr": [
+            "La culture est sans importance",
+            "Une culture forte peut freiner le changement",
+            "Une culture forte améliore toujours la performance"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Strong is not always good.",
+          "explanation_fr": "Forte ne veut pas dire bonne."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Equity adjusts; equality treats the same.",
+            "Psychological contract: coercive, calculative, cooperative.",
+            "Schein: artefacts easiest to change, assumptions hardest."
+          ],
+          "bullets_fr": [
+            "Équité adapte ; égalité traite pareil.",
+            "Contrat psychologique : coercitif, calculateur, coopératif.",
+            "Schein : artefacts faciles à changer, postulats très durs."
+          ],
+          "trap_fr": "Une culture forte n'améliore pas toujours la performance."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is a possible DISadvantage of strong culture?",
+              "question_fr": "Quel est un inconvénient possible d'une culture forte ?",
+              "options": [
+                "Quick decisions",
+                "Shared purpose",
+                "Resistance to change"
+              ],
+              "options_fr": [
+                "Décisions rapides",
+                "But partagé",
+                "Résistance au changement"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Rigidity.",
+              "explanation_fr": "Rigidité."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Diversity management differs from simple equal opportunities because it values differences.",
+              "question_fr": "La gestion de la diversité diffère de l'égalité des chances car elle valorise les différences.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Diversity goes beyond compliance.",
+              "explanation_fr": "La diversité va au-delà de la conformité."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is NOT a protected characteristic?",
+              "question_fr": "Laquelle n'est PAS une caractéristique protégée ?",
+              "options": [
+                "Age",
+                "Favourite football team",
+                "Religion or belief"
+              ],
+              "options_fr": [
+                "Âge",
+                "Équipe de football préférée",
+                "Religion ou conviction"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Not in the Equality Act list.",
+              "explanation_fr": "Absente de la liste de l'Equality Act."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

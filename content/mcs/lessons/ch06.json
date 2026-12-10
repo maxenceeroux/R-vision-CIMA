@@ -1,0 +1,640 @@
+{
+  "subject": "MCS",
+  "chapter": 6,
+  "section": "B",
+  "title": "Exam verbs and what they demand",
+  "title_fr": "Les verbes d'examen et leurs exigences",
+  "lessons": [
+    {
+      "id": "mcs-ch06-l1",
+      "title": "Verb levels 3 to 5",
+      "title_fr": "Les niveaux de verbes 3 à 5",
+      "objective_fr": "Reconnaître le niveau d'un verbe de consigne et la profondeur attendue.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which verb demands the deepest answer?",
+          "question_fr": "Quel verbe demande la réponse la plus profonde ?",
+          "options": [
+            "Identify",
+            "Describe",
+            "Recommend",
+            "List"
+          ],
+          "options_fr": [
+            "Identifier",
+            "Décrire",
+            "Recommander",
+            "Lister"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Recommend is level 5: reasoning plus a decision.",
+          "explanation_fr": "Recommend est de niveau 5 : raisonnement plus décision."
+        },
+        {
+          "type": "concept",
+          "title": "Three levels",
+          "title_fr": "Trois niveaux",
+          "body_md": "The case study mostly uses:\n\n- **Level 3**: Apply, Calculate, Prepare.\n- **Level 4**: Analyse, Discuss, Compare, Prioritise.\n- **Level 5**: Assess, Evaluate, Advise, Recommend.\n\nDepth rule: level 3 = working + result; level 4 = reasoning; level 5 = reasoning + decision. Level 1-2 verbs (explain, identify, describe) are usually a sub-step: keep them to one sentence per point.",
+          "body_fr_md": "Le MCS utilise surtout : **niveau 3** (appliquer, calculer, préparer), **niveau 4** (analyser, discuter, comparer, hiérarchiser), **niveau 5** (apprécier, évaluer, conseiller, recommander). Profondeur : niveau 3 = calcul + résultat ; niveau 4 = raisonnement ; niveau 5 = raisonnement + décision. Les verbes de niveau 1-2 (expliquer, identifier, décrire) sont des sous-étapes : une phrase par point.",
+          "key_terms": [
+            {
+              "en": "verb level",
+              "fr": "niveau de verbe"
+            },
+            {
+              "en": "working",
+              "fr": "détail du calcul"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Calculate the NPV of the motor line.' What must the answer include?",
+          "question_fr": "« Calculez la VAN de la ligne de moteurs. » Que doit contenir la réponse ?",
+          "options": [
+            "A recommendation only",
+            "Nothing numeric",
+            "Only a definition of NPV",
+            "Working, the result and units"
+          ],
+          "options_fr": [
+            "Seulement une recommandation",
+            "Rien de chiffré",
+            "Seulement une définition de la VAN",
+            "Le détail, le résultat et les unités"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Level 3 = show working and state the result.",
+          "explanation_fr": "Niveau 3 = montrer le calcul et énoncer le résultat."
+        },
+        {
+          "type": "concept",
+          "title": "Analyse is not describe",
+          "title_fr": "Analyser n'est pas décrire",
+          "body_md": "**Analyse** means break the issue into parts and explain causes and links.\n\nDescribe: 'Margin fell.'\nAnalyse: 'Margin fell by 2 points because casing costs rose 8% while prices were flat; Batteries bears most of it.'\n\nUse the words *because*, *which leads to*, *therefore*: they signal analysis.",
+          "body_fr_md": "**Analyser** : décomposer et expliquer causes et liens. Décrire : « La marge a baissé. » Analyser : « La marge a baissé de 2 points car le coût des boîtiers a crû de 8 % alors que les prix étaient stables ; Batteries en supporte l'essentiel. » Les mots *car*, *ce qui entraîne*, *donc* signalent l'analyse."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task: 'Analyse why Motors profit fell.' Facts: Revenue +12%, material costs +18%, labour costs +9%.\n\nWhich answer matches the verb?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâche : « Analysez pourquoi le profit de Motors a baissé. » Faits : CA +12 %, matières +18 %, main-d'œuvre +9 %.\n\nQuelle réponse correspond au verbe ?",
+          "qtype": "mcq",
+          "question": "Which answer fits 'analyse'?",
+          "question_fr": "Quelle réponse correspond à « analyser » ?",
+          "options": [
+            "\"Costs rose; revenue rose.\"",
+            "\"Profit is revenue minus costs.\"",
+            "\"Material costs rose 18% against revenue of 12%, so materials absorb more of every pound sold; labour (+9%) is not the issue. Supplier prices are the first thing to test.\"",
+            "\"Profit fell.\""
+          ],
+          "options_fr": [
+            "« Les coûts ont monté ; le CA a monté. »",
+            "« Le profit est le CA moins les coûts. »",
+            "« Les matières ont crû de 18 % contre 12 % de CA : elles absorbent une part croissante de chaque livre vendue ; la main-d'œuvre (+9 %) n'est pas en cause. Les prix fournisseurs sont à tester en premier. »",
+            "« Le profit a baissé. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "It finds the cause, ranks it and points to a next step.",
+          "explanation_fr": "Elle trouve la cause, la hiérarchise et indique une suite."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Advise the board whether to approve the plant.' The minimum acceptable ending is:",
+          "question_fr": "« Conseillez le conseil sur l'approbation de l'usine. » La fin minimale acceptable est :",
+          "options": [
+            "A list of risks only",
+            "A clear yes/no/conditional decision",
+            "A calculation only",
+            "A description of plants"
+          ],
+          "options_fr": [
+            "Une liste de risques seulement",
+            "Une décision claire oui/non/conditionnelle",
+            "Un calcul seul",
+            "Une description des usines"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Advise is level 5: a decision is compulsory.",
+          "explanation_fr": "Advise est de niveau 5 : la décision est obligatoire."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Level 3: show working and result.",
+            "Level 4: reasoning and causes.",
+            "Level 5: reasoning and a decision.",
+            "Low-level verbs: one sentence per point."
+          ],
+          "bullets_fr": [
+            "Niveau 3 : calcul et résultat.",
+            "Niveau 4 : raisonnement et causes.",
+            "Niveau 5 : raisonnement et décision.",
+            "Verbes bas : une phrase par point."
+          ],
+          "trap_fr": "Piège : répondre à « conseillez » par une description."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which verb is level 4?",
+              "question_fr": "Quel verbe est de niveau 4 ?",
+              "options": [
+                "Analyse",
+                "List",
+                "Calculate",
+                "Recommend"
+              ],
+              "options_fr": [
+                "Analyser",
+                "Lister",
+                "Calculer",
+                "Recommander"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Analyse, discuss, compare, prioritise.",
+              "explanation_fr": "Analyser, discuter, comparer, hiérarchiser."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: 'Evaluate' can be answered with a description only.",
+              "question_fr": "Vrai ou faux : « Évaluez » peut recevoir une simple description.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Level 5 requires judgement and a conclusion.",
+              "explanation_fr": "Le niveau 5 exige jugement et conclusion."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which word signals analysis?",
+              "question_fr": "Quel mot signale l'analyse ?",
+              "options": [
+                "Then",
+                "Also",
+                "And",
+                "Because"
+              ],
+              "options_fr": [
+                "Puis",
+                "Aussi",
+                "Et",
+                "Car"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Causal links show analysis.",
+              "explanation_fr": "Les liens de cause montrent l'analyse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch06-l2",
+      "title": "Discuss, compare, prioritise, evaluate",
+      "title_fr": "Discuter, comparer, hiérarchiser, évaluer",
+      "objective_fr": "Appliquer la bonne structure à chaque verbe de niveau 4-5.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "'Discuss the benefits of moving production abroad.' What must the answer include?",
+          "question_fr": "« Discutez des avantages de délocaliser la production. » Que doit contenir la réponse ?",
+          "options": [
+            "Arguments for AND against, then a view",
+            "Only benefits",
+            "Only risks",
+            "A definition"
+          ],
+          "options_fr": [
+            "Des arguments pour ET contre, puis un avis",
+            "Seulement les avantages",
+            "Seulement les risques",
+            "Une définition"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Discuss is two-sided.",
+          "explanation_fr": "Discuss est bilatéral."
+        },
+        {
+          "type": "concept",
+          "title": "One verb, one structure",
+          "title_fr": "Un verbe, une structure",
+          "body_md": "- **Discuss**: for and against, then a view.\n- **Compare and contrast**: similarities AND differences, then a conclusion.\n- **Prioritise**: rank with criteria and reason for the order.\n- **Assess / Evaluate**: judge against criteria, then conclude.\n\nTwo-part verbs ('analyse and recommend') need BOTH parts.",
+          "body_fr_md": "**Discuss** : pour et contre, puis avis. **Compare and contrast** : ressemblances ET différences, puis conclusion. **Prioritise** : classer avec critères et justification. **Assess / Evaluate** : juger selon des critères, puis conclure. Les verbes doubles (« analysez et recommandez ») exigent LES DEUX parties.",
+          "key_terms": [
+            {
+              "en": "prioritise",
+              "fr": "hiérarchiser"
+            },
+            {
+              "en": "compare and contrast",
+              "fr": "comparer et opposer"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Prioritise these three projects.' Which answer is best?",
+          "question_fr": "« Hiérarchisez ces trois projets. » Quelle réponse est la meilleure ?",
+          "options": [
+            "A ranked list with criteria and a reason for the order",
+            "A paragraph about each without ranking",
+            "A definition of priority",
+            "A random list"
+          ],
+          "options_fr": [
+            "Un classement avec critères et justification",
+            "Un paragraphe par projet sans classement",
+            "Une définition de la priorité",
+            "Une liste au hasard"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Ranking plus criteria.",
+          "explanation_fr": "Classement plus critères."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task: 'Prioritise three options to improve profit: (A) raise motor prices 3%, (B) cut casing costs by renegotiating, (C) delay the plant.' Criteria you chose: size of effect, speed, risk.\n\nWhich answer scores most?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâche : « Hiérarchisez trois options pour améliorer le profit : (A) +3 % de prix sur les moteurs, (B) renégocier les boîtiers, (C) retarder l'usine. » Critères choisis : ampleur, rapidité, risque.\n\nQuelle réponse rapporte le plus ?",
+          "qtype": "mcq",
+          "question": "Which answer is best?",
+          "question_fr": "Quelle réponse est la meilleure ?",
+          "options": [
+            "\"All three are good ideas.\"",
+            "\"Option A.\"",
+            "\"Each option has costs and benefits.\"",
+            "\"1) B: about 225,000 a year, quick and low risk. 2) A: larger effect but demand risk. 3) C: saves cash but not profit and has strategic cost. I recommend starting B now and testing A.\""
+          ],
+          "options_fr": [
+            "« Les trois sont de bonnes idées. »",
+            "« Option A. »",
+            "« Chaque option a des coûts et des bénéfices. »",
+            "« 1) B : environ 225 000 par an, rapide et peu risqué. 2) A : effet plus grand mais risque de demande. 3) C : économise du cash mais pas de profit, coût stratégique. Je recommande de lancer B maintenant et de tester A. »"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Explicit ranking, criteria and conclusion.",
+          "explanation_fr": "Classement explicite, critères et conclusion."
+        },
+        {
+          "type": "concept",
+          "title": "Compare and evaluate",
+          "title_fr": "Comparer et évaluer",
+          "body_md": "**Compare**: use a mini-table or paired sentences, same criteria for each option.\n\n| | Build in-house | Outsource |\n|---|---|---|\n| Unit cost | 7.10 | 6.20 |\n| Control | High | Lower |\n\n**Evaluate**: name your criteria (financial return, risk, fit with strategy) and judge each. End with a verdict and any condition.",
+          "body_fr_md": "**Comparer** : mini-tableau ou phrases appariées, mêmes critères pour chaque option (voir le tableau). **Évaluer** : nommez vos critères (rendement financier, risque, cohérence stratégique) et jugez chacun. Terminez par un verdict, avec condition éventuelle."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Compare and contrast' is best answered by:",
+          "question_fr": "« Comparer et opposer » se traite au mieux par :",
+          "options": [
+            "Similarities, differences and a conclusion",
+            "Describing option 1 only",
+            "Differences only",
+            "A list of definitions"
+          ],
+          "options_fr": [
+            "Ressemblances, différences et une conclusion",
+            "Décrire l'option 1 seulement",
+            "Différences seulement",
+            "Une liste de définitions"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Both sides, then conclude.",
+          "explanation_fr": "Les deux côtés, puis conclure."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Discuss: for, against, view.",
+            "Compare: same criteria, similarities and differences, conclusion.",
+            "Prioritise: rank with criteria.",
+            "Evaluate: judge and decide."
+          ],
+          "bullets_fr": [
+            "Discuss : pour, contre, avis.",
+            "Compare : mêmes critères, ressemblances et différences, conclusion.",
+            "Prioritise : classer avec critères.",
+            "Evaluate : juger et décider."
+          ],
+          "trap_fr": "Piège : répondre à « discutez » avec un seul côté."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "'Evaluate the proposal.' Which element is essential?",
+              "question_fr": "« Évaluez la proposition. » Quel élément est essentiel ?",
+              "options": [
+                "A joke",
+                "A long history",
+                "A conclusion based on criteria",
+                "A definition"
+              ],
+              "options_fr": [
+                "Une plaisanterie",
+                "Un long historique",
+                "Une conclusion fondée sur des critères",
+                "Une définition"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Evaluation ends with a judgement.",
+              "explanation_fr": "Une évaluation se termine par un jugement."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: a 'compare' answer can describe only one option.",
+              "question_fr": "Vrai ou faux : une réponse « compare » peut ne décrire qu'une option.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Both options are needed.",
+              "explanation_fr": "Il faut les deux options."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO parts of a good 'prioritise' answer.",
+              "question_fr": "Choisissez DEUX éléments d'un bon « prioritise ».",
+              "options": [
+                "A random list",
+                "Only definitions",
+                "Criteria",
+                "A ranked order with reasons"
+              ],
+              "options_fr": [
+                "Une liste au hasard",
+                "Seulement des définitions",
+                "Critères",
+                "Un ordre classé avec justification"
+              ],
+              "answer": [
+                2,
+                3
+              ],
+              "explanation_en": "Rank with criteria.",
+              "explanation_fr": "Classer avec des critères."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch06-l3",
+      "title": "Advise, recommend and two-part verbs",
+      "title_fr": "Conseiller, recommander et verbes doubles",
+      "objective_fr": "Ne jamais oublier la décision ni la seconde moitié de la consigne.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "'Analyse the variances and recommend actions.' A candidate analyses but gives no actions. What happens?",
+          "question_fr": "« Analysez les écarts et recommandez des actions. » Un candidat analyse sans proposer d'actions. Que se passe-t-il ?",
+          "options": [
+            "The task is cancelled",
+            "He loses the marks for the second half",
+            "He gains extra marks",
+            "Nothing: analysis is enough"
+          ],
+          "options_fr": [
+            "La tâche est annulée",
+            "Il perd les points de la seconde moitié",
+            "Il gagne des points en plus",
+            "Rien : l'analyse suffit"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Examiners note that candidates often miss the part after 'and'.",
+          "explanation_fr": "Les examinateurs notent que beaucoup oublient la partie après « et »."
+        },
+        {
+          "type": "concept",
+          "title": "Underline the verbs",
+          "title_fr": "Soulignez les verbes",
+          "body_md": "Before writing, **underline every verb** in the requirement and note the level.\n\n'Analyse **and** recommend' = two parts, two sections.\n\nLevel 5 answers must **end with a decision**: yes, no or conditional, with an owner and a next step. Use a heading per verb to make marking easy.",
+          "body_fr_md": "Avant d'écrire, **soulignez chaque verbe** de la consigne et notez son niveau. « Analysez **et** recommandez » = deux parties, deux sections. Une réponse de niveau 5 doit **se terminer par une décision** : oui, non ou conditionnelle, avec un responsable et une suite. Un titre par verbe facilite la correction.",
+          "key_terms": [
+            {
+              "en": "two-part requirement",
+              "fr": "consigne en deux parties"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Explain the issue and advise the board.' How many parts?",
+          "question_fr": "« Expliquez le problème et conseillez le conseil. » Combien de parties ?",
+          "options": [
+            "None",
+            "Three",
+            "Two: explain, then advise",
+            "One"
+          ],
+          "options_fr": [
+            "Aucune",
+            "Trois",
+            "Deux : expliquer puis conseiller",
+            "Une"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Two verbs, two parts.",
+          "explanation_fr": "Deux verbes, deux parties."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "True or false: a level-5 answer can end with 'there are pros and cons' and no decision.",
+          "question_fr": "Vrai ou faux : une réponse de niveau 5 peut finir par « il y a des pour et des contre » sans décision.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "A decision is compulsory at level 5.",
+          "explanation_fr": "La décision est obligatoire au niveau 5."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task: 'Assess the supplier's 3-year offer and advise Anna whether to accept.' Draft A discusses pros and cons only. Draft B does that and ends 'I advise accepting, with a volume-flex clause'.\n\nWhich draft scores more?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâche : « Appréciez l'offre de 3 ans du fournisseur et conseillez Anna sur l'acceptation. » Le brouillon A ne discute que des avantages et inconvénients. Le B le fait et termine par « Je conseille d'accepter avec une clause de souplesse de volume ».\n\nQuel brouillon rapporte le plus ?",
+          "qtype": "mcq",
+          "question": "Which draft scores more?",
+          "question_fr": "Quel brouillon rapporte le plus ?",
+          "options": [
+            "B: it contains the decision",
+            "Neither",
+            "A: neutrality is safer",
+            "Equal"
+          ],
+          "options_fr": [
+            "B : il contient la décision",
+            "Aucun",
+            "A : la neutralité est plus sûre",
+            "Égaux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Advise requires a decision.",
+          "explanation_fr": "Advise exige une décision."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task: 'Calculate the saving from outsourcing casings (250,000 units; 7.10 internal vs 6.20 external) and explain whether it justifies the move.'\n\nWhich answer is best?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâche : « Calculez l'économie de l'externalisation des boîtiers (250 000 unités ; 7,10 en interne contre 6,20 en externe) et expliquez si elle justifie le changement. »\n\nQuelle réponse est la meilleure ?",
+          "qtype": "mcq",
+          "question": "Best answer?",
+          "question_fr": "Meilleure réponse ?",
+          "options": [
+            "\"There is a saving.\"",
+            "\"225,000.\"",
+            "\"Saving = (7.10 - 6.20) x 250,000 = 225,000 a year. This justifies a trial if quality can be controlled, because it is about 12.7% of the internal cost base.\"",
+            "\"Outsourcing is good.\""
+          ],
+          "options_fr": [
+            "« Il y a une économie. »",
+            "« 225 000. »",
+            "« Économie = (7,10 - 6,20) x 250 000 = 225 000 par an. Cela justifie un essai si la qualité est maîtrisée, car cela représente environ 12,7 % du coût interne. »",
+            "« L'externalisation est bonne. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Both parts: calculation with working and an explanation. (0.90 / 7.10 = 12.7%.)",
+          "explanation_fr": "Deux parties : calcul détaillé et explication. (0,90 / 7,10 = 12,7 %.)"
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Underline every verb and its level.",
+            "Two-part verbs need two parts.",
+            "Level 5 ends with a decision.",
+            "Use one heading per verb."
+          ],
+          "bullets_fr": [
+            "Soulignez chaque verbe et son niveau.",
+            "Les verbes doubles exigent deux parties.",
+            "Le niveau 5 finit par une décision.",
+            "Un titre par verbe."
+          ],
+          "trap_fr": "Piège : oublier la partie après « et »."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "What is the minimum for a level-5 verb?",
+              "question_fr": "Quel est le minimum pour un verbe de niveau 5 ?",
+              "options": [
+                "A graph",
+                "A definition",
+                "A summary of the case",
+                "A decision"
+              ],
+              "options_fr": [
+                "Un graphique",
+                "Une définition",
+                "Un résumé du cas",
+                "Une décision"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Decision.",
+              "explanation_fr": "Décision."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Saving per unit 0.90 on 250,000 units. Total (£)?",
+              "question_fr": "Économie de 0,90 par unité sur 250 000 unités. Total (£) ?",
+              "answer": [
+                225000
+              ],
+              "tolerance": 0,
+              "unit": "£",
+              "explanation_en": "0.90 x 250,000 = 225,000.",
+              "explanation_fr": "0,90 x 250 000 = 225 000."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: headings per verb help the marker see you answered both parts.",
+              "question_fr": "Vrai ou faux : un titre par verbe aide le correcteur à voir les deux parties traitées.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Visible structure makes marks easy to award.",
+              "explanation_fr": "Une structure visible facilite l'attribution des points."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

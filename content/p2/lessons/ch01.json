@@ -1,1104 +1,1104 @@
 {
- "subject": "P2",
- "chapter": 1,
- "section": "A",
- "title": "Activity-based costing and activity-based management",
- "title_fr": "Coût par activité (ABC) et gestion par les activités (ABM)",
- "lessons": [
-  {
-   "id": "p2-ch01-l1",
-   "title": "ABC: charging costs by consumption",
-   "title_fr": "L'ABC : imputer les coûts selon la consommation",
-   "objective_fr": "Calculer un taux par inducteur et le coût d'un produit en ABC.",
-   "minutes": 5,
-   "steps": [
+  "subject": "P2",
+  "chapter": 1,
+  "section": "A",
+  "title": "Activity-based costing and activity-based management",
+  "title_fr": "Coût par activité (ABC) et gestion par les activités (ABM)",
+  "lessons": [
     {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A factory shares all overheads between products using direct labour hours. One product is made in small, complex batches and uses few labour hours. What is the likely effect on its reported cost?",
-     "question_fr": "Une usine répartit tous ses frais généraux selon les heures de main-d'œuvre directe. Un produit est fabriqué en petits lots complexes et utilise peu d'heures de main-d'œuvre. Quel est l'effet probable sur son coût affiché ?",
-     "options": [
-      "It is over-costed",
-      "It is under-costed",
-      "It is correctly costed",
-      "It cannot be costed"
-     ],
-     "options_fr": [
-      "Il est surévalué",
-      "Il est sous-évalué",
-      "Il est correctement évalué",
-      "Il ne peut pas être évalué"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Complex small batches cause many set-ups and inspections, but labour hours do not capture them. The product absorbs too little overhead, so it is under-costed.",
-     "explanation_fr": "Les petits lots complexes provoquent beaucoup de réglages et de contrôles, mais les heures de MOD ne les captent pas. Le produit absorbe trop peu de frais : il est sous-évalué."
+      "id": "p2-ch01-l1",
+      "title": "ABC: charging costs by consumption",
+      "title_fr": "L'ABC : imputer les coûts selon la consommation",
+      "objective_fr": "Calculer un taux par inducteur et le coût d'un produit en ABC.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A factory shares all overheads between products using direct labour hours. One product is made in small, complex batches and uses few labour hours. What is the likely effect on its reported cost?",
+          "question_fr": "Une usine répartit tous ses frais généraux selon les heures de main-d'œuvre directe. Un produit est fabriqué en petits lots complexes et utilise peu d'heures de main-d'œuvre. Quel est l'effet probable sur son coût affiché ?",
+          "options": [
+            "It cannot be costed",
+            "It is correctly costed",
+            "It is under-costed",
+            "It is over-costed"
+          ],
+          "options_fr": [
+            "Il ne peut pas être évalué",
+            "Il est correctement évalué",
+            "Il est sous-évalué",
+            "Il est surévalué"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Complex small batches cause many set-ups and inspections, but labour hours do not capture them. The product absorbs too little overhead, so it is under-costed.",
+          "explanation_fr": "Les petits lots complexes provoquent beaucoup de réglages et de contrôles, mais les heures de MOD ne les captent pas. Le produit absorbe trop peu de frais : il est sous-évalué."
+        },
+        {
+          "type": "concept",
+          "title": "Activities cause costs",
+          "title_fr": "Les activités causent les coûts",
+          "body_md": "Traditional absorption spreads overheads on **volume** (hours or units). ABC works in 3 steps:\n1. Group overheads into **activity cost pools** (set-ups, inspections, orders).\n2. Find the **cost driver** of each pool: the thing that makes the cost rise.\n3. Charge products for the driver units they actually consume.\n\nResult: complex, low-volume products carry more cost; simple, high-volume ones carry less.",
+          "body_fr_md": "L'absorption traditionnelle répartit les frais selon le **volume**. L'ABC procède en 3 étapes : (1) regrouper les frais en pools d'activités, (2) trouver l'inducteur de chaque pool (ce qui fait monter le coût), (3) facturer aux produits les unités d'inducteur réellement consommées. Les produits complexes à faible volume coûtent plus cher, les produits simples à gros volume moins cher.",
+          "key_terms": [
+            {
+              "en": "Cost driver",
+              "fr": "inducteur de coût"
+            },
+            {
+              "en": "Activity cost pool",
+              "fr": "pool de coûts d'activité"
+            }
+          ],
+          "analogy_fr": "Au restaurant, l'addition se fait selon ce que chacun a commandé, pas en divisant par le nombre de convives."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is the best cost driver for the cost of the quality inspection department?",
+          "question_fr": "Quel est le meilleur inducteur pour le coût du service de contrôle qualité ?",
+          "options": [
+            "Units produced",
+            "Direct labour hours",
+            "Number of inspections",
+            "Machine hours"
+          ],
+          "options_fr": [
+            "Unités produites",
+            "Heures de MOD",
+            "Nombre de contrôles",
+            "Heures-machine"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Inspection cost rises with the number of inspections carried out, not with volume.",
+          "explanation_fr": "Le coût de contrôle augmente avec le nombre de contrôles réalisés, pas avec le volume."
+        },
+        {
+          "type": "concept",
+          "title": "The cost driver rate",
+          "title_fr": "Le taux par inducteur",
+          "body_md": "For each pool:\n\n**Rate = pool cost / total driver units**\n\nThen: **product cost = sum of (driver units used x rate)**, divided by units made to get the cost per unit.\n\nAlways use the driver given in the question. If set-ups are the driver, count set-ups, not batches (a batch may need several set-ups).",
+          "body_fr_md": "Pour chaque pool : taux = coût du pool / total des unités d'inducteur. Puis coût du produit = somme (unités d'inducteur utilisées x taux), divisé par les unités produites. Utilisez toujours l'inducteur donné par l'énoncé : si c'est le nombre de réglages, comptez les réglages, pas les lots.",
+          "key_terms": [
+            {
+              "en": "Driver rate",
+              "fr": "taux par inducteur"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "An ordering pool costs $84,000 a year. The firm places 1,200 orders. What is the cost driver rate per order?",
+          "question_fr": "Un pool « commandes » coûte 84 000 $ par an. L'entreprise passe 1 200 commandes. Quel est le taux par commande ?",
+          "answer": [
+            70
+          ],
+          "tolerance": 0,
+          "explanation_en": "84,000 / 1,200 = $70 per order.",
+          "explanation_fr": "84 000 / 1 200 = 70 $ par commande.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "ABC costing of two products",
+          "title_fr": "Coût ABC de deux produits",
+          "context_md": "Overheads: set-ups $90,000 (200 set-ups in total) and inspections $60,000 (300 inspections). Product A: 10,000 units, 50 set-ups, 100 inspections.",
+          "context_fr_md": "Frais : réglages 90 000 $ (200 réglages au total) et contrôles 60 000 $ (300 contrôles). Produit A : 10 000 unités, 50 réglages, 100 contrôles.",
+          "rows": [
+            {
+              "label": "Set-up rate",
+              "label_fr": "Taux par réglage",
+              "formula": "90,000 / 200",
+              "value": 450.0,
+              "unit": "$",
+              "explain_fr": "On divise le pool par le total des réglages.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Inspection rate",
+              "label_fr": "Taux par contrôle",
+              "formula": "60,000 / 300",
+              "value": 200.0,
+              "unit": "$",
+              "explain_fr": "Même logique pour les contrôles.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Overhead charged to A",
+              "label_fr": "Frais imputés à A",
+              "formula": "50 x 450 + 100 x 200",
+              "value": 42500.0,
+              "unit": "$",
+              "explain_fr": "Réglages 22 500 + contrôles 20 000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Overhead per unit of A",
+              "label_fr": "Frais par unité de A",
+              "formula": "42,500 / 10,000",
+              "value": 4.25,
+              "unit": "$",
+              "explain_fr": "On divise par les unités produites.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: products P and Q",
+          "title_fr": "À vous : produits P et Q",
+          "context_md": "Order processing costs $24,000 (40 orders in total). Deliveries cost $36,000 (40 deliveries in total). Product P: 4,000 units, 30 orders, 12 deliveries.",
+          "context_fr_md": "Traitement des commandes : 24 000 $ (40 commandes au total). Livraisons : 36 000 $ (40 livraisons au total). Produit P : 4 000 unités, 30 commandes, 12 livraisons.",
+          "rows": [
+            {
+              "label": "Order rate",
+              "label_fr": "Taux par commande",
+              "formula": "24,000 / 40",
+              "value": 600.0,
+              "unit": "$",
+              "explain_fr": "Pool / total des commandes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Delivery rate",
+              "label_fr": "Taux par livraison",
+              "formula": "36,000 / 40",
+              "value": 900.0,
+              "unit": "$",
+              "explain_fr": "Pool / total des livraisons.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Overhead charged to P",
+              "label_fr": "Frais imputés à P",
+              "formula": "30 x 600 + 12 x 900",
+              "value": 28800.0,
+              "unit": "$",
+              "explain_fr": "18 000 + 10 800.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Overhead per unit of P",
+              "label_fr": "Frais par unité de P",
+              "formula": "28,800 / 4,000",
+              "value": 7.2,
+              "unit": "$",
+              "explain_fr": "On divise par 4 000 unités.",
+              "blank": true,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Brightwell Ltd. Product Alpha (high volume, 1 batch a month) and product Zeta (low volume, 20 batches a month) both show a small profit under labour-hour absorption. An ABC study shows Zeta uses 70% of the set-up activity.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Brightwell Ltd. Alpha (gros volume, 1 lot par mois) et Zeta (faible volume, 20 lots par mois) affichent un petit profit en absorption par heures de MOD. Une étude ABC montre que Zeta consomme 70 % de l'activité de réglage.",
+          "qtype": "mcq",
+          "question": "What is the most likely conclusion?",
+          "question_fr": "Quelle est la conclusion la plus probable ?",
+          "options": [
+            "Zeta is less profitable than reported and Alpha more profitable",
+            "Zeta is more profitable under ABC",
+            "ABC and absorption give identical results",
+            "Alpha must be dropped immediately"
+          ],
+          "options_fr": [
+            "Zeta est moins rentable que prévu et Alpha plus rentable",
+            "Zeta est plus rentable en ABC",
+            "L'ABC et l'absorption donnent le même résultat",
+            "Il faut arrêter Alpha immédiatement"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "ABC moves set-up cost towards Zeta, which consumes most of the activity. Zeta's profit falls and Alpha's rises. Do not drop anything before checking relevant costs.",
+          "explanation_fr": "L'ABC déplace le coût de réglage vers Zeta, gros consommateur. Son profit baisse et celui d'Alpha monte. On ne supprime rien sans analyser les coûts pertinents."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "ABC charges overheads by consumption of activities, not by volume.",
+            "Rate = pool cost / total driver units.",
+            "Complex low-volume products are usually under-costed by volume absorption."
+          ],
+          "bullets_fr": [
+            "L'ABC impute les frais selon la consommation des activités, pas le volume.",
+            "Taux = coût du pool / total des unités d'inducteur.",
+            "Les produits complexes à faible volume sont souvent sous-évalués par l'absorption au volume."
+          ],
+          "trap_fr": "Piège : utilisez l'inducteur de l'énoncé (réglages ≠ lots, commandes ≠ unités)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Set-ups cost $48,000 and there are 160 set-ups. Product K needs 25 set-ups. What set-up cost is charged to K?",
+              "question_fr": "Les réglages coûtent 48 000 $ pour 160 réglages. Le produit K en nécessite 25. Quel coût de réglage lui est imputé ?",
+              "answer": [
+                7500
+              ],
+              "tolerance": 0,
+              "explanation_en": "Rate 48,000 / 160 = $300. 25 x 300 = $7,500.",
+              "explanation_fr": "Taux 48 000 / 160 = 300 $. 25 x 300 = 7 500 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Compared with ABC, volume-based absorption usually...",
+              "question_fr": "Par rapport à l'ABC, l'absorption au volume...",
+              "options": [
+                "over-costs high-volume products",
+                "has no effect on high-volume products",
+                "over-costs complex products",
+                "under-costs high-volume products"
+              ],
+              "options_fr": [
+                "surévalue les produits à gros volume",
+                "n'a aucun effet sur les gros volumes",
+                "surévalue les produits complexes",
+                "sous-évalue les produits à gros volume"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Volume bases load cost onto high-volume products, which subsidise complex ones.",
+              "explanation_fr": "Les bases de volume chargent les produits à gros volume, qui subventionnent les produits complexes."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "In ABC, a cost driver is the factor that causes an activity cost to change.",
+              "question_fr": "En ABC, un inducteur est le facteur qui fait varier le coût d'une activité.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "That is the definition: cost follows the driver.",
+              "explanation_fr": "C'est la définition : le coût suit l'inducteur."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "concept",
-     "title": "Activities cause costs",
-     "title_fr": "Les activités causent les coûts",
-     "body_md": "Traditional absorption spreads overheads on **volume** (hours or units). ABC works in 3 steps:\n1. Group overheads into **activity cost pools** (set-ups, inspections, orders).\n2. Find the **cost driver** of each pool: the thing that makes the cost rise.\n3. Charge products for the driver units they actually consume.\n\nResult: complex, low-volume products carry more cost; simple, high-volume ones carry less.",
-     "body_fr_md": "L'absorption traditionnelle répartit les frais selon le **volume**. L'ABC procède en 3 étapes : (1) regrouper les frais en pools d'activités, (2) trouver l'inducteur de chaque pool (ce qui fait monter le coût), (3) facturer aux produits les unités d'inducteur réellement consommées. Les produits complexes à faible volume coûtent plus cher, les produits simples à gros volume moins cher.",
-     "key_terms": [
-      {
-       "en": "Cost driver",
-       "fr": "inducteur de coût"
-      },
-      {
-       "en": "Activity cost pool",
-       "fr": "pool de coûts d'activité"
-      }
-     ],
-     "analogy_fr": "Au restaurant, l'addition se fait selon ce que chacun a commandé, pas en divisant par le nombre de convives."
+      "id": "p2-ch01-l2",
+      "title": "The cost hierarchy",
+      "title_fr": "La hiérarchie des coûts",
+      "objective_fr": "Classer un coût par niveau et calculer une contribution par paliers.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which cost is most likely facility-sustaining?",
+          "question_fr": "Quel coût est le plus probablement un coût de soutien de la structure ?",
+          "options": [
+            "Set-up of a machine for each batch",
+            "Direct material per unit",
+            "Insurance of the factory building",
+            "Design of one product's packaging"
+          ],
+          "options_fr": [
+            "Réglage d'une machine pour chaque lot",
+            "Matières directes par unité",
+            "Assurance du bâtiment de l'usine",
+            "Conception de l'emballage d'un produit"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The building insurance supports the whole site and does not change with any product, batch or unit.",
+          "explanation_fr": "L'assurance du bâtiment soutient tout le site : elle ne dépend d'aucun produit, lot ou unité."
+        },
+        {
+          "type": "concept",
+          "title": "Four levels of cost",
+          "title_fr": "Quatre niveaux de coûts",
+          "body_md": "Cooper and Kaplan group costs by what drives them:\n- **Unit-level**: each unit made (materials, machine power).\n- **Batch-level**: each batch (set-ups, batch inspection, ordering).\n- **Product-sustaining**: each product line exists (design, product manager, specification updates).\n- **Facility-sustaining**: the site exists (rent, building insurance, head office). No driver is worth using.",
+          "body_fr_md": "Cooper et Kaplan classent les coûts selon ce qui les déclenche : niveau unité (chaque unité), niveau lot (chaque lot : réglages, commandes), soutien produit (la ligne de produit existe : conception, chef de produit), soutien de la structure (le site existe : loyer, assurance, siège). Pour ce dernier niveau, aucun inducteur ne se justifie.",
+          "key_terms": [
+            {
+              "en": "Batch-level",
+              "fr": "niveau lot"
+            },
+            {
+              "en": "Facility-sustaining",
+              "fr": "soutien de la structure"
+            }
+          ],
+          "analogy_fr": "Un restaurant : le plat (unité), la fournée (lot), la carte du plat (produit), le loyer (structure)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The salary of the product manager of the 'Aqua' range is...",
+          "question_fr": "Le salaire du chef de produit de la gamme « Aqua » est...",
+          "options": [
+            "batch-level",
+            "product-sustaining",
+            "facility-sustaining",
+            "unit-level"
+          ],
+          "options_fr": [
+            "niveau lot",
+            "soutien produit",
+            "soutien de la structure",
+            "niveau unité"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It exists because the Aqua product exists, whatever the volume or number of batches.",
+          "explanation_fr": "Il existe parce que le produit Aqua existe, quels que soient le volume ou le nombre de lots."
+        },
+        {
+          "type": "concept",
+          "title": "Tiered contribution",
+          "title_fr": "La contribution par paliers",
+          "body_md": "Deduct costs level by level:\n\nRevenue\n- unit-level costs\n- batch-level costs\n- product-sustaining costs\n= **tiered contribution** of the product\n\nOnly then deduct **facility-sustaining** costs from the total of all products to reach profit. A product with a positive tiered contribution covers its own avoidable costs.",
+          "body_fr_md": "On déduit les coûts niveau par niveau : chiffre d'affaires - unité - lot - soutien produit = contribution par paliers du produit. Les coûts de soutien de la structure ne se déduisent qu'ensuite, sur le total des produits, pour obtenir le profit. Une contribution positive couvre les coûts évitables du produit."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Facility-sustaining costs are deducted when calculating a product's tiered contribution.",
+          "question_fr": "Les coûts de soutien de la structure sont déduits pour calculer la contribution par paliers d'un produit.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "They are deducted after, from the total, because no product can avoid them.",
+          "explanation_fr": "On les déduit après, sur le total, car aucun produit ne peut les éviter."
+        },
+        {
+          "type": "worked",
+          "title": "Tiered contribution and profit",
+          "title_fr": "Contribution par paliers et profit",
+          "context_md": "Product M: revenue $500,000; unit-level $200,000; batch-level $60,000; product-sustaining $40,000. Facility-sustaining costs for the company: $70,000 (M is the only product).",
+          "context_fr_md": "Produit M : CA 500 000 $ ; niveau unité 200 000 $ ; lot 60 000 $ ; soutien produit 40 000 $. Soutien de la structure de l'entreprise : 70 000 $ (M est le seul produit).",
+          "rows": [
+            {
+              "label": "After unit-level",
+              "label_fr": "Après niveau unité",
+              "formula": "500,000 - 200,000",
+              "value": 300000,
+              "unit": "$",
+              "explain_fr": "Première marge.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "After batch-level",
+              "label_fr": "Après niveau lot",
+              "formula": "300,000 - 60,000",
+              "value": 240000,
+              "unit": "$",
+              "explain_fr": "On retire les coûts de lot.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Tiered contribution",
+              "label_fr": "Contribution par paliers",
+              "formula": "240,000 - 40,000",
+              "value": 200000,
+              "unit": "$",
+              "explain_fr": "On retire le soutien produit.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Profit",
+              "label_fr": "Profit",
+              "formula": "200,000 - 70,000",
+              "value": 130000,
+              "unit": "$",
+              "explain_fr": "Seulement maintenant, la structure.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: product N",
+          "title_fr": "À vous : produit N",
+          "context_md": "Product N: revenue $300,000; unit-level $120,000; batch-level $45,000; product-sustaining $35,000. Facility-sustaining costs: $30,000 (N is the only product).",
+          "context_fr_md": "Produit N : CA 300 000 $ ; unité 120 000 $ ; lot 45 000 $ ; soutien produit 35 000 $. Structure : 30 000 $ (N est le seul produit).",
+          "rows": [
+            {
+              "label": "After unit-level",
+              "label_fr": "Après niveau unité",
+              "formula": "300,000 - 120,000",
+              "value": 180000,
+              "unit": "$",
+              "explain_fr": "Première marge.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "After batch-level",
+              "label_fr": "Après niveau lot",
+              "formula": "180,000 - 45,000",
+              "value": 135000,
+              "unit": "$",
+              "explain_fr": "Retirer les lots.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Tiered contribution",
+              "label_fr": "Contribution par paliers",
+              "formula": "135,000 - 35,000",
+              "value": 100000,
+              "unit": "$",
+              "explain_fr": "Retirer le soutien produit.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Profit",
+              "label_fr": "Profit",
+              "formula": "100,000 - 30,000",
+              "value": 70000,
+              "unit": "$",
+              "explain_fr": "Retirer la structure.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Norvale Foods. A director proposes to drop product N, because its full-cost profit after apportioned head-office rent looks weak. N's tiered contribution is $100,000 and the rent would remain if N stopped.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Norvale Foods. Un directeur propose d'arrêter le produit N car son profit en coût complet, après répartition du loyer du siège, paraît faible. La contribution par paliers de N est de 100 000 $ et le loyer resterait si N s'arrêtait.",
+          "qtype": "mcq",
+          "question": "What is the best advice?",
+          "question_fr": "Quel est le meilleur conseil ?",
+          "options": [
+            "Drop N: it carries rent",
+            "Keep N only if the rent is apportioned differently",
+            "Drop N and reduce the rent",
+            "Keep N: it contributes $100,000 towards unavoidable facility costs"
+          ],
+          "options_fr": [
+            "Arrêter N : il supporte du loyer",
+            "Garder N seulement si le loyer est réparti autrement",
+            "Arrêter N et réduire le loyer",
+            "Garder N : il contribue 100 000 $ aux coûts de structure inévitables"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The rent is facility-sustaining and unavoidable. Dropping N would lose $100,000 of contribution.",
+          "explanation_fr": "Le loyer est un coût de structure inévitable. Arrêter N ferait perdre 100 000 $ de contribution."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Four levels: unit, batch, product-sustaining, facility-sustaining.",
+            "Tiered contribution = revenue - unit - batch - product-sustaining costs.",
+            "Facility-sustaining costs are deducted last, from the total."
+          ],
+          "bullets_fr": [
+            "Quatre niveaux : unité, lot, soutien produit, soutien de la structure.",
+            "Contribution par paliers = CA - unité - lot - soutien produit.",
+            "Le soutien de la structure se déduit en dernier, sur le total."
+          ],
+          "trap_fr": "Piège : la conception propre à un produit est du soutien produit, pas de la structure."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Revenue $80,000; unit-level $30,000; batch-level $12,000; product-sustaining $8,000. What is the tiered contribution?",
+              "question_fr": "CA 80 000 $ ; unité 30 000 $ ; lot 12 000 $ ; soutien produit 8 000 $. Quelle est la contribution par paliers ?",
+              "answer": [
+                30000
+              ],
+              "tolerance": 0,
+              "explanation_en": "80,000 - 30,000 - 12,000 - 8,000 = $30,000.",
+              "explanation_fr": "80 000 - 30 000 - 12 000 - 8 000 = 30 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "The cost of re-writing the technical specification of one product is...",
+              "question_fr": "Le coût de mise à jour de la spécification technique d'un produit est...",
+              "options": [
+                "product-sustaining",
+                "facility-sustaining",
+                "batch-level",
+                "unit-level"
+              ],
+              "options_fr": [
+                "soutien produit",
+                "soutien de la structure",
+                "niveau lot",
+                "niveau unité"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It relates to that product, not to units or batches.",
+              "explanation_fr": "Il se rattache à ce produit, pas aux unités ni aux lots."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which are batch-level costs? (select all that apply)",
+              "question_fr": "Lesquels sont des coûts de niveau lot ? (plusieurs réponses)",
+              "options": [
+                "Direct material per unit",
+                "Factory insurance",
+                "Purchase order per batch",
+                "Machine set-up per batch"
+              ],
+              "options_fr": [
+                "Matières directes par unité",
+                "Assurance de l'usine",
+                "Bon de commande par lot",
+                "Réglage machine par lot"
+              ],
+              "answer": [
+                2,
+                3
+              ],
+              "explanation_en": "Set-ups and orders happen once per batch. Insurance is facility-level; materials are unit-level.",
+              "explanation_fr": "Réglages et commandes ont lieu une fois par lot. L'assurance est de niveau structure ; les matières, de niveau unité."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Which is the best cost driver for the cost of the quality inspection department?",
-     "question_fr": "Quel est le meilleur inducteur pour le coût du service de contrôle qualité ?",
-     "options": [
-      "Direct labour hours",
-      "Number of inspections",
-      "Units produced",
-      "Machine hours"
-     ],
-     "options_fr": [
-      "Heures de MOD",
-      "Nombre de contrôles",
-      "Unités produites",
-      "Heures-machine"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Inspection cost rises with the number of inspections carried out, not with volume.",
-     "explanation_fr": "Le coût de contrôle augmente avec le nombre de contrôles réalisés, pas avec le volume."
+      "id": "p2-ch01-l3",
+      "title": "ABM, value-added activities and ABC limits",
+      "title_fr": "L'ABM, les activités à valeur ajoutée et les limites de l'ABC",
+      "objective_fr": "Distinguer ABC et ABM, repérer les activités sans valeur ajoutée.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A manager says: 'We installed ABC, so our costs will now fall.' What is wrong with this statement?",
+          "question_fr": "Un manager dit : « Nous avons installé l'ABC, donc nos coûts vont baisser. » Qu'est-ce qui ne va pas ?",
+          "options": [
+            "Nothing is wrong",
+            "ABC always increases costs",
+            "ABC only measures costs; managing them is activity-based management",
+            "ABC cannot be used for overheads"
+          ],
+          "options_fr": [
+            "Rien n'est faux",
+            "L'ABC augmente toujours les coûts",
+            "L'ABC mesure seulement ; agir sur les coûts relève de l'ABM",
+            "L'ABC ne s'applique pas aux frais généraux"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "ABC gives better information. Costs fall only when managers act on it: that is ABM.",
+          "explanation_fr": "L'ABC donne une meilleure information. Les coûts baissent seulement si les managers agissent : c'est l'ABM."
+        },
+        {
+          "type": "concept",
+          "title": "From ABC to ABM",
+          "title_fr": "De l'ABC à l'ABM",
+          "body_md": "**ABM** uses ABC data to manage the business: cost reduction, cost modelling and customer profitability.\n\nIts 5 outputs: activity and process costs; cost of non-value-added activities; activity performance measures; accurate product costs; cost drivers.\n\nABM looks at causes: to cut cost, **remove the cause**, not only the activity.",
+          "body_fr_md": "L'ABM utilise les données ABC pour piloter : réduction des coûts, modélisation, rentabilité client. Cinq sorties : coûts des activités et processus, coût des activités sans valeur ajoutée, mesures de performance des activités, coûts produits exacts, inducteurs. Pour réduire un coût, on supprime la cause, pas seulement l'activité.",
+          "key_terms": [
+            {
+              "en": "Activity-based management",
+              "fr": "gestion par les activités"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is an output of ABM?",
+          "question_fr": "Laquelle est une sortie de l'ABM ?",
+          "options": [
+            "The cost of non-value-added activities",
+            "The tax charge",
+            "The annual budget",
+            "The share price"
+          ],
+          "options_fr": [
+            "Le coût des activités sans valeur ajoutée",
+            "L'impôt",
+            "Le budget annuel",
+            "Le cours de l'action"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Identifying the cost of non-value-added activities is a core ABM output.",
+          "explanation_fr": "Identifier le coût des activités sans valeur ajoutée est une sortie centrale de l'ABM."
+        },
+        {
+          "type": "concept",
+          "title": "Value-added or not?",
+          "title_fr": "Valeur ajoutée ou non ?",
+          "body_md": "A **value-added** activity is one the customer pays for: it changes the product and is done right first time (e.g. assembly).\n\n**Non-value-added** activities add cost but no value: inspection, rework, moving, waiting, storing.\n\nSet-up is often called **value-enabling**: needed, but the customer does not pay for it directly. Aim: reduce or remove the non-value-added.",
+          "body_fr_md": "Une activité à valeur ajoutée est une activité que le client paie : elle transforme le produit et est bien faite du premier coup (assemblage). Sans valeur ajoutée : contrôle, reprise, déplacement, attente, stockage. Le réglage est souvent « facilitateur de valeur ». Objectif : réduire ou supprimer les activités sans valeur ajoutée.",
+          "key_terms": [
+            {
+              "en": "Non-value-added",
+              "fr": "sans valeur ajoutée"
+            }
+          ],
+          "analogy_fr": "Au restaurant, le client paie le plat cuisiné, pas le temps passé à attendre à la caisse."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which activity is non-value-adding?",
+          "question_fr": "Quelle activité est sans valeur ajoutée ?",
+          "options": [
+            "Assembling the product",
+            "Programming a custom feature",
+            "Applying the finish the customer ordered",
+            "Moving work between workshops"
+          ],
+          "options_fr": [
+            "Assembler le produit",
+            "Programmer une option sur mesure",
+            "Appliquer la finition commandée par le client",
+            "Déplacer les encours entre ateliers"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Moving work in progress adds cost but changes nothing for the customer.",
+          "explanation_fr": "Déplacer les encours coûte mais ne change rien pour le client."
+        },
+        {
+          "type": "concept",
+          "title": "When ABC works, and when it fails",
+          "title_fr": "Quand l'ABC marche et quand il échoue",
+          "body_md": "**Most useful when**: overheads are high and not linked to volume, and the product range is diverse.\n\n**Limits**: historical data, costly to set up, not relevant for every decision (facility costs stay).\n\n**Why it fails** (Friedman and Lyne): built for one project that was then dropped; opposition from the finance department; poor data from the ledgers.",
+          "body_fr_md": "Utile quand les frais généraux sont élevés, non liés au volume, et la gamme variée. Limites : données historiques, mise en place coûteuse, pas adapté à toutes les décisions. Causes d'échec (Friedman et Lyne) : système conçu pour un projet abandonné ensuite, opposition du service financier, mauvaises données comptables."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which are reasons ABC implementations fail? (select all that apply)",
+          "question_fr": "Quelles sont des raisons d'échec de l'ABC ? (plusieurs réponses)",
+          "options": [
+            "System built for a project later dropped",
+            "Overheads are low and the range is narrow",
+            "Poor quality ledger data",
+            "Opposition from the finance department"
+          ],
+          "options_fr": [
+            "Système conçu pour un projet abandonné",
+            "Frais généraux faibles et gamme étroite",
+            "Mauvaises données comptables",
+            "Opposition du service financier"
+          ],
+          "answer": [
+            0,
+            2,
+            3
+          ],
+          "explanation_en": "Three are Friedman and Lyne's causes. Low overheads and a narrow range make ABC less useful, but that is a reason not to adopt it, not a failure cause listed.",
+          "explanation_fr": "Trois sont les causes de Friedman et Lyne. Frais faibles et gamme étroite rendent l'ABC peu utile : c'est une raison de ne pas l'adopter."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Corvin Logistics. An ABC study shows 18% of departmental cost is spent on re-handling mis-sorted parcels. A colleague suggests hiring faster re-handling staff.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Corvin Logistics. Une étude ABC montre que 18 % du coût du service sert à retraiter des colis mal triés. Un collègue propose d'embaucher du personnel plus rapide pour ce retraitement.",
+          "qtype": "mcq",
+          "question": "What would ABM recommend?",
+          "question_fr": "Que recommande l'ABM ?",
+          "options": [
+            "Fix the sorting error that causes re-handling",
+            "Charge the cost to customers",
+            "Speed up re-handling",
+            "Stop measuring the activity"
+          ],
+          "options_fr": [
+            "Corriger l'erreur de tri qui cause le retraitement",
+            "Facturer le coût aux clients",
+            "Accélérer le retraitement",
+            "Arrêter de mesurer l'activité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Re-handling is non-value-added. Remove the cause (sorting errors), not just the activity.",
+          "explanation_fr": "Le retraitement est sans valeur ajoutée. On supprime la cause (erreurs de tri), pas seulement l'activité."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "ABC measures; ABM uses the data to manage and cut cost.",
+            "Value-added = the customer pays; inspection, moving, waiting are not.",
+            "ABC fails when built for a dropped project, opposed by finance, or fed with poor data."
+          ],
+          "bullets_fr": [
+            "L'ABC mesure ; l'ABM utilise les données pour piloter et réduire les coûts.",
+            "Valeur ajoutée = le client paie ; contrôle, déplacement, attente : non.",
+            "L'ABC échoue : projet abandonné, opposition de la finance, données médiocres."
+          ],
+          "trap_fr": "Piège : l'ABM ne réduit pas les coûts à lui seul, il aide les managers à les comprendre."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "In ABM, the best way to cut a non-value-added cost is to...",
+              "question_fr": "En ABM, la meilleure façon de réduire un coût sans valeur ajoutée est de...",
+              "options": [
+                "outsource the measurement",
+                "reduce the driver rate by averaging",
+                "do it faster",
+                "remove its cause"
+              ],
+              "options_fr": [
+                "externaliser la mesure",
+                "baisser le taux en moyennant",
+                "le faire plus vite",
+                "supprimer sa cause"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Cause removal eliminates the activity itself.",
+              "explanation_fr": "Supprimer la cause élimine l'activité elle-même."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Set-up activity is generally classed as value-enabling.",
+              "question_fr": "Le réglage est généralement classé comme facilitateur de valeur.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Needed to produce, but not paid for directly.",
+              "explanation_fr": "Nécessaire pour produire, mais non payé directement."
+            },
+            {
+              "qtype": "mcq",
+              "question": "ABC is most useful when...",
+              "question_fr": "L'ABC est le plus utile quand...",
+              "options": [
+                "overheads are high and the range is diverse",
+                "overheads are small and volume-driven",
+                "all costs are direct",
+                "there is a single product"
+              ],
+              "options_fr": [
+                "les frais sont élevés et la gamme variée",
+                "les frais sont faibles et liés au volume",
+                "tous les coûts sont directs",
+                "il y a un seul produit"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "High non-volume overheads and diversity create the distortion ABC corrects.",
+              "explanation_fr": "Des frais élevés non liés au volume et une gamme variée créent la distorsion que l'ABC corrige."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "concept",
-     "title": "The cost driver rate",
-     "title_fr": "Le taux par inducteur",
-     "body_md": "For each pool:\n\n**Rate = pool cost / total driver units**\n\nThen: **product cost = sum of (driver units used x rate)**, divided by units made to get the cost per unit.\n\nAlways use the driver given in the question. If set-ups are the driver, count set-ups, not batches (a batch may need several set-ups).",
-     "body_fr_md": "Pour chaque pool : taux = coût du pool / total des unités d'inducteur. Puis coût du produit = somme (unités d'inducteur utilisées x taux), divisé par les unités produites. Utilisez toujours l'inducteur donné par l'énoncé : si c'est le nombre de réglages, comptez les réglages, pas les lots.",
-     "key_terms": [
-      {
-       "en": "Driver rate",
-       "fr": "taux par inducteur"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "numeric",
-     "question": "An ordering pool costs $84,000 a year. The firm places 1,200 orders. What is the cost driver rate per order?",
-     "question_fr": "Un pool « commandes » coûte 84 000 $ par an. L'entreprise passe 1 200 commandes. Quel est le taux par commande ?",
-     "answer": [
-      70
-     ],
-     "tolerance": 0,
-     "explanation_en": "84,000 / 1,200 = $70 per order.",
-     "explanation_fr": "84 000 / 1 200 = 70 $ par commande.",
-     "unit": "$"
-    },
-    {
-     "type": "worked",
-     "title": "ABC costing of two products",
-     "title_fr": "Coût ABC de deux produits",
-     "context_md": "Overheads: set-ups $90,000 (200 set-ups in total) and inspections $60,000 (300 inspections). Product A: 10,000 units, 50 set-ups, 100 inspections.",
-     "context_fr_md": "Frais : réglages 90 000 $ (200 réglages au total) et contrôles 60 000 $ (300 contrôles). Produit A : 10 000 unités, 50 réglages, 100 contrôles.",
-     "rows": [
-      {
-       "label": "Set-up rate",
-       "label_fr": "Taux par réglage",
-       "formula": "90,000 / 200",
-       "value": 450.0,
-       "unit": "$",
-       "explain_fr": "On divise le pool par le total des réglages.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Inspection rate",
-       "label_fr": "Taux par contrôle",
-       "formula": "60,000 / 300",
-       "value": 200.0,
-       "unit": "$",
-       "explain_fr": "Même logique pour les contrôles.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Overhead charged to A",
-       "label_fr": "Frais imputés à A",
-       "formula": "50 x 450 + 100 x 200",
-       "value": 42500.0,
-       "unit": "$",
-       "explain_fr": "Réglages 22 500 + contrôles 20 000.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Overhead per unit of A",
-       "label_fr": "Frais par unité de A",
-       "formula": "42,500 / 10,000",
-       "value": 4.25,
-       "unit": "$",
-       "explain_fr": "On divise par les unités produites.",
-       "blank": false,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: products P and Q",
-     "title_fr": "À vous : produits P et Q",
-     "context_md": "Order processing costs $24,000 (40 orders in total). Deliveries cost $36,000 (40 deliveries in total). Product P: 4,000 units, 30 orders, 12 deliveries.",
-     "context_fr_md": "Traitement des commandes : 24 000 $ (40 commandes au total). Livraisons : 36 000 $ (40 livraisons au total). Produit P : 4 000 unités, 30 commandes, 12 livraisons.",
-     "rows": [
-      {
-       "label": "Order rate",
-       "label_fr": "Taux par commande",
-       "formula": "24,000 / 40",
-       "value": 600.0,
-       "unit": "$",
-       "explain_fr": "Pool / total des commandes.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Delivery rate",
-       "label_fr": "Taux par livraison",
-       "formula": "36,000 / 40",
-       "value": 900.0,
-       "unit": "$",
-       "explain_fr": "Pool / total des livraisons.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Overhead charged to P",
-       "label_fr": "Frais imputés à P",
-       "formula": "30 x 600 + 12 x 900",
-       "value": 28800.0,
-       "unit": "$",
-       "explain_fr": "18 000 + 10 800.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Overhead per unit of P",
-       "label_fr": "Frais par unité de P",
-       "formula": "28,800 / 4,000",
-       "value": 7.2,
-       "unit": "$",
-       "explain_fr": "On divise par 4 000 unités.",
-       "blank": true,
-       "tolerance": 0.01
-      }
-     ]
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Brightwell Ltd. Product Alpha (high volume, 1 batch a month) and product Zeta (low volume, 20 batches a month) both show a small profit under labour-hour absorption. An ABC study shows Zeta uses 70% of the set-up activity.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Brightwell Ltd. Alpha (gros volume, 1 lot par mois) et Zeta (faible volume, 20 lots par mois) affichent un petit profit en absorption par heures de MOD. Une étude ABC montre que Zeta consomme 70 % de l'activité de réglage.",
-     "qtype": "mcq",
-     "question": "What is the most likely conclusion?",
-     "question_fr": "Quelle est la conclusion la plus probable ?",
-     "options": [
-      "Zeta is more profitable under ABC",
-      "Zeta is less profitable than reported and Alpha more profitable",
-      "ABC and absorption give identical results",
-      "Alpha must be dropped immediately"
-     ],
-     "options_fr": [
-      "Zeta est plus rentable en ABC",
-      "Zeta est moins rentable que prévu et Alpha plus rentable",
-      "L'ABC et l'absorption donnent le même résultat",
-      "Il faut arrêter Alpha immédiatement"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "ABC moves set-up cost towards Zeta, which consumes most of the activity. Zeta's profit falls and Alpha's rises. Do not drop anything before checking relevant costs.",
-     "explanation_fr": "L'ABC déplace le coût de réglage vers Zeta, gros consommateur. Son profit baisse et celui d'Alpha monte. On ne supprime rien sans analyser les coûts pertinents."
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "ABC charges overheads by consumption of activities, not by volume.",
-      "Rate = pool cost / total driver units.",
-      "Complex low-volume products are usually under-costed by volume absorption."
-     ],
-     "bullets_fr": [
-      "L'ABC impute les frais selon la consommation des activités, pas le volume.",
-      "Taux = coût du pool / total des unités d'inducteur.",
-      "Les produits complexes à faible volume sont souvent sous-évalués par l'absorption au volume."
-     ],
-     "trap_fr": "Piège : utilisez l'inducteur de l'énoncé (réglages ≠ lots, commandes ≠ unités)."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "Set-ups cost $48,000 and there are 160 set-ups. Product K needs 25 set-ups. What set-up cost is charged to K?",
-       "question_fr": "Les réglages coûtent 48 000 $ pour 160 réglages. Le produit K en nécessite 25. Quel coût de réglage lui est imputé ?",
-       "answer": [
-        7500
-       ],
-       "tolerance": 0,
-       "explanation_en": "Rate 48,000 / 160 = $300. 25 x 300 = $7,500.",
-       "explanation_fr": "Taux 48 000 / 160 = 300 $. 25 x 300 = 7 500 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "mcq",
-       "question": "Compared with ABC, volume-based absorption usually...",
-       "question_fr": "Par rapport à l'ABC, l'absorption au volume...",
-       "options": [
-        "over-costs high-volume products",
-        "under-costs high-volume products",
-        "has no effect on high-volume products",
-        "over-costs complex products"
-       ],
-       "options_fr": [
-        "surévalue les produits à gros volume",
-        "sous-évalue les produits à gros volume",
-        "n'a aucun effet sur les gros volumes",
-        "surévalue les produits complexes"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "Volume bases load cost onto high-volume products, which subsidise complex ones.",
-       "explanation_fr": "Les bases de volume chargent les produits à gros volume, qui subventionnent les produits complexes."
-      },
-      {
-       "qtype": "truefalse",
-       "question": "In ABC, a cost driver is the factor that causes an activity cost to change.",
-       "question_fr": "En ABC, un inducteur est le facteur qui fait varier le coût d'une activité.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "That is the definition: cost follows the driver.",
-       "explanation_fr": "C'est la définition : le coût suit l'inducteur."
-      }
-     ]
+      "id": "p2-ch01-l4",
+      "title": "Product, customer and channel profitability",
+      "title_fr": "Rentabilité produit, client et canal",
+      "objective_fr": "Calculer une DPP et une rentabilité client, connaître le modèle CGMA.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A supermarket sells a yoghurt pot for $1.20 that it buys for $0.80. Is the $0.40 margin the true profit of the line?",
+          "question_fr": "Un supermarché vend un pot de yaourt 1,20 $ acheté 0,80 $. La marge de 0,40 $ est-elle le vrai profit de la ligne ?",
+          "options": [
+            "No, only tax must be deducted",
+            "Yes, margin is profit",
+            "Yes, if the product is chilled",
+            "No, warehouse, transport, refrigeration and handling costs must be deducted"
+          ],
+          "options_fr": [
+            "Non, seulement l'impôt",
+            "Oui, marge = profit",
+            "Oui, si le produit est réfrigéré",
+            "Non, il faut déduire entrepôt, transport, réfrigération et manutention"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Direct product costs differ by line. Chilled, bulky or slow items cost much more to handle.",
+          "explanation_fr": "Les coûts directs varient selon la ligne. Les produits frais, volumineux ou lents coûtent beaucoup plus à manipuler."
+        },
+        {
+          "type": "concept",
+          "title": "Direct product profitability (DPP)",
+          "title_fr": "La rentabilité directe par produit (DPP)",
+          "body_md": "Used by retailers for each line:\n\n**Selling price - bought-in price = gross margin**\n- direct product costs (warehouse, transport, store handling, space, financing of inventory)\n= **net profit per line**\n\nSpace cost per unit = (space cost / total m3) x product m3. Refrigeration is spread over **chilled** space only.",
+          "body_fr_md": "Les distributeurs l'utilisent par ligne : prix de vente - prix d'achat = marge brute ; moins les coûts directs (entrepôt, transport, manutention en magasin, espace, financement du stock) = profit net par ligne. Coût d'espace par unité = (coût d'espace / total m3) x m3 du produit. La réfrigération se répartit sur l'espace réfrigéré seulement.",
+          "key_terms": [
+            {
+              "en": "Direct product profitability",
+              "fr": "rentabilité directe par produit"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Chilled space costs $4,000 for 2,000 chilled m3. A case of product takes 0.30 m3. What refrigeration cost per case?",
+          "question_fr": "L'espace réfrigéré coûte 4 000 $ pour 2 000 m3. Un carton occupe 0,30 m3. Quel coût de réfrigération par carton ?",
+          "answer": [
+            0.6
+          ],
+          "tolerance": 0.01,
+          "explanation_en": "4,000 / 2,000 = $2 per m3; x 0.30 = $0.60.",
+          "explanation_fr": "4 000 / 2 000 = 2 $ par m3 ; x 0,30 = 0,60 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "DPP of one case",
+          "title_fr": "DPP d'un carton",
+          "context_md": "Selling price $21.00; bought-in $15.00. Warehouse $0.90; transport $0.60; store handling $1.20. Chilled space costs $3,000 for 1,500 m3; a case takes 0.25 m3. Inventory is held 10 days; cost of capital is 0.04% a day.",
+          "context_fr_md": "Prix de vente 21 $ ; achat 15 $. Entrepôt 0,90 $ ; transport 0,60 $ ; manutention 1,20 $. Espace réfrigéré 3 000 $ pour 1 500 m3 ; un carton occupe 0,25 m3. Stock détenu 10 jours ; coût du capital 0,04 % par jour.",
+          "rows": [
+            {
+              "label": "Gross margin",
+              "label_fr": "Marge brute",
+              "formula": "21.00 - 15.00",
+              "value": 6.0,
+              "unit": "$",
+              "explain_fr": "Prix de vente moins achat.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Refrigeration",
+              "label_fr": "Réfrigération",
+              "formula": "3,000 / 1,500 x 0.25",
+              "value": 0.5,
+              "unit": "$",
+              "explain_fr": "2 $ par m3 x 0,25 m3.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Inventory financing",
+              "label_fr": "Financement du stock",
+              "formula": "15 x 0.0004 x 10",
+              "value": 0.06,
+              "unit": "$",
+              "explain_fr": "Achat x taux jour x jours.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net profit (DPP)",
+              "label_fr": "Profit net (DPP)",
+              "formula": "6.00 - 0.90 - 0.60 - 1.20 - 0.50 - 0.06",
+              "value": 2.74,
+              "unit": "$",
+              "explain_fr": "On retire tous les coûts directs.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: a non-chilled case",
+          "title_fr": "À vous : un carton non réfrigéré",
+          "context_md": "Selling price $12.00; bought-in $8.00. Warehouse $0.50; transport $0.40; store handling $0.70. No refrigeration. Held 10 days; cost of capital 0.05% a day.",
+          "context_fr_md": "Prix de vente 12 $ ; achat 8 $. Entrepôt 0,50 $ ; transport 0,40 $ ; manutention 0,70 $. Pas de réfrigération. Stock 10 jours ; coût du capital 0,05 % par jour.",
+          "rows": [
+            {
+              "label": "Gross margin",
+              "label_fr": "Marge brute",
+              "formula": "12.00 - 8.00",
+              "value": 4.0,
+              "unit": "$",
+              "explain_fr": "Prix moins achat.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Inventory financing",
+              "label_fr": "Financement du stock",
+              "formula": "8 x 0.0005 x 10",
+              "value": 0.04,
+              "unit": "$",
+              "explain_fr": "Achat x taux jour x jours.",
+              "blank": true,
+              "tolerance": 0.005
+            },
+            {
+              "label": "Total direct costs",
+              "label_fr": "Total des coûts directs",
+              "formula": "0.50 + 0.40 + 0.70 + 0.04",
+              "value": 1.64,
+              "unit": "$",
+              "explain_fr": "Somme des coûts directs.",
+              "blank": true,
+              "tolerance": 0.005
+            },
+            {
+              "label": "Net profit (DPP)",
+              "label_fr": "Profit net (DPP)",
+              "formula": "4.00 - 1.64",
+              "value": 2.36,
+              "unit": "$",
+              "explain_fr": "Marge moins coûts directs.",
+              "blank": true,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Customers and channels",
+          "title_fr": "Clients et canaux",
+          "body_md": "**Customer profitability analysis (CPA)**: revenue - cost of goods - **cost to serve** (orders, deliveries, returns). Small, frequent or rush orders are often unprofitable.\n\n**Channel profitability**: direct channels (sales team, web, shops) vs indirect (retailers, wholesalers, agents); build each profile with ABC.\n\n**CGMA cost transformation**: six changes, from a cost-conscious culture to understanding cost drivers.",
+          "body_fr_md": "CPA : chiffre d'affaires - coût des marchandises - coût de service (commandes, livraisons, retours). Les petites commandes fréquentes ou urgentes sont souvent déficitaires. Rentabilité par canal : direct (équipe commerciale, web, magasins) ou indirect (détaillants, grossistes, agents), avec l'ABC. Modèle CGMA : six changements, de la culture du coût à la compréhension des inducteurs.",
+          "key_terms": [
+            {
+              "en": "Cost to serve",
+              "fr": "coût de service"
+            },
+            {
+              "en": "Distribution channel",
+              "fr": "canal de distribution"
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Pelham Supplies. Customer Hartley buys $40,000 a year; cost of goods $26,000. Hartley places 30 orders (cost $150 each) and needs 12 special deliveries (cost $200 each).",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Pelham Supplies. Le client Hartley achète pour 40 000 $ par an ; coût des marchandises 26 000 $. Il passe 30 commandes (150 $ chacune) et nécessite 12 livraisons spéciales (200 $ chacune).",
+          "qtype": "numeric",
+          "question": "What is Hartley's annual profit after cost to serve?",
+          "question_fr": "Quel est le profit annuel de Hartley après coût de service ?",
+          "answer": [
+            7100
+          ],
+          "tolerance": 0,
+          "explanation_en": "40,000 - 26,000 - 30 x 150 - 12 x 200 = 14,000 - 4,500 - 2,400 = $7,100.",
+          "explanation_fr": "40 000 - 26 000 - 30 x 150 - 12 x 200 = 14 000 - 4 500 - 2 400 = 7 100 $.",
+          "unit": "$"
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "DPP = selling price - bought-in price - direct product costs.",
+            "Refrigeration is spread only over chilled space.",
+            "CPA deducts the cost to serve: small frequent orders can lose money.",
+            "Channel profitability compares direct and indirect routes using ABC."
+          ],
+          "bullets_fr": [
+            "DPP = prix de vente - prix d'achat - coûts directs du produit.",
+            "La réfrigération se répartit sur l'espace réfrigéré seulement.",
+            "La CPA déduit le coût de service : les petites commandes fréquentes peuvent perdre de l'argent.",
+            "La rentabilité par canal compare direct et indirect avec l'ABC."
+          ],
+          "trap_fr": "Piège : une marge brute positive ne prouve pas qu'un produit ou un client est rentable."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Gross margin $5.00; warehouse $0.80; transport $0.50; handling $0.90. What is DPP?",
+              "question_fr": "Marge brute 5,00 $ ; entrepôt 0,80 $ ; transport 0,50 $ ; manutention 0,90 $. Quelle est la DPP ?",
+              "answer": [
+                2.8
+              ],
+              "tolerance": 0.01,
+              "explanation_en": "5.00 - 0.80 - 0.50 - 0.90 = $2.80.",
+              "explanation_fr": "5,00 - 0,80 - 0,50 - 0,90 = 2,80 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is an indirect distribution channel?",
+              "question_fr": "Quel est un canal de distribution indirect ?",
+              "options": [
+                "Own shops",
+                "Company website",
+                "Wholesaler",
+                "Own sales team"
+              ],
+              "options_fr": [
+                "Magasins en propre",
+                "Site web de l'entreprise",
+                "Grossiste",
+                "Force de vente propre"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Wholesalers sit between the company and the end customer.",
+              "explanation_fr": "Le grossiste s'intercale entre l'entreprise et le client final."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A customer with a high gross margin can still be unprofitable after cost to serve.",
+              "question_fr": "Un client à forte marge brute peut rester non rentable après coût de service.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Frequent small orders and special deliveries can outweigh the margin.",
+              "explanation_fr": "Petites commandes fréquentes et livraisons spéciales peuvent dépasser la marge."
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "p2-ch01-l2",
-   "title": "The cost hierarchy",
-   "title_fr": "La hiérarchie des coûts",
-   "objective_fr": "Classer un coût par niveau et calculer une contribution par paliers.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "Which cost is most likely facility-sustaining?",
-     "question_fr": "Quel coût est le plus probablement un coût de soutien de la structure ?",
-     "options": [
-      "Insurance of the factory building",
-      "Set-up of a machine for each batch",
-      "Design of one product's packaging",
-      "Direct material per unit"
-     ],
-     "options_fr": [
-      "Assurance du bâtiment de l'usine",
-      "Réglage d'une machine pour chaque lot",
-      "Conception de l'emballage d'un produit",
-      "Matières directes par unité"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation_en": "The building insurance supports the whole site and does not change with any product, batch or unit.",
-     "explanation_fr": "L'assurance du bâtiment soutient tout le site : elle ne dépend d'aucun produit, lot ou unité."
-    },
-    {
-     "type": "concept",
-     "title": "Four levels of cost",
-     "title_fr": "Quatre niveaux de coûts",
-     "body_md": "Cooper and Kaplan group costs by what drives them:\n- **Unit-level**: each unit made (materials, machine power).\n- **Batch-level**: each batch (set-ups, batch inspection, ordering).\n- **Product-sustaining**: each product line exists (design, product manager, specification updates).\n- **Facility-sustaining**: the site exists (rent, building insurance, head office). No driver is worth using.",
-     "body_fr_md": "Cooper et Kaplan classent les coûts selon ce qui les déclenche : niveau unité (chaque unité), niveau lot (chaque lot : réglages, commandes), soutien produit (la ligne de produit existe : conception, chef de produit), soutien de la structure (le site existe : loyer, assurance, siège). Pour ce dernier niveau, aucun inducteur ne se justifie.",
-     "key_terms": [
-      {
-       "en": "Batch-level",
-       "fr": "niveau lot"
-      },
-      {
-       "en": "Facility-sustaining",
-       "fr": "soutien de la structure"
-      }
-     ],
-     "analogy_fr": "Un restaurant : le plat (unité), la fournée (lot), la carte du plat (produit), le loyer (structure)."
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "The salary of the product manager of the 'Aqua' range is...",
-     "question_fr": "Le salaire du chef de produit de la gamme « Aqua » est...",
-     "options": [
-      "unit-level",
-      "batch-level",
-      "product-sustaining",
-      "facility-sustaining"
-     ],
-     "options_fr": [
-      "niveau unité",
-      "niveau lot",
-      "soutien produit",
-      "soutien de la structure"
-     ],
-     "answer": [
-      2
-     ],
-     "explanation_en": "It exists because the Aqua product exists, whatever the volume or number of batches.",
-     "explanation_fr": "Il existe parce que le produit Aqua existe, quels que soient le volume ou le nombre de lots."
-    },
-    {
-     "type": "concept",
-     "title": "Tiered contribution",
-     "title_fr": "La contribution par paliers",
-     "body_md": "Deduct costs level by level:\n\nRevenue\n- unit-level costs\n- batch-level costs\n- product-sustaining costs\n= **tiered contribution** of the product\n\nOnly then deduct **facility-sustaining** costs from the total of all products to reach profit. A product with a positive tiered contribution covers its own avoidable costs.",
-     "body_fr_md": "On déduit les coûts niveau par niveau : chiffre d'affaires - unité - lot - soutien produit = contribution par paliers du produit. Les coûts de soutien de la structure ne se déduisent qu'ensuite, sur le total des produits, pour obtenir le profit. Une contribution positive couvre les coûts évitables du produit."
-    },
-    {
-     "type": "check",
-     "qtype": "truefalse",
-     "question": "Facility-sustaining costs are deducted when calculating a product's tiered contribution.",
-     "question_fr": "Les coûts de soutien de la structure sont déduits pour calculer la contribution par paliers d'un produit.",
-     "options": [
-      "True",
-      "False"
-     ],
-     "options_fr": [
-      "Vrai",
-      "Faux"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "They are deducted after, from the total, because no product can avoid them.",
-     "explanation_fr": "On les déduit après, sur le total, car aucun produit ne peut les éviter."
-    },
-    {
-     "type": "worked",
-     "title": "Tiered contribution and profit",
-     "title_fr": "Contribution par paliers et profit",
-     "context_md": "Product M: revenue $500,000; unit-level $200,000; batch-level $60,000; product-sustaining $40,000. Facility-sustaining costs for the company: $70,000 (M is the only product).",
-     "context_fr_md": "Produit M : CA 500 000 $ ; niveau unité 200 000 $ ; lot 60 000 $ ; soutien produit 40 000 $. Soutien de la structure de l'entreprise : 70 000 $ (M est le seul produit).",
-     "rows": [
-      {
-       "label": "After unit-level",
-       "label_fr": "Après niveau unité",
-       "formula": "500,000 - 200,000",
-       "value": 300000,
-       "unit": "$",
-       "explain_fr": "Première marge.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "After batch-level",
-       "label_fr": "Après niveau lot",
-       "formula": "300,000 - 60,000",
-       "value": 240000,
-       "unit": "$",
-       "explain_fr": "On retire les coûts de lot.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Tiered contribution",
-       "label_fr": "Contribution par paliers",
-       "formula": "240,000 - 40,000",
-       "value": 200000,
-       "unit": "$",
-       "explain_fr": "On retire le soutien produit.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Profit",
-       "label_fr": "Profit",
-       "formula": "200,000 - 70,000",
-       "value": 130000,
-       "unit": "$",
-       "explain_fr": "Seulement maintenant, la structure.",
-       "blank": false,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: product N",
-     "title_fr": "À vous : produit N",
-     "context_md": "Product N: revenue $300,000; unit-level $120,000; batch-level $45,000; product-sustaining $35,000. Facility-sustaining costs: $30,000 (N is the only product).",
-     "context_fr_md": "Produit N : CA 300 000 $ ; unité 120 000 $ ; lot 45 000 $ ; soutien produit 35 000 $. Structure : 30 000 $ (N est le seul produit).",
-     "rows": [
-      {
-       "label": "After unit-level",
-       "label_fr": "Après niveau unité",
-       "formula": "300,000 - 120,000",
-       "value": 180000,
-       "unit": "$",
-       "explain_fr": "Première marge.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "After batch-level",
-       "label_fr": "Après niveau lot",
-       "formula": "180,000 - 45,000",
-       "value": 135000,
-       "unit": "$",
-       "explain_fr": "Retirer les lots.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Tiered contribution",
-       "label_fr": "Contribution par paliers",
-       "formula": "135,000 - 35,000",
-       "value": 100000,
-       "unit": "$",
-       "explain_fr": "Retirer le soutien produit.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Profit",
-       "label_fr": "Profit",
-       "formula": "100,000 - 30,000",
-       "value": 70000,
-       "unit": "$",
-       "explain_fr": "Retirer la structure.",
-       "blank": true,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Norvale Foods. A director proposes to drop product N, because its full-cost profit after apportioned head-office rent looks weak. N's tiered contribution is $100,000 and the rent would remain if N stopped.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Norvale Foods. Un directeur propose d'arrêter le produit N car son profit en coût complet, après répartition du loyer du siège, paraît faible. La contribution par paliers de N est de 100 000 $ et le loyer resterait si N s'arrêtait.",
-     "qtype": "mcq",
-     "question": "What is the best advice?",
-     "question_fr": "Quel est le meilleur conseil ?",
-     "options": [
-      "Drop N: it carries rent",
-      "Keep N: it contributes $100,000 towards unavoidable facility costs",
-      "Drop N and reduce the rent",
-      "Keep N only if the rent is apportioned differently"
-     ],
-     "options_fr": [
-      "Arrêter N : il supporte du loyer",
-      "Garder N : il contribue 100 000 $ aux coûts de structure inévitables",
-      "Arrêter N et réduire le loyer",
-      "Garder N seulement si le loyer est réparti autrement"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "The rent is facility-sustaining and unavoidable. Dropping N would lose $100,000 of contribution.",
-     "explanation_fr": "Le loyer est un coût de structure inévitable. Arrêter N ferait perdre 100 000 $ de contribution."
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Four levels: unit, batch, product-sustaining, facility-sustaining.",
-      "Tiered contribution = revenue - unit - batch - product-sustaining costs.",
-      "Facility-sustaining costs are deducted last, from the total."
-     ],
-     "bullets_fr": [
-      "Quatre niveaux : unité, lot, soutien produit, soutien de la structure.",
-      "Contribution par paliers = CA - unité - lot - soutien produit.",
-      "Le soutien de la structure se déduit en dernier, sur le total."
-     ],
-     "trap_fr": "Piège : la conception propre à un produit est du soutien produit, pas de la structure."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "Revenue $80,000; unit-level $30,000; batch-level $12,000; product-sustaining $8,000. What is the tiered contribution?",
-       "question_fr": "CA 80 000 $ ; unité 30 000 $ ; lot 12 000 $ ; soutien produit 8 000 $. Quelle est la contribution par paliers ?",
-       "answer": [
-        30000
-       ],
-       "tolerance": 0,
-       "explanation_en": "80,000 - 30,000 - 12,000 - 8,000 = $30,000.",
-       "explanation_fr": "80 000 - 30 000 - 12 000 - 8 000 = 30 000 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "mcq",
-       "question": "The cost of re-writing the technical specification of one product is...",
-       "question_fr": "Le coût de mise à jour de la spécification technique d'un produit est...",
-       "options": [
-        "unit-level",
-        "batch-level",
-        "product-sustaining",
-        "facility-sustaining"
-       ],
-       "options_fr": [
-        "niveau unité",
-        "niveau lot",
-        "soutien produit",
-        "soutien de la structure"
-       ],
-       "answer": [
-        2
-       ],
-       "explanation_en": "It relates to that product, not to units or batches.",
-       "explanation_fr": "Il se rattache à ce produit, pas aux unités ni aux lots."
-      },
-      {
-       "qtype": "multi",
-       "question": "Which are batch-level costs? (select all that apply)",
-       "question_fr": "Lesquels sont des coûts de niveau lot ? (plusieurs réponses)",
-       "options": [
-        "Machine set-up per batch",
-        "Purchase order per batch",
-        "Factory insurance",
-        "Direct material per unit"
-       ],
-       "options_fr": [
-        "Réglage machine par lot",
-        "Bon de commande par lot",
-        "Assurance de l'usine",
-        "Matières directes par unité"
-       ],
-       "answer": [
-        0,
-        1
-       ],
-       "explanation_en": "Set-ups and orders happen once per batch. Insurance is facility-level; materials are unit-level.",
-       "explanation_fr": "Réglages et commandes ont lieu une fois par lot. L'assurance est de niveau structure ; les matières, de niveau unité."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p2-ch01-l3",
-   "title": "ABM, value-added activities and ABC limits",
-   "title_fr": "L'ABM, les activités à valeur ajoutée et les limites de l'ABC",
-   "objective_fr": "Distinguer ABC et ABM, repérer les activités sans valeur ajoutée.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A manager says: 'We installed ABC, so our costs will now fall.' What is wrong with this statement?",
-     "question_fr": "Un manager dit : « Nous avons installé l'ABC, donc nos coûts vont baisser. » Qu'est-ce qui ne va pas ?",
-     "options": [
-      "ABC only measures costs; managing them is activity-based management",
-      "ABC always increases costs",
-      "ABC cannot be used for overheads",
-      "Nothing is wrong"
-     ],
-     "options_fr": [
-      "L'ABC mesure seulement ; agir sur les coûts relève de l'ABM",
-      "L'ABC augmente toujours les coûts",
-      "L'ABC ne s'applique pas aux frais généraux",
-      "Rien n'est faux"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation_en": "ABC gives better information. Costs fall only when managers act on it: that is ABM.",
-     "explanation_fr": "L'ABC donne une meilleure information. Les coûts baissent seulement si les managers agissent : c'est l'ABM."
-    },
-    {
-     "type": "concept",
-     "title": "From ABC to ABM",
-     "title_fr": "De l'ABC à l'ABM",
-     "body_md": "**ABM** uses ABC data to manage the business: cost reduction, cost modelling and customer profitability.\n\nIts 5 outputs: activity and process costs; cost of non-value-added activities; activity performance measures; accurate product costs; cost drivers.\n\nABM looks at causes: to cut cost, **remove the cause**, not only the activity.",
-     "body_fr_md": "L'ABM utilise les données ABC pour piloter : réduction des coûts, modélisation, rentabilité client. Cinq sorties : coûts des activités et processus, coût des activités sans valeur ajoutée, mesures de performance des activités, coûts produits exacts, inducteurs. Pour réduire un coût, on supprime la cause, pas seulement l'activité.",
-     "key_terms": [
-      {
-       "en": "Activity-based management",
-       "fr": "gestion par les activités"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Which is an output of ABM?",
-     "question_fr": "Laquelle est une sortie de l'ABM ?",
-     "options": [
-      "The cost of non-value-added activities",
-      "The annual budget",
-      "The share price",
-      "The tax charge"
-     ],
-     "options_fr": [
-      "Le coût des activités sans valeur ajoutée",
-      "Le budget annuel",
-      "Le cours de l'action",
-      "L'impôt"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation_en": "Identifying the cost of non-value-added activities is a core ABM output.",
-     "explanation_fr": "Identifier le coût des activités sans valeur ajoutée est une sortie centrale de l'ABM."
-    },
-    {
-     "type": "concept",
-     "title": "Value-added or not?",
-     "title_fr": "Valeur ajoutée ou non ?",
-     "body_md": "A **value-added** activity is one the customer pays for: it changes the product and is done right first time (e.g. assembly).\n\n**Non-value-added** activities add cost but no value: inspection, rework, moving, waiting, storing.\n\nSet-up is often called **value-enabling**: needed, but the customer does not pay for it directly. Aim: reduce or remove the non-value-added.",
-     "body_fr_md": "Une activité à valeur ajoutée est une activité que le client paie : elle transforme le produit et est bien faite du premier coup (assemblage). Sans valeur ajoutée : contrôle, reprise, déplacement, attente, stockage. Le réglage est souvent « facilitateur de valeur ». Objectif : réduire ou supprimer les activités sans valeur ajoutée.",
-     "key_terms": [
-      {
-       "en": "Non-value-added",
-       "fr": "sans valeur ajoutée"
-      }
-     ],
-     "analogy_fr": "Au restaurant, le client paie le plat cuisiné, pas le temps passé à attendre à la caisse."
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Which activity is non-value-adding?",
-     "question_fr": "Quelle activité est sans valeur ajoutée ?",
-     "options": [
-      "Assembling the product",
-      "Moving work between workshops",
-      "Applying the finish the customer ordered",
-      "Programming a custom feature"
-     ],
-     "options_fr": [
-      "Assembler le produit",
-      "Déplacer les encours entre ateliers",
-      "Appliquer la finition commandée par le client",
-      "Programmer une option sur mesure"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Moving work in progress adds cost but changes nothing for the customer.",
-     "explanation_fr": "Déplacer les encours coûte mais ne change rien pour le client."
-    },
-    {
-     "type": "concept",
-     "title": "When ABC works, and when it fails",
-     "title_fr": "Quand l'ABC marche et quand il échoue",
-     "body_md": "**Most useful when**: overheads are high and not linked to volume, and the product range is diverse.\n\n**Limits**: historical data, costly to set up, not relevant for every decision (facility costs stay).\n\n**Why it fails** (Friedman and Lyne): built for one project that was then dropped; opposition from the finance department; poor data from the ledgers.",
-     "body_fr_md": "Utile quand les frais généraux sont élevés, non liés au volume, et la gamme variée. Limites : données historiques, mise en place coûteuse, pas adapté à toutes les décisions. Causes d'échec (Friedman et Lyne) : système conçu pour un projet abandonné ensuite, opposition du service financier, mauvaises données comptables."
-    },
-    {
-     "type": "check",
-     "qtype": "multi",
-     "question": "Which are reasons ABC implementations fail? (select all that apply)",
-     "question_fr": "Quelles sont des raisons d'échec de l'ABC ? (plusieurs réponses)",
-     "options": [
-      "System built for a project later dropped",
-      "Opposition from the finance department",
-      "Overheads are low and the range is narrow",
-      "Poor quality ledger data"
-     ],
-     "options_fr": [
-      "Système conçu pour un projet abandonné",
-      "Opposition du service financier",
-      "Frais généraux faibles et gamme étroite",
-      "Mauvaises données comptables"
-     ],
-     "answer": [
-      0,
-      1,
-      3
-     ],
-     "explanation_en": "Three are Friedman and Lyne's causes. Low overheads and a narrow range make ABC less useful, but that is a reason not to adopt it, not a failure cause listed.",
-     "explanation_fr": "Trois sont les causes de Friedman et Lyne. Frais faibles et gamme étroite rendent l'ABC peu utile : c'est une raison de ne pas l'adopter."
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Corvin Logistics. An ABC study shows 18% of departmental cost is spent on re-handling mis-sorted parcels. A colleague suggests hiring faster re-handling staff.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Corvin Logistics. Une étude ABC montre que 18 % du coût du service sert à retraiter des colis mal triés. Un collègue propose d'embaucher du personnel plus rapide pour ce retraitement.",
-     "qtype": "mcq",
-     "question": "What would ABM recommend?",
-     "question_fr": "Que recommande l'ABM ?",
-     "options": [
-      "Speed up re-handling",
-      "Fix the sorting error that causes re-handling",
-      "Stop measuring the activity",
-      "Charge the cost to customers"
-     ],
-     "options_fr": [
-      "Accélérer le retraitement",
-      "Corriger l'erreur de tri qui cause le retraitement",
-      "Arrêter de mesurer l'activité",
-      "Facturer le coût aux clients"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Re-handling is non-value-added. Remove the cause (sorting errors), not just the activity.",
-     "explanation_fr": "Le retraitement est sans valeur ajoutée. On supprime la cause (erreurs de tri), pas seulement l'activité."
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "ABC measures; ABM uses the data to manage and cut cost.",
-      "Value-added = the customer pays; inspection, moving, waiting are not.",
-      "ABC fails when built for a dropped project, opposed by finance, or fed with poor data."
-     ],
-     "bullets_fr": [
-      "L'ABC mesure ; l'ABM utilise les données pour piloter et réduire les coûts.",
-      "Valeur ajoutée = le client paie ; contrôle, déplacement, attente : non.",
-      "L'ABC échoue : projet abandonné, opposition de la finance, données médiocres."
-     ],
-     "trap_fr": "Piège : l'ABM ne réduit pas les coûts à lui seul, il aide les managers à les comprendre."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "mcq",
-       "question": "In ABM, the best way to cut a non-value-added cost is to...",
-       "question_fr": "En ABM, la meilleure façon de réduire un coût sans valeur ajoutée est de...",
-       "options": [
-        "remove its cause",
-        "do it faster",
-        "outsource the measurement",
-        "reduce the driver rate by averaging"
-       ],
-       "options_fr": [
-        "supprimer sa cause",
-        "le faire plus vite",
-        "externaliser la mesure",
-        "baisser le taux en moyennant"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "Cause removal eliminates the activity itself.",
-       "explanation_fr": "Supprimer la cause élimine l'activité elle-même."
-      },
-      {
-       "qtype": "truefalse",
-       "question": "Set-up activity is generally classed as value-enabling.",
-       "question_fr": "Le réglage est généralement classé comme facilitateur de valeur.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "Needed to produce, but not paid for directly.",
-       "explanation_fr": "Nécessaire pour produire, mais non payé directement."
-      },
-      {
-       "qtype": "mcq",
-       "question": "ABC is most useful when...",
-       "question_fr": "L'ABC est le plus utile quand...",
-       "options": [
-        "overheads are small and volume-driven",
-        "overheads are high and the range is diverse",
-        "there is a single product",
-        "all costs are direct"
-       ],
-       "options_fr": [
-        "les frais sont faibles et liés au volume",
-        "les frais sont élevés et la gamme variée",
-        "il y a un seul produit",
-        "tous les coûts sont directs"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "High non-volume overheads and diversity create the distortion ABC corrects.",
-       "explanation_fr": "Des frais élevés non liés au volume et une gamme variée créent la distorsion que l'ABC corrige."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p2-ch01-l4",
-   "title": "Product, customer and channel profitability",
-   "title_fr": "Rentabilité produit, client et canal",
-   "objective_fr": "Calculer une DPP et une rentabilité client, connaître le modèle CGMA.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A supermarket sells a yoghurt pot for $1.20 that it buys for $0.80. Is the $0.40 margin the true profit of the line?",
-     "question_fr": "Un supermarché vend un pot de yaourt 1,20 $ acheté 0,80 $. La marge de 0,40 $ est-elle le vrai profit de la ligne ?",
-     "options": [
-      "Yes, margin is profit",
-      "No, warehouse, transport, refrigeration and handling costs must be deducted",
-      "No, only tax must be deducted",
-      "Yes, if the product is chilled"
-     ],
-     "options_fr": [
-      "Oui, marge = profit",
-      "Non, il faut déduire entrepôt, transport, réfrigération et manutention",
-      "Non, seulement l'impôt",
-      "Oui, si le produit est réfrigéré"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Direct product costs differ by line. Chilled, bulky or slow items cost much more to handle.",
-     "explanation_fr": "Les coûts directs varient selon la ligne. Les produits frais, volumineux ou lents coûtent beaucoup plus à manipuler."
-    },
-    {
-     "type": "concept",
-     "title": "Direct product profitability (DPP)",
-     "title_fr": "La rentabilité directe par produit (DPP)",
-     "body_md": "Used by retailers for each line:\n\n**Selling price - bought-in price = gross margin**\n- direct product costs (warehouse, transport, store handling, space, financing of inventory)\n= **net profit per line**\n\nSpace cost per unit = (space cost / total m3) x product m3. Refrigeration is spread over **chilled** space only.",
-     "body_fr_md": "Les distributeurs l'utilisent par ligne : prix de vente - prix d'achat = marge brute ; moins les coûts directs (entrepôt, transport, manutention en magasin, espace, financement du stock) = profit net par ligne. Coût d'espace par unité = (coût d'espace / total m3) x m3 du produit. La réfrigération se répartit sur l'espace réfrigéré seulement.",
-     "key_terms": [
-      {
-       "en": "Direct product profitability",
-       "fr": "rentabilité directe par produit"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "numeric",
-     "question": "Chilled space costs $4,000 for 2,000 chilled m3. A case of product takes 0.30 m3. What refrigeration cost per case?",
-     "question_fr": "L'espace réfrigéré coûte 4 000 $ pour 2 000 m3. Un carton occupe 0,30 m3. Quel coût de réfrigération par carton ?",
-     "answer": [
-      0.6
-     ],
-     "tolerance": 0.01,
-     "explanation_en": "4,000 / 2,000 = $2 per m3; x 0.30 = $0.60.",
-     "explanation_fr": "4 000 / 2 000 = 2 $ par m3 ; x 0,30 = 0,60 $.",
-     "unit": "$"
-    },
-    {
-     "type": "worked",
-     "title": "DPP of one case",
-     "title_fr": "DPP d'un carton",
-     "context_md": "Selling price $21.00; bought-in $15.00. Warehouse $0.90; transport $0.60; store handling $1.20. Chilled space costs $3,000 for 1,500 m3; a case takes 0.25 m3. Inventory is held 10 days; cost of capital is 0.04% a day.",
-     "context_fr_md": "Prix de vente 21 $ ; achat 15 $. Entrepôt 0,90 $ ; transport 0,60 $ ; manutention 1,20 $. Espace réfrigéré 3 000 $ pour 1 500 m3 ; un carton occupe 0,25 m3. Stock détenu 10 jours ; coût du capital 0,04 % par jour.",
-     "rows": [
-      {
-       "label": "Gross margin",
-       "label_fr": "Marge brute",
-       "formula": "21.00 - 15.00",
-       "value": 6.0,
-       "unit": "$",
-       "explain_fr": "Prix de vente moins achat.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Refrigeration",
-       "label_fr": "Réfrigération",
-       "formula": "3,000 / 1,500 x 0.25",
-       "value": 0.5,
-       "unit": "$",
-       "explain_fr": "2 $ par m3 x 0,25 m3.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Inventory financing",
-       "label_fr": "Financement du stock",
-       "formula": "15 x 0.0004 x 10",
-       "value": 0.06,
-       "unit": "$",
-       "explain_fr": "Achat x taux jour x jours.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Net profit (DPP)",
-       "label_fr": "Profit net (DPP)",
-       "formula": "6.00 - 0.90 - 0.60 - 1.20 - 0.50 - 0.06",
-       "value": 2.74,
-       "unit": "$",
-       "explain_fr": "On retire tous les coûts directs.",
-       "blank": false,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: a non-chilled case",
-     "title_fr": "À vous : un carton non réfrigéré",
-     "context_md": "Selling price $12.00; bought-in $8.00. Warehouse $0.50; transport $0.40; store handling $0.70. No refrigeration. Held 10 days; cost of capital 0.05% a day.",
-     "context_fr_md": "Prix de vente 12 $ ; achat 8 $. Entrepôt 0,50 $ ; transport 0,40 $ ; manutention 0,70 $. Pas de réfrigération. Stock 10 jours ; coût du capital 0,05 % par jour.",
-     "rows": [
-      {
-       "label": "Gross margin",
-       "label_fr": "Marge brute",
-       "formula": "12.00 - 8.00",
-       "value": 4.0,
-       "unit": "$",
-       "explain_fr": "Prix moins achat.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Inventory financing",
-       "label_fr": "Financement du stock",
-       "formula": "8 x 0.0005 x 10",
-       "value": 0.04,
-       "unit": "$",
-       "explain_fr": "Achat x taux jour x jours.",
-       "blank": true,
-       "tolerance": 0.005
-      },
-      {
-       "label": "Total direct costs",
-       "label_fr": "Total des coûts directs",
-       "formula": "0.50 + 0.40 + 0.70 + 0.04",
-       "value": 1.64,
-       "unit": "$",
-       "explain_fr": "Somme des coûts directs.",
-       "blank": true,
-       "tolerance": 0.005
-      },
-      {
-       "label": "Net profit (DPP)",
-       "label_fr": "Profit net (DPP)",
-       "formula": "4.00 - 1.64",
-       "value": 2.36,
-       "unit": "$",
-       "explain_fr": "Marge moins coûts directs.",
-       "blank": true,
-       "tolerance": 0.01
-      }
-     ]
-    },
-    {
-     "type": "concept",
-     "title": "Customers and channels",
-     "title_fr": "Clients et canaux",
-     "body_md": "**Customer profitability analysis (CPA)**: revenue - cost of goods - **cost to serve** (orders, deliveries, returns). Small, frequent or rush orders are often unprofitable.\n\n**Channel profitability**: direct channels (sales team, web, shops) vs indirect (retailers, wholesalers, agents); build each profile with ABC.\n\n**CGMA cost transformation**: six changes, from a cost-conscious culture to understanding cost drivers.",
-     "body_fr_md": "CPA : chiffre d'affaires - coût des marchandises - coût de service (commandes, livraisons, retours). Les petites commandes fréquentes ou urgentes sont souvent déficitaires. Rentabilité par canal : direct (équipe commerciale, web, magasins) ou indirect (détaillants, grossistes, agents), avec l'ABC. Modèle CGMA : six changements, de la culture du coût à la compréhension des inducteurs.",
-     "key_terms": [
-      {
-       "en": "Cost to serve",
-       "fr": "coût de service"
-      },
-      {
-       "en": "Distribution channel",
-       "fr": "canal de distribution"
-      }
-     ]
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Pelham Supplies. Customer Hartley buys $40,000 a year; cost of goods $26,000. Hartley places 30 orders (cost $150 each) and needs 12 special deliveries (cost $200 each).",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Pelham Supplies. Le client Hartley achète pour 40 000 $ par an ; coût des marchandises 26 000 $. Il passe 30 commandes (150 $ chacune) et nécessite 12 livraisons spéciales (200 $ chacune).",
-     "qtype": "numeric",
-     "question": "What is Hartley's annual profit after cost to serve?",
-     "question_fr": "Quel est le profit annuel de Hartley après coût de service ?",
-     "answer": [
-      7100
-     ],
-     "tolerance": 0,
-     "explanation_en": "40,000 - 26,000 - 30 x 150 - 12 x 200 = 14,000 - 4,500 - 2,400 = $7,100.",
-     "explanation_fr": "40 000 - 26 000 - 30 x 150 - 12 x 200 = 14 000 - 4 500 - 2 400 = 7 100 $.",
-     "unit": "$"
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "DPP = selling price - bought-in price - direct product costs.",
-      "Refrigeration is spread only over chilled space.",
-      "CPA deducts the cost to serve: small frequent orders can lose money.",
-      "Channel profitability compares direct and indirect routes using ABC."
-     ],
-     "bullets_fr": [
-      "DPP = prix de vente - prix d'achat - coûts directs du produit.",
-      "La réfrigération se répartit sur l'espace réfrigéré seulement.",
-      "La CPA déduit le coût de service : les petites commandes fréquentes peuvent perdre de l'argent.",
-      "La rentabilité par canal compare direct et indirect avec l'ABC."
-     ],
-     "trap_fr": "Piège : une marge brute positive ne prouve pas qu'un produit ou un client est rentable."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "Gross margin $5.00; warehouse $0.80; transport $0.50; handling $0.90. What is DPP?",
-       "question_fr": "Marge brute 5,00 $ ; entrepôt 0,80 $ ; transport 0,50 $ ; manutention 0,90 $. Quelle est la DPP ?",
-       "answer": [
-        2.8
-       ],
-       "tolerance": 0.01,
-       "explanation_en": "5.00 - 0.80 - 0.50 - 0.90 = $2.80.",
-       "explanation_fr": "5,00 - 0,80 - 0,50 - 0,90 = 2,80 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "mcq",
-       "question": "Which is an indirect distribution channel?",
-       "question_fr": "Quel est un canal de distribution indirect ?",
-       "options": [
-        "Company website",
-        "Own sales team",
-        "Wholesaler",
-        "Own shops"
-       ],
-       "options_fr": [
-        "Site web de l'entreprise",
-        "Force de vente propre",
-        "Grossiste",
-        "Magasins en propre"
-       ],
-       "answer": [
-        2
-       ],
-       "explanation_en": "Wholesalers sit between the company and the end customer.",
-       "explanation_fr": "Le grossiste s'intercale entre l'entreprise et le client final."
-      },
-      {
-       "qtype": "truefalse",
-       "question": "A customer with a high gross margin can still be unprofitable after cost to serve.",
-       "question_fr": "Un client à forte marge brute peut rester non rentable après coût de service.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "Frequent small orders and special deliveries can outweigh the margin.",
-       "explanation_fr": "Petites commandes fréquentes et livraisons spéciales peuvent dépasser la marge."
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

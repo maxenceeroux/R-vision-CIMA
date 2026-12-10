@@ -1,0 +1,870 @@
+{
+  "subject": "F2",
+  "chapter": 14,
+  "section": "C",
+  "title": "Consolidated statement of changes in equity",
+  "title_fr": "État consolidé des variations des capitaux propres",
+  "lessons": [
+    {
+      "id": "f2-ch14-l1",
+      "title": "Equity brought forward",
+      "title_fr": "Les capitaux propres d'ouverture",
+      "objective_fr": "Calculer les capitaux propres d'ouverture du groupe (parent et NCI).",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A group's closing equity is $900k. During the year it earned total comprehensive income of $150k and paid dividends of $50k outside the group. What was equity brought forward?",
+          "question_fr": "Les capitaux propres de clôture du groupe sont de 900 k$. Le résultat global de l'exercice est de 150 k$ et 50 k$ de dividendes ont été versés hors groupe. Quels étaient les capitaux propres d'ouverture ?",
+          "options": [
+            "$1,000k",
+            "$800k",
+            "$750k",
+            "$1,100k"
+          ],
+          "options_fr": [
+            "1 000 k$",
+            "800 k$",
+            "750 k$",
+            "1 100 k$"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "c/f = b/f + TCI - dividends, so b/f = 900 - 150 + 50 = 800.",
+          "explanation_fr": "c/f = o/v + RGT - dividendes, donc o/v = 900 - 150 + 50 = 800."
+        },
+        {
+          "type": "concept",
+          "title": "Purpose and layout",
+          "title_fr": "Rôle et présentation",
+          "body_md": "The **statement of changes in equity** reconciles opening and closing equity.\n\n| | Parent | NCI | Total |\n|---|---|---|---|\n| Balance b/f | x | x | x |\n| Total comprehensive income | x | x | x |\n| Dividends | (x) | (x) | (x) |\n| Balance c/f | x | x | x |\n\nThe NCI c/f must agree to the consolidated SOFP.",
+          "body_fr_md": "Le tableau explique la variation des capitaux propres entre deux bilans, en colonnes parent et NCI. Le solde NCI de clôture doit être égal à celui du bilan consolidé.",
+          "key_terms": [
+            {
+              "en": "Brought forward",
+              "fr": "à l'ouverture"
+            },
+            {
+              "en": "Carried forward",
+              "fr": "à la clôture"
+            }
+          ],
+          "analogy_fr": "C'est le relevé de compte du groupe : solde de départ, mouvements, solde d'arrivée."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which statement must the closing NCI balance agree to?",
+          "question_fr": "Avec quel état le solde NCI de clôture doit-il concorder ?",
+          "options": [
+            "The subsidiary's tax computation",
+            "The parent's own statement of cash flows",
+            "The consolidated statement of financial position",
+            "The consolidated statement of cash flows"
+          ],
+          "options_fr": [
+            "Le calcul d'impôt de la filiale",
+            "Le tableau des flux du parent seul",
+            "L'état consolidé de la situation financière",
+            "Le tableau consolidé des flux de trésorerie"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "NCI in equity on the consolidated SOFP is the closing NCI.",
+          "explanation_fr": "Les NCI inscrits dans les capitaux propres du bilan consolidé sont les NCI de clôture."
+        },
+        {
+          "type": "concept",
+          "title": "Parent's equity b/f",
+          "title_fr": "Capitaux propres d'ouverture du parent",
+          "body_md": "**Parent b/f = parent's own equity + P% x (subsidiary's opening net assets - net assets at acquisition)**.\n\nUse the subsidiary's net assets at the OPENING date, not the closing date. Deduct the parent's share of any goodwill impairment to date.\n\nNCI b/f = NCI at acquisition + NCI% x the same movement.",
+          "body_fr_md": "Parent o/v = capitaux propres du parent + P % x (actif net d'ouverture de la filiale - actif net à l'acquisition). On utilise l'actif net à l'OUVERTURE, pas à la clôture. NCI o/v = NCI à l'acquisition + NCI % x la même variation."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A subsidiary's net assets were $300k at acquisition and $420k at the opening date. The parent owns 90%. What is the parent's share of the post-acquisition movement to the opening date?",
+          "question_fr": "Les actifs nets d'une filiale étaient de 300 k$ à l'acquisition et 420 k$ à l'ouverture. Le parent détient 90 %. Quelle est sa part de la variation postérieure à l'acquisition ?",
+          "answer": [
+            108.0
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "90% x (420 - 300) = 108.",
+          "explanation_fr": "90 % x (420 - 300) = 108."
+        },
+        {
+          "type": "worked",
+          "title": "Equity b/f: step by step",
+          "title_fr": "Capitaux propres d'ouverture pas à pas",
+          "context_md": "Pembroke owns 75% of Colne. Colne's net assets: $200k at acquisition, $260k at the opening date. Pembroke's own equity b/f is $900k. NCI is measured at its proportionate share of net assets. All figures in $k.",
+          "context_fr_md": "Pembroke détient 75 % de Colne. Actifs nets de Colne : 200 à l'acquisition, 260 à l'ouverture. Capitaux propres propres de Pembroke : 900. NCI à la quote-part d'actif net. En k$.",
+          "rows": [
+            {
+              "label": "Post-acquisition movement",
+              "label_fr": "Variation post-acquisition",
+              "formula": "260-200",
+              "value": 60,
+              "unit": "$k",
+              "explain_fr": "Actif net d'ouverture - actif net à l'acquisition.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent's share",
+              "label_fr": "Part du parent",
+              "formula": "0.75 x (260-200)",
+              "value": 45.0,
+              "unit": "$k",
+              "explain_fr": "75 % de la variation.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent equity b/f",
+              "label_fr": "CP d'ouverture parent",
+              "formula": "900+0.75 x (260-200)",
+              "value": 945.0,
+              "unit": "$k",
+              "explain_fr": "Capitaux propres propres + part post-acquisition.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI at acquisition",
+              "label_fr": "NCI à l'acquisition",
+              "formula": "0.25 x 200",
+              "value": 50.0,
+              "unit": "$k",
+              "explain_fr": "Quote-part d'actif net à l'acquisition.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI equity b/f",
+              "label_fr": "NCI d'ouverture",
+              "formula": "0.25 x 200+0.25 x (260-200)",
+              "value": 65.0,
+              "unit": "$k",
+              "explain_fr": "NCI à l'acquisition + 25 % de la variation.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: equity b/f",
+          "title_fr": "À vous : capitaux propres d'ouverture",
+          "context_md": "Avon owns 60% of Dart. Dart's net assets: $150k at acquisition, $230k at the opening date. Avon's own equity b/f is $800k. NCI is at proportionate share. All figures in $k.",
+          "context_fr_md": "Avon détient 60 % de Dart. Actifs nets de Dart : 150 à l'acquisition, 230 à l'ouverture. Capitaux propres propres d'Avon : 800. NCI à la quote-part. En k$.",
+          "rows": [
+            {
+              "label": "Post-acquisition movement",
+              "label_fr": "Variation post-acquisition",
+              "formula": "230-150",
+              "value": 80,
+              "unit": "$k",
+              "explain_fr": "230 - 150.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent's share",
+              "label_fr": "Part du parent",
+              "formula": "0.6 x (230-150)",
+              "value": 48.0,
+              "unit": "$k",
+              "explain_fr": "60 % de la variation.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent equity b/f",
+              "label_fr": "CP d'ouverture parent",
+              "formula": "800+0.6 x (230-150)",
+              "value": 848.0,
+              "unit": "$k",
+              "explain_fr": "800 + part du parent.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI at acquisition",
+              "label_fr": "NCI à l'acquisition",
+              "formula": "0.4 x 150",
+              "value": 60.0,
+              "unit": "$k",
+              "explain_fr": "40 % x 150.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI equity b/f",
+              "label_fr": "NCI d'ouverture",
+              "formula": "0.4 x 150+0.4 x (230-150)",
+              "value": 92.0,
+              "unit": "$k",
+              "explain_fr": "NCI à l'acquisition + 40 % de la variation.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant of Forth Co. Your assistant computed the parent's equity b/f using the subsidiary's CLOSING net assets because 'it is the latest figure'.",
+          "scenario_fr_md": "Vous êtes comptable du groupe Forth. Votre assistant a calculé les capitaux propres d'ouverture du parent avec l'actif net de CLÔTURE de la filiale, car c'est le chiffre le plus récent.",
+          "qtype": "mcq",
+          "question": "What is the effect of this error?",
+          "question_fr": "Quelle est la conséquence de cette erreur ?",
+          "options": [
+            "No effect, the difference is in NCI only",
+            "Closing equity is understated",
+            "Dividends are overstated",
+            "Opening equity includes the current year's profit, which is also in total comprehensive income: double counting"
+          ],
+          "options_fr": [
+            "Aucun effet, seul le NCI est touché",
+            "Les capitaux de clôture sont sous-évalués",
+            "Les dividendes sont surévalués",
+            "Les capitaux d'ouverture contiennent le résultat de l'exercice, déjà dans le résultat global : double comptage"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The current year's movement would appear twice: once in b/f and once in total comprehensive income.",
+          "explanation_fr": "La variation de l'exercice apparaîtrait deux fois : à l'ouverture et dans le résultat global."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "c/f = b/f + total comprehensive income - dividends.",
+            "Parent b/f uses the subsidiary's net assets at the OPENING date.",
+            "NCI b/f = NCI at acquisition + NCI% x post-acquisition movement.",
+            "Closing NCI agrees to the consolidated SOFP."
+          ],
+          "bullets_fr": [
+            "c/f = o/v + résultat global - dividendes.",
+            "Le o/v du parent utilise l'actif net de la filiale à l'OUVERTURE.",
+            "NCI o/v = NCI à l'acquisition + NCI % x variation post-acquisition.",
+            "Le NCI de clôture concorde avec le bilan consolidé."
+          ],
+          "trap_fr": "Ne jamais utiliser l'actif net de clôture pour le solde d'ouverture."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Dale: net assets $100k at acquisition, $180k at opening. Parent owns 70%. Parent's own equity b/f is $500k. What is the parent's equity b/f in the group statement?",
+              "question_fr": "Dale : actif net 100 k$ à l'acquisition, 180 k$ à l'ouverture. Parent à 70 %. Capitaux propres propres du parent : 500 k$. Capitaux d'ouverture du parent dans le tableau du groupe ?",
+              "answer": [
+                556.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "500 + 56 = 556.",
+              "explanation_fr": "500 + 56 = 556."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Same facts. NCI at acquisition (proportionate method) was 30% x 100. What is NCI equity b/f?",
+              "question_fr": "Mêmes données. NCI à l'acquisition (quote-part) : 30 % x 100. NCI d'ouverture ?",
+              "answer": [
+                54.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "30 + 24 = 54.",
+              "explanation_fr": "30 + 24 = 54."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Using the subsidiary's closing net assets to compute opening equity is acceptable if the subsidiary made a loss.",
+              "question_fr": "Utiliser l'actif net de clôture pour les capitaux d'ouverture est acceptable si la filiale a fait une perte.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The opening balance always uses opening net assets.",
+              "explanation_fr": "Le solde d'ouverture utilise toujours l'actif net d'ouverture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch14-l2",
+      "title": "Total comprehensive income and dividends",
+      "title_fr": "Résultat global et dividendes",
+      "objective_fr": "Répartir le résultat global et ne présenter que les dividendes versés hors groupe.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Parent owns 80% of Test. Test pays a dividend of $100k. How much of this dividend leaves the group?",
+          "question_fr": "Le parent détient 80 % de Test. Test verse 100 k$ de dividendes. Quelle part sort du groupe ?",
+          "options": [
+            "Nil",
+            "$20k",
+            "$80k",
+            "$100k"
+          ],
+          "options_fr": [
+            "Rien",
+            "20 k$",
+            "80 k$",
+            "100 k$"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The 80% received by the parent stays in the group. Only the NCI's 20% leaves.",
+          "explanation_fr": "Les 80 % reçus par le parent restent dans le groupe. Seuls les 20 % des NCI sortent."
+        },
+        {
+          "type": "concept",
+          "title": "Dividends shown",
+          "title_fr": "Dividendes présentés",
+          "body_md": "Only dividends paid **outside the group** appear:\n- the parent's own dividend (parent column);\n- NCI% x subsidiary's dividend (NCI column).\n\nThe parent's share of the subsidiary's dividend is intra-group: eliminated. Dividends from an associate are never shown.",
+          "body_fr_md": "Seuls les dividendes versés hors du groupe figurent : dividende du parent, et NCI % x dividende de la filiale. La part du parent est intragroupe : éliminée. Les dividendes d'associées n'apparaissent jamais.",
+          "key_terms": [
+            {
+              "en": "Intra-group dividend",
+              "fr": "dividende intragroupe"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Sub pays a dividend of $90k. Parent owns 70%. What is shown in the NCI column?",
+          "question_fr": "La filiale verse 90 k$. Le parent détient 70 %. Quel montant figure dans la colonne NCI ?",
+          "answer": [
+            27.0
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "30% x 90 = 27.",
+          "explanation_fr": "30 % x 90 = 27."
+        },
+        {
+          "type": "concept",
+          "title": "Total comprehensive income",
+          "title_fr": "Résultat global total",
+          "body_md": "Parent column = parent's own comprehensive income **minus the dividend received from the subsidiary** + P% x subsidiary's comprehensive income.\n\nNCI column = NCI% x subsidiary's comprehensive income (after consolidation adjustments).\n\nRemoving the dividend avoids counting the same profit twice.",
+          "body_fr_md": "Colonne parent = résultat global propre du parent - dividende reçu de la filiale + P % x résultat global de la filiale. Colonne NCI = NCI % x résultat global de la filiale (après ajustements). On retire le dividende pour ne pas compter deux fois."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "The parent's comprehensive income already includes the dividend received, so it is removed before adding the share of the subsidiary's income.",
+          "question_fr": "Le résultat global du parent inclut déjà le dividende reçu : on le retire avant d'ajouter la quote-part de la filiale.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Otherwise the subsidiary's profit would be counted as profit and again as dividend.",
+          "explanation_fr": "Sinon le bénéfice de la filiale serait compté en profit puis en dividende."
+        },
+        {
+          "type": "worked",
+          "title": "TCI and c/f: step by step",
+          "title_fr": "RGT et solde de clôture pas à pas",
+          "context_md": "Exe owns 80% of Test. Exe's own comprehensive income: $500k, including $64k dividend from Test. Test's comprehensive income: $200k; Test's dividend: $80k. Exe's dividend: $120k. Parent equity b/f: $1,000k. All in $k.",
+          "context_fr_md": "Exe détient 80 % de Test. Résultat global propre d'Exe : 500, dont 64 de dividende de Test. Test : résultat global 200, dividende 80. Dividende d'Exe : 120. CP d'ouverture parent : 1 000. En k$.",
+          "rows": [
+            {
+              "label": "Dividend from Test",
+              "label_fr": "Dividende reçu de Test",
+              "formula": "0.8 x 80",
+              "value": 64.0,
+              "unit": "$k",
+              "explain_fr": "80 % x 80.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent TCI",
+              "label_fr": "RGT parent",
+              "formula": "(500-64)+0.8 x 200",
+              "value": 596.0,
+              "unit": "$k",
+              "explain_fr": "Résultat propre sans dividende + 80 % de Test.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI TCI",
+              "label_fr": "RGT NCI",
+              "formula": "0.2 x 200",
+              "value": 40.0,
+              "unit": "$k",
+              "explain_fr": "20 % x 200.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI dividend",
+              "label_fr": "Dividende NCI",
+              "formula": "0.2 x 80",
+              "value": 16.0,
+              "unit": "$k",
+              "explain_fr": "20 % x 80.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent equity c/f",
+              "label_fr": "CP clôture parent",
+              "formula": "1000+((500-64)+0.8 x 200)-120",
+              "value": 1476.0,
+              "unit": "$k",
+              "explain_fr": "o/v + RGT - dividende du parent.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: TCI and c/f",
+          "title_fr": "À vous : RGT et clôture",
+          "context_md": "Wye owns 70% of Usk. Wye's own comprehensive income: $400k including $56k dividend from Usk. Usk's comprehensive income: $150k; dividend $80k. Wye's dividend: $90k. Parent equity b/f $700k; NCI b/f $130k. In $k.",
+          "context_fr_md": "Wye détient 70 % d'Usk. Résultat global propre de Wye : 400, dont 56 de dividende d'Usk. Usk : résultat global 150, dividende 80. Dividende de Wye : 90. CP d'ouverture 700 ; NCI d'ouverture 130. En k$.",
+          "rows": [
+            {
+              "label": "Parent TCI",
+              "label_fr": "RGT parent",
+              "formula": "(400-56)+0.7 x 150",
+              "value": 449.0,
+              "unit": "$k",
+              "explain_fr": "Propre sans dividende + 70 % d'Usk.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI TCI",
+              "label_fr": "RGT NCI",
+              "formula": "0.3 x 150",
+              "value": 45.0,
+              "unit": "$k",
+              "explain_fr": "30 % x 150.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI dividend",
+              "label_fr": "Dividende NCI",
+              "formula": "0.3 x 80",
+              "value": 24.0,
+              "unit": "$k",
+              "explain_fr": "30 % x 80.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent equity c/f",
+              "label_fr": "CP clôture parent",
+              "formula": "700+((400-56)+0.7 x 150)-90",
+              "value": 1059.0,
+              "unit": "$k",
+              "explain_fr": "o/v + RGT - dividende.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI equity c/f",
+              "label_fr": "NCI clôture",
+              "formula": "130+0.3 x 150-0.3 x 80",
+              "value": 151.0,
+              "unit": "$k",
+              "explain_fr": "o/v + RGT - dividende NCI.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Marsh Co owns 60% of Fen and 30% of Bog (an associate). Bog paid Marsh a dividend of $12k. The draft statement lists this $12k as a dividend line.",
+          "scenario_fr_md": "Marsh détient 60 % de Fen et 30 % de Bog (associée). Bog a versé 12 k$ à Marsh. Le brouillon présente ces 12 k$ en ligne de dividende.",
+          "qtype": "mcq",
+          "question": "What is the correct treatment?",
+          "question_fr": "Quel est le traitement correct ?",
+          "options": [
+            "Show it in both columns",
+            "Show it in the NCI column",
+            "Keep it as a dividend paid",
+            "Remove it: associate dividends are not shown; the share of profit is already in income"
+          ],
+          "options_fr": [
+            "La mettre dans les deux colonnes",
+            "La mettre en colonne NCI",
+            "La garder comme dividende versé",
+            "La supprimer : les dividendes d'associées ne figurent pas ; la quote-part de résultat est déjà dans le résultat"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The dividend is received, not paid, and the equity-accounted profit is already in income.",
+          "explanation_fr": "Le dividende est reçu, non versé, et le résultat mis en équivalence est déjà dans le résultat."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Show only dividends paid outside the group.",
+            "NCI dividend = NCI% x subsidiary's dividend.",
+            "Parent TCI excludes the dividend received from the subsidiary.",
+            "NCI TCI = NCI% x subsidiary's comprehensive income."
+          ],
+          "bullets_fr": [
+            "Seuls les dividendes hors groupe figurent.",
+            "Dividende NCI = NCI % x dividende de la filiale.",
+            "Le RGT du parent exclut le dividende reçu de la filiale.",
+            "RGT NCI = NCI % x RGT de la filiale."
+          ],
+          "trap_fr": "Ne pas présenter 100 % du dividende de la filiale."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Parent owns 75%. Subsidiary comprehensive income $200k, dividend $40k. What is the NCI total comprehensive income?",
+              "question_fr": "Parent à 75 %. RGT de la filiale 200 k$, dividende 40 k$. RGT des NCI ?",
+              "answer": [
+                50.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "25% x 200 = 50.",
+              "explanation_fr": "25 % x 200 = 50."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Same facts. Parent's own comprehensive income is $300k including its dividend from the subsidiary. What is parent TCI in the statement?",
+              "question_fr": "Mêmes données. RGT propre du parent : 300 k$, dividende de la filiale inclus. RGT du parent dans le tableau ?",
+              "answer": [
+                420.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "(300 - 30) + 150 = 420.",
+              "explanation_fr": "(300 - 30) + 150 = 420."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which dividends appear in the consolidated statement of changes in equity?",
+              "question_fr": "Quels dividendes figurent dans l'état consolidé des variations des capitaux propres ?",
+              "options": [
+                "All dividends of all group companies",
+                "Associate dividends received",
+                "Only the parent's dividend",
+                "Parent's dividend and NCI's share of the subsidiary's"
+              ],
+              "options_fr": [
+                "Tous les dividendes de toutes les sociétés",
+                "Les dividendes reçus d'associées",
+                "Seulement celui du parent",
+                "Celui du parent et la part des NCI"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Only dividends leaving the group.",
+              "explanation_fr": "Seuls les dividendes sortant du groupe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch14-l3",
+      "title": "NCI, impairment and acquisitions in the year",
+      "title_fr": "NCI, dépréciation et acquisition en cours d'exercice",
+      "objective_fr": "Traiter la dépréciation du goodwill selon la méthode du NCI et l'acquisition de l'exercice.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A subsidiary's goodwill is impaired. Who bears the loss if NCI is measured at fair value?",
+          "question_fr": "Le goodwill d'une filiale est déprécié. Qui supporte la perte si les NCI sont évalués à la juste valeur ?",
+          "options": [
+            "Parent only",
+            "NCI only",
+            "Parent and NCI, by shareholding",
+            "Nobody: it goes to reserves"
+          ],
+          "options_fr": [
+            "Parent seul",
+            "NCI seul",
+            "Parent et NCI, selon la détention",
+            "Personne : en réserves"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "With full goodwill, the NCI holds part of goodwill and shares its impairment.",
+          "explanation_fr": "Avec le goodwill complet, les NCI détiennent une part du goodwill et partagent sa dépréciation."
+        },
+        {
+          "type": "concept",
+          "title": "Impairment and the NCI method",
+          "title_fr": "Dépréciation et méthode d'évaluation du NCI",
+          "body_md": "- **Fair value method**: goodwill includes the NCI's share, so impairment is shared by shareholding.\n- **Proportionate method**: goodwill is the parent's only, so the parent bears all of the impairment.\n\nImpairment reduces the subsidiary's profit allocated to each column.",
+          "body_fr_md": "Méthode de la juste valeur : le goodwill contient la part des NCI, la dépréciation est partagée. Méthode de la quote-part : le goodwill n'appartient qu'au parent, qui supporte toute la dépréciation.",
+          "key_terms": [
+            {
+              "en": "Impairment",
+              "fr": "dépréciation"
+            },
+            {
+              "en": "Proportionate method",
+              "fr": "méthode de la quote-part"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Parent owns 70%, NCI at fair value. Goodwill impairment is $50k. What share is charged to the NCI?",
+          "question_fr": "Parent à 70 %, NCI à la juste valeur. Dépréciation du goodwill : 50 k$. Part imputée aux NCI ?",
+          "answer": [
+            15.0
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "30% x 50 = 15.",
+          "explanation_fr": "30 % x 50 = 15."
+        },
+        {
+          "type": "worked",
+          "title": "Impairment in the TCI split",
+          "title_fr": "Dépréciation dans la répartition du RGT",
+          "context_md": "Hill owns 80% of Dale. Dale's profit for the year is $100k. Goodwill impairment of $40k arises. NCI measured at fair value. In $k.",
+          "context_fr_md": "Hill détient 80 % de Dale. Résultat de Dale : 100. Dépréciation du goodwill : 40. NCI à la juste valeur. En k$.",
+          "rows": [
+            {
+              "label": "Parent share of profit",
+              "label_fr": "Part du parent dans le résultat",
+              "formula": "0.8 x 100",
+              "value": 80.0,
+              "unit": "$k",
+              "explain_fr": "80 % x 100.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent share of impairment",
+              "label_fr": "Part du parent dans la dépréciation",
+              "formula": "0.8 x 40",
+              "value": 32.0,
+              "unit": "$k",
+              "explain_fr": "80 % x 40.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent net from Dale",
+              "label_fr": "Net pour le parent",
+              "formula": "0.8 x 100-0.8 x 40",
+              "value": 48.0,
+              "unit": "$k",
+              "explain_fr": "80 - 32.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI net from Dale",
+              "label_fr": "Net pour les NCI",
+              "formula": "0.2 x 100-0.2 x 40",
+              "value": 12.0,
+              "unit": "$k",
+              "explain_fr": "20 - 8.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: proportionate method",
+          "title_fr": "À vous : méthode de la quote-part",
+          "context_md": "Same facts, but NCI is measured at its proportionate share of net assets. Impairment $40k is borne entirely by the parent. In $k.",
+          "context_fr_md": "Mêmes données, mais NCI à la quote-part d'actif net. La dépréciation de 40 pèse entièrement sur le parent. En k$.",
+          "rows": [
+            {
+              "label": "NCI share of profit",
+              "label_fr": "Part NCI dans le résultat",
+              "formula": "0.2 x 100",
+              "value": 20.0,
+              "unit": "$k",
+              "explain_fr": "20 % x 100.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI share of impairment",
+              "label_fr": "Part NCI dans la dépréciation",
+              "formula": "0",
+              "value": 0,
+              "unit": "$k",
+              "explain_fr": "Aucune part.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent net from Dale",
+              "label_fr": "Net pour le parent",
+              "formula": "0.8 x 100-40",
+              "value": 40.0,
+              "unit": "$k",
+              "explain_fr": "80 - 40 (toute la dépréciation).",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI net from Dale",
+              "label_fr": "Net pour les NCI",
+              "formula": "0.2 x 100",
+              "value": 20.0,
+              "unit": "$k",
+              "explain_fr": "20.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Acquisition in the year",
+          "title_fr": "Acquisition en cours d'exercice",
+          "body_md": "When the subsidiary is acquired during the year:\n- only **post-acquisition** results are included;\n- NCI b/f is nil;\n- **NCI at acquisition** appears as an extra line in the NCI column;\n- parent equity b/f is the parent's own equity.",
+          "body_fr_md": "Si la filiale est acquise dans l'exercice : seuls les résultats postérieurs à l'acquisition sont inclus ; NCI d'ouverture nul ; le NCI à l'acquisition apparaît comme une ligne supplémentaire dans la colonne NCI."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "On acquisition during the year, the NCI at acquisition value is shown as a separate line in the NCI column.",
+          "question_fr": "À l'acquisition en cours d'exercice, le NCI à l'acquisition apparaît comme ligne séparée dans la colonne NCI.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "It is an increase in equity from the acquisition.",
+          "explanation_fr": "C'est une augmentation des capitaux propres due à l'acquisition."
+        },
+        {
+          "type": "case",
+          "scenario_md": "Pike Co bought 60% of Rudd during the year. NCI at acquisition was valued at $90k. Since acquisition Rudd made $50k of profit and paid a $20k dividend. NCI b/f is nil.",
+          "scenario_fr_md": "Pike a acquis 60 % de Rudd en cours d'exercice. NCI à l'acquisition : 90 k$. Depuis, Rudd a fait 50 k$ de bénéfice et versé 20 k$ de dividendes. NCI d'ouverture : nul.",
+          "qtype": "numeric",
+          "question": "What is NCI equity c/f in $k (ignore impairment)?",
+          "question_fr": "Quel est le NCI de clôture en k$ (hors dépréciation) ?",
+          "answer": [
+            102.0
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "90 + 20 - 8 = 102.",
+          "explanation_fr": "90 + 20 - 8 = 102."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Fair value method: impairment shared with NCI by shareholding.",
+            "Proportionate method: parent bears all impairment.",
+            "Acquisition in the year: NCI at acquisition is an extra line.",
+            "Only post-acquisition results are consolidated."
+          ],
+          "bullets_fr": [
+            "Juste valeur : dépréciation partagée avec les NCI.",
+            "Quote-part : le parent supporte toute la dépréciation.",
+            "Acquisition en cours d'année : ligne NCI à l'acquisition.",
+            "Seuls les résultats postérieurs à l'acquisition sont consolidés."
+          ],
+          "trap_fr": "Ne pas imputer aux NCI une dépréciation en méthode de la quote-part."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Parent owns 75%, NCI at fair value. Subsidiary profit $80k, impairment $20k. NCI net share?",
+              "question_fr": "Parent à 75 %, NCI à la juste valeur. Résultat 80 k$, dépréciation 20 k$. Part nette des NCI ?",
+              "answer": [
+                15.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "25% x 60 = 15.",
+              "explanation_fr": "25 % x 60 = 15."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Same, but proportionate method. NCI net share?",
+              "question_fr": "Même cas, méthode de la quote-part. Part nette des NCI ?",
+              "answer": [
+                20.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "25% x 80 = 20.",
+              "explanation_fr": "25 % x 80 = 20."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which method gives the parent the whole goodwill impairment?",
+              "question_fr": "Quelle méthode attribue toute la dépréciation au parent ?",
+              "options": [
+                "Both",
+                "Neither",
+                "Fair value",
+                "Proportionate share of net assets"
+              ],
+              "options_fr": [
+                "Les deux",
+                "Aucune",
+                "Juste valeur",
+                "Quote-part d'actif net"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Goodwill under this method is the parent's only.",
+              "explanation_fr": "Dans cette méthode le goodwill est celui du parent seul."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

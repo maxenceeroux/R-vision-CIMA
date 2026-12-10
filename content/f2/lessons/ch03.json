@@ -1,0 +1,1082 @@
+{
+  "subject": "F2",
+  "chapter": 3,
+  "section": "B",
+  "title": "Financial instruments",
+  "title_fr": "Instruments financiers",
+  "lessons": [
+    {
+      "id": "f2-ch03-l1",
+      "title": "Liability or equity? Initial measurement",
+      "title_fr": "Passif ou capitaux propres ? Évaluation initiale",
+      "objective_fr": "Classer un instrument (IAS 32) et calculer sa valeur initiale nette des frais.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Redeemable preference shares must be repaid in cash in 3 years. Are they more like debt or equity?",
+          "question_fr": "Des actions de préférence remboursables en cash dans 3 ans ressemblent-elles plus à de la dette ou à des fonds propres ?",
+          "options": [
+            "Neither",
+            "Debt",
+            "Equity",
+            "Depends on the name only"
+          ],
+          "options_fr": [
+            "Aucun",
+            "Dette",
+            "Fonds propres",
+            "Dépend du nom"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "A contractual obligation to pay cash makes it a liability, whatever the legal name.",
+          "explanation_fr": "Une obligation contractuelle de payer du cash en fait un passif, quel que soit le nom juridique."
+        },
+        {
+          "type": "concept",
+          "title": "IAS 32: substance over form",
+          "title_fr": "IAS 32 : la substance prime la forme",
+          "body_md": "**Liability**: a contractual obligation to deliver cash (or another financial asset). **Equity**: no such obligation, residual interest.\n\n- Redeemable preference shares, and cumulative fixed-dividend ones: **liability**.\n- Ordinary shares: equity.\n\nDividends follow classification: liability dividends are a **finance cost** in P/L; equity dividends go to **equity**.",
+          "body_fr_md": "Passif : obligation contractuelle de remettre du cash. Capitaux propres : aucune obligation, intérêt résiduel. Les actions de préférence remboursables (ou cumulatives à dividende fixe) sont des passifs ; les ordinaires sont des capitaux propres. Les dividendes suivent le classement : charge financière pour un passif, distribution en capitaux propres sinon.",
+          "key_terms": [
+            {
+              "en": "Financial liability",
+              "fr": "passif financier"
+            },
+            {
+              "en": "Substance over form",
+              "fr": "la substance prime la forme"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Dividends on redeemable preference shares are shown as...",
+          "question_fr": "Les dividendes des actions de préférence remboursables sont présentés...",
+          "options": [
+            "a deduction from equity",
+            "a reduction of tax",
+            "a finance cost in profit or loss",
+            "other comprehensive income"
+          ],
+          "options_fr": [
+            "en déduction des capitaux propres",
+            "en réduction d'impôt",
+            "en charge financière au résultat",
+            "en autres éléments du résultat global"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "They are liabilities, so dividends are finance costs.",
+          "explanation_fr": "Ce sont des passifs : les dividendes sont des charges financières."
+        },
+        {
+          "type": "concept",
+          "title": "Initial measurement",
+          "title_fr": "Évaluation initiale",
+          "body_md": "Initially measure at **fair value** (normally the cash received/paid).\n\n- Financial **liability**: deduct transaction costs from the amount recognised.\n- Financial **asset** (not FVPL): add transaction costs.\n- FVPL: costs go straight to P/L.\n\nJournal at issue: **Dr Cash / Cr Liability** (net proceeds).",
+          "body_fr_md": "Évaluation initiale à la juste valeur (en général le cash reçu ou payé). Passif : les frais de transaction sont déduits. Actif (hors FVPL) : les frais sont ajoutés. FVPL : frais en charges. Écriture à l'émission : Dr Banque / Cr Passif (produit net).",
+          "key_terms": [
+            {
+              "en": "Transaction costs",
+              "fr": "frais de transaction"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Initial carrying amount",
+          "title_fr": "Valeur comptable initiale",
+          "context_md": "Dacre Co issues $500,000 of 6% loan notes at a 4% discount. Issue costs are $8,000.",
+          "context_fr_md": "Dacre Co émet 500 000 $ d'obligations 6 % avec décote de 4 %. Frais d'émission : 8 000 $.",
+          "rows": [
+            {
+              "label": "Discount",
+              "label_fr": "Décote",
+              "formula": "500,000 x 4%",
+              "value": 20000,
+              "unit": "$",
+              "explain_fr": "Prix d'émission 96 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cash before costs",
+              "label_fr": "Cash avant frais",
+              "formula": "500,000 - 20,000",
+              "value": 480000,
+              "unit": "$",
+              "explain_fr": "Produit brut.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Initial liability",
+              "label_fr": "Passif initial",
+              "formula": "480,000 - 8,000",
+              "value": 472000,
+              "unit": "$",
+              "explain_fr": "Les frais réduisent le passif. Dr Banque 472 000 / Cr Emprunt 472 000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Evra Co issues $300,000 of 5% loan notes at par, costs $6,000, redeemable at par after 4 years.",
+          "context_fr_md": "Evra Co émet 300 000 $ d'obligations 5 % au pair, frais 6 000 $, remboursables au pair après 4 ans.",
+          "rows": [
+            {
+              "label": "Initial liability",
+              "label_fr": "Passif initial",
+              "formula": "300,000 - 6,000",
+              "value": 294000,
+              "unit": "$",
+              "explain_fr": "Net des frais.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total coupons over life",
+              "label_fr": "Coupons totaux",
+              "formula": "300,000 x 5% x 4",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "15 000 par an.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Total finance cost over life",
+              "label_fr": "Charge financière totale",
+              "formula": "60,000 + 6,000",
+              "value": 66000,
+              "unit": "$",
+              "explain_fr": "Coupons + frais (pas de décote ni prime).",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Hale plc has issued $1m of 8% cumulative preference shares redeemable in 5 years. The finance director wants the $80,000 annual dividend shown in the statement of changes in equity.",
+          "scenario_fr_md": "Hale plc a émis 1 M$ d'actions de préférence cumulatives 8 % remboursables dans 5 ans. Le directeur financier veut présenter le dividende annuel de 80 000 $ dans le tableau de variation des capitaux propres.",
+          "qtype": "mcq",
+          "question": "What is correct?",
+          "question_fr": "Qu'est-ce qui est correct ?",
+          "options": [
+            "The dividend is OCI",
+            "The shares are equity but dividends are expensed",
+            "The shares are a liability; the $80,000 is a finance cost in P/L",
+            "Agreed: dividends go to equity"
+          ],
+          "options_fr": [
+            "Le dividende est en OCI",
+            "Fonds propres mais dividende en charge",
+            "Les actions sont un passif ; les 80 000 $ sont une charge financière",
+            "D'accord : en capitaux propres"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Redeemable shares are liabilities.",
+          "explanation_fr": "Les actions remboursables sont des passifs."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Cash obligation = liability; otherwise equity.",
+            "Redeemable or cumulative preference shares are liabilities.",
+            "Liability dividends = finance cost.",
+            "Liability net of costs; asset plus costs; FVPL costs expensed."
+          ],
+          "bullets_fr": [
+            "Obligation de cash = passif ; sinon fonds propres.",
+            "Préférence remboursables ou cumulatives = passifs.",
+            "Dividendes d'un passif = charge financière.",
+            "Passif net des frais ; actif plus frais ; FVPL : frais en charges."
+          ],
+          "trap_fr": "Piège : le nom juridique « action » ne fait pas des capitaux propres."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "$200,000 loan notes issued at a 5% discount; issue costs $3,000. Initial liability in $?",
+              "question_fr": "200 000 $ d'obligations émises avec 5 % de décote ; frais 3 000 $. Passif initial ?",
+              "answer": [
+                187000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "190,000 - 3,000 = 187,000.",
+              "explanation_fr": "190 000 - 3 000 = 187 000."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Transaction costs on a liability are expensed immediately.",
+              "question_fr": "Les frais de transaction d'un passif sont passés en charges immédiatement.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They are deducted from the liability's initial amount.",
+              "explanation_fr": "Ils sont déduits du passif initial."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A financial asset classified at FVPL: transaction costs are...",
+              "question_fr": "Un actif FVPL : les frais de transaction sont...",
+              "options": [
+                "expensed to P/L",
+                "added to cost",
+                "ignored",
+                "deferred in OCI"
+              ],
+              "options_fr": [
+                "passés en résultat",
+                "ajoutés au coût",
+                "ignorés",
+                "différés en OCI"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "FVPL is the exception.",
+              "explanation_fr": "FVPL est l'exception."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch03-l2",
+      "title": "Amortised cost and the effective rate",
+      "title_fr": "Coût amorti et taux d'intérêt effectif",
+      "objective_fr": "Dérouler un tableau de coût amorti : charge = ouverture x TIE, moins coupon.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A loan note is issued below par but repaid at par. By maturity, the liability must reach...",
+          "question_fr": "Une obligation émise sous le pair mais remboursée au pair. À l'échéance le passif doit atteindre...",
+          "options": [
+            "the redemption amount",
+            "the coupon",
+            "the issue proceeds",
+            "zero"
+          ],
+          "options_fr": [
+            "le montant de remboursement",
+            "le coupon",
+            "le produit d'émission",
+            "zéro"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The liability accretes up to the redemption value through the finance cost.",
+          "explanation_fr": "Le passif augmente jusqu'au remboursement via la charge financière."
+        },
+        {
+          "type": "concept",
+          "title": "The amortised cost table",
+          "title_fr": "Le tableau de coût amorti",
+          "body_md": "Each year:\n\n**Finance cost = opening balance x effective rate**\n**Closing = opening + finance cost - cash paid (coupon rate x nominal)**\n\nJournal: Dr Finance cost / Cr Liability (full charge), then Dr Liability / Cr Cash (coupon).\n\nThe finance cost uses the **effective** rate on the **opening** balance, never the coupon rate.",
+          "body_fr_md": "Chaque année : charge financière = solde d'ouverture x taux effectif ; clôture = ouverture + charge - cash payé (taux du coupon x nominal). Écritures : Dr Charge financière / Cr Passif ; puis Dr Passif / Cr Banque. On applique le taux effectif sur le solde d'ouverture, jamais le taux du coupon.",
+          "key_terms": [
+            {
+              "en": "Effective interest rate",
+              "fr": "taux d'intérêt effectif"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Opening liability $100,000, effective rate 7%, coupon paid $5,000. Closing balance in $?",
+          "question_fr": "Passif d'ouverture 100 000 $, TIE 7 %, coupon payé 5 000 $. Solde de clôture ?",
+          "answer": [
+            102000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "100,000 + 7,000 - 5,000 = 102,000.",
+          "explanation_fr": "100 000 + 7 000 - 5 000 = 102 000."
+        },
+        {
+          "type": "worked",
+          "title": "Amortised cost table",
+          "title_fr": "Tableau de coût amorti",
+          "context_md": "$200,000 4% loan notes, net proceeds $189,308, redeemed at par after 3 years. Effective rate 6%.",
+          "context_fr_md": "Obligations 4 % de 200 000 $, produit net 189 308 $, remboursées au pair après 3 ans. TIE 6 %.",
+          "rows": [
+            {
+              "label": "Coupon paid each year",
+              "label_fr": "Coupon annuel",
+              "formula": "200,000 x 4%",
+              "value": 8000,
+              "unit": "$",
+              "explain_fr": "Taux du coupon x nominal.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 finance cost",
+              "label_fr": "Charge année 1",
+              "formula": "189,308 x 6%",
+              "value": 11358,
+              "unit": "$",
+              "explain_fr": "Ouverture x TIE.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 1 closing",
+              "label_fr": "Clôture année 1",
+              "formula": "189,308 + 11,358 - 8,000",
+              "value": 192666,
+              "unit": "$",
+              "explain_fr": "Ouverture + charge - coupon.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 2 finance cost",
+              "label_fr": "Charge année 2",
+              "formula": "192,666 x 6%",
+              "value": 11560,
+              "unit": "$",
+              "explain_fr": "Nouvelle ouverture.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 2 closing",
+              "label_fr": "Clôture année 2",
+              "formula": "192,666 + 11,560 - 8,000",
+              "value": 196226,
+              "unit": "$",
+              "explain_fr": "Le passif se rapproche de 200 000.",
+              "blank": false,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "$100,000 3% loan notes, net proceeds $91,980, redeemed at par after 3 years. Effective rate 6%.",
+          "context_fr_md": "Obligations 3 % de 100 000 $, produit net 91 980 $, au pair après 3 ans. TIE 6 %.",
+          "rows": [
+            {
+              "label": "Coupon",
+              "label_fr": "Coupon",
+              "formula": "100,000 x 3%",
+              "value": 3000,
+              "unit": "$",
+              "explain_fr": "Cash annuel.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 finance cost",
+              "label_fr": "Charge année 1",
+              "formula": "91,980 x 6%",
+              "value": 5519,
+              "unit": "$",
+              "explain_fr": "Ouverture x TIE.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 1 closing",
+              "label_fr": "Clôture année 1",
+              "formula": "91,980 + 5,519 - 3,000",
+              "value": 94499,
+              "unit": "$",
+              "explain_fr": "Ouverture + charge - coupon.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 2 finance cost",
+              "label_fr": "Charge année 2",
+              "formula": "94,499 x 6%",
+              "value": 5670,
+              "unit": "$",
+              "explain_fr": "Nouvelle ouverture.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 2 closing",
+              "label_fr": "Clôture année 2",
+              "formula": "94,499 + 5,670 - 3,000",
+              "value": 97169,
+              "unit": "$",
+              "explain_fr": "Encore sous 100 000.",
+              "blank": true,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "The finance director suggests charging 4% x $200,000 = $8,000 each year to P/L, 'as that is what the notes pay'.",
+          "scenario_fr_md": "Le directeur financier propose de passer 4 % x 200 000 = 8 000 $ en charge chaque année, « puisque c'est ce que paient les obligations ».",
+          "qtype": "mcq",
+          "question": "What is wrong?",
+          "question_fr": "Qu'est-ce qui ne va pas ?",
+          "options": [
+            "The coupon should be capitalised",
+            "The charge must be opening liability x effective rate, which is higher here",
+            "The charge should be nil",
+            "Nothing"
+          ],
+          "options_fr": [
+            "Le coupon doit être capitalisé",
+            "La charge = ouverture x TIE, plus élevée ici",
+            "La charge doit être nulle",
+            "Rien"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The discount and costs add to the total finance cost, spread via the effective rate.",
+          "explanation_fr": "La décote et les frais s'ajoutent à la charge totale, étalés par le TIE."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Finance cost = opening x effective rate.",
+            "Closing = opening + finance cost - coupon.",
+            "The liability converges to the redemption amount.",
+            "Dr Finance cost / Cr Liability, then Dr Liability / Cr Cash."
+          ],
+          "bullets_fr": [
+            "Charge = ouverture x TIE.",
+            "Clôture = ouverture + charge - coupon.",
+            "Le passif converge vers le montant de remboursement.",
+            "Dr Charge / Cr Passif, puis Dr Passif / Cr Banque."
+          ],
+          "trap_fr": "Piège : charge au taux du coupon au lieu du taux effectif."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Opening $50,000, effective 8%, coupon $2,500. Finance cost in $?",
+              "question_fr": "Ouverture 50 000 $, TIE 8 %, coupon 2 500 $. Charge financière ?",
+              "answer": [
+                4000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "50,000 x 8% = 4,000.",
+              "explanation_fr": "50 000 x 8 % = 4 000."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Same data: closing balance in $?",
+              "question_fr": "Mêmes données : solde de clôture ?",
+              "answer": [
+                51500
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "50,000 + 4,000 - 2,500 = 51,500.",
+              "explanation_fr": "50 000 + 4 000 - 2 500 = 51 500."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The effective rate is applied to the nominal value.",
+              "question_fr": "Le taux effectif s'applique au nominal.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It is applied to the opening carrying amount.",
+              "explanation_fr": "Il s'applique à la valeur comptable d'ouverture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch03-l3",
+      "title": "Compound instruments: convertible bonds",
+      "title_fr": "Instruments composés : obligations convertibles",
+      "objective_fr": "Scinder une obligation convertible en composantes passif et capitaux propres.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A convertible bond is worth more than a similar ordinary bond to investors. Which pays a lower coupon?",
+          "question_fr": "Une obligation convertible vaut plus pour l'investisseur. Laquelle paie le coupon le plus faible ?",
+          "options": [
+            "Same coupon",
+            "Cannot say",
+            "The convertible",
+            "The ordinary bond"
+          ],
+          "options_fr": [
+            "Même coupon",
+            "Impossible à dire",
+            "La convertible",
+            "L'ordinaire"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Investors accept a lower coupon in exchange for the conversion option.",
+          "explanation_fr": "Les investisseurs acceptent un coupon plus bas en échange de l'option de conversion."
+        },
+        {
+          "type": "concept",
+          "title": "Splitting a convertible",
+          "title_fr": "Scinder une convertible",
+          "body_md": "A convertible has a **liability** part (obligation to pay interest and redeem) and an **equity** part (conversion option).\n\n1. Liability = PV of cash flows at the market rate of **similar non-convertible debt**.\n2. Equity = proceeds - liability (balancing figure).\n\nThen the liability follows amortised cost at that rate; the equity part is **never remeasured**.",
+          "body_fr_md": "Une convertible comprend une part passif (intérêts et remboursement) et une part capitaux propres (option). 1. Passif = VA des flux au taux d'une dette similaire non convertible. 2. Capitaux propres = produit - passif. Ensuite le passif suit le coût amorti à ce taux ; la part capitaux propres n'est jamais réévaluée.",
+          "key_terms": [
+            {
+              "en": "Compound instrument",
+              "fr": "instrument composé"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "The liability component is discounted at the convertible's coupon rate.",
+          "question_fr": "La part passif est actualisée au taux du coupon de la convertible.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Use the market rate for similar debt without a conversion option.",
+          "explanation_fr": "On utilise le taux du marché pour une dette similaire sans option."
+        },
+        {
+          "type": "worked",
+          "title": "Split a convertible",
+          "title_fr": "Scinder une convertible",
+          "context_md": "Issue of $2m 5% convertible bonds at par, 3 years. Market rate for similar non-convertible debt 9%. Factors at 9%: annuity 2.531, year 3 discount 0.772.",
+          "context_fr_md": "Émission de 2 M$ d'obligations convertibles 5 % au pair, 3 ans. Taux du marché non convertible 9 %. Facteurs à 9 % : annuité 2,531, facteur année 3 : 0,772.",
+          "rows": [
+            {
+              "label": "Annual interest",
+              "label_fr": "Intérêt annuel",
+              "formula": "2,000,000 x 5%",
+              "value": 100000,
+              "unit": "$",
+              "explain_fr": "Cash annuel.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PV of interest",
+              "label_fr": "VA des intérêts",
+              "formula": "100,000 x 2.531",
+              "value": 253100,
+              "unit": "$",
+              "explain_fr": "Annuité à 9 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PV of redemption",
+              "label_fr": "VA du remboursement",
+              "formula": "2,000,000 x 0.772",
+              "value": 1544000,
+              "unit": "$",
+              "explain_fr": "Facteur année 3.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Liability component",
+              "label_fr": "Part passif",
+              "formula": "253,100 + 1,544,000",
+              "value": 1797100,
+              "unit": "$",
+              "explain_fr": "Somme des VA.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Equity component",
+              "label_fr": "Part capitaux propres",
+              "formula": "2,000,000 - 1,797,100",
+              "value": 202900,
+              "unit": "$",
+              "explain_fr": "Solde. Dr Banque 2 000 000 / Cr Passif 1 797 100 / Cr Capitaux propres 202 900.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: split and year 1",
+          "title_fr": "À vous : scission et année 1",
+          "context_md": "$1m 6% convertible at par, 4 years, market rate 8%. Factors at 8%: annuity 3.312, year 4 discount 0.735.",
+          "context_fr_md": "1 M$ de convertibles 6 % au pair, 4 ans, taux du marché 8 %. Facteurs à 8 % : annuité 3,312, année 4 : 0,735.",
+          "rows": [
+            {
+              "label": "PV of interest",
+              "label_fr": "VA des intérêts",
+              "formula": "60,000 x 3.312",
+              "value": 198720,
+              "unit": "$",
+              "explain_fr": "Intérêt 60 000 par an.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PV of redemption",
+              "label_fr": "VA du remboursement",
+              "formula": "1,000,000 x 0.735",
+              "value": 735000,
+              "unit": "$",
+              "explain_fr": "Remboursement au pair.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Liability",
+              "label_fr": "Passif",
+              "formula": "198,720 + 735,000",
+              "value": 933720,
+              "unit": "$",
+              "explain_fr": "Part passif.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Equity",
+              "label_fr": "Capitaux propres",
+              "formula": "1,000,000 - 933,720",
+              "value": 66280,
+              "unit": "$",
+              "explain_fr": "Solde.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 finance cost",
+              "label_fr": "Charge année 1",
+              "formula": "933,720 x 8%",
+              "value": 74698,
+              "unit": "$",
+              "explain_fr": "Ouverture x 8 %.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 1 closing liability",
+              "label_fr": "Passif clôture année 1",
+              "formula": "933,720 + 74,698 - 60,000",
+              "value": 948418,
+              "unit": "$",
+              "explain_fr": "Ouverture + charge - coupon.",
+              "blank": true,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "The board of Tamsin Co wants to book the whole $2m convertible as a liability 'to be safe'.",
+          "scenario_fr_md": "Le conseil de Tamsin Co veut comptabiliser toute la convertible de 2 M$ en passif « par prudence ».",
+          "qtype": "mcq",
+          "question": "What does IAS 32 require?",
+          "question_fr": "Que demande IAS 32 ?",
+          "options": [
+            "Whole amount as equity",
+            "Whole amount as liability",
+            "Split into liability (PV of cash flows) and equity (balance)",
+            "Expense the option"
+          ],
+          "options_fr": [
+            "Tout en capitaux propres",
+            "Tout en passif",
+            "Scinder : passif (VA) et capitaux propres (solde)",
+            "Passer l'option en charge"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Compound instruments are split at issue.",
+          "explanation_fr": "Les instruments composés sont scindés à l'émission."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Liability = PV at the non-convertible market rate.",
+            "Equity = proceeds - liability.",
+            "Equity part is never remeasured.",
+            "Liability then at amortised cost at the market rate."
+          ],
+          "bullets_fr": [
+            "Passif = VA au taux non convertible.",
+            "Capitaux propres = produit - passif.",
+            "Part capitaux propres jamais réévaluée.",
+            "Passif ensuite au coût amorti à ce taux."
+          ],
+          "trap_fr": "Piège : actualiser au taux du coupon."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Proceeds $500,000, liability component $440,000. Equity component in $?",
+              "question_fr": "Produit 500 000 $, part passif 440 000 $. Part capitaux propres ?",
+              "answer": [
+                60000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "500,000 - 440,000 = 60,000.",
+              "explanation_fr": "500 000 - 440 000 = 60 000."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which rate gives the year 1 finance cost on the liability?",
+              "question_fr": "Quel taux donne la charge de l'année 1 ?",
+              "options": [
+                "Coupon rate",
+                "Zero",
+                "Non-convertible market rate used in the split",
+                "Risk-free rate"
+              ],
+              "options_fr": [
+                "Taux du coupon",
+                "Zéro",
+                "Taux de marché non convertible utilisé à la scission",
+                "Taux sans risque"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Same effective rate as at the split.",
+              "explanation_fr": "Même taux effectif que pour la scission."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The equity component is remeasured each year.",
+              "question_fr": "La part capitaux propres est réévaluée chaque année.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It stays unchanged.",
+              "explanation_fr": "Elle reste inchangée."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch03-l4",
+      "title": "Financial assets: classification and measurement",
+      "title_fr": "Actifs financiers : classement et évaluation",
+      "objective_fr": "Classer un actif financier (coût amorti, FVOCI, FVPL) et calculer l'effet sur le résultat.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company buys shares hoping to sell them quickly for a profit. Where should gains appear?",
+          "question_fr": "Une société achète des actions pour les revendre vite. Où apparaissent les gains ?",
+          "options": [
+            "Other comprehensive income",
+            "Equity directly",
+            "Nowhere until sold",
+            "Profit or loss"
+          ],
+          "options_fr": [
+            "En OCI",
+            "Directement en capitaux propres",
+            "Nulle part avant la vente",
+            "Au résultat"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Held for trading means FVPL: gains go to profit or loss.",
+          "explanation_fr": "Détenu pour négocier = FVPL : gains au résultat."
+        },
+        {
+          "type": "concept",
+          "title": "Classifying financial assets",
+          "title_fr": "Classer les actifs financiers",
+          "body_md": "**Equity investments**: FVPL by default; FVOCI by irrevocable election (not for trading, no recycling).\n\n**Debt investments**:\n- Hold to collect + SPPI test: **amortised cost**\n- Hold and sell + SPPI: **FVOCI**\n- Otherwise (e.g. convertible bond held): **FVPL**\n\n**Derivatives**: always FVPL.",
+          "body_fr_md": "Actions : FVPL par défaut ; FVOCI par option irrévocable (hors négociation, sans recyclage). Dette : détention pour encaisser + test SPPI : coût amorti ; détention et vente + SPPI : FVOCI ; sinon (ex. convertible détenue) : FVPL. Dérivés : toujours FVPL.",
+          "key_terms": [
+            {
+              "en": "SPPI",
+              "fr": "uniquement paiements de principal et d'intérêts"
+            },
+            {
+              "en": "Business model",
+              "fr": "modèle économique"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Alpha holds a bond with a conversion right into shares of the issuer, planning to hold it. Classification?",
+          "question_fr": "Alpha détient une obligation convertible en actions de l'émetteur. Classement ?",
+          "options": [
+            "FVOCI",
+            "Equity",
+            "Amortised cost",
+            "FVPL"
+          ],
+          "options_fr": [
+            "FVOCI",
+            "Capitaux propres",
+            "Coût amorti",
+            "FVPL"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The conversion feature fails the SPPI test.",
+          "explanation_fr": "L'option de conversion fait échouer le test SPPI."
+        },
+        {
+          "type": "worked",
+          "title": "FVPL vs FVOCI",
+          "title_fr": "FVPL vs FVOCI",
+          "context_md": "Cato Co buys 8,000 shares at $4.50 on 1 March. Broker costs $1,200. Year-end price $5.10.",
+          "context_fr_md": "Cato Co achète 8 000 actions à 4,50 $ le 1er mars. Frais de courtage 1 200 $. Cours de clôture 5,10 $.",
+          "rows": [
+            {
+              "label": "Purchase price",
+              "label_fr": "Prix d'achat",
+              "formula": "8,000 x 4.50",
+              "value": 36000,
+              "unit": "$",
+              "explain_fr": "Coût de base.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Gain in value",
+              "label_fr": "Plus-value",
+              "formula": "8,000 x (5.10 - 4.50)",
+              "value": 4800,
+              "unit": "$",
+              "explain_fr": "Variation de juste valeur.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "FVPL: profit effect",
+              "label_fr": "FVPL : effet résultat",
+              "formula": "4,800 - 1,200",
+              "value": 3600,
+              "unit": "$",
+              "explain_fr": "Frais en charges, gain au résultat.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: FVOCI election",
+          "title_fr": "À vous : option FVOCI",
+          "context_md": "Same shares, but Cato Co elected FVOCI.",
+          "context_fr_md": "Mêmes actions, mais Cato Co a opté pour FVOCI.",
+          "rows": [
+            {
+              "label": "Initial carrying amount",
+              "label_fr": "Valeur initiale",
+              "formula": "36,000 + 1,200",
+              "value": 37200,
+              "unit": "$",
+              "explain_fr": "Frais capitalisés.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year-end fair value",
+              "label_fr": "Juste valeur de clôture",
+              "formula": "8,000 x 5.10",
+              "value": 40800,
+              "unit": "$",
+              "explain_fr": "Cours x quantité.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Gain to OCI",
+              "label_fr": "Gain en OCI",
+              "formula": "40,800 - 37,200",
+              "value": 3600,
+              "unit": "$",
+              "explain_fr": "Pas de passage au résultat.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Effect on P/L",
+              "label_fr": "Effet sur le résultat",
+              "formula": "nil",
+              "value": 0,
+              "unit": "$",
+              "explain_fr": "Aucun : tout est en OCI.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Brenin Co holds a 5-year corporate bond (fixed 4% interest, repayable at par) purely to collect cash flows until maturity.",
+          "scenario_fr_md": "Brenin Co détient une obligation d'entreprise de 5 ans (4 % fixe, remboursable au pair) uniquement pour en encaisser les flux jusqu'à l'échéance.",
+          "qtype": "mcq",
+          "question": "How is it measured?",
+          "question_fr": "Comment est-elle évaluée ?",
+          "options": [
+            "Amortised cost",
+            "FVPL",
+            "FVOCI",
+            "Equity"
+          ],
+          "options_fr": [
+            "Coût amorti",
+            "FVPL",
+            "FVOCI",
+            "Capitaux propres"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Hold to collect plus SPPI cash flows gives amortised cost.",
+          "explanation_fr": "Détention pour encaisser + flux SPPI = coût amorti."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Equity: FVPL (default) or FVOCI (election, no recycling).",
+            "Debt: amortised cost, FVOCI or FVPL by model and SPPI.",
+            "FVPL costs expensed; FVOCI costs capitalised.",
+            "Derivatives: FVPL always."
+          ],
+          "bullets_fr": [
+            "Actions : FVPL (défaut) ou FVOCI (option, sans recyclage).",
+            "Dette : coût amorti, FVOCI ou FVPL selon modèle et SPPI.",
+            "FVPL : frais en charges ; FVOCI : frais capitalisés.",
+            "Dérivés : toujours FVPL."
+          ],
+          "trap_fr": "Piège : une convertible détenue en actif est FVPL."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "FVPL shares: cost $20,000, fees $500, closing fair value $22,000. Profit effect in $?",
+              "question_fr": "Actions FVPL : coût 20 000 $, frais 500 $, juste valeur finale 22 000 $. Effet résultat ?",
+              "answer": [
+                1500
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "Gain 2,000 less fees 500 = 1,500.",
+              "explanation_fr": "Gain 2 000 moins frais 500 = 1 500."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A derivative's fair value gain is shown as...",
+              "question_fr": "Un gain sur dérivé est présenté...",
+              "options": [
+                "an asset, gain to P/L",
+                "equity",
+                "OCI",
+                "a liability"
+              ],
+              "options_fr": [
+                "un actif, gain au résultat",
+                "capitaux propres",
+                "OCI",
+                "un passif"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Derivatives are FVPL; a positive value is an asset.",
+              "explanation_fr": "Dérivé FVPL ; une valeur positive est un actif."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "FVOCI equity gains are later recycled to profit or loss.",
+              "question_fr": "Les gains FVOCI sur actions sont ensuite recyclés en résultat.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "No recycling for equity FVOCI.",
+              "explanation_fr": "Pas de recyclage pour les actions en FVOCI."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

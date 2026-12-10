@@ -314,21 +314,21 @@
     "question": "What is the main difference between the yield to maturity of a bond and the issuer's cost of debt?",
     "options": [
       "The YTM ignores the redemption value",
+      "The YTM is always lower than the cost of debt",
       "The cost of debt uses interest net of tax, the YTM uses pre-tax interest",
-      "The cost of debt uses nominal value, the YTM uses market value",
-      "The YTM is always lower than the cost of debt"
+      "The cost of debt uses nominal value, the YTM uses market value"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Both are the IRR of the bond's cash flows. The cost of debt takes the issuer's view and deducts tax relief on interest. The YTM takes the investor's view, with interest received before tax.",
     "explanation_fr": "Les deux sont le TRI des flux de l'obligation. Le coût de la dette adopte le point de vue de l'émetteur et déduit l'économie d'impôt. Le YTM adopte celui de l'investisseur, qui reçoit l'intérêt avant impôt.",
     "question_fr": "Quelle est la principale différence entre le rendement actuariel (YTM) d'une obligation et le coût de la dette de l'émetteur ?",
     "options_fr": [
       "Le YTM ignore la valeur de remboursement",
+      "Le YTM est toujours inférieur au coût de la dette",
       "Le coût de la dette utilise l'intérêt net d'impôt, le YTM l'intérêt avant impôt",
-      "Le coût de la dette utilise le nominal, le YTM la valeur de marché",
-      "Le YTM est toujours inférieur au coût de la dette"
+      "Le coût de la dette utilise le nominal, le YTM la valeur de marché"
     ],
     "trap": "Croire que le YTM est calculé après impôt."
   },
@@ -342,24 +342,24 @@
     "difficulty": 2,
     "question": "Which THREE conditions should hold if the WACC is to be used as the discount rate for a new project?",
     "options": [
-      "The capital structure stays broadly constant",
+      "The project is financed entirely by new equity",
       "The project has the same business risk as existing operations",
-      "The project is small relative to the entity (marginal)",
-      "The project is financed entirely by new equity"
+      "The capital structure stays broadly constant",
+      "The project is small relative to the entity (marginal)"
     ],
     "answer": [
-      0,
       1,
-      2
+      2,
+      3
     ],
     "explanation_en": "WACC is a valid discount rate only for marginal projects with the same business risk, financed without changing the capital structure. Financing entirely by new equity would change the gearing and weights.",
     "explanation_fr": "Le WACC n'est un taux valable que pour des projets marginaux, de même risque d'exploitation, financés sans modifier la structure du capital. Un financement 100 % par fonds propres modifierait l'endettement et les pondérations.",
     "question_fr": "Quelles TROIS conditions doivent être réunies pour utiliser le WACC comme taux d'actualisation d'un nouveau projet ?",
     "options_fr": [
-      "La structure du capital reste à peu près constante",
+      "Le projet est financé entièrement par de nouveaux fonds propres",
       "Le projet présente le même risque d'exploitation que les activités existantes",
-      "Le projet est modeste par rapport à l'entité (marginal)",
-      "Le projet est financé entièrement par de nouveaux fonds propres"
+      "La structure du capital reste à peu près constante",
+      "Le projet est modeste par rapport à l'entité (marginal)"
     ],
     "trap": "Cocher le financement 100 % par fonds propres : il modifie la structure du capital."
   },
@@ -373,22 +373,22 @@
     "difficulty": 2,
     "question": "Which statement about the weights used in a WACC calculation is correct?",
     "options": [
-      "Book values are preferred because they are audited",
       "Market values are preferred because they reflect current investor required returns",
-      "Nominal values of debt are used for debt and market values for equity",
-      "Equal weights are used for each source of finance"
+      "Book values are preferred because they are audited",
+      "Equal weights are used for each source of finance",
+      "Nominal values of debt are used for debt and market values for equity"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "WACC weights use market values, because the costs of equity and debt are derived from market prices. Book values (or nominal values) understate equity, which usually trades well above book.",
     "explanation_fr": "Les pondérations du WACC utilisent les valeurs de marché, car les coûts du capital et de la dette sont dérivés des cours. Les valeurs comptables ou nominales sous-estiment les fonds propres, qui se négocient souvent bien au-dessus.",
     "question_fr": "Quelle affirmation sur les pondérations utilisées dans le calcul du WACC est exacte ?",
     "options_fr": [
-      "Les valeurs comptables sont préférées car elles sont auditées",
       "Les valeurs de marché sont préférées car elles reflètent les rendements actuellement exigés par les investisseurs",
-      "La valeur nominale est utilisée pour la dette et la valeur de marché pour les fonds propres",
-      "Chaque source de financement reçoit le même poids"
+      "Les valeurs comptables sont préférées car elles sont auditées",
+      "Chaque source de financement reçoit le même poids",
+      "La valeur nominale est utilisée pour la dette et la valeur de marché pour les fonds propres"
     ],
     "trap": "Pondérer avec les valeurs comptables du bilan."
   },
@@ -457,21 +457,21 @@
     "question": "Which of the following is an assumption of the growth model g = r x b (r = return on reinvested funds, b = proportion of profit retained)?",
     "options": [
       "The company is financed partly by debt",
-      "Retained profits are the only source of new investment and a constant proportion is retained",
       "The return on new investment falls each year",
-      "The dividend payout ratio changes every year"
+      "The dividend payout ratio changes every year",
+      "Retained profits are the only source of new investment and a constant proportion is retained"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "The model assumes all-equity financing, retained profit as the sole source of new investment, and a constant retention rate and return.",
     "explanation_fr": "Le modèle suppose un financement 100 % fonds propres, les bénéfices retenus comme seule source d'investissement, et un taux de rétention et un rendement constants.",
     "question_fr": "Laquelle des hypothèses suivantes sous-tend le modèle de croissance g = r x b (r = rendement des fonds réinvestis, b = proportion des bénéfices retenue) ?",
     "options_fr": [
       "La société est financée en partie par de la dette",
-      "Les bénéfices retenus sont la seule source d'investissement nouveau et une proportion constante est retenue",
       "Le rendement des nouveaux investissements baisse chaque année",
-      "Le taux de distribution change chaque année"
+      "Le taux de distribution change chaque année",
+      "Les bénéfices retenus sont la seule source d'investissement nouveau et une proportion constante est retenue"
     ],
     "trap": "Oublier l'hypothèse d'absence de dette."
   },
@@ -485,22 +485,22 @@
     "difficulty": 1,
     "question": "Compared with a large listed company, the cost of finance for a small unquoted entity is usually:",
     "options": [
-      "Lower, because it is less complex",
-      "Higher, because its securities are illiquid and the entity is smaller",
+      "Impossible to estimate",
       "The same, because risk is identical",
-      "Impossible to estimate"
+      "Higher, because its securities are illiquid and the entity is smaller",
+      "Lower, because it is less complex"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Lack of liquidity in the securities and small size make finance more expensive. Obtaining market-based costs is also harder because there is no quoted price.",
     "explanation_fr": "Le manque de liquidité des titres et la petite taille renchérissent le financement. Obtenir des coûts fondés sur le marché est aussi plus difficile faute de cours coté.",
     "question_fr": "Par rapport à une grande société cotée, le coût du financement d'une petite entité non cotée est généralement :",
     "options_fr": [
-      "Plus faible, car l'entité est moins complexe",
-      "Plus élevé, car ses titres sont peu liquides et l'entité est plus petite",
+      "Impossible à estimer",
       "Identique, car le risque est le même",
-      "Impossible à estimer"
+      "Plus élevé, car ses titres sont peu liquides et l'entité est plus petite",
+      "Plus faible, car l'entité est moins complexe"
     ],
     "trap": "Penser que la simplicité réduit le coût du financement."
   }

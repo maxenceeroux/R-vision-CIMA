@@ -9,22 +9,22 @@
     "difficulty": 1,
     "question": "Which of the following is a defining attribute of a project, as opposed to business as usual?",
     "options": [
+      "It has no specific resources allocated to it",
       "It is a unique undertaking with a defined beginning and end",
       "It repeats the same process continuously",
-      "It has no specific resources allocated to it",
       "It carries no uncertainty because its outputs are known in advance"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "A project is a unique undertaking with a defined start and end, with resources allocated for its duration, stakeholders, and inevitably some uncertainty. Once finished, its output is integrated into day-to-day operations.",
     "explanation_fr": "Un projet est unique, borné dans le temps, doté de ressources dédiées, avec des parties prenantes et une part d'incertitude.",
     "trap": "Penser que l'unicité supprime l'incertitude : c'est l'inverse.",
     "question_fr": "Lequel des éléments suivants est un attribut qui définit un projet, par opposition aux activités courantes ?",
     "options_fr": [
+      "Aucune ressource spécifique ne lui est allouée",
       "C'est une entreprise unique avec un début et une fin définis",
       "Il répète en continu le même processus",
-      "Aucune ressource spécifique ne lui est allouée",
       "Il ne comporte aucune incertitude car ses résultats sont connus d'avance"
     ]
   },
@@ -38,22 +38,22 @@
     "difficulty": 1,
     "question": "What are the three primary constraints that form the 'project triangle'?",
     "options": [
+      "Cost, quality and profit",
       "Time, cost and quality",
       "Scope, risk and people",
-      "Time, risk and revenue",
-      "Cost, quality and profit"
+      "Time, risk and revenue"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "The primary constraints are time, cost and quality. They interact: shortening time usually requires more resources (higher cost), and higher quality tends to increase both cost and duration.",
     "explanation_fr": "Les contraintes primaires sont le délai, le coût et la qualité ; elles interagissent entre elles.",
     "question_fr": "Quelles sont les trois contraintes principales qui forment le « triangle du projet » ?",
     "options_fr": [
+      "Coût, qualité et profit",
       "Délai, coût et qualité",
       "Périmètre, risque et personnes",
-      "Délai, risque et chiffre d'affaires",
-      "Coût, qualité et profit"
+      "Délai, risque et chiffre d'affaires"
     ]
   },
   {
@@ -67,10 +67,10 @@
     "question": "Which of the following are correct statements about project objectives?\nSelect ALL that apply.",
     "options": [
       "They should be SMART",
-      "They should include KPIs covering time, cost and quality",
       "Clear objectives make a project easier to manage",
-      "They should be kept vague to allow flexibility",
-      "They are set only after the project has closed"
+      "They should include KPIs covering time, cost and quality",
+      "They are set only after the project has closed",
+      "They should be kept vague to allow flexibility"
     ],
     "answer": [
       0,
@@ -82,10 +82,10 @@
     "question_fr": "Lesquelles des affirmations suivantes sur les objectifs de projet sont correctes ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
       "Ils doivent être SMART",
-      "Ils doivent inclure des KPI couvrant délai, coût et qualité",
       "Des objectifs clairs facilitent la gestion du projet",
-      "Ils doivent rester vagues pour garder de la flexibilité",
-      "Ils sont fixés uniquement après la clôture du projet"
+      "Ils doivent inclure des KPI couvrant délai, coût et qualité",
+      "Ils sont fixés uniquement après la clôture du projet",
+      "Ils doivent rester vagues pour garder de la flexibilité"
     ]
   },
   {
@@ -98,23 +98,23 @@
     "difficulty": 2,
     "question": "A project is running behind schedule. The project manager adds extra staff and approves expensive overtime to finish on time, without changing the specification.\nWhat is the most likely effect on the project's constraints?",
     "options": [
+      "Neither time nor cost is affected",
       "Time is reduced but cost rises",
       "Time and cost both fall",
-      "Cost falls but quality rises automatically",
-      "Neither time nor cost is affected"
+      "Cost falls but quality rises automatically"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "Time and cost are normally positively correlated, but urgency can be bought by allocating extra resources or overtime, which cuts duration while increasing cost.",
     "explanation_fr": "Délai et coût varient en général dans le même sens, mais on peut raccourcir le délai en payant plus de ressources ou d'heures supplémentaires.",
     "trap": "Croire qu'ajouter des ressources réduit aussi le coût.",
     "question_fr": "Un projet a pris du retard. Le chef de projet ajoute du personnel et autorise des heures supplémentaires coûteuses pour terminer à temps, sans modifier le cahier des charges.\nQuel est l'effet le plus probable sur les contraintes du projet ?",
     "options_fr": [
+      "Ni le délai ni le coût ne sont affectés",
       "Le délai diminue mais le coût augmente",
       "Le délai et le coût diminuent tous deux",
-      "Le coût baisse mais la qualité augmente automatiquement",
-      "Ni le délai ni le coût ne sont affectés"
+      "Le coût baisse mais la qualité augmente automatiquement"
     ]
   },
   {
@@ -127,22 +127,22 @@
     "difficulty": 2,
     "question": "In the Gido and Clements four-phase life cycle, in which phase is the project initiation document (PID) with its business case and vision raised?",
     "options": [
-      "Phase 1: identification of a need",
       "Phase 2: development of a proposed solution",
-      "Phase 3: implementation",
-      "Phase 4: completion"
+      "Phase 1: identification of a need",
+      "Phase 4: completion",
+      "Phase 3: implementation"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "At the end of phase 1, after the feasibility study, the company decides whether to proceed. If so, a team is formed and the PID is raised, including the vision and business case.",
     "explanation_fr": "À la fin de la phase 1, après l'étude de faisabilité, on décide de poursuivre ; l'équipe est formée et le PID est établi.",
     "question_fr": "Dans le cycle de vie en quatre phases de Gido et Clements, dans quelle phase le document d'initialisation du projet (PID) avec son business case et sa vision est-il établi ?",
     "options_fr": [
-      "Phase 1 : identification d'un besoin",
       "Phase 2 : développement d'une solution proposée",
-      "Phase 3 : mise en œuvre",
-      "Phase 4 : achèvement"
+      "Phase 1 : identification d'un besoin",
+      "Phase 4 : achèvement",
+      "Phase 3 : mise en œuvre"
     ]
   },
   {
@@ -155,28 +155,28 @@
     "difficulty": 2,
     "question": "Which of the following are stages in the five-stage project life cycle based on the Project Management Institute's process areas?\nSelect ALL that apply.",
     "options": [
-      "Initiating",
-      "Planning",
       "Executing",
       "Controlling",
-      "Marketing"
+      "Marketing",
+      "Initiating",
+      "Planning"
     ],
     "answer": [
       0,
       1,
-      2,
-      3
+      3,
+      4
     ],
     "explanation_en": "The five stages are initiating, planning, executing, controlling and closing. It places more emphasis on planning and controlling than the Gido and Clements model.",
     "explanation_fr": "Cinq étapes : initialisation, planification, exécution, pilotage, clôture.",
     "trap": "Cocher 'marketing' : ce n'est pas une étape du cycle de vie d'un projet.",
     "question_fr": "Lesquelles des étapes suivantes font partie du cycle de vie en cinq étapes fondé sur les domaines de processus du Project Management Institute ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Initialisation (initiating)",
-      "Planification (planning)",
       "Exécution (executing)",
       "Pilotage (controlling)",
-      "Marketing"
+      "Marketing",
+      "Initialisation (initiating)",
+      "Planification (planning)"
     ]
   },
   {
@@ -189,22 +189,22 @@
     "difficulty": 1,
     "question": "When assessing a proposed new factory, the project team asks: 'Is the technology available, tried and tested, and suitable to satisfy the project objective?'\nWhich type of feasibility is being assessed?",
     "options": [
-      "Technical feasibility",
-      "Economic feasibility",
       "Social feasibility",
-      "Ecological feasibility"
+      "Ecological feasibility",
+      "Technical feasibility",
+      "Economic feasibility"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "Technical feasibility asks 'can it be done?'. Economic asks 'is it worth it?', social asks 'does it fit with operations and people?', ecological asks 'how does it affect the environment?'.",
     "explanation_fr": "Technique : « peut-on le faire ? » ; économique : « est-ce rentable ? » ; sociale : « cela s'intègre-t-il aux opérations et aux personnes ? » ; écologique : impact sur l'environnement.",
     "question_fr": "En évaluant un projet de nouvelle usine, l'équipe projet se demande : « la technologie est-elle disponible, éprouvée et adaptée à l'objectif du projet ? »\nQuel type de faisabilité est évalué ?",
     "options_fr": [
-      "Faisabilité technique",
-      "Faisabilité économique",
       "Faisabilité sociale",
-      "Faisabilité écologique"
+      "Faisabilité écologique",
+      "Faisabilité technique",
+      "Faisabilité économique"
     ]
   },
   {
@@ -217,21 +217,21 @@
     "difficulty": 2,
     "question": "A company's board is concerned that relocating its plant would cause large job losses in the town where it is the largest employer, harming its reputation.\nWhich type of feasibility is primarily at issue?",
     "options": [
-      "Social (operational) feasibility",
       "Technical feasibility",
+      "Social (operational) feasibility",
       "Economic feasibility",
       "Ecological feasibility"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "Social (operational) feasibility covers the effect on people, skills, jobs and the community, and whether the project fits the organisation's operations and goals.",
     "explanation_fr": "La faisabilité sociale couvre l'effet sur les personnes, emplois et la communauté, ainsi que l'adéquation avec l'activité.",
     "trap": "Ecological : on pense à l'impact local, mais la question porte sur l'emploi.",
     "question_fr": "Le conseil d'une société craint que le déménagement de son usine entraîne de nombreuses pertes d'emplois dans la ville où elle est le premier employeur, nuisant à sa réputation.\nQuel type de faisabilité est principalement en jeu ?",
     "options_fr": [
-      "Faisabilité sociale (opérationnelle)",
       "Faisabilité technique",
+      "Faisabilité sociale (opérationnelle)",
       "Faisabilité économique",
       "Faisabilité écologique"
     ]
@@ -284,27 +284,27 @@
     "difficulty": 2,
     "question": "Which of the following would normally be included in a project initiation document (PID)?\nSelect ALL that apply.",
     "options": [
-      "Scope statement",
       "Deliverables",
-      "Initial cost and time estimates",
       "Stakeholders and chain of command",
-      "Post completion audit results"
+      "Post completion audit results",
+      "Initial cost and time estimates",
+      "Scope statement"
     ],
     "answer": [
       0,
       1,
-      2,
-      3
+      3,
+      4
     ],
     "explanation_en": "A PID includes the purpose, scope, deliverables, cost and time estimates, objectives, stakeholders and chain of command. It secures authorisation and acts as a baseline. Post completion audit results come months after the end of the project.",
     "explanation_fr": "Le PID contient finalité, périmètre, livrables, estimations, objectifs, parties prenantes, chaîne de commandement. L'audit post-achèvement intervient bien plus tard.",
     "question_fr": "Lesquels des éléments suivants figurent normalement dans un document d'initialisation de projet (PID) ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Énoncé du périmètre (scope)",
       "Livrables",
-      "Estimations initiales de coût et de délai",
       "Parties prenantes et chaîne de commandement",
-      "Résultats de l'audit post-achèvement"
+      "Résultats de l'audit post-achèvement",
+      "Estimations initiales de coût et de délai",
+      "Énoncé du périmètre (scope)"
     ]
   },
   {
@@ -317,21 +317,21 @@
     "difficulty": 2,
     "question": "What is the main purpose of the scope statement in a project initiation document?",
     "options": [
-      "To set boundaries to the project and prevent scope creep",
       "To record the lessons learned at closure",
       "To allocate the project's contingency fund",
+      "To set boundaries to the project and prevent scope creep",
       "To appoint the members of the steering committee"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "The scope statement outlines the major activities and boundaries. This prevents scope creep, where extra activities are added until the cost and time objectives can no longer be met.",
     "explanation_fr": "Le périmètre borne les activités principales et évite la dérive du périmètre, qui rend coût et délai intenables.",
     "question_fr": "Quel est l'objectif principal de l'énoncé du périmètre (scope statement) dans un document d'initialisation de projet ?",
     "options_fr": [
-      "Fixer les limites du projet et éviter la dérive du périmètre (scope creep)",
       "Consigner les leçons apprises à la clôture",
       "Répartir le fonds de contingence du projet",
+      "Fixer les limites du projet et éviter la dérive du périmètre (scope creep)",
       "Nommer les membres du comité de pilotage"
     ]
   },
@@ -346,8 +346,8 @@
     "question": "Which project plan identifies the project's customers, the outcomes each expects and the acceptance criteria that have been agreed with them?",
     "options": [
       "Quality plan",
-      "Resource plan",
       "Communication plan",
+      "Resource plan",
       "Contingency plan"
     ],
     "answer": [
@@ -359,8 +359,8 @@
     "question_fr": "Quel plan de projet identifie les clients du projet, les résultats attendus de chacun et les critères d'acceptation convenus avec eux ?",
     "options_fr": [
       "Plan qualité",
-      "Plan des ressources",
       "Plan de communication",
+      "Plan des ressources",
       "Plan de contingence"
     ]
   },
@@ -374,26 +374,26 @@
     "difficulty": 2,
     "question": "Which of the following are purposes of a project control system?\nSelect ALL that apply.",
     "options": [
-      "Prevention of deviations from plan",
       "Correction of deviations from plan",
-      "Prevention of future deviations by revising plans and targets",
+      "Prevention of deviations from plan",
       "Preventing any change from ever being made to the plan",
+      "Prevention of future deviations by revising plans and targets",
       "Replacing the need for regular reporting"
     ],
     "answer": [
       0,
       1,
-      2
+      3
     ],
     "explanation_en": "Control systems aim to prevent, correct and prevent future deviations, and to implement recommendations from monitoring. Change control does not stop change; it ensures change is agreed and communicated.",
     "explanation_fr": "Le pilotage vise à prévenir et corriger les écarts. Le contrôle des changements n'interdit pas le changement : il l'encadre.",
     "trap": "Croire que la maîtrise des changements consiste à les empêcher.",
     "question_fr": "Lesquels des éléments suivants sont des finalités d'un système de pilotage de projet ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Prévenir les écarts par rapport au plan",
       "Corriger les écarts par rapport au plan",
-      "Prévenir les écarts futurs en révisant plans et objectifs",
+      "Prévenir les écarts par rapport au plan",
       "Empêcher toute modification du plan",
+      "Prévenir les écarts futurs en révisant plans et objectifs",
       "Remplacer le besoin de rapports réguliers"
     ]
   },
@@ -407,22 +407,22 @@
     "difficulty": 2,
     "question": "Which of the following best describes the purpose of a change control process in a project?",
     "options": [
-      "To ensure that inevitable changes are agreed and communicated before they are implemented",
-      "To stop changes from being requested after the PID is signed",
+      "To record changes only after they have been made",
       "To let team members change the plan without authorisation to save time",
-      "To record changes only after they have been made"
+      "To ensure that inevitable changes are agreed and communicated before they are implemented",
+      "To stop changes from being requested after the PID is signed"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "Change is inevitable. The process prioritises requests, sets authorisation levels (often a sliding scale), may use a change budget, and records and communicates every change. The PID and plan stay as baselines.",
     "explanation_fr": "Le changement est inévitable : on priorise, on fixe des niveaux d'autorisation, on enregistre et on communique. PID et plan servent de référence.",
     "question_fr": "Laquelle des propositions suivantes décrit le mieux la finalité d'un processus de contrôle des changements dans un projet ?",
     "options_fr": [
-      "S'assurer que les changements inévitables sont approuvés et communiqués avant leur mise en œuvre",
-      "Empêcher toute demande de changement après signature du PID",
+      "Enregistrer les changements seulement après leur réalisation",
       "Permettre à l'équipe de modifier le plan sans autorisation pour gagner du temps",
-      "Enregistrer les changements seulement après leur réalisation"
+      "S'assurer que les changements inévitables sont approuvés et communiqués avant leur mise en œuvre",
+      "Empêcher toute demande de changement après signature du PID"
     ]
   },
   {
@@ -478,22 +478,22 @@
     "difficulty": 2,
     "question": "A project manager sends the steering committee a report that mentions only those items where progress deviates from the plan. Everything proceeding on plan is left out.\nWhat is this type of report?",
     "options": [
-      "Exception report",
       "Progress report",
       "Closure report",
-      "Post completion audit"
+      "Post completion audit",
+      "Exception report"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "An exception report is issued when things differ from plan, so only exceptions are reported. A progress report is formal and regular, covering status against plan on cost, time and scope.",
     "explanation_fr": "Le rapport d'exception ne signale que les écarts. Le rapport d'avancement est régulier et couvre coût, délai et périmètre.",
     "question_fr": "Un chef de projet envoie au comité de pilotage un rapport qui ne mentionne que les points où l'avancement s'écarte du plan. Tout ce qui est conforme au plan est omis.\nDe quel type de rapport s'agit-il ?",
     "options_fr": [
-      "Rapport d'exception (exception report)",
       "Rapport d'avancement (progress report)",
       "Rapport de clôture",
-      "Audit post-achèvement"
+      "Audit post-achèvement",
+      "Rapport d'exception (exception report)"
     ]
   },
   {
@@ -534,26 +534,26 @@
     "difficulty": 2,
     "question": "Which of the following are purposes of a post completion audit (PCA) held some months after a project ends?\nSelect ALL that apply.",
     "options": [
-      "Review the success of the project with the benefit of users' feedback",
+      "Approve the initial project budget",
+      "Authorise the next stage of the project",
       "Establish whether the benefits in the original business case were delivered",
       "Highlight specific issues and agree actions to deal with them",
-      "Approve the initial project budget",
-      "Authorise the next stage of the project"
+      "Review the success of the project with the benefit of users' feedback"
     ],
     "answer": [
-      0,
-      1,
-      2
+      2,
+      3,
+      4
     ],
     "explanation_en": "A PCA reviews the project as a whole, checks benefits against the business case and sets actions for issues; its main benefit is organisational learning. Approving budgets and authorising stages are earlier-stage control decisions.",
     "explanation_fr": "Le PCA évalue le projet, vérifie les bénéfices du business case et fixe des actions ; son apport principal est l'apprentissage.",
     "question_fr": "Lesquels des éléments suivants sont des objectifs d'un audit post-achèvement (post completion audit, PCA) tenu quelques mois après la fin d'un projet ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Évaluer le succès du projet à l'aide des retours des utilisateurs",
+      "Approuver le budget initial du projet",
+      "Autoriser la phase suivante du projet",
       "Établir si les bénéfices du business case initial ont été obtenus",
       "Mettre en évidence des problèmes précis et convenir d'actions",
-      "Approuver le budget initial du projet",
-      "Autoriser la phase suivante du projet"
+      "Évaluer le succès du projet à l'aide des retours des utilisateurs"
     ]
   },
   {

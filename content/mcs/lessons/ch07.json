@@ -1,0 +1,672 @@
+{
+  "subject": "MCS",
+  "chapter": 7,
+  "section": "C",
+  "title": "Choosing E2, P2, F2 tools",
+  "title_fr": "Choisir les outils E2, P2, F2",
+  "lessons": [
+    {
+      "id": "mcs-ch07-l1",
+      "title": "From task type to toolbox",
+      "title_fr": "Du type de tâche à la boîte à outils",
+      "objective_fr": "Associer chaque type de tâche aux outils E2, P2 et F2 adaptés.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Anna asks whether to buy a 1.2m machine. Which toolkit first?",
+          "question_fr": "Anna demande s'il faut acheter une machine de 1,2 m. Quels outils d'abord ?",
+          "options": [
+            "Investment appraisal: NPV, payback, risk",
+            "Variance analysis",
+            "Stakeholder mapping only",
+            "Consolidation"
+          ],
+          "options_fr": [
+            "Appréciation d'investissement : VAN, délai de récupération, risque",
+            "Analyse des écarts",
+            "Cartographie des parties prenantes seule",
+            "Consolidation"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "An investment decision calls for appraisal.",
+          "explanation_fr": "Une décision d'investissement appelle l'appréciation."
+        },
+        {
+          "type": "concept",
+          "title": "The map",
+          "title_fr": "La carte",
+          "body_md": "- **Investment**: NPV, IRR, payback, sensitivity; WACC for funding.\n- **Pricing / mix**: relevant costs, contribution, limiting factor, target costing.\n- **Budget / variance**: flexed budget, price and efficiency variances, ABC.\n- **Performance**: ratios, ROI/RI, balanced scorecard, KPIs.\n- **Statements**: ratio analysis, cash flow, working capital.\n- **Strategy, risk, projects**: SWOT, PESTEL, risk register, change.\n- **Stakeholders, ethics**: mapping, negotiation, code of ethics.",
+          "body_fr_md": "Investissement : VAN, TRI, délai de récupération, sensibilité ; CMPC pour le financement. Prix / mix : coûts pertinents, marge, facteur limitant, coût cible. Budget / écarts : budget flexé, écarts prix et efficience, ABC. Performance : ratios, ROI/RI, tableau de bord. États financiers : ratios, trésorerie, BFR. Stratégie, risque, projets : SWOT, PESTEL, registre des risques. Parties prenantes, éthique : cartographie, négociation, code.",
+          "key_terms": [
+            {
+              "en": "relevant cost",
+              "fr": "coût pertinent"
+            },
+            {
+              "en": "limiting factor",
+              "fr": "facteur limitant"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "'Machine hours are scarce; which product should Motors prioritise?' Best tool?",
+          "question_fr": "« Les heures-machine sont rares ; quel produit prioriser ? » Meilleur outil ?",
+          "options": [
+            "NPV",
+            "Contribution per limiting factor",
+            "Stakeholder map",
+            "ROCE"
+          ],
+          "options_fr": [
+            "VAN",
+            "Marge par facteur limitant",
+            "Carte des parties prenantes",
+            "ROCE"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Scarce resource -> rank by contribution per unit of the scarce resource.",
+          "explanation_fr": "Ressource rare -> classer par marge par unité de ressource rare."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). Three emails arrive: (1) Tom wants to know if a 6% price rise on premium motors is wise; (2) Priya reports material costs 12% over budget; (3) the board asks whether Batteries should be judged on ROI or RI.\n\nWhich matching of task to toolbox is best?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Trois emails arrivent : (1) Tom veut savoir si +6 % sur les moteurs premium est sage ; (2) Priya signale des matières 12 % au-dessus du budget ; (3) le conseil demande si Batteries doit être jugée en ROI ou en RI.\n\nQuel appariement tâche-outils est le meilleur ?",
+          "qtype": "mcq",
+          "question": "Best matching?",
+          "question_fr": "Meilleur appariement ?",
+          "options": [
+            "(1) NPV; (2) consolidation; (3) SWOT",
+            "(1) ratio analysis; (2) PESTEL; (3) payback",
+            "(1) pricing: contribution, elasticity; (2) variances: price vs usage; (3) divisional performance: ROI vs RI",
+            "All three need only a SWOT"
+          ],
+          "options_fr": [
+            "(1) VAN ; (2) consolidation ; (3) SWOT",
+            "(1) analyse de ratios ; (2) PESTEL ; (3) délai de récupération",
+            "(1) prix : marge, élasticité ; (2) écarts : prix vs quantité ; (3) performance divisionnelle : ROI vs RI",
+            "Les trois ne demandent qu'un SWOT"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Each task type has its natural toolbox.",
+          "explanation_fr": "Chaque type de tâche a sa boîte à outils naturelle."
+        },
+        {
+          "type": "concept",
+          "title": "Calculation or discussion?",
+          "title_fr": "Calcul ou discussion ?",
+          "body_md": "Check the verb before choosing the tool depth.\n\n- 'Calculate' or 'prepare': numbers, working, result.\n- 'Discuss' or 'advise': short quantification **plus** reasoning.\n- A short qualitative request does not need a long calculation.\n\nAlways add the non-financial side (strategy fit, risk, people) to a number.",
+          "body_fr_md": "Vérifiez le verbe avant de choisir la profondeur. « Calculez » ou « préparez » : chiffres, détail, résultat. « Discutez » ou « conseillez » : quantification courte **plus** raisonnement. Une demande qualitative brève n'appelle pas un long calcul. Ajoutez toujours le côté non financier (cohérence stratégique, risque, personnes) à un chiffre."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The request says: 'In two paragraphs, advise whether to delay the plant.' Best approach?",
+          "question_fr": "La demande : « En deux paragraphes, conseillez de retarder ou non l'usine. » Meilleure approche ?",
+          "options": [
+            "No decision",
+            "A list of definitions",
+            "A 3-page NPV model",
+            "A short quantified argument and a decision"
+          ],
+          "options_fr": [
+            "Pas de décision",
+            "Une liste de définitions",
+            "Un modèle de VAN de 3 pages",
+            "Un court argument chiffré et une décision"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Respect the length and give a decision.",
+          "explanation_fr": "Respectez la longueur et donnez une décision."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Match task type to toolbox: appraisal, pricing, variances, performance, statements, strategy, ethics.",
+            "Scarce resource: contribution per limiting factor.",
+            "Check the verb for depth.",
+            "Add non-financial points to figures."
+          ],
+          "bullets_fr": [
+            "Associez type de tâche et boîte à outils : investissement, prix, écarts, performance, états, stratégie, éthique.",
+            "Ressource rare : marge par facteur limitant.",
+            "Vérifiez le verbe pour la profondeur.",
+            "Complétez les chiffres par du non-financier."
+          ],
+          "trap_fr": "Piège : utiliser un outil de calcul alors qu'une réponse qualitative courte était demandée."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A variance question most likely draws on:",
+              "question_fr": "Une question d'écarts relève surtout de :",
+              "options": [
+                "Ethics only",
+                "F2: consolidation",
+                "E2: PESTEL only",
+                "P2: flexed budget, price and efficiency variances"
+              ],
+              "options_fr": [
+                "Éthique seule",
+                "F2 : consolidation",
+                "E2 : PESTEL seul",
+                "P2 : budget flexé, écarts prix et efficience"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Budgetary control sits in P2.",
+              "explanation_fr": "Le contrôle budgétaire relève de P2."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: a financing choice involves cost of capital (F2).",
+              "question_fr": "Vrai ou faux : un choix de financement fait intervenir le coût du capital (F2).",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "WACC and funding sit in F2.",
+              "explanation_fr": "CMPC et financement relèvent de F2."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO tools for performance measurement.",
+              "question_fr": "Choisissez DEUX outils de mesure de performance.",
+              "options": [
+                "Stakeholder map",
+                "Risk register",
+                "Balanced scorecard",
+                "Residual income"
+              ],
+              "options_fr": [
+                "Carte des parties prenantes",
+                "Registre des risques",
+                "Tableau de bord prospectif",
+                "Résultat résiduel"
+              ],
+              "answer": [
+                2,
+                3
+              ],
+              "explanation_en": "RI and the balanced scorecard measure performance.",
+              "explanation_fr": "Le RI et le tableau de bord mesurent la performance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch07-l2",
+      "title": "A quick NPV for the board",
+      "title_fr": "Une VAN rapide pour le conseil",
+      "objective_fr": "Calculer une VAN simple, tester sa sensibilité et rédiger la conclusion.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A project has a positive NPV at the cost of capital. The usual rule is to:",
+          "question_fr": "Un projet a une VAN positive au coût du capital. La règle usuelle est de :",
+          "options": [
+            "Ignore the NPV",
+            "Always choose the shortest payback",
+            "Accept it, subject to risk and strategic fit",
+            "Reject it"
+          ],
+          "options_fr": [
+            "Ignorer la VAN",
+            "Toujours choisir le délai le plus court",
+            "L'accepter, sous réserve de risque et de cohérence stratégique",
+            "Le rejeter"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Positive NPV adds value; test the risks.",
+          "explanation_fr": "Une VAN positive crée de la valeur ; on teste les risques."
+        },
+        {
+          "type": "concept",
+          "title": "NPV in one line",
+          "title_fr": "La VAN en une ligne",
+          "body_md": "**NPV = PV of inflows - initial outlay.** Use the annuity factor for equal yearly inflows.\n\nThen add two sentences of judgement: a **sensitivity** (how far can inflows fall before NPV hits zero?) and a **non-financial** point (strategy, risk, people).\n\nAn answer with only a figure earns Information; the judgement earns the rest.",
+          "body_fr_md": "**VAN = valeur actuelle des flux - investissement initial.** Utilisez le facteur d'annuité pour des flux annuels constants. Ajoutez deux phrases de jugement : une **sensibilité** (de combien les flux peuvent-ils baisser avant VAN = 0 ?) et un point **non financier**. Un chiffre seul reste de l'Information ; le jugement rapporte le reste.",
+          "key_terms": [
+            {
+              "en": "NPV",
+              "fr": "VAN"
+            },
+            {
+              "en": "annuity factor",
+              "fr": "facteur d'annuité"
+            },
+            {
+              "en": "sensitivity",
+              "fr": "sensibilité"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Kestrel's motor line",
+          "title_fr": "La ligne de moteurs de Kestrel",
+          "context_md": "Outlay 1,200,000 now. Net inflows 400,000 a year for 4 years. Cost of capital 10%; annuity factor for 4 years at 10% = 3.170.",
+          "context_fr_md": "Investissement 1 200 000 maintenant. Flux nets 400 000 par an pendant 4 ans. Coût du capital 10 % ; facteur d'annuité 4 ans à 10 % = 3,170.",
+          "rows": [
+            {
+              "label": "PV of inflows",
+              "label_fr": "VA des flux",
+              "formula": "400,000 x 3.170",
+              "value": 1268000,
+              "unit": "£",
+              "explain_fr": "Flux annuel x facteur d'annuité.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NPV",
+              "label_fr": "VAN",
+              "formula": "1,268,000 - 1,200,000",
+              "value": 68000,
+              "unit": "£",
+              "explain_fr": "VAN positive.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Break-even annual inflow",
+              "label_fr": "Flux annuel d'équilibre",
+              "formula": "1,200,000 / 3.170 (rounded)",
+              "value": 378549,
+              "unit": "£",
+              "explain_fr": "Flux pour lequel la VAN est nulle.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Margin of safety in inflows",
+              "label_fr": "Marge de sécurité des flux",
+              "formula": "(400,000 - 378,549) / 400,000 x 100",
+              "value": 5.36,
+              "unit": "%",
+              "explain_fr": "Une baisse de seulement 5,4 % annule la VAN.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Outlay 500,000; inflows 160,000 a year for 4 years at 10% (annuity factor 3.170). NPV (£)?",
+          "question_fr": "Investissement 500 000 ; flux de 160 000 par an pendant 4 ans à 10 % (facteur 3,170). VAN (£) ?",
+          "answer": [
+            7200
+          ],
+          "tolerance": 0,
+          "unit": "£",
+          "explanation_en": "160,000 x 3.170 = 507,200. 507,200 - 500,000 = 7,200.",
+          "explanation_fr": "160 000 x 3,170 = 507 200. 507 200 - 500 000 = 7 200."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). Marcus Hale asks: 'Does the motor line work, and how sure are you?' NPV is +68,000; inflows can fall 5.4% before NPV turns negative.\n\nWhich conclusion would score most?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Marcus Hale demande : « La ligne de moteurs tient-elle, et avec quelle certitude ? » La VAN est de +68 000 ; les flux peuvent baisser de 5,4 % avant que la VAN devienne négative.\n\nQuelle conclusion rapporterait le plus ?",
+          "qtype": "mcq",
+          "question": "Best conclusion?",
+          "question_fr": "Meilleure conclusion ?",
+          "options": [
+            "\"The project is too risky.\"",
+            "\"NPV is the sum of discounted cash flows.\"",
+            "\"NPV is +68,000 at 10%, but it is thin: a 5.4% fall in annual inflows removes it. I recommend proceeding only with a signed anchor customer, and re-testing demand before commitment.\"",
+            "\"NPV is positive so accept.\""
+          ],
+          "options_fr": [
+            "« Le projet est trop risqué. »",
+            "« La VAN est la somme des flux actualisés. »",
+            "« La VAN est de +68 000 à 10 %, mais elle est mince : une baisse de 5,4 % des flux annuels l'annule. Je recommande d'avancer seulement avec un client pilote signé et de retester la demande avant engagement. »",
+            "« La VAN est positive : accepter. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Figure + sensitivity + condition + decision.",
+          "explanation_fr": "Chiffre + sensibilité + condition + décision."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Why report the break-even inflow?",
+          "question_fr": "Pourquoi donner le flux d'équilibre ?",
+          "options": [
+            "It is required by law",
+            "It increases NPV",
+            "It replaces the NPV",
+            "It shows how robust the decision is"
+          ],
+          "options_fr": [
+            "C'est exigé par la loi",
+            "Il augmente la VAN",
+            "Il remplace la VAN",
+            "Il montre la robustesse de la décision"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Sensitivity shows risk.",
+          "explanation_fr": "La sensibilité montre le risque."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "NPV = PV of inflows - outlay (annuity factor for level inflows).",
+            "Kestrel: NPV +68,000; break-even inflow 378,549.",
+            "Add sensitivity and a non-financial point.",
+            "End with a decision and a condition."
+          ],
+          "bullets_fr": [
+            "VAN = VA des flux - investissement (facteur d'annuité pour flux constants).",
+            "Kestrel : VAN +68 000 ; flux d'équilibre 378 549.",
+            "Ajoutez sensibilité et point non financier.",
+            "Terminez par décision et condition."
+          ],
+          "trap_fr": "Piège : accepter sur le seul signe de la VAN."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Level inflows 90,000 for 5 years, annuity factor 3.791. PV of inflows (£)?",
+              "question_fr": "Flux constants de 90 000 pendant 5 ans, facteur 3,791. VA des flux (£) ?",
+              "answer": [
+                341190
+              ],
+              "tolerance": 0,
+              "unit": "£",
+              "explanation_en": "90,000 x 3.791 = 341,190.",
+              "explanation_fr": "90 000 x 3,791 = 341 190."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Outlay 200,000 and PV of inflows 221,900. NPV (£)?",
+              "question_fr": "Investissement 200 000 et VA des flux 221 900. VAN (£) ?",
+              "answer": [
+                21900
+              ],
+              "tolerance": 0,
+              "unit": "£",
+              "explanation_en": "221,900 - 200,000 = 21,900.",
+              "explanation_fr": "221 900 - 200 000 = 21 900."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: a thin positive NPV is a reason to look at sensitivity.",
+              "question_fr": "Vrai ou faux : une VAN positive mais mince incite à examiner la sensibilité.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Small margins are fragile.",
+              "explanation_fr": "Les marges faibles sont fragiles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch07-l3",
+      "title": "ROI or residual income?",
+      "title_fr": "ROI ou résultat résiduel ?",
+      "objective_fr": "Choisir ROI ou RI pour juger des divisions, et le justifier.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A division has ROI of 15% but the group's required return is 12%. A project earning 13% would be:",
+          "question_fr": "Une division a un ROI de 15 % et le groupe exige 12 %. Un projet à 13 % serait :",
+          "options": [
+            "Accepted under ROI",
+            "Rejected under ROI but good for the group",
+            "Impossible",
+            "Neutral"
+          ],
+          "options_fr": [
+            "Accepté en ROI",
+            "Rejeté en ROI mais bon pour le groupe",
+            "Impossible",
+            "Neutre"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "13% lowers the 15% average, yet exceeds the 12% required return.",
+          "explanation_fr": "13 % abaisse la moyenne de 15 %, mais dépasse les 12 % exigés."
+        },
+        {
+          "type": "concept",
+          "title": "ROI vs RI",
+          "title_fr": "ROI et RI",
+          "body_md": "**ROI** = divisional profit / capital employed (a percentage).\n**RI** = divisional profit - (capital employed x required return) (a money amount).\n\nROI can make managers refuse projects that beat the cost of capital but dilute the average. RI rewards any return above the required rate, so it aligns better with value creation.",
+          "body_fr_md": "**ROI** = profit divisionnel / capitaux engagés (en %). **RI** = profit divisionnel - (capitaux engagés x rendement exigé) (en monnaie). Le ROI peut pousser à refuser des projets qui battent le coût du capital mais diluent la moyenne. Le RI récompense tout rendement au-dessus du taux exigé : il est mieux aligné sur la création de valeur.",
+          "key_terms": [
+            {
+              "en": "ROI",
+              "fr": "ROI"
+            },
+            {
+              "en": "residual income",
+              "fr": "résultat résiduel"
+            },
+            {
+              "en": "required return",
+              "fr": "rendement exigé"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Motors and Batteries",
+          "title_fr": "Motors et Batteries",
+          "context_md": "Required return 12%. Motors: profit 6.0m, capital 40m. Batteries: profit 4.08m, capital 56m. (Together: 10.08m and 96m.)",
+          "context_fr_md": "Rendement exigé 12 %. Motors : profit 6,0 m, capital 40 m. Batteries : profit 4,08 m, capital 56 m. (Ensemble : 10,08 m et 96 m.)",
+          "rows": [
+            {
+              "label": "Motors ROI",
+              "label_fr": "ROI Motors",
+              "formula": "6.0 / 40 x 100",
+              "value": 15,
+              "unit": "%",
+              "explain_fr": "Au-dessus de 12 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Motors RI",
+              "label_fr": "RI Motors",
+              "formula": "6.0 - (40 x 12%)",
+              "value": 1.2,
+              "unit": "m",
+              "explain_fr": "6,0 - 4,8.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Batteries ROI",
+              "label_fr": "ROI Batteries",
+              "formula": "4.08 / 56 x 100",
+              "value": 7.29,
+              "unit": "%",
+              "explain_fr": "Sous le rendement exigé.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Batteries RI",
+              "label_fr": "RI Batteries",
+              "formula": "4.08 - (56 x 12%)",
+              "value": -2.64,
+              "unit": "m",
+              "explain_fr": "4,08 - 6,72 : destruction de valeur.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A division has profit 3.0m, capital 20m and required return 10%. Residual income (m)?",
+          "question_fr": "Une division a un profit de 3,0 m, un capital de 20 m et un rendement exigé de 10 %. RI (m) ?",
+          "answer": [
+            1
+          ],
+          "tolerance": 0,
+          "unit": "m",
+          "explanation_en": "3.0 - (20 x 10%) = 1.0.",
+          "explanation_fr": "3,0 - (20 x 10 %) = 1,0."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors (Motors) and battery packs (Batteries). The board asks whether Batteries should be judged on ROI or RI. Batteries has ROI 7.29% and RI of -2.64m at 12%.\n\nWhich answer scores most?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs (Motors) et de batteries (Batteries) de vélos électriques. Le conseil demande si Batteries doit être jugée en ROI ou en RI. Batteries a un ROI de 7,29 % et un RI de -2,64 m à 12 %.\n\nQuelle réponse rapporterait le plus ?",
+          "qtype": "mcq",
+          "question": "Best answer?",
+          "question_fr": "Meilleure réponse ?",
+          "options": [
+            "\"I recommend RI. It shows Batteries destroys 2.64m of value at a 12% required return, and unlike ROI it will not stop managers taking projects that earn 12% or more. Add non-financial KPIs, since Batteries is still investing for growth.\"",
+            "\"Batteries should be closed.\"",
+            "\"Use ROI because it is a percentage.\"",
+            "\"Both are ratios.\""
+          ],
+          "options_fr": [
+            "« Je recommande le RI. Il montre que Batteries détruit 2,64 m de valeur à 12 % exigés et, contrairement au ROI, n'empêchera pas les managers de retenir des projets à 12 % ou plus. Ajouter des KPI non financiers, Batteries investissant encore pour croître. »",
+            "« Batteries doit fermer. »",
+            "« Utiliser le ROI car c'est un pourcentage. »",
+            "« Les deux sont des ratios. »"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "It uses the figures, explains the behavioural advantage and adds nuance.",
+          "explanation_fr": "Elle utilise les chiffres, explique l'avantage comportemental et nuance."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Why add non-financial KPIs to a divisional measure?",
+          "question_fr": "Pourquoi ajouter des KPI non financiers à une mesure divisionnelle ?",
+          "options": [
+            "They replace financials",
+            "They are easier to fake",
+            "They are never useful",
+            "Financial measures alone miss growth, quality and people factors"
+          ],
+          "options_fr": [
+            "Ils remplacent les mesures financières",
+            "Ils sont plus faciles à falsifier",
+            "Ils ne servent jamais",
+            "Les mesures financières seules ignorent croissance, qualité et personnes"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A balanced view avoids short-term distortion.",
+          "explanation_fr": "Une vue équilibrée évite les distorsions de court terme."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "ROI = profit / capital; RI = profit - capital x required return.",
+            "Kestrel: Motors RI +1.2m; Batteries RI -2.64m.",
+            "RI aligns better with value creation.",
+            "Add non-financial KPIs."
+          ],
+          "bullets_fr": [
+            "ROI = profit / capital ; RI = profit - capital x rendement exigé.",
+            "Kestrel : RI Motors +1,2 m ; RI Batteries -2,64 m.",
+            "Le RI s'aligne mieux sur la création de valeur.",
+            "Ajoutez des KPI non financiers."
+          ],
+          "trap_fr": "Piège : utiliser le ROI pour comparer des divisions quand le RI convient mieux."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Profit 5.0m, capital 30m. ROI (%, 1 decimal)?",
+              "question_fr": "Profit 5,0 m, capital 30 m. ROI (%, 1 décimale) ?",
+              "answer": [
+                16.7
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "5.0 / 30 = 16.7%.",
+              "explanation_fr": "5,0 / 30 = 16,7 %."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Profit 5.0m, capital 30m, required return 12%. RI (m)?",
+              "question_fr": "Profit 5,0 m, capital 30 m, rendement exigé 12 %. RI (m) ?",
+              "answer": [
+                1.4
+              ],
+              "tolerance": 0,
+              "unit": "m",
+              "explanation_en": "5.0 - 3.6 = 1.4.",
+              "explanation_fr": "5,0 - 3,6 = 1,4."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: RI can rank a division with a lower ROI as better.",
+              "question_fr": "Vrai ou faux : le RI peut classer meilleure une division au ROI plus faible.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "RI depends on size as well as rate.",
+              "explanation_fr": "Le RI dépend de la taille autant que du taux."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

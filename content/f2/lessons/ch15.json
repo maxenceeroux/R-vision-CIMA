@@ -1,0 +1,694 @@
+{
+  "subject": "F2",
+  "chapter": 15,
+  "section": "C",
+  "title": "Consolidated statement of cash flows",
+  "title_fr": "Tableau consolidé des flux de trésorerie",
+  "lessons": [
+    {
+      "id": "f2-ch15-l1",
+      "title": "Cash generated from operations",
+      "title_fr": "La trésorerie générée par l'exploitation",
+      "objective_fr": "Réconcilier le résultat avant impôt avec la trésorerie d'exploitation, associées incluses.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A group includes $45k of its associate's profit in profit before tax. In the reconciliation to operating cash flow, what happens to this $45k?",
+          "question_fr": "Un groupe inclut 45 k$ de résultat d'une associée dans son résultat avant impôt. Que devient ce montant dans la réconciliation ?",
+          "options": [
+            "It is added",
+            "It is deducted",
+            "It is ignored",
+            "It is shown as operating cash"
+          ],
+          "options_fr": [
+            "Il est ajouté",
+            "Il est déduit",
+            "Il est ignoré",
+            "Il est un flux d'exploitation"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It is non-cash. Only the dividend received (investing) is cash.",
+          "explanation_fr": "Il est sans flux. Seul le dividende reçu (investissement) est un flux."
+        },
+        {
+          "type": "concept",
+          "title": "Indirect method, group version",
+          "title_fr": "Méthode indirecte, version groupe",
+          "body_md": "Start from **profit before tax**, then:\n- **deduct** share of associate profit;\n- **add** finance costs, depreciation, impairment, losses on disposal;\n- then adjust for working capital: inventory/receivables increase = outflow; payables increase = inflow.\n\nResult: **cash generated from operations**, before interest and tax paid.",
+          "body_fr_md": "On part du résultat avant impôt : on déduit la quote-part des associées, on ajoute charges financières, amortissements, dépréciations, pertes de cession, puis on ajuste le BFR. Hausse des stocks/créances = sortie ; hausse des dettes = entrée.",
+          "key_terms": [
+            {
+              "en": "Cash generated from operations",
+              "fr": "trésorerie générée par l'exploitation"
+            },
+            {
+              "en": "Indirect method",
+              "fr": "méthode indirecte"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Inventory increased by $30k in the year. Effect on cash from operations?",
+          "question_fr": "Les stocks ont augmenté de 30 k$. Effet sur la trésorerie d'exploitation ?",
+          "options": [
+            "Add $30k",
+            "Deduct $30k",
+            "No effect",
+            "Add back as non-cash"
+          ],
+          "options_fr": [
+            "Ajouter 30 k$",
+            "Déduire 30 k$",
+            "Aucun",
+            "Réintégrer car sans flux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "More inventory means cash tied up.",
+          "explanation_fr": "Plus de stocks = trésorerie immobilisée."
+        },
+        {
+          "type": "worked",
+          "title": "Operating cash: step by step",
+          "title_fr": "Flux d'exploitation pas à pas",
+          "context_md": "Profit before tax $540k including associate profit $45k. Finance cost $30k. Depreciation $90k. Goodwill impairment $20k. Inventory +$35k, receivables +$20k, payables +$15k. All $k.",
+          "context_fr_md": "Résultat avant impôt 540 dont associée 45. Charges financières 30. Amortissement 90. Dépréciation du goodwill 20. Stocks +35, créances +20, dettes fournisseurs +15. En k$.",
+          "rows": [
+            {
+              "label": "Adjusted profit",
+              "label_fr": "Résultat ajusté",
+              "formula": "540-45+30+90+20",
+              "value": 635,
+              "unit": "$k",
+              "explain_fr": "540 - 45 + 30 + 90 + 20.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Inventory",
+              "label_fr": "Stocks",
+              "formula": "-35",
+              "value": -35,
+              "unit": "$k",
+              "explain_fr": "Hausse = sortie.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Receivables",
+              "label_fr": "Créances",
+              "formula": "-20",
+              "value": -20,
+              "unit": "$k",
+              "explain_fr": "Hausse = sortie.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Payables",
+              "label_fr": "Dettes",
+              "formula": "15",
+              "value": 15,
+              "unit": "$k",
+              "explain_fr": "Hausse = entrée.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cash generated from operations",
+              "label_fr": "Trésorerie d'exploitation",
+              "formula": "540-45+30+90+20-35-20+15",
+              "value": 595,
+              "unit": "$k",
+              "explain_fr": "Somme des éléments.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: operating cash",
+          "title_fr": "À vous : flux d'exploitation",
+          "context_md": "Profit before tax $800k including associate profit $70k. Finance cost $50k. Depreciation $110k. Loss on disposal $12k. Inventory +$25k, receivables -$10k (decrease), payables +$40k. In $k.",
+          "context_fr_md": "Résultat avant impôt 800 dont associée 70. Charges financières 50. Amortissement 110. Perte de cession 12. Stocks +25, créances -10 (baisse), dettes +40. En k$.",
+          "rows": [
+            {
+              "label": "Adjusted profit",
+              "label_fr": "Résultat ajusté",
+              "formula": "800-70+50+110+12",
+              "value": 902,
+              "unit": "$k",
+              "explain_fr": "Déduire l'associée, ajouter le reste.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Inventory",
+              "label_fr": "Stocks",
+              "formula": "-25",
+              "value": -25,
+              "unit": "$k",
+              "explain_fr": "Hausse = sortie.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Receivables",
+              "label_fr": "Créances",
+              "formula": "10",
+              "value": 10,
+              "unit": "$k",
+              "explain_fr": "Baisse = entrée.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Payables",
+              "label_fr": "Dettes",
+              "formula": "40",
+              "value": 40,
+              "unit": "$k",
+              "explain_fr": "Hausse = entrée.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Cash generated from operations",
+              "label_fr": "Trésorerie d'exploitation",
+              "formula": "800-70+50+110+12-25+10+40",
+              "value": 927,
+              "unit": "$k",
+              "explain_fr": "Somme.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Your colleague started from operating profit and then ADDED the associate's share of profit, saying 'the associate is part of the group'.",
+          "scenario_fr_md": "Votre collègue part du résultat opérationnel et AJOUTE la quote-part de l'associée, car « l'associée fait partie du groupe ».",
+          "qtype": "mcq",
+          "question": "What is wrong?",
+          "question_fr": "Où est l'erreur ?",
+          "options": [
+            "It should be shown in financing",
+            "The share of profit is non-cash and must be deducted; only the dividend received is a cash flow",
+            "It should be added in tax paid",
+            "Nothing: the share is cash"
+          ],
+          "options_fr": [
+            "À mettre en financement",
+            "La quote-part est sans flux et doit être déduite ; seul le dividende reçu est un flux",
+            "À ajouter à l'impôt payé",
+            "Rien : c'est un flux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Equity accounting records profit without cash.",
+          "explanation_fr": "La mise en équivalence enregistre un résultat sans trésorerie."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Start from profit before tax and deduct the associate's share.",
+            "Add back finance costs, depreciation, impairment and losses on disposal.",
+            "Working capital: increases in assets reduce cash.",
+            "Result is before interest and tax paid."
+          ],
+          "bullets_fr": [
+            "Partir du résultat avant impôt et déduire l'associée.",
+            "Réintégrer charges financières, amortissements, dépréciations, pertes de cession.",
+            "BFR : hausse d'actif = baisse de trésorerie.",
+            "Résultat avant intérêts et impôt payés."
+          ],
+          "trap_fr": "Ne pas oublier de déduire la quote-part de l'associée."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "PBT $300k includes associate profit $20k; finance cost $10k; depreciation $40k. Adjusted profit before working capital?",
+              "question_fr": "RAI 300 k$ dont associée 20 ; charges financières 10 ; amortissement 40. Résultat ajusté avant BFR ?",
+              "answer": [
+                330
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "300 - 20 + 10 + 40 = 330.",
+              "explanation_fr": "300 - 20 + 10 + 40 = 330."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Receivables rose by $15k and payables fell by $5k. Total working capital effect?",
+              "question_fr": "Créances +15 k$ et dettes -5 k$. Effet total sur le BFR ?",
+              "answer": [
+                -20
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "-15 - 5 = -20.",
+              "explanation_fr": "-15 - 5 = -20."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A loss on disposal of equipment is added back in the reconciliation.",
+              "question_fr": "Une perte de cession d'immobilisation est réintégrée dans la réconciliation.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It is non-cash; the proceeds go to investing.",
+              "explanation_fr": "Elle est sans flux ; le prix de cession va en investissement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch15-l2",
+      "title": "Balancing figures: NCI, associates, tax and interest",
+      "title_fr": "Montants d'équilibre : NCI, associées, impôt, intérêts",
+      "objective_fr": "Calculer les dividendes aux NCI et d'associées, l'impôt et les intérêts payés.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "NCI b/f 100, share of profit 20, NCI c/f 105. Without other movements, what dividend was paid to NCI?",
+          "question_fr": "NCI d'ouverture 100, quote-part de résultat 20, NCI de clôture 105. Sans autre mouvement, quel dividende a été versé aux NCI ?",
+          "options": [
+            "20",
+            "5",
+            "15",
+            "25"
+          ],
+          "options_fr": [
+            "20",
+            "5",
+            "15",
+            "25"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "100 + 20 - dividend = 105, so 15.",
+          "explanation_fr": "100 + 20 - dividende = 105, donc 15."
+        },
+        {
+          "type": "concept",
+          "title": "Reconcile each balance",
+          "title_fr": "Réconcilier chaque solde",
+          "body_md": "Each payment is a missing figure: **opening + charge - closing**.\n\n- NCI dividend = NCI b/f + NCI profit (+ NCI at acquisition) - NCI c/f → financing outflow.\n- Associate dividend = b/f + share of profit - c/f → investing inflow.\n- Tax paid = b/f + charge (+ acquired) - c/f.\n- Interest paid = accrual b/f + finance cost - accrual c/f.",
+          "body_fr_md": "Chaque paiement est un solde manquant : ouverture + charge - clôture. Dividende NCI : financement (sortie). Dividende associée : investissement (entrée). Impôt payé et intérêts payés se calculent de la même façon."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Associate investment b/f $200k, share of profit $30k, c/f $215k. Dividend received?",
+          "question_fr": "Titres d'associée à l'ouverture 200 k$, quote-part 30 k$, clôture 215 k$. Dividende reçu ?",
+          "answer": [
+            15
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "200 + 30 - 215 = 15.",
+          "explanation_fr": "200 + 30 - 215 = 15."
+        },
+        {
+          "type": "worked",
+          "title": "Balancing figures: step by step",
+          "title_fr": "Soldes d'équilibre pas à pas",
+          "context_md": "NCI b/f $200k, NCI profit share $50k, NCI c/f $215k. Associate b/f $300k, share of profit $45k, c/f $320k. In $k.",
+          "context_fr_md": "NCI d'ouverture 200, quote-part 50, clôture 215. Associée : ouverture 300, quote-part 45, clôture 320. En k$.",
+          "rows": [
+            {
+              "label": "NCI dividend paid",
+              "label_fr": "Dividende versé aux NCI",
+              "formula": "200+50-215",
+              "value": 35,
+              "unit": "$k",
+              "explain_fr": "o/v + résultat - clôture. Financement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Associate dividend received",
+              "label_fr": "Dividende d'associée reçu",
+              "formula": "300+45-320",
+              "value": 25,
+              "unit": "$k",
+              "explain_fr": "o/v + résultat - clôture. Investissement.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: tax, interest and NCI",
+          "title_fr": "À vous : impôt, intérêts, NCI",
+          "context_md": "Tax liability b/f $45k, charge $70k, c/f $55k. Accrued interest b/f $8k, finance cost $30k, c/f $10k. NCI b/f $150k, NCI on acquisition $40k, NCI profit share $30k, c/f $190k. In $k.",
+          "context_fr_md": "Impôt : ouverture 45, charge 70, clôture 55. Intérêts courus : ouverture 8, charge 30, clôture 10. NCI : ouverture 150, à l'acquisition 40, résultat 30, clôture 190. En k$.",
+          "rows": [
+            {
+              "label": "Tax paid",
+              "label_fr": "Impôt payé",
+              "formula": "45+70-55",
+              "value": 60,
+              "unit": "$k",
+              "explain_fr": "45 + 70 - 55.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Interest paid",
+              "label_fr": "Intérêts payés",
+              "formula": "8+30-10",
+              "value": 28,
+              "unit": "$k",
+              "explain_fr": "8 + 30 - 10.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI dividend",
+              "label_fr": "Dividende NCI",
+              "formula": "150+40+30-190",
+              "value": 30,
+              "unit": "$k",
+              "explain_fr": "On inclut le NCI acquis.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "The statement of financial position shows tax payable of $60k at the start and $75k at the end. The charge is $100k. A subsidiary acquired in the year brought $10k of tax payable.",
+          "scenario_fr_md": "Le bilan montre un impôt à payer de 60 k$ à l'ouverture et 75 k$ à la clôture. La charge est de 100 k$. Une filiale acquise a apporté 10 k$ d'impôt à payer.",
+          "qtype": "numeric",
+          "question": "What is the tax paid in $k?",
+          "question_fr": "Quel est l'impôt payé en k$ ?",
+          "answer": [
+            95
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "60 + 100 + 10 - 75 = 95.",
+          "explanation_fr": "60 + 100 + 10 - 75 = 95."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Missing figure = opening + charge - closing.",
+            "NCI dividend: financing outflow; associate dividend: investing inflow.",
+            "Include balances acquired with a subsidiary.",
+            "Interest paid uses the accrual, not the P&L charge."
+          ],
+          "bullets_fr": [
+            "Montant manquant = ouverture + charge - clôture.",
+            "Dividende NCI : financement ; associée : investissement.",
+            "Inclure les soldes apportés par une filiale acquise.",
+            "Intérêts payés : on utilise l'accrual."
+          ],
+          "trap_fr": "Ne pas oublier les soldes acquis."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Tax b/f $20k, charge $50k, c/f $25k. Tax paid?",
+              "question_fr": "Impôt : ouverture 20 k$, charge 50 k$, clôture 25 k$. Impôt payé ?",
+              "answer": [
+                45
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "20 + 50 - 25 = 45.",
+              "explanation_fr": "20 + 50 - 25 = 45."
+            },
+            {
+              "qtype": "numeric",
+              "question": "NCI b/f $80k, profit share $20k, c/f $90k. NCI dividend?",
+              "question_fr": "NCI : ouverture 80, résultat 20, clôture 90. Dividende NCI ?",
+              "answer": [
+                10
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "80 + 20 - 90 = 10.",
+              "explanation_fr": "80 + 20 - 90 = 10."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Dividends paid to NCI are classified as:",
+              "question_fr": "Les dividendes versés aux NCI sont classés en :",
+              "options": [
+                "Operating, always",
+                "Financing",
+                "Investing",
+                "Not shown"
+              ],
+              "options_fr": [
+                "Exploitation toujours",
+                "Financement",
+                "Investissement",
+                "Non présentés"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They are a financing outflow to non-controlling holders.",
+              "explanation_fr": "Sortie de financement vers des détenteurs minoritaires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch15-l3",
+      "title": "Acquisitions, investing items and cash equivalents",
+      "title_fr": "Acquisitions, investissement et équivalents de trésorerie",
+      "objective_fr": "Calculer la sortie nette d'acquisition, les achats d'immobilisations et définir la trésorerie.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A parent buys a subsidiary for $500k cash. The subsidiary holds $80k of cash. What is the investing outflow?",
+          "question_fr": "Un parent achète une filiale pour 500 k$ en numéraire. La filiale détient 80 k$ de trésorerie. Quelle est la sortie d'investissement ?",
+          "options": [
+            "$80k",
+            "$580k",
+            "$420k",
+            "$500k"
+          ],
+          "options_fr": [
+            "80 k$",
+            "580 k$",
+            "420 k$",
+            "500 k$"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Net of cash acquired: 500 - 80.",
+          "explanation_fr": "Net de la trésorerie acquise : 500 - 80."
+        },
+        {
+          "type": "concept",
+          "title": "Acquisition of a subsidiary",
+          "title_fr": "Acquisition d'une filiale",
+          "body_md": "Investing outflow = **cash consideration - cash and equivalents acquired**.\n\nShares issued as consideration are non-cash and are excluded. Assets and liabilities acquired change the SOFP without cash: remove them from the movements (inventory, receivables, PPE, tax).",
+          "body_fr_md": "Sortie d'investissement = prix payé en numéraire - trésorerie acquise. Les actions émises sont sans flux. Les actifs et dettes acquis modifient le bilan sans flux : on les retire des variations."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Consideration paid in shares appears as a cash outflow in investing.",
+          "question_fr": "Le prix payé en actions apparaît comme sortie de trésorerie en investissement.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "No cash moves; it is a non-cash transaction.",
+          "explanation_fr": "Aucun flux : opération sans trésorerie."
+        },
+        {
+          "type": "worked",
+          "title": "Net acquisition outflow",
+          "title_fr": "Sortie nette d'acquisition",
+          "context_md": "Total consideration $600k: $150k in shares, rest in cash. Subsidiary's cash $60k. In $k.",
+          "context_fr_md": "Prix total 600 : 150 en actions, le reste en numéraire. Trésorerie de la filiale : 60. En k$.",
+          "rows": [
+            {
+              "label": "Cash paid",
+              "label_fr": "Numéraire payé",
+              "formula": "600-150",
+              "value": 450,
+              "unit": "$k",
+              "explain_fr": "Prix - actions.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net outflow",
+              "label_fr": "Sortie nette",
+              "formula": "600-150-60",
+              "value": 390,
+              "unit": "$k",
+              "explain_fr": "Numéraire - trésorerie acquise.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: acquisition and PPE",
+          "title_fr": "À vous : acquisition et immobilisations",
+          "context_md": "Consideration $800k, $300k in shares. Subsidiary cash $120k. PPE: b/f $1,000k, c/f $1,300k, depreciation $150k, disposals at NBV $40k, acquired with subsidiary $200k, revaluation $50k. In $k.",
+          "context_fr_md": "Prix 800, dont 300 en actions. Trésorerie de la filiale 120. Immobilisations : ouverture 1 000, clôture 1 300, amortissement 150, cessions VNC 40, acquis avec la filiale 200, réévaluation 50. En k$.",
+          "rows": [
+            {
+              "label": "Net acquisition outflow",
+              "label_fr": "Sortie nette d'acquisition",
+              "formula": "800-300-120",
+              "value": 380,
+              "unit": "$k",
+              "explain_fr": "Numéraire - trésorerie acquise.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PPE purchases",
+              "label_fr": "Achats d'immobilisations",
+              "formula": "1300-1000+150+40-200-50",
+              "value": 240,
+              "unit": "$k",
+              "explain_fr": "Clôture - ouverture + amortissement + cessions - acquis - réévaluation.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Cash and cash equivalents",
+          "title_fr": "Trésorerie et équivalents",
+          "body_md": "Cash equivalents: short-term (about 3 months or less from acquisition), readily convertible, insignificant risk of value change.\n\nBank overdrafts repayable on demand are part of cash management and are deducted. A deposit of 6 months is not a cash equivalent.",
+          "body_fr_md": "Équivalents de trésorerie : placements à court terme (environ 3 mois ou moins), facilement convertibles. Les découverts remboursables à vue sont inclus en déduction. Un dépôt à 6 mois n'en est pas un."
+        },
+        {
+          "type": "case",
+          "scenario_md": "At year end a group has: bank $90k; overdraft repayable on demand $25k; deposit maturing in 2 months from purchase $30k; deposit with 6 months from purchase $50k.",
+          "scenario_fr_md": "En fin d'année : banque 90 k$ ; découvert à vue 25 k$ ; dépôt à 2 mois depuis l'achat 30 k$ ; dépôt à 6 mois 50 k$.",
+          "qtype": "numeric",
+          "question": "What is cash and cash equivalents in $k?",
+          "question_fr": "Quelle est la trésorerie et équivalents en k$ ?",
+          "answer": [
+            95
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "90 - 25 + 30 = 95.",
+          "explanation_fr": "90 - 25 + 30 = 95."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Net outflow = cash paid - cash acquired.",
+            "Shares issued are non-cash.",
+            "Strip acquired balances from SOFP movements.",
+            "Cash equivalents: about 3 months; overdrafts on demand deducted."
+          ],
+          "bullets_fr": [
+            "Sortie nette = numéraire payé - trésorerie acquise.",
+            "Actions émises : sans flux.",
+            "Retirer les soldes acquis des variations.",
+            "Équivalents : ~3 mois ; découverts à vue déduits."
+          ],
+          "trap_fr": "Prix brut au lieu du prix net de la trésorerie acquise."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Cash paid $250k; subsidiary cash $40k. Net outflow?",
+              "question_fr": "Numéraire payé 250 k$ ; trésorerie filiale 40 k$. Sortie nette ?",
+              "answer": [
+                210
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "250 - 40 = 210.",
+              "explanation_fr": "250 - 40 = 210."
+            },
+            {
+              "qtype": "numeric",
+              "question": "PPE b/f $500k, c/f $620k, depreciation $60k, disposals NBV $10k, no acquisitions or revaluation. Purchases?",
+              "question_fr": "Immobilisations : ouverture 500, clôture 620, amortissement 60, cessions VNC 10. Achats ?",
+              "answer": [
+                190
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "620 - 500 + 60 + 10 = 190.",
+              "explanation_fr": "620 - 500 + 60 + 10 = 190."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is a cash equivalent?",
+              "question_fr": "Lequel est un équivalent de trésorerie ?",
+              "options": [
+                "A 2-year bond",
+                "Inventory",
+                "A 6-month deposit",
+                "A deposit maturing 2 months after purchase"
+              ],
+              "options_fr": [
+                "Une obligation à 2 ans",
+                "Des stocks",
+                "Un dépôt à 6 mois",
+                "Un dépôt à 2 mois depuis l'achat"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "About 3 months or less from acquisition.",
+              "explanation_fr": "Environ 3 mois ou moins depuis l'acquisition."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

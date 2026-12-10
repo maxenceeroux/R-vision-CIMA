@@ -1,0 +1,907 @@
+{
+  "subject": "E2",
+  "chapter": 11,
+  "section": "C",
+  "title": "Project leadership",
+  "title_fr": "Le leadership de projet",
+  "lessons": [
+    {
+      "id": "e2-ch11-l1",
+      "title": "Project roles",
+      "title_fr": "Les rôles du projet",
+      "objective_fr": "Distinguer sponsor, propriétaire, champion, chef de projet et comité de pilotage.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Who initiates the project, funds it, approves the plan and appoints the project manager?",
+          "question_fr": "Qui lance le projet, le finance, approuve le plan et nomme le chef de projet ?",
+          "options": [
+            "User",
+            "Project team",
+            "Champion",
+            "Sponsor"
+          ],
+          "options_fr": [
+            "L'utilisateur",
+            "L'équipe projet",
+            "Le champion",
+            "Le sponsor"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The sponsor holds the formal power and the budget.",
+          "explanation_fr": "Le sponsor détient le pouvoir formel et le budget."
+        },
+        {
+          "type": "concept",
+          "title": "Who does what",
+          "title_fr": "Qui fait quoi",
+          "body_md": "- **Sponsor**: initiates, funds, approves the plan, appoints the PM, says yes/no.\n- **Owner**: needs the scope and functionality; sits on the steering committee.\n- **Customers/users**: the needs.\n- **Project manager**: plans, controls, builds the team, reports.\n- **Champion**: informal supporter with no authority.",
+          "body_fr_md": "- **Sponsor** : lance, finance, approuve le plan, nomme le chef de projet, dit oui/non.\n- **Propriétaire** : exprime le périmètre et les fonctionnalités ; siège au comité de pilotage.\n- **Clients/utilisateurs** : les besoins.\n- **Chef de projet** : planifie, contrôle, bâtit l'équipe, rend compte.\n- **Champion** : soutien informel sans autorité.",
+          "key_terms": [
+            {
+              "en": "Project sponsor",
+              "fr": "sponsor du projet"
+            },
+            {
+              "en": "Project owner",
+              "fr": "propriétaire du projet"
+            },
+            {
+              "en": "Champion",
+              "fr": "champion"
+            }
+          ],
+          "analogy_fr": "Une maison : le sponsor paie, le propriétaire habitera, le chef de chantier construit, le champion en parle autour de lui."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "An enthusiastic director promotes the project in meetings but has no budget or formal authority. This person is the...",
+          "question_fr": "Un directeur enthousiaste promeut le projet en réunion mais n'a ni budget ni autorité formelle. C'est le...",
+          "options": [
+            "champion",
+            "project manager",
+            "owner",
+            "sponsor"
+          ],
+          "options_fr": [
+            "champion",
+            "chef de projet",
+            "propriétaire",
+            "sponsor"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Champion = informal supporter.",
+          "explanation_fr": "Champion = soutien informel."
+        },
+        {
+          "type": "concept",
+          "title": "Steering committee and the accountant",
+          "title_fr": "Comité de pilotage et comptable",
+          "body_md": "The **steering committee** takes high-level decisions; the board sits above it.\nThe project team has a dual role: team members keep their functional jobs.\n\nManagement accountants can be project manager, sponsor, team member, user, or supplier of financial information (cost-benefit, spend monitoring).",
+          "body_fr_md": "Le **comité de pilotage** prend les décisions de haut niveau ; le conseil est au-dessus.\nL'équipe projet a un double rôle : les membres gardent leur métier d'origine.\n\nLe comptable de gestion peut être chef de projet, sponsor, membre, utilisateur ou fournisseur d'informations financières (coûts-bénéfices, suivi des dépenses).",
+          "key_terms": [
+            {
+              "en": "Steering committee",
+              "fr": "comité de pilotage"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which of these can a management accountant do on a project?",
+          "question_fr": "Que peut faire un comptable de gestion dans un projet ?",
+          "options": [
+            "Only chair the board",
+            "Only audit afterwards",
+            "Nothing but observe",
+            "Supply cost-benefit and spend monitoring information"
+          ],
+          "options_fr": [
+            "Seulement présider le conseil",
+            "Seulement auditer après coup",
+            "Seulement observer",
+            "Fournir analyses coûts-bénéfices et suivi des dépenses"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Accountants provide financial information and can hold several roles.",
+          "explanation_fr": "Le comptable fournit l'information financière et peut tenir plusieurs rôles."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Pelican Insurance**. A claims-system project has a director who pays for it and appoints the manager, a head of claims who defines what the system must do, and a popular analyst who talks it up but has no authority.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Pelican Insurance**. Un projet de système de sinistres a un directeur qui le paie et nomme le chef de projet, un responsable sinistres qui définit ce que le système doit faire, et un analyste populaire qui en parle partout sans autorité.",
+          "qtype": "mcq",
+          "question": "Which roles are they, in order?",
+          "question_fr": "Quels sont leurs rôles, dans l'ordre ?",
+          "options": [
+            "Sponsor, champion, user",
+            "Sponsor, owner, champion",
+            "Owner, sponsor, champion",
+            "Champion, sponsor, owner"
+          ],
+          "options_fr": [
+            "Sponsor, champion, utilisateur",
+            "Sponsor, propriétaire, champion",
+            "Propriétaire, sponsor, champion",
+            "Champion, sponsor, propriétaire"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Pays and appoints = sponsor; defines scope = owner; informal supporter = champion.",
+          "explanation_fr": "Paie et nomme = sponsor ; définit le périmètre = propriétaire ; soutien informel = champion."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Sponsor: initiates, funds, appoints the PM.",
+            "Owner: scope and functionality.",
+            "Champion: informal, no authority.",
+            "Steering committee: high-level decisions."
+          ],
+          "bullets_fr": [
+            "Sponsor : lance, finance, nomme le chef de projet.",
+            "Propriétaire : périmètre et fonctionnalités.",
+            "Champion : informel, sans autorité.",
+            "Comité de pilotage : décisions de haut niveau."
+          ],
+          "trap_fr": "Piège : le sponsor a le budget et le pouvoir formel ; le champion n'en a pas."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Who cares most about scope and functionality?",
+              "question_fr": "Qui se soucie surtout du périmètre et des fonctionnalités ?",
+              "options": [
+                "Board",
+                "Champion",
+                "Owner",
+                "Sponsor"
+              ],
+              "options_fr": [
+                "Le conseil",
+                "Le champion",
+                "Le propriétaire",
+                "Le sponsor"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Owner = scope and functionality; sponsor = business case and budget.",
+              "explanation_fr": "Propriétaire = périmètre ; sponsor = business case et budget."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The project champion has formal authority over the budget.",
+              "question_fr": "Le champion du projet a une autorité formelle sur le budget.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Champions have no formal authority.",
+              "explanation_fr": "Les champions n'ont aucune autorité formelle."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Who plans, controls, builds the team and reports on the project?",
+              "question_fr": "Qui planifie, contrôle, bâtit l'équipe et rend compte ?",
+              "options": [
+                "Sponsor",
+                "Project manager",
+                "User",
+                "Customer"
+              ],
+              "options_fr": [
+                "Sponsor",
+                "Chef de projet",
+                "Utilisateur",
+                "Client"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Project manager's core duties.",
+              "explanation_fr": "Missions de base du chef de projet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch11-l2",
+      "title": "Stakeholders, conflict and PM skills",
+      "title_fr": "Parties prenantes, conflits et compétences",
+      "objective_fr": "Cartographier les parties prenantes et choisir une technique de résolution de conflit.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "In Mendelow's grid, which two factors position a stakeholder?",
+          "question_fr": "Dans la grille de Mendelow, quels deux facteurs positionnent une partie prenante ?",
+          "options": [
+            "Age and role",
+            "Cost and time",
+            "Risk and reward",
+            "Power and interest"
+          ],
+          "options_fr": [
+            "Âge et rôle",
+            "Coût et délai",
+            "Risque et rendement",
+            "Pouvoir et intérêt"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Mendelow maps power against interest.",
+          "explanation_fr": "Mendelow croise pouvoir et intérêt."
+        },
+        {
+          "type": "concept",
+          "title": "Mapping stakeholders",
+          "title_fr": "Cartographier les parties prenantes",
+          "body_md": "First **identify** stakeholders, then **map** them by power and interest (Mendelow). High power and high interest: manage closely. High power, low interest: keep satisfied. Low power, high interest: keep informed. Low, low: monitor.",
+          "body_fr_md": "D'abord **identifier** les parties prenantes, puis les **cartographier** selon pouvoir et intérêt (Mendelow). Pouvoir et intérêt forts : gérer de près. Pouvoir fort, intérêt faible : tenir satisfait. Pouvoir faible, intérêt fort : informer. Faibles : surveiller.",
+          "key_terms": [
+            {
+              "en": "Stakeholder",
+              "fr": "partie prenante"
+            },
+            {
+              "en": "Mendelow",
+              "fr": "Mendelow"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A regulator with high power but low interest in the project should be...",
+          "question_fr": "Un régulateur à fort pouvoir mais faible intérêt pour le projet doit être...",
+          "options": [
+            "ignored",
+            "managed closely only",
+            "just informed",
+            "kept satisfied"
+          ],
+          "options_fr": [
+            "ignoré",
+            "géré de près uniquement",
+            "simplement informé",
+            "tenu satisfait"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "High power, low interest: keep satisfied.",
+          "explanation_fr": "Pouvoir fort, intérêt faible : tenir satisfait."
+        },
+        {
+          "type": "concept",
+          "title": "Conflict causes and techniques",
+          "title_fr": "Causes de conflit et techniques",
+          "body_md": "Typical causes: unclear objectives, role ambiguity, low PM authority, functional interference, personality clashes.\n\nTechniques: **negotiation**, **mediation** (neutral third party), **partnering** (common goal), **compromise** (both give up something).\n\nPMs must often negotiate **without direct authority**.",
+          "body_fr_md": "Causes : objectifs flous, ambiguïté des rôles, faible autorité du chef de projet, interférence fonctionnelle, conflits de personnalités.\n\nTechniques : **négociation**, **médiation** (tiers neutre), **partenariat** (but commun), **compromis** (chacun cède).\n\nLe chef de projet doit souvent négocier **sans autorité directe**.",
+          "key_terms": [
+            {
+              "en": "Mediation",
+              "fr": "médiation"
+            },
+            {
+              "en": "Partnering",
+              "fr": "partenariat"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which technique uses a neutral third party?",
+          "question_fr": "Quelle technique utilise un tiers neutre ?",
+          "options": [
+            "Negotiation",
+            "Mediation",
+            "Compromise",
+            "Partnering"
+          ],
+          "options_fr": [
+            "Négociation",
+            "Médiation",
+            "Compromis",
+            "Partenariat"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Mediator = neutral third party.",
+          "explanation_fr": "Le médiateur est un tiers neutre."
+        },
+        {
+          "type": "concept",
+          "title": "Project manager skills",
+          "title_fr": "Compétences du chef de projet",
+          "body_md": "Leadership, communication, negotiation, delegation, problem solving and change management.\n\nTiming matters: **later changes cost more**, so requirements must be clarified early.",
+          "body_fr_md": "Leadership, communication, négociation, délégation, résolution de problèmes et conduite du changement.\n\nLe moment compte : **plus un changement est tardif, plus il coûte**, d'où l'intérêt de clarifier tôt les besoins."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Changes made late in a project are usually cheaper than early ones.",
+          "question_fr": "Les changements tardifs sont généralement moins chers que les changements précoces.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Later changes cost more.",
+          "explanation_fr": "Plus c'est tard, plus c'est cher."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Aster Retail**. The store-systems project manager has no authority over the IT staff seconded to the team. Their line manager keeps pulling them back to routine work, and the team argues about who owns decisions.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion d'**Aster Retail**. Le chef de projet du système magasin n'a aucune autorité sur les informaticiens détachés. Leur responsable hiérarchique les rappelle sans cesse aux tâches courantes, et l'équipe se dispute sur qui décide.",
+          "qtype": "mcq",
+          "question": "Which causes of conflict are visible here?",
+          "question_fr": "Quelles causes de conflit apparaissent ici ?",
+          "options": [
+            "Excess budget",
+            "Poor technical feasibility",
+            "Low PM authority and functional interference",
+            "Over-communication"
+          ],
+          "options_fr": [
+            "Budget excessif",
+            "Mauvaise faisabilité technique",
+            "Faible autorité du chef de projet et interférence fonctionnelle",
+            "Sur-communication"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "No authority over staff plus functional manager's interference.",
+          "explanation_fr": "Pas d'autorité sur le personnel et interférence du responsable fonctionnel."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Identify, then map by power and interest.",
+            "Conflict causes: unclear objectives, role ambiguity, low authority, interference.",
+            "Mediation = neutral third party; partnering = common goal; compromise = both give up.",
+            "Later changes cost more."
+          ],
+          "bullets_fr": [
+            "Identifier, puis cartographier par pouvoir et intérêt.",
+            "Causes : objectifs flous, rôles ambigus, faible autorité, interférence.",
+            "Médiation = tiers neutre ; partenariat = but commun ; compromis = chacun cède.",
+            "Plus un changement est tardif, plus il coûte."
+          ],
+          "trap_fr": "Piège : médiation et compromis ne sont pas synonymes."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which technique aims at a common goal between parties?",
+              "question_fr": "Quelle technique vise un but commun entre les parties ?",
+              "options": [
+                "Compromise",
+                "Suppression",
+                "Partnering",
+                "Mediation"
+              ],
+              "options_fr": [
+                "Compromis",
+                "Suppression",
+                "Partenariat",
+                "Médiation"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Partnering.",
+              "explanation_fr": "Le partenariat."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A project manager often has to negotiate without direct authority.",
+              "question_fr": "Un chef de projet doit souvent négocier sans autorité directe.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "True: authority often sits with functional managers.",
+              "explanation_fr": "Vrai : l'autorité est souvent chez les responsables fonctionnels."
+            },
+            {
+              "qtype": "mcq",
+              "question": "High power and high interest stakeholders should be...",
+              "question_fr": "Les parties prenantes à pouvoir fort et intérêt fort doivent être...",
+              "options": [
+                "ignored",
+                "managed closely",
+                "only monitored",
+                "informed only"
+              ],
+              "options_fr": [
+                "ignorées",
+                "gérées de près",
+                "simplement surveillées",
+                "seulement informées"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Manage closely.",
+              "explanation_fr": "Gérer de près."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch11-l3",
+      "title": "Leading the team and the matrix structure",
+      "title_fr": "Diriger l'équipe et la structure matricielle",
+      "objective_fr": "Adapter son leadership à la phase de Tuckman et évaluer les avantages et limites de la matrice.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "In a matrix structure, staff typically...",
+          "question_fr": "Dans une structure matricielle, le personnel...",
+          "options": [
+            "have no manager",
+            "report only to the CEO",
+            "work only part-time",
+            "report to both a project and a functional manager"
+          ],
+          "options_fr": [
+            "n'a pas de chef",
+            "rend compte uniquement au PDG",
+            "travaille uniquement à temps partiel",
+            "rend compte à un chef de projet et à un responsable fonctionnel"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Dual reporting.",
+          "explanation_fr": "Double rattachement."
+        },
+        {
+          "type": "concept",
+          "title": "Leading the project team",
+          "title_fr": "Diriger l'équipe projet",
+          "body_md": "Good practice: participative style, delegation, regular team and one-to-one meetings, Belbin balance, clear roles, and showing that contributions are valued.\n\nMatch leadership to Tuckman: forming needs direction; storming needs conflict skills; norming means passing control; adjourning means disbanding at closure.",
+          "body_fr_md": "Bonnes pratiques : style participatif, délégation, réunions d'équipe et individuelles régulières, équilibre Belbin, rôles clairs, reconnaissance des contributions.\n\nAdaptez-vous à Tuckman : forming demande de la direction ; storming des compétences de gestion de conflit ; norming = passer le contrôle ; adjourning = dissoudre à la clôture.",
+          "key_terms": [
+            {
+              "en": "Participative style",
+              "fr": "style participatif"
+            },
+            {
+              "en": "Delegation",
+              "fr": "délégation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which leadership act fits the storming stage best?",
+          "question_fr": "Quel acte de leadership convient le mieux à la phase de storming ?",
+          "options": [
+            "Handing over all control",
+            "Giving precise orders only",
+            "Disbanding the team",
+            "Conflict-resolution skills"
+          ],
+          "options_fr": [
+            "Tout déléguer",
+            "Donner seulement des ordres précis",
+            "Dissoudre l'équipe",
+            "Compétences de résolution de conflit"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Storming needs conflict skills.",
+          "explanation_fr": "Storming demande des compétences de gestion de conflit."
+        },
+        {
+          "type": "concept",
+          "title": "Matrix structure",
+          "title_fr": "Structure matricielle",
+          "body_md": "The matrix has **dual reporting**: a project line and a functional line. It suits project-based, cross-functional and customer-facing work.\n\n**Pros**: expertise shared, lateral communication, manager development.\n**Cons**: confusion over who decides, priority clashes, time lost in meetings.",
+          "body_fr_md": "La matrice a un **double rattachement** : ligne projet et ligne fonctionnelle. Elle convient au travail par projets, transversal et orienté client.\n\n**Avantages** : expertise partagée, communication latérale, développement des managers.\n**Inconvénients** : confusion sur qui décide, conflits de priorités, temps perdu en réunions.",
+          "key_terms": [
+            {
+              "en": "Matrix structure",
+              "fr": "structure matricielle"
+            }
+          ],
+          "analogy_fr": "Deux chefs, deux agendas : parfois on sert deux maîtres à la fois."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is a disadvantage of the matrix structure?",
+          "question_fr": "Quel est un inconvénient de la structure matricielle ?",
+          "options": [
+            "Lateral communication",
+            "Priority clashes",
+            "Manager development",
+            "Shared expertise"
+          ],
+          "options_fr": [
+            "Communication latérale",
+            "Conflits de priorités",
+            "Développement des managers",
+            "Expertise partagée"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Priority clashes and dual reporting are the cons.",
+          "explanation_fr": "Conflits de priorités et double rattachement."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Orion Bank**. An engineer in a matrix team gets contradictory deadlines from the project manager (launch Friday) and her department head (finish audit on Friday). She asks you whom to obey.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion d'**Orion Bank**. Une ingénieure d'une équipe matricielle reçoit des délais contradictoires du chef de projet (lancement vendredi) et de son chef de département (audit à finir vendredi). Elle demande à qui obéir.",
+          "qtype": "mcq",
+          "question": "Which matrix disadvantage is this?",
+          "question_fr": "Quel inconvénient de la matrice est-ce ?",
+          "options": [
+            "Lack of expertise",
+            "Excess lateral communication",
+            "Priority clashes from dual reporting",
+            "Too few managers"
+          ],
+          "options_fr": [
+            "Manque d'expertise",
+            "Trop de communication latérale",
+            "Conflit de priorités dû au double rattachement",
+            "Trop peu de managers"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Contradictory demands from two lines.",
+          "explanation_fr": "Demandes contradictoires des deux lignes."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Participative style, delegation, regular meetings, Belbin balance.",
+            "Tuckman: forming direction, storming conflict skills, norming pass control, adjourning disband.",
+            "Matrix = dual reporting.",
+            "Pros: expertise, lateral communication. Cons: confusion, clashes."
+          ],
+          "bullets_fr": [
+            "Style participatif, délégation, réunions, équilibre Belbin.",
+            "Tuckman : forming direction, storming conflits, norming passer le contrôle, adjourning dissoudre.",
+            "Matrice = double rattachement.",
+            "Pour : expertise, communication latérale. Contre : confusion, conflits."
+          ],
+          "trap_fr": "Piège : ne renversez pas avantages et inconvénients de la matrice."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "In norming, the manager starts to pass control to the team.",
+              "question_fr": "En norming, le chef commence à passer le contrôle à l'équipe.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Yes.",
+              "explanation_fr": "Oui."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which suits a matrix structure?",
+              "question_fr": "Qu'est-ce qui convient à une structure matricielle ?",
+              "options": [
+                "Cross-functional, customer-facing project work",
+                "Work needing no coordination",
+                "A single-product family firm",
+                "Strictly routine production"
+              ],
+              "options_fr": [
+                "Projets transversaux orientés client",
+                "Travail sans coordination",
+                "Entreprise familiale mono-produit",
+                "Production purement routinière"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Cross-functional project work.",
+              "explanation_fr": "Projets transversaux."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is NOT a matrix benefit?",
+              "question_fr": "Lequel n'est PAS un avantage de la matrice ?",
+              "options": [
+                "Management development",
+                "Simple single line of command",
+                "Shared expertise",
+                "Lateral communication"
+              ],
+              "options_fr": [
+                "Développement des managers",
+                "Chaîne de commandement unique et simple",
+                "Expertise partagée",
+                "Communication latérale"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The matrix has dual, not single, reporting.",
+              "explanation_fr": "La matrice a un double rattachement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch11-l4",
+      "title": "The cost of team time",
+      "title_fr": "Le coût du temps de l'équipe",
+      "objective_fr": "Chiffrer le coût du temps consacré par l'équipe à un projet.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "Two staff give 50% of their time for 3 months at $4,000 per person per month. Cost ($)?",
+          "question_fr": "Deux personnes donnent 50 % de leur temps pendant 3 mois à 4 000 $ par personne et par mois. Coût ($) ?",
+          "answer": [
+            12000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "2 x 0.5 x 3 x 4,000 = $12,000.",
+          "explanation_fr": "2 x 0,5 x 3 x 4 000 = 12 000 $."
+        },
+        {
+          "type": "concept",
+          "title": "Team time is a real cost",
+          "title_fr": "Le temps d'équipe est un vrai coût",
+          "body_md": "**Cost of team time** = number of people x % time on the project x months x monthly cost.\n\nUse the **percentage of time released**, not the full salary. It is a real cost to the project even without a separate cash payment, because the staff are taken from their normal work.",
+          "body_fr_md": "**Coût du temps** = nombre de personnes x % de temps sur le projet x mois x coût mensuel.\n\nUtilisez le **pourcentage de temps libéré**, pas le salaire complet. C'est un vrai coût du projet même sans paiement distinct, car le personnel est détourné de son travail normal.",
+          "key_terms": [
+            {
+              "en": "Opportunity cost",
+              "fr": "coût d'opportunité"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which figure is used for each team member?",
+          "question_fr": "Quel chiffre utilise-t-on pour chaque membre ?",
+          "options": [
+            "Zero, if salaried",
+            "Full salary",
+            "Salary x percentage of time on the project",
+            "Only bonus"
+          ],
+          "options_fr": [
+            "Zéro s'ils sont salariés",
+            "Le salaire complet",
+            "Salaire x pourcentage de temps sur le projet",
+            "La seule prime"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Only the time released counts.",
+          "explanation_fr": "Seul le temps libéré compte."
+        },
+        {
+          "type": "worked",
+          "title": "Cost of team time",
+          "title_fr": "Coût du temps de l'équipe",
+          "context_md": "Four testers give 25% of their time for 6 months. Monthly cost is $4,800 per person.",
+          "context_fr_md": "Quatre testeurs donnent 25 % de leur temps pendant 6 mois. Coût mensuel : 4 800 $ par personne.",
+          "rows": [
+            {
+              "label": "Full-time equivalents",
+              "label_fr": "Équivalents temps plein",
+              "formula": "4 x 0.25",
+              "value": 1,
+              "unit": "",
+              "explain_fr": "Quatre personnes à 25 % = 1 temps plein.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Person-months",
+              "label_fr": "Mois-personnes",
+              "formula": "1 x 6",
+              "value": 6,
+              "unit": "",
+              "explain_fr": "Un temps plein pendant 6 mois.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of team time",
+              "label_fr": "Coût du temps",
+              "formula": "6 x 4,800",
+              "value": 28800,
+              "unit": "$",
+              "explain_fr": "Mois-personnes x coût mensuel.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Five analysts give 40% of their time for 3 months at $6,000 per person per month. A project manager works full time for 3 months at $7,500 per month.",
+          "context_fr_md": "Cinq analystes donnent 40 % de leur temps pendant 3 mois à 6 000 $ par personne et par mois. Un chef de projet travaille à temps plein 3 mois à 7 500 $ par mois.",
+          "rows": [
+            {
+              "label": "Analysts' time",
+              "label_fr": "Temps des analystes",
+              "formula": "5 x 0.4 x 3 x 6,000",
+              "value": 36000,
+              "unit": "$",
+              "explain_fr": "Personnes x % x mois x coût.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Project manager",
+              "label_fr": "Chef de projet",
+              "formula": "1 x 3 x 7,500",
+              "value": 22500,
+              "unit": "$",
+              "explain_fr": "Temps plein 3 mois.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Total team cost",
+              "label_fr": "Coût total de l'équipe",
+              "formula": "36,000 + 22,500",
+              "value": 58500,
+              "unit": "$",
+              "explain_fr": "Somme des deux.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Larch Utilities**. A smart-meter project borrows 6 engineers at 20% of their time for 5 months. Each costs $5,500 per month. The sponsor says the engineers are \"free because they are already on payroll\".",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Larch Utilities**. Un projet de compteurs intelligents emprunte 6 ingénieurs à 20 % de leur temps pendant 5 mois. Chacun coûte 5 500 $ par mois. Le sponsor dit qu'ils sont « gratuits car déjà salariés ».",
+          "qtype": "numeric",
+          "question": "What is the cost of the engineers' time ($)?",
+          "question_fr": "Quel est le coût du temps des ingénieurs ($) ?",
+          "answer": [
+            33000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "6 x 0.2 x 5 x 5,500 = $33,000; a real cost of taking them from normal work.",
+          "explanation_fr": "6 x 0,2 x 5 x 5 500 = 33 000 $ ; coût réel puisqu'ils sont détournés de leur travail normal."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Cost = people x % time x months x monthly cost.",
+            "Use percentage released, not full salary.",
+            "Team time is a real project cost.",
+            "Add full-time roles separately."
+          ],
+          "bullets_fr": [
+            "Coût = personnes x % temps x mois x coût mensuel.",
+            "Utiliser le % libéré, pas le salaire complet.",
+            "Le temps d'équipe est un vrai coût du projet.",
+            "Ajouter séparément les rôles à temps plein."
+          ],
+          "trap_fr": "Piège : ne prenez pas le salaire complet quand seule une fraction du temps est libérée."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "3 staff x 50% x 4 months x $5,200. Cost ($)?",
+              "question_fr": "3 personnes x 50 % x 4 mois x 5 200 $. Coût ($) ?",
+              "answer": [
+                31200
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "3 x 0.5 x 4 x 5,200 = 31,200.",
+              "explanation_fr": "3 x 0,5 x 4 x 5 200 = 31 200."
+            },
+            {
+              "qtype": "numeric",
+              "question": "2 staff at 30% for 5 months at $4,000. Cost ($)?",
+              "question_fr": "2 personnes à 30 % pendant 5 mois à 4 000 $. Coût ($) ?",
+              "answer": [
+                12000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "2 x 0.3 x 5 x 4,000 = 12,000.",
+              "explanation_fr": "2 x 0,3 x 5 x 4 000 = 12 000."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Staff already on payroll cost the project nothing.",
+              "question_fr": "Le personnel déjà salarié ne coûte rien au projet.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Their time is diverted from normal work: a real cost.",
+              "explanation_fr": "Leur temps est détourné du travail normal : coût réel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

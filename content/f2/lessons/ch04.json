@@ -1,0 +1,1022 @@
+{
+  "subject": "F2",
+  "chapter": 4,
+  "section": "C",
+  "title": "Earnings per share",
+  "title_fr": "Le bénéfice par action",
+  "lessons": [
+    {
+      "id": "f2-ch04-l1",
+      "title": "Basic EPS and weighted average shares",
+      "title_fr": "BPA de base et nombre moyen pondéré d'actions",
+      "objective_fr": "Calculer le BPA de base avec une émission au prix de marché.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A company earns $540,000 for ordinary shareholders and has 1,500,000 shares all year. EPS in cents?",
+          "question_fr": "Une société gagne 540 000 $ pour les actionnaires ordinaires et a 1 500 000 actions toute l'année. BPA en cents ?",
+          "answer": [
+            36
+          ],
+          "tolerance": 0.1,
+          "unit": "cents",
+          "explanation_en": "540,000 / 1,500,000 = $0.36 = 36c.",
+          "explanation_fr": "540 000 / 1 500 000 = 0,36 $ = 36 c."
+        },
+        {
+          "type": "concept",
+          "title": "Basic EPS (IAS 33)",
+          "title_fr": "BPA de base (IAS 33)",
+          "body_md": "**EPS = earnings attributable to ordinary shareholders / weighted average number of ordinary shares.**\n\nEarnings = profit after tax, less non-controlling interest (groups), less **irredeemable** preference dividends. (Redeemable preference dividends are already finance costs.)\n\nShares issued **at full market price** count from the issue date: time-weight them.",
+          "body_fr_md": "BPA = résultat revenant aux ordinaires / nombre moyen pondéré d'actions ordinaires. Résultat = résultat après impôt, moins intérêts minoritaires, moins dividendes de préférence irremboursables (ceux des remboursables sont déjà des charges financières). Les actions émises au prix de marché comptent à partir de la date d'émission : pondération en temps.",
+          "key_terms": [
+            {
+              "en": "Weighted average",
+              "fr": "moyenne pondérée"
+            },
+            {
+              "en": "Earnings attributable",
+              "fr": "résultat attribuable"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Profit after tax is $800,000; irredeemable preference dividends are $50,000. Earnings for EPS?",
+          "question_fr": "Résultat après impôt 800 000 $ ; dividendes de préférence irremboursables 50 000 $. Résultat pour le BPA ?",
+          "options": [
+            "$750,000",
+            "$850,000",
+            "$800,000",
+            "$50,000"
+          ],
+          "options_fr": [
+            "750 000 $",
+            "850 000 $",
+            "800 000 $",
+            "50 000 $"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Preference dividends are deducted: 800,000 - 50,000.",
+          "explanation_fr": "On déduit les dividendes de préférence."
+        },
+        {
+          "type": "worked",
+          "title": "Full price issue",
+          "title_fr": "Émission au prix de marché",
+          "context_md": "Fenn plc: 1,200,000 shares at 1 January. 400,000 more issued at full price on 1 April. Earnings for the year to 31 December $540,000.",
+          "context_fr_md": "Fenn plc : 1 200 000 actions au 1er janvier. 400 000 émises au prix de marché le 1er avril. Résultat de l'exercice 540 000 $.",
+          "rows": [
+            {
+              "label": "New shares, time-weighted",
+              "label_fr": "Actions nouvelles pondérées",
+              "formula": "400,000 x 9/12",
+              "value": 300000,
+              "unit": "shares",
+              "explain_fr": "Elles existent 9 mois sur 12.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Weighted average shares",
+              "label_fr": "Nombre moyen pondéré",
+              "formula": "1,200,000 + 300,000",
+              "value": 1500000,
+              "unit": "shares",
+              "explain_fr": "Anciennes actions toute l'année.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EPS",
+              "label_fr": "BPA",
+              "formula": "540,000 / 1,500,000 x 100",
+              "value": 36,
+              "unit": "cents",
+              "explain_fr": "0,36 $ = 36 c.",
+              "blank": false,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: with preference dividend",
+          "title_fr": "À vous : avec dividende de préférence",
+          "context_md": "Orla plc: 2,000,000 shares at 1 January; 600,000 issued at full price on 1 September. Profit after tax $700,000; irredeemable preference dividend $60,000.",
+          "context_fr_md": "Orla plc : 2 000 000 actions au 1er janvier ; 600 000 émises au prix de marché le 1er septembre. Résultat après impôt 700 000 $ ; dividende de préférence irremboursable 60 000 $.",
+          "rows": [
+            {
+              "label": "Earnings for EPS",
+              "label_fr": "Résultat pour le BPA",
+              "formula": "700,000 - 60,000",
+              "value": 640000,
+              "unit": "$",
+              "explain_fr": "On déduit le dividende de préférence.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "New shares, time-weighted",
+              "label_fr": "Actions nouvelles pondérées",
+              "formula": "600,000 x 4/12",
+              "value": 200000,
+              "unit": "shares",
+              "explain_fr": "Septembre à décembre = 4 mois.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Weighted average shares",
+              "label_fr": "Nombre moyen pondéré",
+              "formula": "2,000,000 + 200,000",
+              "value": 2200000,
+              "unit": "shares",
+              "explain_fr": "Total.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "EPS",
+              "label_fr": "BPA",
+              "formula": "640,000 / 2,200,000 x 100",
+              "value": 29.1,
+              "unit": "cents",
+              "explain_fr": "29,1 c.",
+              "blank": true,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Orla's finance director says: 'Our EPS is 700,000 / 2,600,000 = 26.9c: use all shares at year end.'",
+          "scenario_fr_md": "Le directeur financier d'Orla dit : « BPA = 700 000 / 2 600 000 = 26,9 c : on prend toutes les actions de fin d'année. »",
+          "qtype": "mcq",
+          "question": "What is wrong?",
+          "question_fr": "Où est l'erreur ?",
+          "options": [
+            "Shares should be halved",
+            "Shares must be time-weighted and the preference dividend deducted",
+            "Nothing",
+            "Earnings should be higher"
+          ],
+          "options_fr": [
+            "Il faut diviser les actions par deux",
+            "Il faut pondérer et déduire le dividende de préférence",
+            "Rien",
+            "Le résultat devrait être plus haut"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "EPS uses weighted average shares and earnings net of preference dividends.",
+          "explanation_fr": "Le BPA utilise la moyenne pondérée et un résultat net des dividendes de préférence."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "EPS = earnings / weighted average shares.",
+            "Deduct irredeemable preference dividends and NCI.",
+            "Full-price issues: weight from the issue date.",
+            "Count months from the issue date to year end."
+          ],
+          "bullets_fr": [
+            "BPA = résultat / nombre moyen pondéré.",
+            "Déduire dividendes de préférence irremboursables et minoritaires.",
+            "Prix de marché : pondérer dès l'émission.",
+            "Compter les mois jusqu'à la clôture."
+          ],
+          "trap_fr": "Piège : utiliser le nombre d'actions de clôture."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "1,000,000 shares; 500,000 issued at full price on 1 July. Weighted average shares?",
+              "question_fr": "1 000 000 d'actions ; 500 000 émises au prix de marché le 1er juillet. Moyenne pondérée ?",
+              "answer": [
+                1250000
+              ],
+              "tolerance": 0,
+              "unit": "shares",
+              "explanation_en": "1,000,000 + 500,000 x 6/12 = 1,250,000.",
+              "explanation_fr": "1 000 000 + 500 000 x 6/12."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Earnings $300,000 and 1,250,000 weighted shares. EPS in cents?",
+              "question_fr": "Résultat 300 000 $, 1 250 000 actions. BPA en cents ?",
+              "answer": [
+                24
+              ],
+              "tolerance": 0.1,
+              "unit": "cents",
+              "explanation_en": "300,000 / 1,250,000 = 24c.",
+              "explanation_fr": "300 000 / 1 250 000 = 24 c."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Redeemable preference dividends are deducted again from earnings for EPS.",
+              "question_fr": "Les dividendes de préférence remboursables sont déduits à nouveau du résultat pour le BPA.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They are already a finance cost.",
+              "explanation_fr": "Ce sont déjà des charges financières."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch04-l2",
+      "title": "Bonus and rights issues",
+      "title_fr": "Attributions gratuites et augmentations avec droits",
+      "objective_fr": "Appliquer la fraction d'attribution gratuite et le facteur de droits, et retraiter le comparatif.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company gives every shareholder 1 free share for every 3 held. Is any cash raised?",
+          "question_fr": "Une société donne 1 action gratuite pour 3 détenues. Des fonds sont-ils levés ?",
+          "options": [
+            "No",
+            "Yes, at nominal value",
+            "Only from new investors",
+            "Yes, at market price"
+          ],
+          "options_fr": [
+            "Non",
+            "Oui, à la valeur nominale",
+            "Seulement des nouveaux",
+            "Oui, au cours"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "A bonus issue raises no cash: shareholders just hold more shares.",
+          "explanation_fr": "Une attribution gratuite ne lève aucun fonds."
+        },
+        {
+          "type": "concept",
+          "title": "Bonus issue",
+          "title_fr": "Attribution gratuite",
+          "body_md": "No cash, so no extra resources to earn profit: treat the new shares as **always in issue**.\n\n**Bonus fraction = shares after / shares before** (1 for 3: 4/3).\n\nScale up shares in issue before the bonus; **do not time-weight** the bonus shares. Restate the **comparative EPS** by the **inverse** fraction (x 3/4).",
+          "body_fr_md": "Aucun fonds, donc pas de ressources supplémentaires : les actions nouvelles sont réputées toujours en circulation. Fraction = actions après / avant (1 pour 3 : 4/3). On majore les actions antérieures, sans pondération en temps. Le comparatif est retraité par l'inverse (x 3/4).",
+          "key_terms": [
+            {
+              "en": "Bonus issue",
+              "fr": "attribution gratuite"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Bonus issue",
+          "title_fr": "Attribution gratuite",
+          "context_md": "Gale plc: 3,000,000 shares; 1 for 3 bonus issue on 1 July. Earnings $600,000. Last year's EPS was 18.0c.",
+          "context_fr_md": "Gale plc : 3 000 000 actions ; attribution gratuite 1 pour 3 le 1er juillet. Résultat 600 000 $. BPA N-1 : 18,0 c.",
+          "rows": [
+            {
+              "label": "Bonus fraction",
+              "label_fr": "Fraction",
+              "formula": "4/3",
+              "value": 1.3333,
+              "unit": "",
+              "explain_fr": "Actions après / avant.",
+              "blank": false,
+              "tolerance": 0.001
+            },
+            {
+              "label": "Weighted shares",
+              "label_fr": "Actions pondérées",
+              "formula": "3,000,000 x 4/3",
+              "value": 4000000,
+              "unit": "shares",
+              "explain_fr": "Toute l'année, sans pondération.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "EPS",
+              "label_fr": "BPA",
+              "formula": "600,000 / 4,000,000 x 100",
+              "value": 15,
+              "unit": "cents",
+              "explain_fr": "15,0 c.",
+              "blank": false,
+              "tolerance": 0.1
+            },
+            {
+              "label": "Restated comparative",
+              "label_fr": "Comparatif retraité",
+              "formula": "18.0 x 3/4",
+              "value": 13.5,
+              "unit": "cents",
+              "explain_fr": "Inverse de la fraction.",
+              "blank": false,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Rights issue: part bonus, part full price",
+          "title_fr": "Droits : en partie gratuite",
+          "body_md": "The discount element is a bonus. So:\n\n1. TERP = [(N x CRP) + issue price] / (N + 1)\n2. Shares before issue x **CRP / TERP**, time-weighted to the issue date\n3. Shares after issue time-weighted from the issue date\n4. Comparative EPS x **TERP / CRP**",
+          "body_fr_md": "La décote est un élément gratuit. 1. TERP = [(N x cours cum droits) + prix d'émission] / (N + 1). 2. Actions avant émission x CRP / TERP, pondérées jusqu'à la date. 3. Actions après émission pondérées à partir de la date. 4. BPA comparatif x TERP / CRP.",
+          "key_terms": [
+            {
+              "en": "Bonus fraction",
+              "fr": "fraction d'attribution"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Rights issue, shown step by step",
+          "title_fr": "Droits, pas à pas",
+          "context_md": "Lund plc: 6,000,000 shares. 1 for 3 rights issue on 1 May at $1.50; cum rights price $1.80. Earnings $1,050,000.",
+          "context_fr_md": "Lund plc : 6 000 000 actions. Droits 1 pour 3 le 1er mai à 1,50 $ ; cours cum droits 1,80 $. Résultat 1 050 000 $.",
+          "rows": [
+            {
+              "label": "TERP",
+              "label_fr": "TERP",
+              "formula": "(3 x 1.80 + 1.50) / 4",
+              "value": 1.725,
+              "unit": "$",
+              "explain_fr": "Moyenne pondérée.",
+              "blank": false,
+              "tolerance": 0.001
+            },
+            {
+              "label": "Shares before, adjusted",
+              "label_fr": "Actions avant, ajustées",
+              "formula": "6,000,000 x 4/12 x 1.80/1.725",
+              "value": 2086957,
+              "unit": "shares",
+              "explain_fr": "4 mois (jan.-avr.) fois la fraction.",
+              "blank": false,
+              "tolerance": 2
+            },
+            {
+              "label": "Shares after, time-weighted",
+              "label_fr": "Actions après pondérées",
+              "formula": "8,000,000 x 8/12",
+              "value": 5333333,
+              "unit": "shares",
+              "explain_fr": "8 000 000 après l'émission, 8 mois.",
+              "blank": false,
+              "tolerance": 2
+            },
+            {
+              "label": "Weighted average",
+              "label_fr": "Moyenne pondérée",
+              "formula": "2,086,957 + 5,333,333",
+              "value": 7420290,
+              "unit": "shares",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 3
+            },
+            {
+              "label": "EPS",
+              "label_fr": "BPA",
+              "formula": "1,050,000 / 7,420,290 x 100",
+              "value": 14.15,
+              "unit": "cents",
+              "explain_fr": "14,15 c.",
+              "blank": false,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: rights comparative",
+          "title_fr": "À vous : comparatif avec droits",
+          "context_md": "Same data. Last year's EPS was 16.0c.",
+          "context_fr_md": "Mêmes données. BPA N-1 : 16,0 c.",
+          "rows": [
+            {
+              "label": "Restating factor",
+              "label_fr": "Facteur de retraitement",
+              "formula": "1.725 / 1.80",
+              "value": 0.9583,
+              "unit": "",
+              "explain_fr": "TERP / CRP.",
+              "blank": false,
+              "tolerance": 0.001
+            },
+            {
+              "label": "Restated comparative",
+              "label_fr": "Comparatif retraité",
+              "formula": "16.0 x 1.725 / 1.80",
+              "value": 15.33,
+              "unit": "cents",
+              "explain_fr": "Les droits ont une composante gratuite : le BPA N-1 baisse.",
+              "blank": true,
+              "tolerance": 0.01
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Gale plc's accountant has time-weighted the bonus shares from 1 July (6 months), giving weighted shares of 3,500,000.",
+          "scenario_fr_md": "Le comptable de Gale plc a pondéré les actions gratuites depuis le 1er juillet (6 mois) : 3 500 000 actions.",
+          "qtype": "mcq",
+          "question": "What is wrong?",
+          "question_fr": "Où est l'erreur ?",
+          "options": [
+            "Nothing",
+            "Bonus shares are treated as in issue all year: 3,000,000 x 4/3 = 4,000,000",
+            "The bonus should be deducted",
+            "Comparative should be raised"
+          ],
+          "options_fr": [
+            "Rien",
+            "Elles sont réputées en circulation toute l'année : 4 000 000",
+            "Il faut déduire la gratuite",
+            "Le comparatif doit augmenter"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "No cash was raised, so no time-weighting.",
+          "explanation_fr": "Aucun fonds levé, donc pas de pondération."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Bonus: scale up prior shares, no time-weighting.",
+            "Comparative x inverse of the bonus fraction.",
+            "Rights: pre-issue shares x CRP / TERP.",
+            "Comparative x TERP / CRP."
+          ],
+          "bullets_fr": [
+            "Gratuite : majorer les actions antérieures, sans pondération.",
+            "Comparatif x inverse de la fraction.",
+            "Droits : actions avant x CRP / TERP.",
+            "Comparatif x TERP / CRP."
+          ],
+          "trap_fr": "Piège : appliquer la fraction aux actions d'après l'émission."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "2,000,000 shares; 1 for 4 bonus issue. Restated shares for the whole year?",
+              "question_fr": "2 000 000 actions ; gratuite 1 pour 4. Actions retraitées ?",
+              "answer": [
+                2500000
+              ],
+              "tolerance": 0,
+              "unit": "shares",
+              "explanation_en": "2,000,000 x 5/4 = 2,500,000.",
+              "explanation_fr": "2 000 000 x 5/4."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Last year's EPS 25.0c; 1 for 4 bonus issue. Restated comparative in cents?",
+              "question_fr": "BPA N-1 : 25,0 c ; gratuite 1 pour 4. Comparatif retraité ?",
+              "answer": [
+                20
+              ],
+              "tolerance": 0.1,
+              "unit": "cents",
+              "explanation_en": "25.0 x 4/5 = 20.0c.",
+              "explanation_fr": "25,0 x 4/5 = 20,0 c."
+            },
+            {
+              "qtype": "mcq",
+              "question": "In a rights issue, the bonus fraction is...",
+              "question_fr": "Dans une émission avec droits, la fraction est...",
+              "options": [
+                "TERP / CRP",
+                "CRP / TERP",
+                "Issue price / CRP",
+                "N / (N + 1)"
+              ],
+              "options_fr": [
+                "TERP / CRP",
+                "CRP / TERP",
+                "Prix d'émission / CRP",
+                "N / (N + 1)"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "CRP / TERP.",
+              "explanation_fr": "CRP / TERP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch04-l3",
+      "title": "Diluted EPS: convertibles",
+      "title_fr": "BPA dilué : les convertibles",
+      "objective_fr": "Calculer le BPA dilué avec obligations ou actions de préférence convertibles.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "If a convertible bond converts, would interest on it still be paid?",
+          "question_fr": "Si une obligation convertible est convertie, les intérêts seraient-ils encore payés ?",
+          "options": [
+            "Yes, doubled",
+            "Yes",
+            "Only dividends",
+            "No: earnings rise by the saved interest"
+          ],
+          "options_fr": [
+            "Oui, doublés",
+            "Oui",
+            "Seulement les dividendes",
+            "Non : le résultat augmente des intérêts économisés"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Interest would no longer be paid, so earnings rise, but shares rise too.",
+          "explanation_fr": "Les intérêts ne seraient plus payés : résultat en hausse, mais actions aussi."
+        },
+        {
+          "type": "concept",
+          "title": "Diluted EPS idea",
+          "title_fr": "Idée du BPA dilué",
+          "body_md": "Diluted EPS shows the **worst case** if potential shares were converted at the start of the year (or issue date if later, time-apportioned).\n\n**DEPS = (earnings + saving) / (shares + notional shares)**\n\nConvertible bond: saving = liability x **effective rate** x (1 - T). Convertible preference shares: saving = dividend, **no tax**. Use **maximum** conversion.",
+          "body_fr_md": "Le BPA dilué montre le pire cas si les actions potentielles étaient émises au début de l'exercice (ou à la date d'émission, au prorata). BPAD = (résultat + économie) / (actions + actions fictives). Obligation convertible : économie = passif x taux effectif x (1 - T). Préférence convertibles : dividende, sans impôt. On retient la conversion maximale.",
+          "key_terms": [
+            {
+              "en": "Dilution",
+              "fr": "dilution"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A convertible bond's diluted-EPS adjustment to earnings is...",
+          "question_fr": "L'ajustement du résultat pour le BPA dilué d'une obligation convertible est...",
+          "options": [
+            "+ nominal value",
+            "+ post-tax interest on the liability",
+            "none",
+            "- interest"
+          ],
+          "options_fr": [
+            "+ nominal",
+            "+ intérêts après impôt sur le passif",
+            "aucun",
+            "- intérêts"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Interest saved on conversion is added back, net of tax.",
+          "explanation_fr": "Les intérêts économisés sont réintégrés, nets d'impôt."
+        },
+        {
+          "type": "worked",
+          "title": "Convertible bond",
+          "title_fr": "Obligation convertible",
+          "context_md": "Hart plc: earnings $900,000; 4,000,000 shares. Convertible liability $1.5m at effective rate 6%; converts into 500,000 shares; tax 25%.",
+          "context_fr_md": "Hart plc : résultat 900 000 $ ; 4 000 000 actions. Passif convertible 1,5 M$ au taux effectif 6 % ; conversion en 500 000 actions ; impôt 25 %.",
+          "rows": [
+            {
+              "label": "Basic EPS",
+              "label_fr": "BPA de base",
+              "formula": "900,000 / 4,000,000 x 100",
+              "value": 22.5,
+              "unit": "cents",
+              "explain_fr": "Référence.",
+              "blank": false,
+              "tolerance": 0.1
+            },
+            {
+              "label": "Interest saved",
+              "label_fr": "Intérêts économisés",
+              "formula": "1,500,000 x 6%",
+              "value": 90000,
+              "unit": "$",
+              "explain_fr": "Taux effectif sur le passif.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Post-tax saving",
+              "label_fr": "Économie après impôt",
+              "formula": "90,000 x 0.75",
+              "value": 67500,
+              "unit": "$",
+              "explain_fr": "Après impôt.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Diluted EPS",
+              "label_fr": "BPA dilué",
+              "formula": "(900,000 + 67,500) / 4,500,000 x 100",
+              "value": 21.5,
+              "unit": "cents",
+              "explain_fr": "Inférieur au BPA de base : dilutif.",
+              "blank": false,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: convertible preference shares",
+          "title_fr": "À vous : préférence convertibles",
+          "context_md": "Ivel plc: earnings after a $50,000 convertible preference dividend $610,000; 2,000,000 shares. The preference shares convert into 250,000 shares.",
+          "context_fr_md": "Ivel plc : résultat après dividende de préférence convertible (50 000 $) : 610 000 $ ; 2 000 000 actions. Conversion en 250 000 actions.",
+          "rows": [
+            {
+              "label": "Basic EPS",
+              "label_fr": "BPA de base",
+              "formula": "610,000 / 2,000,000 x 100",
+              "value": 30.5,
+              "unit": "cents",
+              "explain_fr": "Référence.",
+              "blank": false,
+              "tolerance": 0.1
+            },
+            {
+              "label": "Earnings if converted",
+              "label_fr": "Résultat si conversion",
+              "formula": "610,000 + 50,000",
+              "value": 660000,
+              "unit": "$",
+              "explain_fr": "Dividende réintégré, sans impôt.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Shares if converted",
+              "label_fr": "Actions si conversion",
+              "formula": "2,000,000 + 250,000",
+              "value": 2250000,
+              "unit": "shares",
+              "explain_fr": "Total.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Diluted EPS",
+              "label_fr": "BPA dilué",
+              "formula": "660,000 / 2,250,000 x 100",
+              "value": 29.3,
+              "unit": "cents",
+              "explain_fr": "Dilutif.",
+              "blank": true,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A convertible bond was issued on 1 October (year end 31 December) and converts into 600,000 shares.",
+          "scenario_fr_md": "Une obligation convertible émise le 1er octobre (clôture 31 décembre) se convertit en 600 000 actions.",
+          "qtype": "numeric",
+          "question": "How many notional shares are added to the denominator?",
+          "question_fr": "Combien d'actions fictives s'ajoutent au dénominateur ?",
+          "answer": [
+            150000
+          ],
+          "tolerance": 0,
+          "unit": "shares",
+          "explanation_en": "600,000 x 3/12 = 150,000: only 3 months of the year.",
+          "explanation_fr": "600 000 x 3/12 = 150 000 : 3 mois seulement."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Diluted EPS = (earnings + saving) / (shares + notional shares).",
+            "Bond: liability x effective rate x (1 - T).",
+            "Convertible preference: dividend, no tax effect.",
+            "Issue mid-year: time-apportion notional shares."
+          ],
+          "bullets_fr": [
+            "BPAD = (résultat + économie) / (actions + fictives).",
+            "Obligation : passif x taux effectif x (1 - T).",
+            "Préférence : dividende, pas d'impôt.",
+            "Émission en cours d'année : prorata."
+          ],
+          "trap_fr": "Piège : utiliser le taux du coupon au lieu du taux effectif."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Earnings $200,000; 1,000,000 shares; convertible saves $20,000 post-tax and adds 200,000 shares. DEPS in cents?",
+              "question_fr": "Résultat 200 000 $ ; 1 000 000 actions ; la convertible économise 20 000 $ après impôt et ajoute 200 000 actions. BPAD en cents ?",
+              "answer": [
+                18.3
+              ],
+              "tolerance": 0.1,
+              "unit": "cents",
+              "explanation_en": "220,000 / 1,200,000 = 18.3c.",
+              "explanation_fr": "220 000 / 1 200 000 = 18,3 c."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Preference dividend add-back is adjusted for tax.",
+              "question_fr": "L'ajout du dividende de préférence est ajusté de l'impôt.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Dividends are not tax deductible.",
+              "explanation_fr": "Les dividendes ne sont pas déductibles."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which rate gives the bond interest to add back?",
+              "question_fr": "Quel taux pour les intérêts à réintégrer ?",
+              "options": [
+                "Risk-free rate",
+                "Coupon rate",
+                "Effective rate on the liability component",
+                "Tax rate"
+              ],
+              "options_fr": [
+                "Taux sans risque",
+                "Taux du coupon",
+                "Taux effectif sur la part passif",
+                "Taux d'impôt"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Effective rate x liability.",
+              "explanation_fr": "Taux effectif x passif."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch04-l4",
+      "title": "Diluted EPS: options and warrants",
+      "title_fr": "BPA dilué : options et bons",
+      "objective_fr": "Calculer les actions gratuites implicites des options.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Options let holders buy shares at a price below the market price. Who benefits from the difference?",
+          "question_fr": "Des options permettent d'acheter à un prix inférieur au marché. Qui profite de l'écart ?",
+          "options": [
+            "The option holders",
+            "The company",
+            "Nobody",
+            "The auditors"
+          ],
+          "options_fr": [
+            "Les porteurs",
+            "La société",
+            "Personne",
+            "Les auditeurs"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The holder pays less than the share is worth: that gap is the 'free' element.",
+          "explanation_fr": "Le porteur paie moins que la valeur : c'est l'élément gratuit."
+        },
+        {
+          "type": "concept",
+          "title": "Options and warrants",
+          "title_fr": "Options et bons",
+          "body_md": "Options are exercised at a price below fair value (FV). The cash paid buys shares at FV, so only the **free element** is dilutive:\n\n**Free shares = options x (FV - exercise price) / FV**\n\nAdd only these to the denominator; **earnings do not change**. Use the **average** FV for the period.",
+          "body_fr_md": "Les options sont exercées sous la juste valeur (FV). Le cash versé achète des actions à la FV : seul l'élément gratuit dilue. Actions gratuites = options x (FV - prix d'exercice) / FV. Dénominateur seulement ; le résultat ne change pas. On utilise la FV moyenne de la période.",
+          "key_terms": [
+            {
+              "en": "Exercise price",
+              "fr": "prix d'exercice"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "100,000 options at $1.00; average fair value $1.25. Free shares?",
+          "question_fr": "100 000 options à 1,00 $ ; juste valeur moyenne 1,25 $. Actions gratuites ?",
+          "answer": [
+            20000
+          ],
+          "tolerance": 0,
+          "unit": "shares",
+          "explanation_en": "100,000 x 0.25 / 1.25 = 20,000.",
+          "explanation_fr": "100 000 x 0,25 / 1,25 = 20 000."
+        },
+        {
+          "type": "worked",
+          "title": "Options",
+          "title_fr": "Options",
+          "context_md": "Kelm plc: earnings $450,000; 3,000,000 shares; 600,000 options at $2.40; average fair value $3.00.",
+          "context_fr_md": "Kelm plc : résultat 450 000 $ ; 3 000 000 actions ; 600 000 options à 2,40 $ ; juste valeur moyenne 3,00 $.",
+          "rows": [
+            {
+              "label": "Free shares",
+              "label_fr": "Actions gratuites",
+              "formula": "600,000 x (3.00 - 2.40) / 3.00",
+              "value": 120000,
+              "unit": "shares",
+              "explain_fr": "Seule la part gratuite compte.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Basic EPS",
+              "label_fr": "BPA de base",
+              "formula": "450,000 / 3,000,000 x 100",
+              "value": 15,
+              "unit": "cents",
+              "explain_fr": "Référence.",
+              "blank": false,
+              "tolerance": 0.1
+            },
+            {
+              "label": "Diluted EPS",
+              "label_fr": "BPA dilué",
+              "formula": "450,000 / 3,120,000 x 100",
+              "value": 14.4,
+              "unit": "cents",
+              "explain_fr": "Résultat inchangé.",
+              "blank": false,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Nord plc: earnings $1,000,000; 5,000,000 shares; 800,000 options at $3.00; average fair value $4.00.",
+          "context_fr_md": "Nord plc : résultat 1 000 000 $ ; 5 000 000 actions ; 800 000 options à 3,00 $ ; juste valeur moyenne 4,00 $.",
+          "rows": [
+            {
+              "label": "Free shares",
+              "label_fr": "Actions gratuites",
+              "formula": "800,000 x (4 - 3) / 4",
+              "value": 200000,
+              "unit": "shares",
+              "explain_fr": "Gratuites.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Diluted shares",
+              "label_fr": "Actions diluées",
+              "formula": "5,000,000 + 200,000",
+              "value": 5200000,
+              "unit": "shares",
+              "explain_fr": "Total.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Diluted EPS",
+              "label_fr": "BPA dilué",
+              "formula": "1,000,000 / 5,200,000 x 100",
+              "value": 19.2,
+              "unit": "cents",
+              "explain_fr": "19,2 c.",
+              "blank": true,
+              "tolerance": 0.1
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A colleague adds all 800,000 options to the denominator and also adds the exercise cash to earnings.",
+          "scenario_fr_md": "Un collègue ajoute les 800 000 options au dénominateur et ajoute aussi le cash d'exercice au résultat.",
+          "qtype": "mcq",
+          "question": "What is the correct treatment?",
+          "question_fr": "Quel est le bon traitement ?",
+          "options": [
+            "Add only the free shares; leave earnings unchanged",
+            "Add nothing",
+            "Both adjustments are right",
+            "Add all options but reduce earnings"
+          ],
+          "options_fr": [
+            "Seulement les actions gratuites ; résultat inchangé",
+            "Rien",
+            "Les deux ajustements sont justes",
+            "Toutes les options mais réduire le résultat"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Only the free element is dilutive.",
+          "explanation_fr": "Seul l'élément gratuit dilue."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Free shares = options x (FV - EP) / FV.",
+            "Earnings unchanged for options.",
+            "Use average FV for the period.",
+            "Options out of the money are anti-dilutive: ignore."
+          ],
+          "bullets_fr": [
+            "Actions gratuites = options x (FV - EP) / FV.",
+            "Résultat inchangé pour les options.",
+            "FV moyenne de la période.",
+            "Options hors de la monnaie : ignorées."
+          ],
+          "trap_fr": "Piège : ajouter toutes les options au lieu des seules actions gratuites."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "200,000 options at $1.50, FV $2.00. Free shares?",
+              "question_fr": "200 000 options à 1,50 $, FV 2,00 $. Actions gratuites ?",
+              "answer": [
+                50000
+              ],
+              "tolerance": 0,
+              "unit": "shares",
+              "explanation_en": "200,000 x 0.50 / 2.00 = 50,000.",
+              "explanation_fr": "200 000 x 0,50 / 2,00 = 50 000."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Diluted EPS compared with basic EPS is normally...",
+              "question_fr": "Le BPA dilué par rapport au BPA de base est normalement...",
+              "options": [
+                "higher",
+                "unrelated",
+                "double",
+                "equal or lower"
+              ],
+              "options_fr": [
+                "supérieur",
+                "sans rapport",
+                "double",
+                "égal ou inférieur"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Dilution reduces EPS.",
+              "explanation_fr": "La dilution réduit le BPA."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Options affect the earnings figure used in diluted EPS.",
+              "question_fr": "Les options modifient le résultat du BPA dilué.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Only the share count changes.",
+              "explanation_fr": "Seul le nombre d'actions change."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

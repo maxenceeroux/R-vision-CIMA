@@ -9,23 +9,23 @@
     "difficulty": 1,
     "question": "A project manager starts planning by dividing a complex project into smaller, manageable pieces in a hierarchy, which then become the framework for estimating time and resources.\nWhich tool is this?",
     "options": [
-      "Work breakdown structure (WBS)",
       "Cost breakdown structure (CBS)",
-      "Resource histogram",
-      "Gantt chart"
+      "Gantt chart",
+      "Work breakdown structure (WBS)",
+      "Resource histogram"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "The WBS breaks complex tasks into manageable pieces, sets out logical sequence and is the starting point for estimating time and resources. The CBS is built later from the WBS, work packages and product breakdown to allocate costs.",
     "explanation_fr": "Le WBS découpe les tâches complexes et sert de point de départ aux estimations. Le CBS vient ensuite pour allouer les coûts.",
     "trap": "CBS : il se construit à partir du WBS, il n'en est pas le point de départ.",
     "question_fr": "Un chef de projet commence la planification en découpant un projet complexe en éléments plus petits et gérables, organisés hiérarchiquement, qui servent ensuite de cadre pour estimer délais et ressources.\nDe quel outil s'agit-il ?",
     "options_fr": [
-      "Structure de découpage du projet (work breakdown structure, WBS)",
       "Structure de décomposition des coûts (cost breakdown structure, CBS)",
-      "Histogramme des ressources (resource histogram)",
-      "Diagramme de Gantt"
+      "Diagramme de Gantt",
+      "Structure de découpage du projet (work breakdown structure, WBS)",
+      "Histogramme des ressources (resource histogram)"
     ]
   },
   {
@@ -38,23 +38,23 @@
     "difficulty": 2,
     "question": "Which document describes the deliverables against which a project can be measured and also indicates who is responsible and when the work must be delivered?",
     "options": [
-      "Statement of work (SOW)",
-      "Project quality plan (PQP)",
       "Product breakdown structure (PBS)",
-      "Risk register"
+      "Risk register",
+      "Project quality plan (PQP)",
+      "Statement of work (SOW)"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "The statement of work, prepared after the WBS, describes deliverables, responsibility and timing. The work package specifies the work for each WBS element; the PBS lists the products and equipment needed.",
     "explanation_fr": "Le SOW décrit livrables, responsable et échéance. Le PBS liste les produits et équipements nécessaires.",
     "trap": "PBS : liste les produits requis, pas les responsabilités.",
     "question_fr": "Quel document décrit les livrables par rapport auxquels le projet peut être mesuré, et indique aussi qui est responsable et quand le travail doit être livré ?",
     "options_fr": [
-      "Énoncé de travail (statement of work, SOW)",
-      "Plan qualité du projet (PQP)",
       "Structure de décomposition des produits (PBS)",
-      "Registre des risques"
+      "Registre des risques",
+      "Plan qualité du projet (PQP)",
+      "Énoncé de travail (statement of work, SOW)"
     ]
   },
   {
@@ -92,26 +92,26 @@
     "question": "Which of the following would normally be included in a project quality plan (PQP)?\nSelect ALL that apply.",
     "options": [
       "Testing strategy",
-      "Monitoring and reporting procedures",
-      "Key standards to be used",
       "Configuration management arrangements",
-      "The detailed network diagram of all activities"
+      "The detailed network diagram of all activities",
+      "Monitoring and reporting procedures",
+      "Key standards to be used"
     ],
     "answer": [
       0,
       1,
-      2,
-      3
+      3,
+      4
     ],
     "explanation_en": "A PQP covers risk assessment, project overview, requirements, organisation, monitoring and reporting, key stages, standards, testing, procurement and configuration management. The network diagram belongs to time planning.",
     "explanation_fr": "Le PQP couvre risques, exigences, organisation, suivi, normes, tests, achats, configuration. Le réseau relève de la planification des délais.",
     "question_fr": "Lesquels des éléments suivants figurent normalement dans un plan qualité de projet (PQP) ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
       "Stratégie de test",
-      "Procédures de suivi et de reporting",
-      "Normes clés à utiliser",
       "Dispositif de gestion de configuration",
-      "Le diagramme de réseau détaillé de toutes les activités"
+      "Le diagramme de réseau détaillé de toutes les activités",
+      "Procédures de suivi et de reporting",
+      "Normes clés à utiliser"
     ]
   },
   {
@@ -125,9 +125,9 @@
     "question": "In a network diagram, how is the earliest event time (EET) of a node calculated where several activities lead into it?",
     "options": [
       "Working left to right, take the highest of the possible values",
+      "Working right to left, take the highest of the possible values",
       "Working left to right, take the lowest of the possible values",
-      "Working right to left, take the lowest of the possible values",
-      "Working right to left, take the highest of the possible values"
+      "Working right to left, take the lowest of the possible values"
     ],
     "answer": [
       0
@@ -138,9 +138,9 @@
     "question_fr": "Dans un diagramme de réseau, comment calcule-t-on la date au plus tôt (earliest event time, EET) d'un nœud dans lequel arrivent plusieurs activités ?",
     "options_fr": [
       "De gauche à droite, on retient la valeur la plus élevée",
+      "De droite à gauche, on retient la valeur la plus élevée",
       "De gauche à droite, on retient la valeur la plus faible",
-      "De droite à gauche, on retient la valeur la plus faible",
-      "De droite à gauche, on retient la valeur la plus élevée"
+      "De droite à gauche, on retient la valeur la plus faible"
     ]
   },
   {
@@ -211,9 +211,9 @@
     "question": "Using the project data below, which activities are on the critical path?\n\n| Activity | Duration (weeks) | Preceding activity |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |",
     "options": [
       "A, B, D, F",
-      "A, B, E, F",
+      "A, C, D, F",
       "A, C, E, F",
-      "A, C, D, F"
+      "A, B, E, F"
     ],
     "answer": [
       0
@@ -224,9 +224,9 @@
     "question_fr": "Avec les données de projet ci-dessous, quelles activités se trouvent sur le chemin critique ?\n\n| Activité | Durée (semaines) | Activité précédente |\n|---|---|---|\n| A | 5 | – |\n| B | 7 | A |\n| C | 4 | A |\n| D | 6 | B |\n| E | 3 | B, C |\n| F | 5 | D, E |",
     "options_fr": [
       "A, B, D, F",
-      "A, B, E, F",
+      "A, C, D, F",
       "A, C, E, F",
-      "A, C, D, F"
+      "A, B, E, F"
     ]
   },
   {
@@ -297,9 +297,9 @@
     "question": "In a project network, activity G is on the critical path and is delayed by two weeks. Activity H, which has a float of five weeks, is delayed by two weeks.\nWhat is the effect on the overall project duration?",
     "options": [
       "The project is delayed by two weeks",
-      "The project is delayed by four weeks",
+      "The project is not delayed",
       "The project is delayed by five weeks",
-      "The project is not delayed"
+      "The project is delayed by four weeks"
     ],
     "answer": [
       0
@@ -310,9 +310,9 @@
     "question_fr": "Dans le réseau d'un projet, l'activité G est sur le chemin critique et prend deux semaines de retard. L'activité H, qui a une marge de cinq semaines, prend deux semaines de retard.\nQuel est l'effet sur la durée globale du projet ?",
     "options_fr": [
       "Le projet a deux semaines de retard",
-      "Le projet a quatre semaines de retard",
+      "Le projet n'est pas retardé",
       "Le projet a cinq semaines de retard",
-      "Le projet n'est pas retardé"
+      "Le projet a quatre semaines de retard"
     ]
   },
   {
@@ -326,15 +326,15 @@
     "question": "Which of the following are limitations of critical path analysis?\nSelect ALL that apply.",
     "options": [
       "It may be time consuming to produce and monitor for large projects",
-      "It is difficult to use for non-routine projects with high uncertainty",
       "It can be overly complex for small, short-term projects",
+      "It cannot identify the minimum completion time",
       "It cannot show which activities have float",
-      "It cannot identify the minimum completion time"
+      "It is difficult to use for non-routine projects with high uncertainty"
     ],
     "answer": [
       0,
       1,
-      2
+      4
     ],
     "explanation_en": "Time-consuming, difficult with high uncertainty and overly complex for small projects are limitations. Identifying float and the minimum completion time are benefits of CPA.",
     "explanation_fr": "Longue, difficile en forte incertitude, trop complexe pour les petits projets : ce sont des limites. Marges et durée minimale sont des avantages.",
@@ -342,10 +342,10 @@
     "question_fr": "Lesquelles des affirmations suivantes sont des limites de l'analyse du chemin critique (CPA) ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
       "Elle peut être longue à établir et suivre pour de grands projets",
-      "Elle est difficile à utiliser pour des projets non routiniers très incertains",
       "Elle peut être trop complexe pour de petits projets de courte durée",
+      "Elle ne peut pas identifier la durée minimale d'achèvement",
       "Elle ne peut pas montrer quelles activités ont une marge",
-      "Elle ne peut pas identifier la durée minimale d'achèvement"
+      "Elle est difficile à utiliser pour des projets non routiniers très incertains"
     ]
   },
   {
@@ -358,22 +358,22 @@
     "difficulty": 1,
     "question": "What is a dummy activity in a network diagram?",
     "options": [
-      "An activity line that consumes no time or resources, used to show dependency or avoid two activities sharing the same nodes",
-      "A low-priority activity that can be dropped from the project",
+      "An activity with a very long duration",
       "An activity that is carried out by an outside contractor",
-      "An activity with a very long duration"
+      "An activity line that consumes no time or resources, used to show dependency or avoid two activities sharing the same nodes",
+      "A low-priority activity that can be dropped from the project"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "Dummy activities take no time or resources. They make the logic clear where parallel activities would otherwise share the same start and end nodes, or where one activity depends on two others.",
     "explanation_fr": "Les activités fictives ne consomment ni temps ni ressources ; elles clarifient la logique du réseau.",
     "question_fr": "Qu'est-ce qu'une activité fictive (dummy activity) dans un diagramme de réseau ?",
     "options_fr": [
-      "Une ligne d'activité qui ne consomme ni temps ni ressources, servant à montrer une dépendance ou à éviter que deux activités partagent les mêmes nœuds",
-      "Une activité de faible priorité pouvant être abandonnée",
+      "Une activité de très longue durée",
       "Une activité réalisée par un sous-traitant",
-      "Une activité de très longue durée"
+      "Une ligne d'activité qui ne consomme ni temps ni ressources, servant à montrer une dépendance ou à éviter que deux activités partagent les mêmes nœuds",
+      "Une activité de faible priorité pouvant être abandonnée"
     ]
   },
   {
@@ -386,26 +386,26 @@
     "difficulty": 2,
     "question": "Which of the following are advantages of a Gantt chart compared with network analysis?\nSelect ALL that apply.",
     "options": [
-      "Activities are drawn to scale",
-      "Actual durations can be shown alongside budget",
-      "It is easier to visualise the schedule and allocate resources",
       "It clearly identifies weak links between phases",
+      "It is easier to visualise the schedule and allocate resources",
+      "Actual durations can be shown alongside budget",
+      "Activities are drawn to scale",
       "It shows the degree of completion of each phase"
     ],
     "answer": [
-      0,
       1,
-      2
+      2,
+      3
     ],
     "explanation_en": "Gantt charts are to scale, show planned against actual, and aid visualisation and resource allocation. Limitations: they do not identify weak links between phases and do not show degrees of completion.",
     "explanation_fr": "Le Gantt est à l'échelle, compare prévu et réel, aide à visualiser. Limites : ne montre ni maillons faibles ni degré d'achèvement.",
     "trap": "Cocher les limites (maillons faibles, degré d'achèvement) comme avantages.",
     "question_fr": "Lesquels des éléments suivants sont des avantages d'un diagramme de Gantt par rapport à l'analyse de réseau ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Les activités sont dessinées à l'échelle",
-      "Les durées réelles peuvent être montrées à côté du budget",
-      "La visualisation du planning et l'affectation des ressources sont plus faciles",
       "Il identifie clairement les maillons faibles entre phases",
+      "La visualisation du planning et l'affectation des ressources sont plus faciles",
+      "Les durées réelles peuvent être montrées à côté du budget",
+      "Les activités sont dessinées à l'échelle",
       "Il montre le degré d'achèvement de chaque phase"
     ]
   },
@@ -419,22 +419,22 @@
     "difficulty": 2,
     "question": "At the end of a major project stage, the steering committee reviews whether pre-defined performance standards have been met and decides whether the project may proceed or must be terminated.\nWhat is this review point called?",
     "options": [
-      "Control gate",
       "Dummy activity",
+      "Resource histogram",
       "Work package",
-      "Resource histogram"
+      "Control gate"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Control gates are significant milestones that can only be passed if progress meets pre-defined standards; if criteria are not met, the project should not continue without changes to the plan.",
     "explanation_fr": "Un control gate est un jalon important qui n'est franchi que si les critères sont remplis ; sinon le projet ne continue pas sans révision du plan.",
     "question_fr": "À la fin d'une étape majeure du projet, le comité de pilotage examine si des normes de performance prédéfinies sont atteintes et décide si le projet peut continuer ou doit être arrêté.\nComment appelle-t-on ce point de revue ?",
     "options_fr": [
-      "Point de passage de contrôle (control gate)",
       "Activité fictive",
+      "Histogramme de ressources",
       "Lot de travaux (work package)",
-      "Histogramme de ressources"
+      "Point de passage de contrôle (control gate)"
     ]
   },
   {
@@ -466,25 +466,25 @@
     "difficulty": 2,
     "question": "Which of the following are advantages of using project management software?\nSelect ALL that apply.",
     "options": [
-      "What-if analysis of different scenarios",
-      "Ability to handle complexity in large projects",
       "Automatic comparison of actual progress to plan",
       "Elimination of the need for a project manager",
+      "Ability to handle complexity in large projects",
+      "What-if analysis of different scenarios",
       "Guaranteed accuracy of the time estimates entered"
     ],
     "answer": [
       0,
-      1,
-      2
+      2,
+      3
     ],
     "explanation_en": "Software supports what-if analysis, complexity, planning, monitoring and reporting. It does not replace project leadership or correct poor estimates fed into it.",
     "explanation_fr": "Le logiciel permet les simulations, gère la complexité, compare réel et plan, mais ne remplace pas le chef de projet ni ne corrige de mauvaises estimations.",
     "question_fr": "Lesquels des éléments suivants sont des avantages de l'utilisation d'un logiciel de gestion de projet ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Analyse « et si » de différents scénarios",
-      "Capacité à gérer la complexité des grands projets",
       "Comparaison automatique de l'avancement réel au plan",
       "Suppression du besoin d'un chef de projet",
+      "Capacité à gérer la complexité des grands projets",
+      "Analyse « et si » de différents scénarios",
       "Exactitude garantie des estimations de temps saisies"
     ]
   },
@@ -499,9 +499,9 @@
     "question": "Which statement correctly distinguishes risk from uncertainty in project management?",
     "options": [
       "Risk can be quantified because the probabilities of outcomes are known; uncertainty cannot",
-      "Uncertainty can be quantified; risk cannot",
+      "Risk concerns time only; uncertainty concerns cost only",
       "Both are quantifiable but only risk can be insured",
-      "Risk concerns time only; uncertainty concerns cost only"
+      "Uncertainty can be quantified; risk cannot"
     ],
     "answer": [
       0
@@ -511,9 +511,9 @@
     "question_fr": "Quelle affirmation distingue correctement le risque de l'incertitude en gestion de projet ?",
     "options_fr": [
       "Le risque est quantifiable car les probabilités des résultats sont connues ; l'incertitude ne l'est pas",
-      "L'incertitude est quantifiable ; le risque ne l'est pas",
+      "Le risque ne concerne que le délai ; l'incertitude que le coût",
       "Les deux sont quantifiables mais seul le risque est assurable",
-      "Le risque ne concerne que le délai ; l'incertitude que le coût"
+      "L'incertitude est quantifiable ; le risque ne l'est pas"
     ]
   },
   {
@@ -526,23 +526,23 @@
     "difficulty": 2,
     "question": "A project risk has a high likelihood of occurring but only a low impact on the project if it does.\nUsing the TARA approach, how should it be managed?",
     "options": [
-      "Reduce",
-      "Accept",
       "Transfer",
-      "Avoid"
+      "Avoid",
+      "Accept",
+      "Reduce"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "TARA: Transfer low likelihood / high impact; Avoid high likelihood / high impact; Reduce high likelihood / low impact; Accept low likelihood / low impact.",
     "explanation_fr": "TARA : transférer (faible probabilité, fort impact), éviter (forte, fort), réduire (forte, faible), accepter (faible, faible).",
     "trap": "Accept : réservé aux risques à faible probabilité ET faible impact.",
     "question_fr": "Un risque de projet a une forte probabilité de survenir mais un faible impact s'il se réalise.\nSelon l'approche TARA, comment faut-il le gérer ?",
     "options_fr": [
-      "Réduire (reduce)",
-      "Accepter (accept)",
       "Transférer (transfer)",
-      "Éviter (avoid)"
+      "Éviter (avoid)",
+      "Accepter (accept)",
+      "Réduire (reduce)"
     ]
   },
   {
@@ -556,9 +556,9 @@
     "question": "A project risk has a low likelihood of occurring but would have a very high impact. The project manager buys insurance against it.\nWhich response is this?",
     "options": [
       "Transfer",
-      "Reduce",
       "Accept",
-      "Avoid"
+      "Avoid",
+      "Reduce"
     ],
     "answer": [
       0
@@ -568,9 +568,9 @@
     "question_fr": "Un risque de projet a une faible probabilité de survenir mais aurait un impact très élevé. Le chef de projet souscrit une assurance.\nQuelle réponse au risque est-ce ?",
     "options_fr": [
       "Transférer (transfer)",
-      "Réduire (reduce)",
       "Accepter (accept)",
-      "Éviter (avoid)"
+      "Éviter (avoid)",
+      "Réduire (reduce)"
     ]
   },
   {
@@ -621,22 +621,22 @@
     "difficulty": 2,
     "question": "A project manager adds artificial slack to the estimates of risky activities to protect the completion date.\nWhat is this technique called, and what is its main drawback?",
     "options": [
-      "Buffering: it builds up slack and may lead to complacency",
       "Scenario planning: it ignores alternative outcomes",
-      "PERT: it requires three estimates",
-      "Benchmarking: it uses external data"
+      "Benchmarking: it uses external data",
+      "Buffering: it builds up slack and may lead to complacency",
+      "PERT: it requires three estimates"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "Buffering pads original estimates. It is simplistic and not encouraged, as it builds slack into the programme and can cause complacency. Scenario planning tests alternative sets of circumstances instead.",
     "explanation_fr": "Le buffering ajoute du jeu aux estimations ; il est déconseillé car il accumule des marges et favorise la complaisance.",
     "question_fr": "Un chef de projet ajoute une marge artificielle aux estimations des activités risquées pour protéger la date d'achèvement.\nComment s'appelle cette technique et quel est son principal inconvénient ?",
     "options_fr": [
-      "Tampon (buffering) : il accumule des marges et peut entraîner de la complaisance",
       "Planification par scénarios : elle ignore les autres issues",
-      "PERT : il exige trois estimations",
-      "Étalonnage (benchmarking) : il utilise des données externes"
+      "Étalonnage (benchmarking) : il utilise des données externes",
+      "Tampon (buffering) : il accumule des marges et peut entraîner de la complaisance",
+      "PERT : il exige trois estimations"
     ]
   },
   {
@@ -649,23 +649,23 @@
     "difficulty": 2,
     "question": "Which of the following best describes PRINCE2?",
     "options": [
-      "A process-based, tailorable method with a clear structure of roles, plans, controls and documentation",
-      "A set of nine knowledge areas published by the US Project Management Institute",
       "A software package for drawing network diagrams",
-      "A methodology suitable only for very small projects"
+      "A set of nine knowledge areas published by the US Project Management Institute",
+      "A methodology suitable only for very small projects",
+      "A process-based, tailorable method with a clear structure of roles, plans, controls and documentation"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "PRINCE2 is a process-based, scalable approach with defined roles, plans, controls, products, quality, risk and change control. The nine knowledge areas describe PMBOK, which is not strictly a methodology.",
     "explanation_fr": "PRINCE2 est une approche par processus, modulable. Les neuf domaines de connaissances décrivent le PMBOK.",
     "trap": "Confondre PRINCE2 et PMBOK (neuf domaines de connaissances).",
     "question_fr": "Laquelle des propositions suivantes décrit le mieux PRINCE2 ?",
     "options_fr": [
-      "Une méthode fondée sur les processus, adaptable, avec une structure claire de rôles, plans, contrôles et documentation",
-      "Un ensemble de neuf domaines de connaissances publié par le Project Management Institute américain",
       "Un logiciel de tracé de diagrammes de réseau",
-      "Une méthodologie réservée aux très petits projets"
+      "Un ensemble de neuf domaines de connaissances publié par le Project Management Institute américain",
+      "Une méthodologie réservée aux très petits projets",
+      "Une méthode fondée sur les processus, adaptable, avec une structure claire de rôles, plans, contrôles et documentation"
     ]
   },
   {
@@ -678,28 +678,28 @@
     "difficulty": 2,
     "question": "Which of the following are recognised reasons why projects fail even where a methodology and software are used?\nSelect ALL that apply.",
     "options": [
-      "Poor leadership by the project manager",
       "Emphasis on maintaining the plan rather than managing the project",
-      "Adding people late to a project that is already behind",
+      "Having a detailed work breakdown structure",
       "Poor or subjective estimates",
-      "Having a detailed work breakdown structure"
+      "Poor leadership by the project manager",
+      "Adding people late to a project that is already behind"
     ],
     "answer": [
       0,
-      1,
       2,
-      3
+      3,
+      4
     ],
     "explanation_en": "Poor leadership, plan-maintenance focus, late staffing (which can make a project later), and poor estimates are listed reasons. A WBS is a planning tool, though work breakdown that does not match how people work can also cause failure.",
     "explanation_fr": "Mauvais leadership, focalisation sur le plan, renfort tardif et estimations médiocres figurent parmi les causes. Le WBS est un outil, pas une cause d'échec.",
     "trap": "Penser qu'ajouter du personnel tardivement accélère toujours le projet.",
     "question_fr": "Lesquelles des raisons suivantes expliquent l'échec de projets même quand une méthodologie et un logiciel sont utilisés ?\nSélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Mauvais leadership du chef de projet",
       "Priorité donnée à la tenue du plan plutôt qu'au pilotage du projet",
-      "Ajout tardif de personnes à un projet déjà en retard",
+      "Disposer d'un WBS détaillé",
       "Estimations médiocres ou subjectives",
-      "Disposer d'un WBS détaillé"
+      "Mauvais leadership du chef de projet",
+      "Ajout tardif de personnes à un projet déjà en retard"
     ]
   }
 ]

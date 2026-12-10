@@ -1,0 +1,984 @@
+{
+  "subject": "F2",
+  "chapter": 19,
+  "section": "E",
+  "title": "Analysis of financial statements",
+  "title_fr": "Analyse des états financiers",
+  "lessons": [
+    {
+      "id": "f2-ch19-l1",
+      "title": "Profitability: margins and ROCE",
+      "title_fr": "Rentabilité : marges et ROCE",
+      "objective_fr": "Calculer marges, rotation des actifs et ROCE.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A firm raises its operating margin but its ROCE falls. What could explain it?",
+          "question_fr": "Une entreprise augmente sa marge opérationnelle mais son ROCE baisse. Explication possible ?",
+          "options": [
+            "Asset turnover fell",
+            "Tax fell",
+            "Gearing rose only",
+            "Share price fell"
+          ],
+          "options_fr": [
+            "La rotation des actifs a baissé",
+            "L'impôt a baissé",
+            "Seul le gearing a monté",
+            "Le cours a baissé"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "ROCE = margin x asset turnover.",
+          "explanation_fr": "ROCE = marge x rotation."
+        },
+        {
+          "type": "concept",
+          "title": "The ratios",
+          "title_fr": "Les ratios",
+          "body_md": "- Gross margin = gross profit / revenue\n- Operating margin = operating profit / revenue\n- Asset turnover = revenue / capital employed\n- **ROCE = operating profit / capital employed = margin x turnover**\n\nCapital employed = equity + interest-bearing debt.",
+          "body_fr_md": "Marge brute = résultat brut / CA. Marge opérationnelle = résultat opérationnel / CA. Rotation = CA / capitaux engagés. ROCE = résultat opérationnel / capitaux engagés = marge x rotation. Capitaux engagés = capitaux propres + dettes financières.",
+          "key_terms": [
+            {
+              "en": "Return on capital employed",
+              "fr": "rentabilité des capitaux engagés"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Operating margin 8%, asset turnover 3.5. ROCE in %?",
+          "question_fr": "Marge opérationnelle 8 %, rotation 3,5. ROCE en % ?",
+          "answer": [
+            28.0
+          ],
+          "tolerance": 0,
+          "unit": "%",
+          "explanation_en": "8 x 3.5 = 28.",
+          "explanation_fr": "8 x 3,5 = 28."
+        },
+        {
+          "type": "worked",
+          "title": "Profitability: step by step",
+          "title_fr": "Rentabilité pas à pas",
+          "context_md": "Revenue $3,000k; cost of sales $1,950k; operating profit $360k; capital employed $1,200k.",
+          "context_fr_md": "CA 3 000 k$ ; coût des ventes 1 950 k$ ; résultat opérationnel 360 k$ ; capitaux engagés 1 200 k$.",
+          "rows": [
+            {
+              "label": "Gross profit",
+              "label_fr": "Résultat brut",
+              "formula": "3000-1950",
+              "value": 1050,
+              "unit": "$k",
+              "explain_fr": "CA - coût des ventes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Gross margin",
+              "label_fr": "Marge brute",
+              "formula": "(3000-1950) / 3000 x 100",
+              "value": 35.0,
+              "unit": "%",
+              "explain_fr": "Brut / CA.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Operating margin",
+              "label_fr": "Marge opérationnelle",
+              "formula": "360 / 3000 x 100",
+              "value": 12.0,
+              "unit": "%",
+              "explain_fr": "Opérationnel / CA.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Asset turnover",
+              "label_fr": "Rotation des actifs",
+              "formula": "3000 / 1200",
+              "value": 2.5,
+              "unit": "x",
+              "explain_fr": "CA / capitaux engagés.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "ROCE",
+              "label_fr": "ROCE",
+              "formula": "360 / 1200 x 100",
+              "value": 30.0,
+              "unit": "%",
+              "explain_fr": "Ou marge x rotation.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: profitability",
+          "title_fr": "À vous : rentabilité",
+          "context_md": "Revenue $4,000k; cost of sales $3,000k; operating profit $400k; capital employed $2,000k.",
+          "context_fr_md": "CA 4 000 ; coût des ventes 3 000 ; résultat opérationnel 400 ; capitaux engagés 2 000.",
+          "rows": [
+            {
+              "label": "Gross margin",
+              "label_fr": "Marge brute",
+              "formula": "(4000-3000) / 4000 x 100",
+              "value": 25.0,
+              "unit": "%",
+              "explain_fr": "Brut / CA.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Operating margin",
+              "label_fr": "Marge opérationnelle",
+              "formula": "400 / 4000 x 100",
+              "value": 10.0,
+              "unit": "%",
+              "explain_fr": "Op. / CA.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Asset turnover",
+              "label_fr": "Rotation",
+              "formula": "4000 / 2000",
+              "value": 2.0,
+              "unit": "x",
+              "explain_fr": "CA / CE.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "ROCE",
+              "label_fr": "ROCE",
+              "formula": "400 / 2000 x 100",
+              "value": 20.0,
+              "unit": "%",
+              "explain_fr": "Op. / CE.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Over two years, margin fell from 12% to 10% but ROCE rose from 18% to 21%.",
+          "scenario_fr_md": "En deux ans, la marge est passée de 12 % à 10 % mais le ROCE de 18 % à 21 %.",
+          "qtype": "mcq",
+          "question": "The most likely explanation is:",
+          "question_fr": "L'explication la plus probable :",
+          "options": [
+            "Tax fell",
+            "Margin cannot move ROCE",
+            "Asset turnover improved (from 1.5 to 2.1)",
+            "Capital employed doubled"
+          ],
+          "options_fr": [
+            "L'impôt a baissé",
+            "La marge n'influe pas",
+            "La rotation s'est améliorée (1,5 à 2,1)",
+            "Les capitaux ont doublé"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "18/12 = 1.5; 21/10 = 2.1.",
+          "explanation_fr": "18/12 = 1,5 ; 21/10 = 2,1."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Gross and operating margins divide by revenue.",
+            "ROCE = operating margin x asset turnover.",
+            "Capital employed = equity + interest-bearing debt.",
+            "Always explain WHY (price, volume, mix, cost control)."
+          ],
+          "bullets_fr": [
+            "Les marges divisent par le CA.",
+            "ROCE = marge x rotation.",
+            "Capitaux engagés = CP + dettes financières.",
+            "Toujours expliquer POURQUOI."
+          ],
+          "trap_fr": "Ne pas oublier de donner une raison, pas seulement le chiffre."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Revenue $2,000k, gross profit $500k. Gross margin %?",
+              "question_fr": "CA 2 000 k$, résultat brut 500 k$. Marge brute % ?",
+              "answer": [
+                25.0
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "25%.",
+              "explanation_fr": "25 %."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Revenue $2,400k and capital employed $1,000k. Asset turnover?",
+              "question_fr": "CA 2 400, capitaux engagés 1 000. Rotation ?",
+              "answer": [
+                2.4
+              ],
+              "tolerance": 0,
+              "unit": "x",
+              "explanation_en": "2.4.",
+              "explanation_fr": "2,4."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Operating profit $270k; equity $700k; debt $300k. ROCE %?",
+              "question_fr": "Résultat opérationnel 270 ; CP 700 ; dettes 300. ROCE % ?",
+              "answer": [
+                27.0
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "270 / 1,000 = 27%.",
+              "explanation_fr": "270 / 1 000 = 27 %."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch19-l2",
+      "title": "Liquidity and efficiency",
+      "title_fr": "Liquidité et efficacité",
+      "objective_fr": "Calculer ratios de liquidité, rotations et cycle d'exploitation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Receivable days use which denominator?",
+          "question_fr": "Les jours de créances utilisent quel dénominateur ?",
+          "options": [
+            "Profit",
+            "Revenue",
+            "Cost of sales",
+            "Purchases"
+          ],
+          "options_fr": [
+            "Résultat",
+            "Chiffre d'affaires",
+            "Coût des ventes",
+            "Achats"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Receivables are linked to sales.",
+          "explanation_fr": "Les créances sont liées aux ventes."
+        },
+        {
+          "type": "concept",
+          "title": "Liquidity and efficiency ratios",
+          "title_fr": "Liquidité et efficacité",
+          "body_md": "- Current ratio = CA / CL; **quick** = (CA - inventory) / CL\n- Inventory days = inventory / **cost of sales** x 365\n- Receivable days = receivables / **revenue** x 365\n- Payable days = payables / **cost of sales** x 365\n- **Working capital cycle** = inventory + receivable - payable days",
+          "body_fr_md": "Ratio courant = AC / PC ; rapide = (AC - stocks) / PC. Jours de stocks et de dettes sur coût des ventes ; jours de créances sur CA. Cycle = stocks + créances - dettes.",
+          "key_terms": [
+            {
+              "en": "Working capital cycle",
+              "fr": "cycle d'exploitation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which ratio removes inventory?",
+          "question_fr": "Quel ratio retire les stocks ?",
+          "options": [
+            "Quick ratio",
+            "Current ratio",
+            "Interest cover",
+            "Gearing"
+          ],
+          "options_fr": [
+            "Ratio rapide",
+            "Ratio courant",
+            "Couverture des intérêts",
+            "Gearing"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Quick = (CA - inventory) / CL.",
+          "explanation_fr": "Rapide = (AC - stocks) / PC."
+        },
+        {
+          "type": "worked",
+          "title": "Days and cycle: step by step",
+          "title_fr": "Jours et cycle pas à pas",
+          "context_md": "Revenue $3,650k; cost of sales $2,920k. Inventory $240k; receivables $400k; payables $320k; cash $60k; current liabilities $500k.",
+          "context_fr_md": "CA 3 650 ; coût des ventes 2 920. Stocks 240 ; créances 400 ; dettes 320 ; trésorerie 60 ; passif courant 500.",
+          "rows": [
+            {
+              "label": "Inventory days",
+              "label_fr": "Jours de stocks",
+              "formula": "240 / 2920 x 365",
+              "value": 30.0,
+              "unit": "days",
+              "explain_fr": "Sur coût des ventes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Receivable days",
+              "label_fr": "Jours de créances",
+              "formula": "400 / 3650 x 365",
+              "value": 40.0,
+              "unit": "days",
+              "explain_fr": "Sur CA.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Payable days",
+              "label_fr": "Jours de dettes",
+              "formula": "320 / 2920 x 365",
+              "value": 40.0,
+              "unit": "days",
+              "explain_fr": "Sur coût des ventes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Working capital cycle",
+              "label_fr": "Cycle",
+              "formula": "240 / 2920 x 365+400 / 3650 x 365-320 / 2920 x 365",
+              "value": 30.0,
+              "unit": "days",
+              "explain_fr": "30 + 40 - 40.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Quick ratio",
+              "label_fr": "Ratio rapide",
+              "formula": "(240+400+60-240) / 500",
+              "value": 0.92,
+              "unit": "x",
+              "explain_fr": "Sans les stocks.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: days and cycle",
+          "title_fr": "À vous : jours et cycle",
+          "context_md": "Revenue $5,110k; cost of sales $4,380k. Inventory $360k; receivables $700k; payables $480k.",
+          "context_fr_md": "CA 5 110 ; coût des ventes 4 380. Stocks 360 ; créances 700 ; dettes 480.",
+          "rows": [
+            {
+              "label": "Inventory days",
+              "label_fr": "Jours de stocks",
+              "formula": "360 / 4380 x 365",
+              "value": 30.0,
+              "unit": "days",
+              "explain_fr": "Coût des ventes.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Receivable days",
+              "label_fr": "Jours de créances",
+              "formula": "700 / 5110 x 365",
+              "value": 50.0,
+              "unit": "days",
+              "explain_fr": "CA.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Payable days",
+              "label_fr": "Jours de dettes",
+              "formula": "480 / 4380 x 365",
+              "value": 40.0,
+              "unit": "days",
+              "explain_fr": "Coût des ventes.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Working capital cycle",
+              "label_fr": "Cycle",
+              "formula": "360 / 4380 x 365+700 / 5110 x 365-480 / 4380 x 365",
+              "value": 40.0,
+              "unit": "days",
+              "explain_fr": "Somme algébrique.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Receivable days rose from 38 to 55 with no change in credit terms. The sales director says it is excellent news: 'sales are growing'.",
+          "scenario_fr_md": "Les jours de créances sont passés de 38 à 55 sans changement des conditions. Le directeur commercial se réjouit : « les ventes progressent ».",
+          "qtype": "mcq",
+          "question": "Best analysis:",
+          "question_fr": "Meilleure analyse :",
+          "options": [
+            "Possibly weak credit control or customers in difficulty: a cash risk",
+            "No concern",
+            "Inventory is falling",
+            "Collection has improved"
+          ],
+          "options_fr": [
+            "Possible contrôle du crédit faible ou clients en difficulté : risque de trésorerie",
+            "Aucun souci",
+            "Les stocks baissent",
+            "Le recouvrement s'est amélioré"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Longer collection ties up cash.",
+          "explanation_fr": "Un recouvrement plus long immobilise la trésorerie."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Receivable days: revenue; inventory and payable days: cost of sales.",
+            "Quick ratio excludes inventory.",
+            "Cycle = inventory + receivables - payables (days).",
+            "Explain trends."
+          ],
+          "bullets_fr": [
+            "Créances : CA ; stocks et dettes : coût des ventes.",
+            "Le rapide exclut les stocks.",
+            "Cycle = stocks + créances - dettes.",
+            "Expliquer les tendances."
+          ],
+          "trap_fr": "Ne pas mélanger CA et coût des ventes."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Receivables $320k; revenue $2,920k. Days?",
+              "question_fr": "Créances 320 ; CA 2 920. Jours ?",
+              "answer": [
+                40.0
+              ],
+              "tolerance": 0,
+              "unit": "days",
+              "explanation_en": "40.",
+              "explanation_fr": "40."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Current assets $540k incl. inventory $180k; CL $360k. Quick ratio?",
+              "question_fr": "AC 540 dont stocks 180 ; PC 360. Ratio rapide ?",
+              "answer": [
+                1.0
+              ],
+              "tolerance": 0.01,
+              "unit": "x",
+              "explanation_en": "1.0.",
+              "explanation_fr": "1,0."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A very high current ratio is always good.",
+              "question_fr": "Un ratio courant très élevé est toujours bon.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It can show idle assets.",
+              "explanation_fr": "Il peut révéler des actifs inactifs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch19-l3",
+      "title": "Capital structure and tax",
+      "title_fr": "Structure financière et impôt",
+      "objective_fr": "Calculer gearing, endettement, couverture des intérêts et taux d'impôt effectif.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which is the denominator of gearing (debt / ...)?",
+          "question_fr": "Quel est le dénominateur du gearing (dette / ...) ?",
+          "options": [
+            "Equity",
+            "Total assets",
+            "Revenue",
+            "Debt + equity"
+          ],
+          "options_fr": [
+            "Capitaux propres",
+            "Total actif",
+            "CA",
+            "Dette + capitaux propres"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Gearing = debt / (debt + equity).",
+          "explanation_fr": "Gearing = dette / (dette + CP)."
+        },
+        {
+          "type": "concept",
+          "title": "Gearing and cover",
+          "title_fr": "Gearing et couverture",
+          "body_md": "- **Gearing** = debt / (debt + equity)\n- **Debt/equity** = debt / equity\n- **Interest cover** = operating profit / finance costs\n- Average borrowing rate = finance costs / borrowings\n- **Effective tax rate** = tax / PBT excluding the associate's share",
+          "body_fr_md": "Gearing = dette / (dette + CP). Dette/CP = dette / CP. Couverture = résultat opérationnel / charges financières. Taux moyen = charges financières / dettes. Taux d'impôt effectif = impôt / RAI hors associée.",
+          "key_terms": [
+            {
+              "en": "Gearing",
+              "fr": "endettement"
+            },
+            {
+              "en": "Interest cover",
+              "fr": "couverture des intérêts"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Debt $450k; equity $900k. Debt to equity %?",
+          "question_fr": "Dette 450 ; CP 900. Dette/CP % ?",
+          "answer": [
+            50.0
+          ],
+          "tolerance": 0,
+          "unit": "%",
+          "explanation_en": "50%.",
+          "explanation_fr": "50 %."
+        },
+        {
+          "type": "worked",
+          "title": "Structure: step by step",
+          "title_fr": "Structure pas à pas",
+          "context_md": "Debt $400k; equity $1,600k; operating profit $300k; finance costs $40k; borrowings $500k.",
+          "context_fr_md": "Dette 400 ; CP 1 600 ; résultat opérationnel 300 ; charges financières 40 ; emprunts 500.",
+          "rows": [
+            {
+              "label": "Gearing",
+              "label_fr": "Gearing",
+              "formula": "400 / (400+1600) x 100",
+              "value": 20.0,
+              "unit": "%",
+              "explain_fr": "Dette / (dette + CP).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Debt/equity",
+              "label_fr": "Dette/CP",
+              "formula": "400 / 1600 x 100",
+              "value": 25.0,
+              "unit": "%",
+              "explain_fr": "Dette / CP.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Interest cover",
+              "label_fr": "Couverture",
+              "formula": "300 / 40",
+              "value": 7.5,
+              "unit": "x",
+              "explain_fr": "Opérationnel / charges financières.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Average rate",
+              "label_fr": "Taux moyen",
+              "formula": "40 / 500 x 100",
+              "value": 8.0,
+              "unit": "%",
+              "explain_fr": "Charges / emprunts.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: structure and tax",
+          "title_fr": "À vous : structure et impôt",
+          "context_md": "Debt $600k; equity $900k; operating profit $240k; finance costs $60k; PBT $280k including associate profit $30k; tax $50k.",
+          "context_fr_md": "Dette 600 ; CP 900 ; résultat opérationnel 240 ; charges financières 60 ; RAI 280 dont associée 30 ; impôt 50.",
+          "rows": [
+            {
+              "label": "Gearing",
+              "label_fr": "Gearing",
+              "formula": "600 / (600+900) x 100",
+              "value": 40.0,
+              "unit": "%",
+              "explain_fr": "Dette / (D + CP).",
+              "blank": true,
+              "tolerance": 0.1
+            },
+            {
+              "label": "Debt/equity",
+              "label_fr": "Dette/CP",
+              "formula": "600 / 900 x 100",
+              "value": 66.67,
+              "unit": "%",
+              "explain_fr": "Dette / CP.",
+              "blank": true,
+              "tolerance": 0.1
+            },
+            {
+              "label": "Interest cover",
+              "label_fr": "Couverture",
+              "formula": "240 / 60",
+              "value": 4.0,
+              "unit": "x",
+              "explain_fr": "Op. / charges.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Effective tax rate",
+              "label_fr": "Taux d'impôt effectif",
+              "formula": "50 / (280-30) x 100",
+              "value": 20.0,
+              "unit": "%",
+              "explain_fr": "Hors associée.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A rise in gearing from 25% to 45% is reported while interest cover falls from 8 to 3.",
+          "scenario_fr_md": "Le gearing passe de 25 % à 45 % et la couverture de 8 à 3.",
+          "qtype": "mcq",
+          "question": "Who is most concerned?",
+          "question_fr": "Qui est le plus concerné ?",
+          "options": [
+            "Nobody",
+            "Customers only",
+            "Employees only",
+            "Lenders and shareholders: higher financial risk"
+          ],
+          "options_fr": [
+            "Personne",
+            "Clients seulement",
+            "Salariés seulement",
+            "Prêteurs et actionnaires : risque financier accru"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Higher debt and lower cover raise risk.",
+          "explanation_fr": "Plus de dette et moins de couverture = plus de risque."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Gearing uses debt + equity as denominator; debt/equity uses equity.",
+            "Interest cover = operating profit / finance costs.",
+            "Tax rate excludes associate profit.",
+            "Link ratios to risk."
+          ],
+          "bullets_fr": [
+            "Gearing : dette + CP ; Dette/CP : CP.",
+            "Couverture = op. / charges financières.",
+            "Taux d'impôt hors associée.",
+            "Relier aux risques."
+          ],
+          "trap_fr": "Ne pas confondre les deux dénominateurs."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Debt $300k, equity $700k. Gearing %?",
+              "question_fr": "Dette 300, CP 700. Gearing % ?",
+              "answer": [
+                30.0
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "30%.",
+              "explanation_fr": "30 %."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Operating profit $270k; finance costs $30k. Interest cover?",
+              "question_fr": "Op. 270 ; charges 30. Couverture ?",
+              "answer": [
+                9.0
+              ],
+              "tolerance": 0,
+              "unit": "x",
+              "explanation_en": "9.",
+              "explanation_fr": "9."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Finance costs $36k; borrowings $450k. Rate %?",
+              "question_fr": "Charges 36 ; emprunts 450. Taux % ?",
+              "answer": [
+                8.0
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "8%.",
+              "explanation_fr": "8 %."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch19-l4",
+      "title": "Interpreting: overtrading and limits",
+      "title_fr": "Interpréter : suractivité et limites",
+      "objective_fr": "Interpréter un jeu de ratios et nommer les limites de l'analyse.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Fast sales growth, rising inventory and receivables, falling cash. This suggests:",
+          "question_fr": "Forte croissance, hausse des stocks et créances, trésorerie en baisse. Cela suggère :",
+          "options": [
+            "Overtrading",
+            "Efficiency",
+            "Window dressing",
+            "Undertrading"
+          ],
+          "options_fr": [
+            "Suractivité",
+            "Efficacité",
+            "Habillage",
+            "Sous-activité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Growth outpacing finance.",
+          "explanation_fr": "Croissance supérieure au financement."
+        },
+        {
+          "type": "concept",
+          "title": "Overtrading",
+          "title_fr": "Suractivité",
+          "body_md": "Growth without enough long-term finance. Symptoms: sales up, inventory, receivables and payables up, cash down or overdraft, current and quick ratios falling, gearing up, interest cover down.\n\nThe remedy is finance (equity, long-term debt) and tighter working capital.",
+          "body_fr_md": "Croissance sans financement durable. Symptômes : ventes en hausse, stocks, créances, dettes en hausse, trésorerie en baisse, ratios de liquidité en baisse, gearing en hausse. Remède : financement long et meilleur BFR.",
+          "key_terms": [
+            {
+              "en": "Overtrading",
+              "fr": "suractivité"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is a symptom of overtrading?",
+          "question_fr": "Quel symptôme indique une suractivité ?",
+          "options": [
+            "Falling inventory",
+            "Falling sales",
+            "Falling current ratio and rising overdraft",
+            "Rising cash"
+          ],
+          "options_fr": [
+            "Stocks en baisse",
+            "Ventes en baisse",
+            "Ratio courant en baisse et découvert en hausse",
+            "Trésorerie en hausse"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Liquidity strain with growth.",
+          "explanation_fr": "Tension de liquidité avec croissance."
+        },
+        {
+          "type": "case",
+          "scenario_md": "Revenue is steady, but gross margin fell from 38% to 33%.",
+          "scenario_fr_md": "Le CA est stable mais la marge brute est passée de 38 % à 33 %.",
+          "qtype": "mcq",
+          "question": "Which is the LEAST likely cause?",
+          "question_fr": "Quelle cause est la MOINS probable ?",
+          "options": [
+            "Change in product mix",
+            "Higher material costs",
+            "Price discounting",
+            "A fall in administrative expenses"
+          ],
+          "options_fr": [
+            "Changement de mix",
+            "Hausse du coût des matières",
+            "Remises",
+            "Baisse des frais administratifs"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Admin expenses are below gross profit.",
+          "explanation_fr": "Les frais administratifs sont sous le résultat brut."
+        },
+        {
+          "type": "concept",
+          "title": "Limitations",
+          "title_fr": "Limites",
+          "body_md": "Ratios use historic data; policies differ between firms; window dressing is possible; definitions vary; one ratio alone misleads; they ignore non-financial factors.\n\nCompare with prior years, competitors and industry, and give reasons.",
+          "body_fr_md": "Les ratios sont historiques ; politiques comptables différentes ; habillage ; définitions variables ; une seule donnée trompe ; facteurs non financiers ignorés. Comparer et expliquer."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which TWO are limitations of ratio analysis?",
+          "question_fr": "Lesquelles sont des limites ?",
+          "options": [
+            "Historic data and differing accounting policies",
+            "They ignore interest",
+            "Ratios are always audited",
+            "Too few ratios exist"
+          ],
+          "options_fr": [
+            "Données historiques et politiques différentes",
+            "Ignorent les intérêts",
+            "Toujours audités",
+            "Trop peu de ratios"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Classic limits.",
+          "explanation_fr": "Limites classiques."
+        },
+        {
+          "type": "case",
+          "scenario_md": "A company's profit before tax is $280k, including $30k of associate profit; tax is $50k.",
+          "scenario_fr_md": "PBT 280 k$ dont 30 k$ d'associée ; impôt 50 k$.",
+          "qtype": "numeric",
+          "question": "What is the effective tax rate %?",
+          "question_fr": "Quel est le taux d'impôt effectif % ?",
+          "answer": [
+            20.0
+          ],
+          "tolerance": 0,
+          "unit": "%",
+          "explanation_en": "50 / 250 = 20%.",
+          "explanation_fr": "50 / 250 = 20 %."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Overtrading: growth outpaces finance.",
+            "Limits: historic, policies, window dressing, definitions.",
+            "Compare with prior years and peers.",
+            "Always give a reason."
+          ],
+          "bullets_fr": [
+            "Suractivité : croissance > financement.",
+            "Limites : historique, politiques, habillage, définitions.",
+            "Comparer années et pairs.",
+            "Toujours une raison."
+          ],
+          "trap_fr": "Un chiffre sans explication ne rapporte pas de points."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "To interpret a ratio, compare it with:",
+              "question_fr": "Pour interpréter un ratio, comparez avec :",
+              "options": [
+                "Prior years, competitors and industry",
+                "Nothing",
+                "The tax rate",
+                "Revenue only"
+              ],
+              "options_fr": [
+                "Années précédentes, concurrents, secteur",
+                "Rien",
+                "Le taux d'impôt",
+                "Le CA seul"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Benchmarks.",
+              "explanation_fr": "Références."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A higher current ratio is always better.",
+              "question_fr": "Un ratio courant plus élevé est toujours meilleur.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "May signal idle assets.",
+              "explanation_fr": "Actifs inactifs possibles."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Combination that best indicates overtrading:",
+              "question_fr": "Combinaison indiquant la suractivité :",
+              "options": [
+                "Sales up, cash down, inventory and receivables up",
+                "Cost cuts",
+                "Stable sales and cash",
+                "Sales down, cash up"
+              ],
+              "options_fr": [
+                "Ventes ↑, trésorerie ↓, stocks et créances ↑",
+                "Réduction des coûts",
+                "Stable",
+                "Ventes ↓, trésorerie ↑"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Growth strains cash.",
+              "explanation_fr": "La croissance tend la trésorerie."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

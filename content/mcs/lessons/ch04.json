@@ -1,0 +1,607 @@
+{
+  "subject": "MCS",
+  "chapter": 4,
+  "section": "B",
+  "title": "Time management in the exam",
+  "title_fr": "Gestion du temps à l'examen",
+  "lessons": [
+    {
+      "id": "mcs-ch04-l1",
+      "title": "Plan the time of a task",
+      "title_fr": "Planifier le temps d'une tâche",
+      "objective_fr": "Découper une tâche en lecture, plan, rédaction et relecture.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A task lasts 45 minutes. Roughly how long should reading and planning take together?",
+          "question_fr": "Une tâche dure 45 minutes. Combien de temps pour lecture et plan ensemble ?",
+          "options": [
+            "0 minutes: start typing at once",
+            "About 25 minutes",
+            "About 6-9 minutes",
+            "About 40 minutes"
+          ],
+          "options_fr": [
+            "0 minute : taper tout de suite",
+            "Environ 25 minutes",
+            "Environ 6-9 minutes",
+            "Environ 40 minutes"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Planning takes roughly 10-15% of task time (read 3-5 + plan 3-5).",
+          "explanation_fr": "La planification prend environ 10-15 % du temps (lire 3-5 + plan 3-5)."
+        },
+        {
+          "type": "concept",
+          "title": "Read, plan, write, reread",
+          "title_fr": "Lire, planifier, rédiger, relire",
+          "body_md": "Time per task is fixed and enforced by the screen.\n\n1. **Read** the task and format (3-5 min).\n2. **Plan** on the scratch pad: 3-5 lines (3-5 min).\n3. **Write** the answer, recommendation first.\n4. **Reread** in the last 2 minutes.\n\nThe plan is a list of points, not an essay. A 20-minute plan is a trap.",
+          "body_fr_md": "Le temps par tâche est fixé et imposé par l'écran. 1) **Lire** la consigne et le format (3-5 min). 2) **Planifier** au brouillon en 3-5 lignes (3-5 min). 3) **Rédiger** en commençant par la recommandation. 4) **Relire** dans les 2 dernières minutes. Le plan est une liste de points, pas une rédaction ; un plan de 20 minutes est un piège.",
+          "key_terms": [
+            {
+              "en": "scratch pad",
+              "fr": "brouillon"
+            },
+            {
+              "en": "time-boxing",
+              "fr": "limiter le temps"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "What belongs on the scratch pad?",
+          "question_fr": "Que met-on au brouillon ?",
+          "options": [
+            "Nothing",
+            "A short plan and rough calculations",
+            "A copy of the pre-seen",
+            "The final answer"
+          ],
+          "options_fr": [
+            "Rien",
+            "Un court plan et des calculs de brouillon",
+            "Une copie du pre-seen",
+            "La réponse finale"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The final answer must be in the answer box.",
+          "explanation_fr": "La réponse finale doit être dans la zone de réponse."
+        },
+        {
+          "type": "concept",
+          "title": "One developed point per 2-3 minutes",
+          "title_fr": "Un point développé toutes les 2-3 minutes",
+          "body_md": "Marks come from points, not length. In a 30-minute writing window, aim for about **10-15 developed points**, not 40 fragments or two long paragraphs.\n\nBefore writing, split the time per sub-requirement in proportion to its marks. Check the clock at each sub-requirement boundary.",
+          "body_fr_md": "Les points viennent des arguments, pas de la longueur. Sur 30 minutes d'écriture : environ **10 à 15 points développés**, pas 40 fragments ni deux longs paragraphes. Avant d'écrire, répartissez le temps par sous-consigne selon ses points. Regardez l'horloge à chaque changement de sous-consigne."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Writing time is 30 minutes. You aim for one developed point every 2.5 minutes. How many points?",
+          "question_fr": "Temps d'écriture : 30 minutes. Un point développé toutes les 2,5 minutes. Combien de points ?",
+          "answer": [
+            12
+          ],
+          "tolerance": 0,
+          "unit": "points",
+          "explanation_en": "30 / 2.5 = 12.",
+          "explanation_fr": "30 / 2,5 = 12."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. You have 45 minutes for a task on Priya Nair's request to cut Motors costs by 8%. Candidate A spends 22 minutes planning a perfect structure and has 15 minutes to write. Candidate B spends 8 minutes on read and plan, writes for 33 minutes, rereads for 4.\n\nWhich approach earns more marks?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Vous avez 45 minutes pour une tâche sur la demande de Priya Nair de réduire de 8 % les coûts de Motors. Le candidat A passe 22 minutes à planifier et n'a que 15 minutes pour écrire. Le candidat B passe 8 minutes à lire et planifier, écrit 33 minutes, relit 4.\n\nQuelle approche rapporte le plus ?",
+          "qtype": "mcq",
+          "question": "Which candidate scores more?",
+          "question_fr": "Quel candidat obtient le plus de points ?",
+          "options": [
+            "Neither: time is irrelevant",
+            "B: a short plan leaves time to write developed points",
+            "Both equal",
+            "A: a perfect plan guarantees marks"
+          ],
+          "options_fr": [
+            "Aucun : le temps est sans importance",
+            "B : un plan court laisse le temps d'écrire des points développés",
+            "Les deux se valent",
+            "A : un plan parfait garantit des points"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Marks are earned on the page, not in the plan.",
+          "explanation_fr": "Les points se gagnent sur la page, pas dans le plan."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Read 3-5, plan 3-5, write, reread 2.",
+            "Plan = few lines on the scratch pad.",
+            "About one developed point per 2-3 minutes.",
+            "Split writing time by sub-requirement marks."
+          ],
+          "bullets_fr": [
+            "Lire 3-5, planifier 3-5, rédiger, relire 2.",
+            "Plan = quelques lignes au brouillon.",
+            "Environ un point développé toutes les 2-3 minutes.",
+            "Répartissez le temps selon les points de chaque sous-consigne."
+          ],
+          "trap_fr": "Piège : 20 minutes de beau plan et rien d'écrit pour la dernière consigne."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "The time per task is:",
+              "question_fr": "Le temps par tâche est :",
+              "options": [
+                "Decided by the marker",
+                "Unlimited in the first task",
+                "Fixed and enforced",
+                "Flexible across tasks"
+              ],
+              "options_fr": [
+                "Décidé par le correcteur",
+                "Illimité à la première tâche",
+                "Fixé et imposé",
+                "Flexible d'une tâche à l'autre"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "No carry-over between tasks.",
+              "explanation_fr": "Pas de report entre tâches."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: the scratch pad is the right place for the final answer.",
+              "question_fr": "Vrai ou faux : le brouillon est l'endroit pour la réponse finale.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Only the answer box is marked.",
+              "explanation_fr": "Seule la zone de réponse est corrigée."
+            },
+            {
+              "qtype": "numeric",
+              "question": "A 45-minute task: read 4, plan 4, reread 3. How many minutes remain to write?",
+              "question_fr": "Tâche de 45 minutes : lire 4, planifier 4, relire 3. Combien reste-t-il pour écrire ?",
+              "answer": [
+                34
+              ],
+              "tolerance": 0,
+              "unit": "min",
+              "explanation_en": "45 - 4 - 4 - 3 = 34.",
+              "explanation_fr": "45 - 4 - 4 - 3 = 34."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch04-l2",
+      "title": "From marks to minutes",
+      "title_fr": "Des points aux minutes",
+      "objective_fr": "Répartir le temps d'écriture proportionnellement aux points de chaque sous-consigne.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A task has two sub-requirements: one worth 30 marks and one worth 10. How should writing time be split?",
+          "question_fr": "Une tâche a deux sous-consignes : 30 points et 10 points. Comment répartir le temps d'écriture ?",
+          "options": [
+            "Everything on the 10-mark one",
+            "1 : 3",
+            "About 3 : 1",
+            "1 : 1"
+          ],
+          "options_fr": [
+            "Tout sur celle de 10 points",
+            "1 : 3",
+            "Environ 3 : 1",
+            "1 : 1"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Time follows marks.",
+          "explanation_fr": "Le temps suit les points."
+        },
+        {
+          "type": "concept",
+          "title": "Minutes per mark",
+          "title_fr": "Minutes par point",
+          "body_md": "**Minutes per mark = task minutes / task marks.**\n\nOnce you have deducted reading, planning and rereading, divide the remaining writing time across the sub-requirements by marks.\n\nUse the result as a budget on the scratch pad (e.g. 'Req 1: stop at 20 min'). It is easy to over-write the section you enjoy.",
+          "body_fr_md": "**Minutes par point = minutes de la tâche / points de la tâche.** Après avoir retiré lecture, plan et relecture, répartissez le temps d'écriture entre les sous-consignes selon leurs points. Notez le budget au brouillon (« Consigne 1 : stop à 20 min »). On est tenté de trop écrire sur la partie qu'on aime."
+        },
+        {
+          "type": "worked",
+          "title": "A 60-minute task at Kestrel",
+          "title_fr": "Une tâche de 60 minutes chez Kestrel",
+          "context_md": "A 60-minute task for Kestrel has four sub-requirements worth 20, 15, 10 and 5 marks (50 marks in total). You read for 4 minutes, plan for 4 and keep 2 to reread.",
+          "context_fr_md": "Une tâche de 60 minutes chez Kestrel a quatre sous-consignes de 20, 15, 10 et 5 points (50 au total). Vous lisez 4 minutes, planifiez 4 et gardez 2 pour relire.",
+          "rows": [
+            {
+              "label": "Writing time",
+              "label_fr": "Temps d'écriture",
+              "formula": "60 - 4 - 4 - 2",
+              "value": 50,
+              "unit": "min",
+              "explain_fr": "Le temps restant.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Minutes per mark",
+              "label_fr": "Minutes par point",
+              "formula": "50 / 50",
+              "value": 1,
+              "unit": "min",
+              "explain_fr": "Un point par minute.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Requirement 1 (20 marks)",
+              "label_fr": "Consigne 1 (20 points)",
+              "formula": "20 x 1",
+              "value": 20,
+              "unit": "min",
+              "explain_fr": "Part la plus grosse.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Requirement 2 (15 marks)",
+              "label_fr": "Consigne 2 (15 points)",
+              "formula": "15 x 1",
+              "value": 15,
+              "unit": "min",
+              "explain_fr": "Proportionnel aux points.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Requirement 3 + 4 (15 marks)",
+              "label_fr": "Consignes 3 + 4 (15 points)",
+              "formula": "(10 + 5) x 1",
+              "value": 15,
+              "unit": "min",
+              "explain_fr": "10 et 5 minutes.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Same method: a task has 40 marks and 48 minutes of writing time. Minutes per mark?",
+          "question_fr": "Même méthode : une tâche de 40 points et 48 minutes d'écriture. Minutes par point ?",
+          "answer": [
+            1.2
+          ],
+          "tolerance": 0,
+          "unit": "min",
+          "explanation_en": "48 / 40 = 1.2.",
+          "explanation_fr": "48 / 40 = 1,2."
+        },
+        {
+          "type": "concept",
+          "title": "Marks are not equal in effort",
+          "title_fr": "Les points n'ont pas le même coût",
+          "body_md": "Some marks are cheap: stating the decision rule, naming a risk. Others cost more: a worked calculation.\n\nStart each sub-requirement with the **cheapest marks** (recommendation, headline figure) so a rough finish still scores. If time is almost gone, write one-line points rather than leaving a gap.",
+          "body_fr_md": "Certains points sont bon marché : énoncer la règle de décision, nommer un risque. D'autres coûtent plus : un calcul détaillé. Commencez chaque sous-consigne par les **points les moins chers** (recommandation, chiffre-clé) pour qu'une fin bâclée rapporte quand même. S'il ne reste presque plus de temps, écrivez des points d'une ligne plutôt que de laisser un trou."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. The clock shows 6 minutes left in a task. Requirement 3 (worth 10 marks) is untouched: 'Recommend next steps for the Dunmore cost review.'\n\nWhich finish is best?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Il reste 6 minutes. La consigne 3 (10 points) n'est pas traitée : « Recommandez les prochaines étapes de la revue des coûts de Dunmore. »\n\nQuelle fin est la meilleure ?",
+          "qtype": "mcq",
+          "question": "Best finish?",
+          "question_fr": "Meilleure fin ?",
+          "options": [
+            "\"Next steps are important in any project.\"",
+            "\"Next steps: (1) Priya to list the 10 biggest cost lines by Friday; (2) test supplier quotes for casings; (3) report savings options to the board next month.\"",
+            "Leave it blank and polish requirement 1",
+            "Write 6 minutes of theory about cost reduction"
+          ],
+          "options_fr": [
+            "« Les prochaines étapes sont importantes dans tout projet. »",
+            "« Prochaines étapes : (1) Priya liste les 10 plus gros postes d'ici vendredi ; (2) tester des devis fournisseurs pour les boîtiers ; (3) présenter les pistes d'économie au conseil le mois prochain. »",
+            "La laisser vide et peaufiner la consigne 1",
+            "Écrire 6 minutes de théorie sur la réduction des coûts"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Short, concrete and case-specific points collect marks quickly.",
+          "explanation_fr": "Des points courts, concrets et propres au cas rapportent vite."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Minutes per mark = task minutes / marks.",
+            "Budget writing time by sub-requirement marks.",
+            "Start each part with the cheap marks.",
+            "Never leave a sub-requirement blank."
+          ],
+          "bullets_fr": [
+            "Minutes par point = minutes / points.",
+            "Budgétez le temps d'écriture selon les points.",
+            "Commencez chaque partie par les points faciles.",
+            "Ne laissez jamais une sous-consigne vide."
+          ],
+          "trap_fr": "Piège : dépasser sur la partie qu'on aime, puis être coupé par l'écran."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Writing time 36 minutes for 30 marks. Minutes per mark?",
+              "question_fr": "36 minutes d'écriture pour 30 points. Minutes par point ?",
+              "answer": [
+                1.2
+              ],
+              "tolerance": 0,
+              "unit": "min",
+              "explanation_en": "36 / 30 = 1.2.",
+              "explanation_fr": "36 / 30 = 1,2."
+            },
+            {
+              "qtype": "numeric",
+              "question": "At 1.2 minutes per mark, how long for a 15-mark requirement?",
+              "question_fr": "À 1,2 minute par point, combien pour une consigne de 15 points ?",
+              "answer": [
+                18
+              ],
+              "tolerance": 0,
+              "unit": "min",
+              "explanation_en": "15 x 1.2 = 18.",
+              "explanation_fr": "15 x 1,2 = 18."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: if time is short, a one-line point beats a blank.",
+              "question_fr": "Vrai ou faux : s'il reste peu de temps, un point d'une ligne vaut mieux qu'un blanc.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Any credited point beats none.",
+              "explanation_fr": "Un point crédité vaut mieux que rien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch04-l3",
+      "title": "Stuck, behind, or typing",
+      "title_fr": "Bloqué, en retard, au clavier",
+      "objective_fr": "Gérer les situations de blocage sans possibilité de retour.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "You cannot think of anything for sub-requirement 2. What is the best response?",
+          "question_fr": "Vous n'avez aucune idée pour la sous-consigne 2. Meilleure réaction ?",
+          "options": [
+            "Restart requirement 1",
+            "Stare at the screen until inspiration comes",
+            "Write nothing",
+            "Write what you know, then move on"
+          ],
+          "options_fr": [
+            "Recommencer la consigne 1",
+            "Fixer l'écran en attendant l'inspiration",
+            "Ne rien écrire",
+            "Écrire ce que vous savez, puis avancer"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Rough points score; waiting does not.",
+          "explanation_fr": "Des points approximatifs rapportent, l'attente non."
+        },
+        {
+          "type": "concept",
+          "title": "Attempt everything",
+          "title_fr": "Tout tenter",
+          "body_md": "A rough answer to every sub-requirement earns more than a perfect answer to one. If stuck:\n\n- Rephrase the requirement in your own words.\n- Ask which core activity and toolbox fit.\n- Write what you know using one case fact.\n- Move on; you cannot return.\n\nPartial credit comes from the first points, not the last.",
+          "body_fr_md": "Une réponse approximative à chaque sous-consigne vaut plus qu'une réponse parfaite à une seule. Si vous bloquez : reformulez la consigne, demandez-vous quelle activité clé et quelle boîte à outils conviennent, écrivez ce que vous savez avec un fait du cas, puis avancez : pas de retour possible. Les premiers points rapportent plus que les derniers."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "With 3 minutes left, you are halfway through requirement 2 of 3. What do you do?",
+          "question_fr": "Il reste 3 minutes et vous êtes à mi-chemin de la consigne 2 sur 3. Que faites-vous ?",
+          "options": [
+            "Wrap up 2 in a line and give requirement 3 a brief answer",
+            "Finish 2 perfectly",
+            "Close the task early",
+            "Reread the pre-seen"
+          ],
+          "options_fr": [
+            "Conclure la 2 en une ligne et donner une brève réponse à la 3",
+            "Terminer la 2 parfaitement",
+            "Fermer la tâche tôt",
+            "Relire le pre-seen"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Spread the last minutes across what is still unanswered.",
+          "explanation_fr": "Répartissez les dernières minutes sur ce qui reste à traiter."
+        },
+        {
+          "type": "concept",
+          "title": "Type it, don't handwrite it",
+          "title_fr": "Taper, pas écrire à la main",
+          "body_md": "The exam is typed. Practise writing full answers on a keyboard under a timer.\n\n- Aim for fluent typing: you lose marks if your hands cannot keep up with your ideas.\n- Use short paragraphs, bold key words only if allowed, and clear headings for reports.\n- Re-read the requested **format** before you start: email, memo or report.",
+          "body_fr_md": "L'examen se passe au clavier. Entraînez-vous à rédiger des réponses complètes chronométrées. Une frappe fluide évite de perdre des points quand les mains ne suivent pas les idées. Paragraphes courts, titres clairs pour un rapport. Relisez le **format** demandé avant de commencer : email, note ou rapport."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task: 'Write an email to Anna Lindqvist recommending whether Kestrel should delay the battery plant.' A candidate sends a headed report with sections 1 to 5.\n\nWhat is the main problem?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâche : « Écrivez un email à Anna Lindqvist recommandant de retarder ou non l'usine de batteries. » Un candidat envoie un rapport à titres numérotés 1 à 5.\n\nQuel est le problème principal ?",
+          "qtype": "mcq",
+          "question": "What is the problem?",
+          "question_fr": "Quel est le problème ?",
+          "options": [
+            "Headings are forbidden",
+            "There is no problem",
+            "Reports are always wrong",
+            "The format asked for was an email"
+          ],
+          "options_fr": [
+            "Les titres sont interdits",
+            "Il n'y a pas de problème",
+            "Un rapport est toujours faux",
+            "Le format demandé était un email"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Format fit is part of the people competency.",
+          "explanation_fr": "L'adéquation au format fait partie de la compétence humaine."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. You are halfway through an answer when a new thought contradicts your earlier point.\n\nWhat is the best handling?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Vous êtes à mi-réponse quand une idée nouvelle contredit un point précédent.\n\nQuelle conduite est la meilleure ?",
+          "qtype": "mcq",
+          "question": "Best handling?",
+          "question_fr": "Meilleure conduite ?",
+          "options": [
+            "Stop writing",
+            "Delete everything and restart",
+            "Ignore the contradiction",
+            "Add a sentence correcting it and carry on"
+          ],
+          "options_fr": [
+            "Arrêter d'écrire",
+            "Tout effacer et recommencer",
+            "Ignorer la contradiction",
+            "Ajouter une phrase de correction et continuer"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A quick correction costs seconds; a restart can cost the task.",
+          "explanation_fr": "Une correction rapide coûte des secondes ; un redémarrage peut coûter la tâche."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Always attempt every sub-requirement.",
+            "If stuck, write what you know and move on.",
+            "Practise typed, timed answers.",
+            "Check the requested format first."
+          ],
+          "bullets_fr": [
+            "Tentez chaque sous-consigne.",
+            "Si vous bloquez, écrivez ce que vous savez et avancez.",
+            "Entraînez-vous au clavier, chronométré.",
+            "Vérifiez d'abord le format demandé."
+          ],
+          "trap_fr": "Piège : ne plus avoir de temps pour lire la consigne de format."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "True or false: you can return to a locked task if time remains in the exam.",
+              "question_fr": "Vrai ou faux : on peut revenir à une tâche verrouillée s'il reste du temps.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Locked tasks stay locked.",
+              "explanation_fr": "Une tâche verrouillée le reste."
+            },
+            {
+              "qtype": "mcq",
+              "question": "The best practice for typing speed is:",
+              "question_fr": "La meilleure préparation à la frappe est :",
+              "options": [
+                "Timed typed practice answers",
+                "Handwritten essays",
+                "Reading only",
+                "No practice"
+              ],
+              "options_fr": [
+                "Des réponses tapées et chronométrées",
+                "Des rédactions manuscrites",
+                "Lire seulement",
+                "Aucun entraînement"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Train in exam conditions.",
+              "explanation_fr": "Entraînez-vous en conditions réelles."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Stuck on a sub-requirement with 10 minutes left overall. Best?",
+              "question_fr": "Bloqué sur une sous-consigne avec 10 minutes restantes. Meilleur choix ?",
+              "options": [
+                "Skip all remaining tasks",
+                "Write a rough answer and move on",
+                "Delete your work",
+                "Wait"
+              ],
+              "options_fr": [
+                "Sauter tout le reste",
+                "Écrire une réponse approximative et avancer",
+                "Effacer votre travail",
+                "Attendre"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Rough points beat nothing.",
+              "explanation_fr": "Des points approximatifs valent mieux que rien."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1101 @@
+{
+  "subject": "F2",
+  "chapter": 11,
+  "section": "C",
+  "title": "Group accounts: subsidiaries (CSOFP)",
+  "title_fr": "Comptes de groupe : filiales (bilan consolidé)",
+  "lessons": [
+    {
+      "id": "f2-ch11-l1",
+      "title": "Control and goodwill",
+      "title_fr": "Contrôle et goodwill",
+      "objective_fr": "Calculer le goodwill avec NCI à la juste valeur ou à la quote-part d'actif net.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A parent pays more for a subsidiary than the value of the net assets it gets. Where does the excess appear in the consolidated statement of financial position?",
+          "question_fr": "Une mère paie une filiale plus cher que la valeur de l'actif net obtenu. Où apparaît l'excédent dans le bilan consolidé ?",
+          "options": [
+            "Retained earnings",
+            "Goodwill (non-current asset)",
+            "Other reserves",
+            "Expense"
+          ],
+          "options_fr": [
+            "Réserves",
+            "Goodwill (actif non courant)",
+            "Autres réserves",
+            "Charge"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The excess is goodwill, an intangible asset tested for impairment.",
+          "explanation_fr": "L'excédent est le goodwill, testé pour dépréciation."
+        },
+        {
+          "type": "concept",
+          "title": "Control (IFRS 10)",
+          "title_fr": "Le contrôle (IFRS 10)",
+          "body_md": "An investor **controls** an investee when it has:\n1. **power** over the investee,\n2. exposure to **variable returns**,\n3. the **ability to use its power** to affect those returns.\n\nUsually more than 50% of votes, but not always. All subsidiaries are consolidated, whatever their business.",
+          "body_fr_md": "Contrôle = pouvoir + exposition à des rendements variables + capacité d'utiliser ce pouvoir. Souvent > 50 % des droits de vote, mais pas toujours. Toutes les filiales sont consolidées, quelle que soit leur activité.",
+          "key_terms": [
+            {
+              "en": "Control",
+              "fr": "contrôle"
+            },
+            {
+              "en": "Subsidiary",
+              "fr": "filiale"
+            }
+          ],
+          "analogy_fr": "Contrôler, c'est tenir le volant, pas seulement posséder une part de la voiture."
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which are elements of control under IFRS 10? Select ALL that apply.",
+          "question_fr": "Quels sont les éléments du contrôle (IFRS 10) ? Cochez TOUT ce qui s'applique.",
+          "options": [
+            "Owning exactly 51% of the shares",
+            "Power over the investee",
+            "Ability to use power to affect returns",
+            "Exposure to variable returns"
+          ],
+          "options_fr": [
+            "Détenir exactement 51 % des actions",
+            "Pouvoir sur l'entité",
+            "Capacité d'utiliser le pouvoir",
+            "Exposition à des rendements variables"
+          ],
+          "answer": [
+            1,
+            2,
+            3
+          ],
+          "explanation_en": "Ownership percentage is not an element by itself.",
+          "explanation_fr": "Le pourcentage de détention n'est pas un élément en soi."
+        },
+        {
+          "type": "concept",
+          "title": "The goodwill formula",
+          "title_fr": "La formule du goodwill",
+          "body_md": "**Goodwill = consideration + NCI - fair value of net assets at acquisition.**\n\n**NCI at acquisition** can be measured at:\n- **fair value** (full goodwill), or\n- **proportionate share** of net assets (partial goodwill).\n\nNet assets at FV = share capital + reserves + fair value adjustments.",
+          "body_fr_md": "Goodwill = contrepartie + NCI - juste valeur de l'actif net à l'acquisition. NCI : juste valeur (goodwill complet) ou quote-part d'actif net (goodwill partiel). Actif net à la JV = capital + réserves + ajustements de JV.",
+          "key_terms": [
+            {
+              "en": "Non-controlling interest (NCI)",
+              "fr": "participation ne donnant pas le contrôle"
+            },
+            {
+              "en": "Full goodwill",
+              "fr": "goodwill complet"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Consideration $400,000; NCI at fair value $90,000; net assets at fair value $430,000. Goodwill?",
+          "question_fr": "Contrepartie 400 000 $ ; NCI à la JV 90 000 $ ; actif net à la JV 430 000 $. Goodwill ?",
+          "answer": [
+            60000
+          ],
+          "tolerance": 0,
+          "explanation_en": "400,000 + 90,000 - 430,000 = $60,000.",
+          "explanation_fr": "400 000 + 90 000 - 430 000 = 60 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Goodwill: two NCI methods",
+          "title_fr": "Goodwill : deux méthodes de NCI",
+          "context_md": "Pax Co buys 75% of Sol Co for $600,000. Sol's net assets: share capital $100,000, retained earnings $440,000, land fair value uplift $100,000. NCI fair value at acquisition is $190,000.",
+          "context_fr_md": "Pax Co achète 75 % de Sol Co pour 600 000 $. Actif net de Sol : capital 100 000 $, réserves 440 000 $, plus-value latente sur terrain 100 000 $. NCI à la JV : 190 000 $.",
+          "rows": [
+            {
+              "label": "Net assets at fair value",
+              "label_fr": "Actif net à la JV",
+              "formula": "100,000+440,000+100,000",
+              "value": 640000,
+              "unit": "$",
+              "explain_fr": "Capital + réserves + ajustement de JV.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI (proportionate)",
+              "label_fr": "NCI (quote-part)",
+              "formula": "0.25 x (100,000+440,000+100,000)",
+              "value": 160000,
+              "unit": "$",
+              "explain_fr": "25 % x actif net.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Goodwill (proportionate NCI)",
+              "label_fr": "Goodwill (NCI quote-part)",
+              "formula": "600,000+0.25 x 640,000-640,000",
+              "value": 120000,
+              "unit": "$",
+              "explain_fr": "Contrepartie + NCI - actif net.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Goodwill (fair value NCI)",
+              "label_fr": "Goodwill (NCI JV)",
+              "formula": "600,000+190,000-640,000",
+              "value": 150000,
+              "unit": "$",
+              "explain_fr": "Avec NCI = 190 000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: 60% acquisition",
+          "title_fr": "À vous : acquisition de 60 %",
+          "context_md": "Rex Co buys 60% of Tor Co for $480,000. Tor's net assets at fair value are $700,000. NCI fair value is $330,000.",
+          "context_fr_md": "Rex Co achète 60 % de Tor Co pour 480 000 $. Actif net de Tor à la JV : 700 000 $. NCI à la JV : 330 000 $.",
+          "rows": [
+            {
+              "label": "NCI (proportionate)",
+              "label_fr": "NCI (quote-part)",
+              "formula": "0.4 x 700,000",
+              "value": 280000,
+              "unit": "$",
+              "explain_fr": "40 % x actif net.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Goodwill (proportionate NCI)",
+              "label_fr": "Goodwill (quote-part)",
+              "formula": "480,000+0.4 x 700,000-700,000",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "Contrepartie + NCI - actif net.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Goodwill (fair value NCI)",
+              "label_fr": "Goodwill (JV)",
+              "formula": "480,000+330,000-700,000",
+              "value": 110000,
+              "unit": "$",
+              "explain_fr": "NCI = 330 000.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "The consolidation entry",
+          "title_fr": "L'écriture de consolidation",
+          "body_md": "At acquisition, in the consolidation workings:\n**Dr Net assets of subsidiary (100%) / Dr Goodwill / Cr Investment in subsidiary / Cr NCI.**\n\nA **bargain purchase** (negative goodwill): reassess, then recognise the gain in profit or loss.",
+          "body_fr_md": "À l'acquisition : Dr Actif net de la filiale (100 %) / Dr Goodwill / Cr Titres de participation / Cr NCI. Acquisition à bon prix : réévaluation, puis profit en résultat."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Harmon plc. Harmon paid $500,000 for 80% of Weld Co; Weld's net assets are $520,000 at fair value, NCI is measured at fair value $110,000.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Harmon plc. Harmon a payé 500 000 $ pour 80 % de Weld Co ; actif net 520 000 $ à la JV, NCI à la JV 110 000 $.",
+          "qtype": "mcq",
+          "question": "What is goodwill?",
+          "question_fr": "Quel est le goodwill ?",
+          "options": [
+            "$110,000",
+            "$0",
+            "$80,000",
+            "$90,000"
+          ],
+          "options_fr": [
+            "110 000 $",
+            "0 $",
+            "80 000 $",
+            "90 000 $"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "500,000 + 110,000 - 520,000 = $90,000.",
+          "explanation_fr": "500 000 + 110 000 - 520 000 = 90 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Control = power, variable returns, link between them.",
+            "Goodwill = consideration + NCI - FV of net assets.",
+            "NCI at fair value gives full goodwill; proportionate gives partial goodwill.",
+            "Negative goodwill: reassess, then gain in P&L."
+          ],
+          "bullets_fr": [
+            "Contrôle = pouvoir, rendements variables, lien entre les deux.",
+            "Goodwill = contrepartie + NCI - actif net à la JV.",
+            "NCI à la JV : goodwill complet ; quote-part : goodwill partiel.",
+            "Goodwill négatif : réévaluer puis produit."
+          ],
+          "trap_fr": "Piège : mélanger NCI à la juste valeur et actif net à la quote-part."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Consideration $300,000; NCI proportionate 20% of net assets $350,000. Goodwill?",
+              "question_fr": "Contrepartie 300 000 $ ; NCI 20 % d'un actif net de 350 000 $. Goodwill ?",
+              "answer": [
+                20000
+              ],
+              "tolerance": 0,
+              "explanation_en": "300,000 + 70,000 - 350,000 = $20,000.",
+              "explanation_fr": "300 000 + 70 000 - 350 000 = 20 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which measure of NCI gives the HIGHER goodwill when NCI's fair value exceeds its share of net assets?",
+              "question_fr": "Quelle mesure du NCI donne le goodwill le PLUS ÉLEVÉ si la JV du NCI dépasse sa quote-part d'actif net ?",
+              "options": [
+                "Fair value",
+                "Proportionate share",
+                "Equal",
+                "Depends on tax"
+              ],
+              "options_fr": [
+                "Juste valeur",
+                "Quote-part",
+                "Identique",
+                "Selon l'impôt"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "A higher NCI raises goodwill.",
+              "explanation_fr": "Un NCI plus élevé augmente le goodwill."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Net assets used in goodwill are the subsidiary's book value, ignoring fair value adjustments.",
+              "question_fr": "L'actif net du goodwill est la valeur comptable de la filiale, sans ajustement de JV.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Fair values at acquisition are used.",
+              "explanation_fr": "On utilise les justes valeurs à la date d'acquisition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch11-l2",
+      "title": "Consideration and fair values",
+      "title_fr": "Contrepartie et juste valeur",
+      "objective_fr": "Évaluer une contrepartie mixte (actions, différée) et traiter les frais d'acquisition.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Legal fees of $15,000 are paid to buy a subsidiary. How are they treated?",
+          "question_fr": "Des honoraires juridiques de 15 000 $ sont payés pour acquérir une filiale. Traitement ?",
+          "options": [
+            "Expensed",
+            "Added to goodwill",
+            "Capitalised in the investment",
+            "Deducted from NCI"
+          ],
+          "options_fr": [
+            "En charges",
+            "Ajoutés au goodwill",
+            "Activés dans les titres",
+            "Déduits du NCI"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "IFRS 3: acquisition costs are expensed.",
+          "explanation_fr": "IFRS 3 : les frais d'acquisition sont en charges."
+        },
+        {
+          "type": "concept",
+          "title": "What counts as consideration",
+          "title_fr": "Ce qui compose la contrepartie",
+          "body_md": "Consideration is measured at **fair value**:\n- **Cash** paid now.\n- **Shares** issued: number x **market price** at acquisition date.\n- **Deferred** consideration: **discounted** to present value (unwinds as finance cost).\n- **Contingent** consideration: at fair value, in the cost.\n\n**Acquisition costs** are expensed; **share issue costs** go against share premium.",
+          "body_fr_md": "Contrepartie à la juste valeur : espèces, actions émises (nombre x cours), complément différé (actualisé, désactualisation en charge financière), complément conditionnel à la JV. Frais d'acquisition en charges ; frais d'émission d'actions en prime d'émission.",
+          "key_terms": [
+            {
+              "en": "Deferred consideration",
+              "fr": "contrepartie différée"
+            },
+            {
+              "en": "Contingent consideration",
+              "fr": "complément de prix conditionnel"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A parent pays $50,000 cash plus 4,000 shares priced at $6 each. Total consideration?",
+          "question_fr": "Une mère paie 50 000 $ plus 4 000 actions à 6 $. Contrepartie totale ?",
+          "answer": [
+            74000
+          ],
+          "tolerance": 0,
+          "explanation_en": "50,000 + 24,000 = $74,000.",
+          "explanation_fr": "50 000 + 24 000 = 74 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A payment of $133,100 is due in 3 years; cost of capital 10% (factor 1/1.331). Present value?",
+          "question_fr": "Paiement de 133 100 $ dû dans 3 ans ; taux 10 % (facteur 1/1,331). Valeur actuelle ?",
+          "answer": [
+            100000
+          ],
+          "tolerance": 0,
+          "explanation_en": "133,100 / 1.331 = $100,000.",
+          "explanation_fr": "133 100 / 1,331 = 100 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Mixed consideration",
+          "title_fr": "Contrepartie mixte",
+          "context_md": "Quad Co buys 80% of Rim Co (50,000 shares): 40,000 shares. Terms: 1 Quad share for every 2 Rim shares (Quad share price $9), $100,000 cash, and $121,000 payable in 2 years (cost of capital 10%). Legal costs $15,000. Rim's net assets at FV $350,000. NCI proportionate.",
+          "context_fr_md": "Quad Co achète 80 % de Rim Co (50 000 actions) : 40 000 actions. Termes : 1 action Quad pour 2 Rim (cours 9 $), 100 000 $ comptant et 121 000 $ dans 2 ans (taux 10 %). Frais juridiques 15 000 $. Actif net de Rim à la JV : 350 000 $. NCI quote-part.",
+          "rows": [
+            {
+              "label": "Shares issued value",
+              "label_fr": "Valeur des actions émises",
+              "formula": "40,000/2 x 9",
+              "value": 180000,
+              "unit": "$",
+              "explain_fr": "20 000 actions x 9 $.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Deferred consideration (PV)",
+              "label_fr": "Contrepartie différée (VA)",
+              "formula": "121,000/1.1^2",
+              "value": 100000,
+              "unit": "$",
+              "explain_fr": "Actualisée sur 2 ans à 10 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total consideration",
+              "label_fr": "Contrepartie totale",
+              "formula": "40,000/2 x 9+100,000+121,000/1.1^2",
+              "value": 380000,
+              "unit": "$",
+              "explain_fr": "Les 15 000 $ de frais sont EN CHARGES, pas ici.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI (proportionate)",
+              "label_fr": "NCI (quote-part)",
+              "formula": "0.2 x 350,000",
+              "value": 70000,
+              "unit": "$",
+              "explain_fr": "20 % x actif net.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Goodwill",
+              "label_fr": "Goodwill",
+              "formula": "40,000/2 x 9+100,000+121,000/1.1^2+0.2 x 350,000-350,000",
+              "value": 100000,
+              "unit": "$",
+              "explain_fr": "Contrepartie + NCI - actif net.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: 75% acquisition",
+          "title_fr": "À vous : acquisition de 75 %",
+          "context_md": "Sage Co buys 75% of Tee Co (40,000 shares): 30,000 shares. Terms: 1 Sage share for every 3 Tee shares (Sage price $6), $50,000 cash and $133,100 payable in 3 years (10%). Tee's net assets at FV $240,000. NCI proportionate.",
+          "context_fr_md": "Sage Co achète 75 % de Tee Co (40 000 actions) : 30 000 actions. Termes : 1 action Sage pour 3 Tee (cours 6 $), 50 000 $ comptant, 133 100 $ dans 3 ans (10 %). Actif net de Tee : 240 000 $. NCI quote-part.",
+          "rows": [
+            {
+              "label": "Shares issued value",
+              "label_fr": "Valeur des actions émises",
+              "formula": "30,000/3 x 6",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "10 000 actions x 6 $.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Deferred consideration (PV)",
+              "label_fr": "Contrepartie différée (VA)",
+              "formula": "133,100/1.1^3",
+              "value": 100000,
+              "unit": "$",
+              "explain_fr": "3 ans à 10 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Total consideration",
+              "label_fr": "Contrepartie totale",
+              "formula": "30,000/3 x 6+50,000+133,100/1.1^3",
+              "value": 210000,
+              "unit": "$",
+              "explain_fr": "Somme des trois éléments.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Goodwill",
+              "label_fr": "Goodwill",
+              "formula": "30,000/3 x 6+50,000+133,100/1.1^3+0.25 x 240,000-240,000",
+              "value": 30000,
+              "unit": "$",
+              "explain_fr": "Contrepartie + NCI - actif net.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Unwinding the discount",
+          "title_fr": "Désactualisation",
+          "body_md": "After acquisition, the deferred consideration liability grows by the **finance cost**: year 1 = PV x 10%.\n\n**Dr Finance cost / Cr Deferred consideration.** Goodwill is **not** changed.",
+          "body_fr_md": "Après l'acquisition, la dette augmente de la charge financière : année 1 = VA x 10 %. Dr Charge financière / Cr Dette. Le goodwill ne change pas."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Lode plc. For a new subsidiary, the draft goodwill adds $20,000 of due diligence costs and takes deferred consideration at its face value of $200,000 payable in two years (cost of capital 10%).",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Lode plc. Le goodwill provisoire ajoute 20 000 $ de frais de due diligence et prend la contrepartie différée à sa valeur nominale de 200 000 $ dans deux ans (taux 10 %).",
+          "qtype": "mcq",
+          "question": "Which corrections are needed?",
+          "question_fr": "Quelles corrections ?",
+          "options": [
+            "Capitalise costs; keep face value",
+            "Expense the costs only",
+            "Expense the costs; discount the deferred amount",
+            "None"
+          ],
+          "options_fr": [
+            "Activer les frais ; garder le nominal",
+            "Charger les frais seulement",
+            "Charger les frais ; actualiser le différé",
+            "Aucune"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Costs are expensed and deferred consideration is discounted (200,000/1.21 = 165,289).",
+          "explanation_fr": "Frais en charges et différé actualisé (200 000/1,21 = 165 289)."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Consideration at fair value: cash + shares at market price + discounted deferred + contingent at FV.",
+            "Acquisition costs are expensed.",
+            "Share issue costs reduce share premium.",
+            "Unwinding of deferred consideration is a finance cost."
+          ],
+          "bullets_fr": [
+            "Contrepartie à la JV : espèces + actions au cours + différé actualisé + conditionnel à la JV.",
+            "Frais d'acquisition en charges.",
+            "Frais d'émission en prime d'émission.",
+            "Désactualisation = charge financière."
+          ],
+          "trap_fr": "Piège : ajouter les frais d'acquisition au goodwill."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Parent issues 10,000 shares at $4 and pays $30,000 cash. Consideration?",
+              "question_fr": "La mère émet 10 000 actions à 4 $ et paie 30 000 $. Contrepartie ?",
+              "answer": [
+                70000
+              ],
+              "tolerance": 0,
+              "explanation_en": "40,000 + 30,000 = $70,000.",
+              "explanation_fr": "40 000 + 30 000 = 70 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "PV of $60,500 due in 2 years at 10%?",
+              "question_fr": "VA de 60 500 $ dus dans 2 ans à 10 % ?",
+              "answer": [
+                50000
+              ],
+              "tolerance": 0,
+              "explanation_en": "60,500 / 1.21 = $50,000.",
+              "explanation_fr": "60 500 / 1,21 = 50 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Where do share issue costs go?",
+              "question_fr": "Où vont les frais d'émission d'actions ?",
+              "options": [
+                "Goodwill",
+                "NCI",
+                "Share premium",
+                "Expense"
+              ],
+              "options_fr": [
+                "Goodwill",
+                "NCI",
+                "Prime d'émission",
+                "Charges"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "They reduce share premium.",
+              "explanation_fr": "Ils réduisent la prime d'émission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch11-l3",
+      "title": "Post-acquisition reserves and NCI",
+      "title_fr": "Réserves post-acquisition et NCI",
+      "objective_fr": "Calculer les réserves consolidées et le NCI à la clôture avec un ajustement de juste valeur.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "When a subsidiary earns profit after acquisition, who shares it in the consolidated accounts?",
+          "question_fr": "Quand une filiale réalise un bénéfice après l'acquisition, qui le partage dans les comptes consolidés ?",
+          "options": [
+            "Only NCI",
+            "Only the parent",
+            "Parent and NCI by ownership %",
+            "Nobody"
+          ],
+          "options_fr": [
+            "Le NCI seul",
+            "La mère seule",
+            "Mère et NCI selon le %",
+            "Personne"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Group reserves take the parent's share, NCI takes the rest.",
+          "explanation_fr": "Les réserves groupe prennent la part de la mère, le NCI le reste."
+        },
+        {
+          "type": "concept",
+          "title": "Consolidated reserves",
+          "title_fr": "Les réserves consolidées",
+          "body_md": "**Consolidated retained earnings = parent's + P% x subsidiary's post-acquisition profits**, less:\n- extra depreciation on fair value uplifts,\n- URP if the subsidiary sold,\n- the parent's share of goodwill impairment.\n\nPost-acquisition = year-end reserves - reserves at acquisition.",
+          "body_fr_md": "Réserves consolidées = réserves de la mère + P % x bénéfices post-acquisition de la filiale, moins : amortissement supplémentaire de la plus-value, PUP si la filiale vend, quote-part de la mère de la dépréciation du goodwill. Post-acquisition = réserves à la clôture - à l'acquisition.",
+          "key_terms": [
+            {
+              "en": "Post-acquisition profit",
+              "fr": "résultat post-acquisition"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Subsidiary reserves $200,000 at acquisition and $290,000 now. Parent owns 80%. Parent's share of post-acquisition profit?",
+          "question_fr": "Réserves de la filiale 200 000 $ à l'acquisition, 290 000 $ aujourd'hui. Mère à 80 %. Part de la mère ?",
+          "answer": [
+            72000
+          ],
+          "tolerance": 0,
+          "explanation_en": "90,000 x 80% = $72,000.",
+          "explanation_fr": "90 000 x 80 % = 72 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Fair value uplift: extra depreciation",
+          "title_fr": "Plus-value : amortissement supplémentaire",
+          "body_md": "A fair value uplift on depreciable plant creates **extra depreciation** each year after acquisition = uplift / remaining life.\n\nIt reduces post-acquisition profit (shared by parent and NCI) and the carrying amount in the consolidated statement.\n\n**NCI at year end = NCI at acquisition + NCI% x adjusted post-acquisition profit.**",
+          "body_fr_md": "Une plus-value sur un actif amortissable génère chaque année un amortissement supplémentaire = plus-value / durée restante. Il réduit le résultat post-acquisition (partagé mère/NCI). NCI final = NCI initial + NCI % x résultat post-acquisition ajusté.",
+          "key_terms": [
+            {
+              "en": "Extra depreciation",
+              "fr": "amortissement supplémentaire"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Plant uplift $40,000, remaining life 5 years. Extra depreciation per year?",
+          "question_fr": "Plus-value de 40 000 $ sur un actif, durée restante 5 ans. Amortissement supplémentaire annuel ?",
+          "answer": [
+            8000
+          ],
+          "tolerance": 0,
+          "explanation_en": "40,000 / 5 = $8,000.",
+          "explanation_fr": "40 000 / 5 = 8 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Reserves and NCI two years on",
+          "title_fr": "Réserves et NCI deux ans après",
+          "context_md": "P owns 80% of S, acquired two years ago. S retained earnings: $300,000 at acquisition, $420,000 now. Plant uplift at acquisition $40,000, 5-year life. P retained earnings $700,000. NCI at acquisition $150,000 (proportionate).",
+          "context_fr_md": "P détient 80 % de S, acquise il y a deux ans. Réserves de S : 300 000 $ à l'acquisition, 420 000 $ maintenant. Plus-value d'actif 40 000 $ (5 ans). Réserves de P 700 000 $. NCI à l'acquisition : 150 000 $ (quote-part).",
+          "rows": [
+            {
+              "label": "S post-acquisition profit",
+              "label_fr": "Résultat post-acq. de S",
+              "formula": "420,000-300,000",
+              "value": 120000,
+              "unit": "$",
+              "explain_fr": "Réserves actuelles - à l'acquisition.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Extra depreciation (2 years)",
+              "label_fr": "Amortissement suppl. (2 ans)",
+              "formula": "2 x 40,000/5",
+              "value": 16000,
+              "unit": "$",
+              "explain_fr": "8 000 x 2.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Adjusted post-acquisition profit",
+              "label_fr": "Résultat post-acq. ajusté",
+              "formula": "420,000-300,000-2 x 40,000/5",
+              "value": 104000,
+              "unit": "$",
+              "explain_fr": "120 000 - 16 000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Consolidated retained earnings",
+              "label_fr": "Réserves consolidées",
+              "formula": "700,000+0.8 x (420,000-300,000-2 x 40,000/5)",
+              "value": 783200,
+              "unit": "$",
+              "explain_fr": "Mère + 80 % du résultat ajusté.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI at year end",
+              "label_fr": "NCI à la clôture",
+              "formula": "150,000+0.2 x (420,000-300,000-2 x 40,000/5)",
+              "value": 170800,
+              "unit": "$",
+              "explain_fr": "NCI initial + 20 % du résultat ajusté.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: 70% owned",
+          "title_fr": "À vous : détention à 70 %",
+          "context_md": "P owns 70% of S, acquired two years ago. S retained earnings: $200,000 at acquisition, $380,000 now. Plant uplift $25,000, 5-year life. P retained earnings $500,000. NCI at acquisition $120,000.",
+          "context_fr_md": "P détient 70 % de S, acquise il y a deux ans. Réserves de S : 200 000 $ à l'acquisition, 380 000 $ maintenant. Plus-value 25 000 $ (5 ans). Réserves de P 500 000 $. NCI initial 120 000 $.",
+          "rows": [
+            {
+              "label": "Adjusted post-acquisition profit",
+              "label_fr": "Résultat post-acq. ajusté",
+              "formula": "380,000-200,000-2 x 25,000/5",
+              "value": 170000,
+              "unit": "$",
+              "explain_fr": "Moins 2 ans d'amortissement suppl.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Consolidated retained earnings",
+              "label_fr": "Réserves consolidées",
+              "formula": "500,000+0.7 x (380,000-200,000-2 x 25,000/5)",
+              "value": 619000,
+              "unit": "$",
+              "explain_fr": "Mère + 70 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI at year end",
+              "label_fr": "NCI à la clôture",
+              "formula": "120,000+0.3 x (380,000-200,000-2 x 25,000/5)",
+              "value": 171000,
+              "unit": "$",
+              "explain_fr": "NCI initial + 30 %.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Where the uplift appears",
+          "title_fr": "Où figure la plus-value",
+          "body_md": "On the consolidated statement of financial position, the asset is shown at **book value + uplift - cumulative extra depreciation**.\n\nIn the consolidation: **Dr Plant (uplift) / Cr Reserves-at-acquisition adjustment**, then **Dr Retained earnings / Cr Plant** for cumulative extra depreciation.",
+          "body_fr_md": "Au bilan consolidé : valeur comptable + plus-value - amortissement supplémentaire cumulé. Écritures : Dr Immobilisation / Cr écart d'acquisition (actif net à la JV) ; puis Dr Réserves / Cr Immobilisation pour l'amortissement cumulé."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Clio plc. A subsidiary's plant had a $60,000 uplift at acquisition three years ago with a 6-year remaining life. The junior left it out of group reserves.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Clio plc. L'actif d'une filiale avait une plus-value de 60 000 $ à l'acquisition il y a trois ans (durée restante 6 ans). Le junior l'a omise des réserves.",
+          "qtype": "mcq",
+          "question": "What is the cumulative extra depreciation to deduct from post-acquisition profit?",
+          "question_fr": "Quel amortissement supplémentaire cumulé déduire du résultat post-acquisition ?",
+          "options": [
+            "$30,000",
+            "$20,000",
+            "$10,000",
+            "$60,000"
+          ],
+          "options_fr": [
+            "30 000 $",
+            "20 000 $",
+            "10 000 $",
+            "60 000 $"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "60,000 / 6 = 10,000 a year x 3 = $30,000.",
+          "explanation_fr": "60 000 / 6 = 10 000 par an x 3 = 30 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Post-acquisition profit = year-end reserves - reserves at acquisition.",
+            "Deduct extra depreciation before sharing between parent and NCI.",
+            "NCI = NCI at acquisition + NCI% x adjusted post-acquisition profit.",
+            "Plant in the group = book + uplift - extra depreciation."
+          ],
+          "bullets_fr": [
+            "Post-acq. = réserves clôture - réserves à l'acquisition.",
+            "Déduire l'amortissement suppl. avant de partager.",
+            "NCI = NCI initial + NCI % x résultat ajusté.",
+            "Actif groupe = valeur comptable + plus-value - amortissement suppl."
+          ],
+          "trap_fr": "Piège : oublier l'amortissement supplémentaire dans les réserves ET dans le NCI."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "S reserves rose from $150,000 to $230,000 post-acquisition; P owns 60%; no adjustments. NCI share of the increase?",
+              "question_fr": "Réserves de S de 150 000 à 230 000 $ ; P détient 60 % ; sans ajustement. Part du NCI dans l'augmentation ?",
+              "answer": [
+                32000
+              ],
+              "tolerance": 0,
+              "explanation_en": "80,000 x 40% = $32,000.",
+              "explanation_fr": "80 000 x 40 % = 32 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Uplift $90,000 over 9 years; 4 years elapsed. Cumulative extra depreciation?",
+              "question_fr": "Plus-value 90 000 $ sur 9 ans ; 4 ans écoulés. Amortissement supplémentaire cumulé ?",
+              "answer": [
+                40000
+              ],
+              "tolerance": 0,
+              "explanation_en": "10,000 x 4 = $40,000.",
+              "explanation_fr": "10 000 x 4 = 40 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Extra depreciation on a fair value uplift reduces only the parent's reserves, not the NCI.",
+              "question_fr": "L'amortissement supplémentaire réduit seulement les réserves de la mère, pas le NCI.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It reduces subsidiary profit, shared by parent and NCI.",
+              "explanation_fr": "Il réduit le résultat de la filiale, partagé entre mère et NCI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch11-l4",
+      "title": "Unrealised profit and impairment",
+      "title_fr": "Profit non réalisé et dépréciation",
+      "objective_fr": "Éliminer le profit non réalisé (PUP) et répartir une dépréciation de goodwill.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A parent sells goods to its subsidiary at a profit; some goods are unsold at year end. Is that profit realised for the group?",
+          "question_fr": "Une mère vend des marchandises à sa filiale avec profit ; une partie est invendue. Le profit est-il réalisé pour le groupe ?",
+          "options": [
+            "Yes, fully",
+            "Only if paid in cash",
+            "Only for NCI",
+            "No, not on goods still held"
+          ],
+          "options_fr": [
+            "Oui, entièrement",
+            "Seulement si payé",
+            "Seulement pour le NCI",
+            "Non, pas sur les biens encore en stock"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Profit is realised only when goods are sold outside the group.",
+          "explanation_fr": "Profit réalisé seulement à la vente à l'extérieur du groupe."
+        },
+        {
+          "type": "concept",
+          "title": "Unrealised profit (PUP)",
+          "title_fr": "Le profit non réalisé (PUP)",
+          "body_md": "**PUP = goods still held x profit %.**\n- Margin on sales: x margin.\n- Mark-up on cost: x mark-up/(100 + mark-up).\n\nEntry: **Dr Retained earnings of the SELLER (cost of sales) / Cr Inventory.**\n\nIf the **parent** sells: all against the parent. If the **subsidiary** sells: shared with NCI.",
+          "body_fr_md": "PUP = stock restant x % de profit (marge sur ventes, ou taux de marque x m/(100+m)). Écriture : Dr Réserves du VENDEUR / Cr Stocks. Si la mère vend : tout à la mère. Si la filiale vend : partagé avec le NCI.",
+          "key_terms": [
+            {
+              "en": "Unrealised profit",
+              "fr": "profit non réalisé"
+            },
+            {
+              "en": "Mark-up",
+              "fr": "taux de marque"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Goods bought at cost $80,000 and sold at 25% mark-up on cost for $100,000 are all still held. PUP?",
+          "question_fr": "Marchandises achetées 80 000 $ et revendues avec 25 % de marque sur le coût pour 100 000 $, encore en stock. PUP ?",
+          "answer": [
+            20000
+          ],
+          "tolerance": 0,
+          "explanation_en": "100,000 x 25/125 = $20,000.",
+          "explanation_fr": "100 000 x 25/125 = 20 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Parent sells to subsidiary",
+          "title_fr": "La mère vend à la filiale",
+          "context_md": "P (80% owner of S) sold goods to S for $120,000 at a margin of 25% on selling price. Half the goods are still in S's inventory at year end.",
+          "context_fr_md": "P (80 % de S) a vendu à S pour 120 000 $ avec 25 % de marge sur le prix de vente. La moitié est en stock chez S à la clôture.",
+          "rows": [
+            {
+              "label": "Goods still held at selling price",
+              "label_fr": "Stock restant au prix de vente",
+              "formula": "120,000/2",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "Moitié des ventes.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PUP",
+              "label_fr": "PUP",
+              "formula": "120,000/2 x 0.25",
+              "value": 15000,
+              "unit": "$",
+              "explain_fr": "x marge 25 %. Dr P retained earnings 15,000 / Cr Inventory 15,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PUP borne by NCI",
+              "label_fr": "PUP à la charge du NCI",
+              "formula": "0",
+              "value": 0,
+              "unit": "$",
+              "explain_fr": "La mère vend : le NCI ne partage pas.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: subsidiary sells",
+          "title_fr": "À vous : la filiale vend",
+          "context_md": "S (75% owned by P) sold goods to P at a mark-up of 20% on cost. Goods still held by P at year end are at a selling price of $72,000.",
+          "context_fr_md": "S (détenue à 75 % par P) a vendu à P avec 20 % de marque sur le coût. Les biens encore détenus par P valent 72 000 $ au prix de vente.",
+          "rows": [
+            {
+              "label": "PUP",
+              "label_fr": "PUP",
+              "formula": "72,000 x 20/120",
+              "value": 12000,
+              "unit": "$",
+              "explain_fr": "m/(100+m).",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PUP borne by NCI (25%)",
+              "label_fr": "PUP supporté par le NCI (25 %)",
+              "formula": "72,000 x 20/120 x 0.25",
+              "value": 3000,
+              "unit": "$",
+              "explain_fr": "La filiale vend : partagé.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PUP borne by group reserves (75%)",
+              "label_fr": "PUP supporté par les réserves groupe",
+              "formula": "72,000 x 20/120 x 0.75",
+              "value": 9000,
+              "unit": "$",
+              "explain_fr": "Part de la mère.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Impairment of goodwill",
+          "title_fr": "Dépréciation du goodwill",
+          "body_md": "An impairment loss is charged to **group retained earnings** (and the NCI under the full goodwill method).\n- **NCI proportionate:** goodwill recognised is only the parent's: the **whole** loss goes to the parent.\n- **NCI at fair value:** loss shared by ownership %.\n\nImpairment is **never reversed**.",
+          "body_fr_md": "La perte de valeur est imputée aux réserves groupe (et au NCI en goodwill complet). NCI quote-part : goodwill = part de la mère, perte entière à la mère. NCI à la JV : perte partagée selon les %. Jamais reprise."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the group accountant at Ryo plc. Goodwill of $100,000 arose on an 80% subsidiary with NCI at fair value; it is now impaired by $20,000.",
+          "scenario_fr_md": "Vous êtes comptable de groupe chez Ryo plc. Goodwill de 100 000 $ sur une filiale à 80 % avec NCI à la JV ; dépréciation de 20 000 $.",
+          "qtype": "mcq",
+          "question": "How much of the loss is borne by the NCI?",
+          "question_fr": "Quelle part de la perte supporte le NCI ?",
+          "options": [
+            "$16,000",
+            "Nil",
+            "$20,000",
+            "$4,000"
+          ],
+          "options_fr": [
+            "16 000 $",
+            "Nul",
+            "20 000 $",
+            "4 000 $"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Fair value method: 20% x 20,000 = $4,000; parent bears $16,000.",
+          "explanation_fr": "Méthode JV : 20 % x 20 000 = 4 000 $ ; la mère 16 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "PUP = goods held x profit %; mark-up needs m/(100+m).",
+            "Seller's reserves take the PUP; credit inventory.",
+            "Subsidiary seller: NCI shares the PUP.",
+            "Goodwill impairment: all to parent if proportionate NCI; shared if fair value NCI."
+          ],
+          "bullets_fr": [
+            "PUP = stock restant x % de profit ; marque : m/(100+m).",
+            "Réserves du vendeur débitées ; stock crédité.",
+            "Filiale vendeuse : le NCI partage.",
+            "Dépréciation : tout à la mère si NCI quote-part ; partagée si NCI à la JV."
+          ],
+          "trap_fr": "Piège : partager le PUP avec le NCI quand c'est la mère qui vend."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Margin 30% on selling price; goods held at selling price $50,000. PUP?",
+              "question_fr": "Marge 30 % sur le prix de vente ; stock restant 50 000 $ au prix de vente. PUP ?",
+              "answer": [
+                15000
+              ],
+              "tolerance": 0,
+              "explanation_en": "50,000 x 30% = $15,000.",
+              "explanation_fr": "50 000 x 30 % = 15 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Goodwill impairment $30,000; NCI 25%, fair value method. Parent's share?",
+              "question_fr": "Dépréciation de goodwill 30 000 $ ; NCI 25 %, méthode JV. Part de la mère ?",
+              "answer": [
+                22500
+              ],
+              "tolerance": 0,
+              "explanation_en": "30,000 x 75% = $22,500.",
+              "explanation_fr": "30 000 x 75 % = 22 500 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Under the proportionate method, the NCI bears part of the goodwill impairment.",
+              "question_fr": "Avec le NCI à la quote-part, le NCI supporte une partie de la dépréciation.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "No goodwill is recognised for the NCI, so the parent bears it all.",
+              "explanation_fr": "Aucun goodwill n'est reconnu pour le NCI : la mère supporte tout."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

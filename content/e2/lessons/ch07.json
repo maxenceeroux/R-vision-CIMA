@@ -1,0 +1,1029 @@
+{
+  "subject": "E2",
+  "chapter": 7,
+  "section": "B",
+  "title": "Building, leading and managing teams",
+  "title_fr": "Constituer, diriger et gérer des équipes",
+  "lessons": [
+    {
+      "id": "e2-ch07-l1",
+      "title": "Groups, teams and their traps",
+      "title_fr": "Groupes, équipes et leurs pièges",
+      "objective_fr": "Distinguer groupe et équipe, citer les avantages et reconnaître groupthink, Abilene et risky shift.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A cohesive committee approves a plan without anyone testing its weak points, because everyone wants harmony. What is this called?",
+          "question_fr": "Un comité très soudé approuve un plan sans que personne n'en teste les faiblesses, par souci d'harmonie. Comment l'appelle-t-on ?",
+          "options": [
+            "Synergy",
+            "Groupthink",
+            "Risky shift",
+            "Abilene paradox"
+          ],
+          "options_fr": [
+            "Synergie",
+            "Pensée de groupe (groupthink)",
+            "Glissement vers le risque (risky shift)",
+            "Paradoxe d'Abilene"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Groupthink = cohesion and consensus without critical testing.",
+          "explanation_fr": "Groupthink = cohésion et consensus sans examen critique."
+        },
+        {
+          "type": "concept",
+          "title": "Group or team?",
+          "title_fr": "Groupe ou équipe ?",
+          "body_md": "A **group** is people who interact, are aware of each other and see themselves as a group.\nA **team** is a formal group with a leader and a shared result to deliver.\n\n- Formal group: set up by the organisation.\n- Informal group: meets social needs.\n- Reference group: people want to join it.",
+          "body_fr_md": "Un **groupe** : des personnes qui interagissent, se connaissent et se perçoivent comme un groupe.\nUne **équipe** : un groupe formel avec un chef et un résultat commun.\n\n- Groupe formel : créé par l'organisation.\n- Groupe informel : besoins sociaux.\n- Groupe de référence : on voudrait le rejoindre.",
+          "key_terms": [
+            {
+              "en": "Reference group",
+              "fr": "groupe de référence"
+            },
+            {
+              "en": "Multi-skilled",
+              "fr": "polyvalent"
+            },
+            {
+              "en": "Multidisciplinary",
+              "fr": "pluridisciplinaire"
+            }
+          ],
+          "analogy_fr": "Une bande d'amis est un groupe ; l'équipage d'un bateau de course est une équipe."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which group meets mainly the social needs of its members?",
+          "question_fr": "Quel groupe répond surtout aux besoins sociaux de ses membres ?",
+          "options": [
+            "Formal group",
+            "Reference group",
+            "Informal group",
+            "Project team"
+          ],
+          "options_fr": [
+            "Groupe formel",
+            "Groupe de référence",
+            "Groupe informel",
+            "Équipe projet"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Informal groups form around social needs; formal ones are created by the organisation.",
+          "explanation_fr": "Les groupes informels naissent de besoins sociaux ; les formels sont créés par l'organisation."
+        },
+        {
+          "type": "concept",
+          "title": "Benefits of teams",
+          "title_fr": "Les bénéfices des équipes",
+          "body_md": "Teams create **synergy**: the whole produces more than the sum of its parts (2 + 2 = 5).\n\nOther benefits: higher productivity, more creativity, better problem solving, stronger motivation and a better flow of information.\n\nA multi-skilled team can swap tasks; a multidisciplinary team pools different specialisms.",
+          "body_fr_md": "Les équipes créent de la **synergie** : le tout vaut plus que la somme des parties (2 + 2 = 5).\n\nAutres bénéfices : productivité, créativité, résolution de problèmes, motivation, meilleure circulation de l'information.\n\nÉquipe polyvalente : chacun peut tout faire ; pluridisciplinaire : spécialités différentes réunies.",
+          "key_terms": [
+            {
+              "en": "Synergy",
+              "fr": "synergie"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "In a multidisciplinary team, members...",
+          "question_fr": "Dans une équipe pluridisciplinaire, les membres...",
+          "options": [
+            "bring different specialisms together",
+            "never need a leader",
+            "all hold the same Belbin role",
+            "can all perform every task"
+          ],
+          "options_fr": [
+            "apportent des spécialités différentes",
+            "n'ont jamais besoin de chef",
+            "ont tous le même rôle de Belbin",
+            "savent tous faire toutes les tâches"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Multidisciplinary = different specialisms pooled; multi-skilled = anyone can do any task.",
+          "explanation_fr": "Pluridisciplinaire = spécialités mises en commun ; polyvalent = chacun peut tout faire."
+        },
+        {
+          "type": "concept",
+          "title": "Three group traps",
+          "title_fr": "Trois pièges de groupe",
+          "body_md": "**Groupthink**: strong cohesion, consensus without critical testing.\n**Risky shift**: the group takes riskier decisions than individuals would alone.\n**Abilene paradox**: the group chooses an outcome nobody wanted, each wrongly believing the others wanted it.\n\nRemedies for groupthink: critical evaluation, independent sub-groups, external testing, a leader who does not dominate.",
+          "body_fr_md": "**Groupthink** : forte cohésion, consensus sans test critique.\n**Risky shift** : le groupe prend des décisions plus risquées que chaque individu seul.\n**Paradoxe d'Abilene** : le groupe choisit un résultat que personne ne voulait, chacun croyant à tort que les autres le voulaient.\n\nRemèdes au groupthink : évaluation critique, sous-groupes indépendants, test externe, chef non dominant.",
+          "key_terms": [
+            {
+              "en": "Groupthink",
+              "fr": "pensée de groupe"
+            },
+            {
+              "en": "Risky shift",
+              "fr": "glissement vers le risque"
+            },
+            {
+              "en": "Abilene paradox",
+              "fr": "paradoxe d'Abilene"
+            }
+          ],
+          "analogy_fr": "Abilene : tout le monde dit « oui » au restaurant, et personne n'avait faim."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Each team member privately opposes the decision but assumes the others support it, so the team adopts it. This is...",
+          "question_fr": "Chaque membre s'oppose en privé à la décision mais croit que les autres la soutiennent ; l'équipe l'adopte. C'est...",
+          "options": [
+            "norming",
+            "the Abilene paradox",
+            "synergy",
+            "risky shift"
+          ],
+          "options_fr": [
+            "la normalisation",
+            "le paradoxe d'Abilene",
+            "la synergie",
+            "le risky shift"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "A false belief about others' wishes produces an outcome nobody wanted.",
+          "explanation_fr": "Une fausse croyance sur les souhaits des autres produit un résultat que personne ne voulait."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Brightwave Ltd**. The board of five has worked together for 12 years. It approves a costly acquisition in 10 minutes. Nobody asks for a second valuation and one director who doubted the price stayed silent.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Brightwave Ltd**. Le conseil de cinq personnes travaille ensemble depuis 12 ans. Il approuve une acquisition coûteuse en 10 minutes. Personne ne demande de seconde évaluation et un administrateur qui doutait du prix s'est tu.",
+          "qtype": "mcq",
+          "question": "Which remedy best reduces the risk of groupthink here?",
+          "question_fr": "Quel remède réduit le mieux le risque de groupthink ici ?",
+          "options": [
+            "Shorten the meetings further",
+            "Let the chair state the decision first",
+            "Ask an external adviser to test the valuation",
+            "Replace the board with a larger formal group"
+          ],
+          "options_fr": [
+            "Raccourcir encore les réunions",
+            "Laisser le président annoncer la décision d'abord",
+            "Demander à un conseiller externe de tester l'évaluation",
+            "Remplacer le conseil par un plus grand groupe formel"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "External testing and critical evaluation counter groupthink; a dominant chair makes it worse.",
+          "explanation_fr": "Le test externe et l'évaluation critique contrent le groupthink ; un président dominant l'aggrave."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Group = interacting people; team = formal group with a leader and shared result.",
+            "Synergy is the key benefit (2 + 2 = 5).",
+            "Groupthink = consensus without critical testing.",
+            "Risky shift = riskier than individuals; Abilene = outcome nobody wanted."
+          ],
+          "bullets_fr": [
+            "Groupe = personnes en interaction ; équipe = groupe formel avec chef et résultat commun.",
+            "La synergie est le bénéfice clé (2 + 2 = 5).",
+            "Groupthink = consensus sans test critique.",
+            "Risky shift = plus risqué que les individus ; Abilene = résultat que personne ne voulait."
+          ],
+          "trap_fr": "Piège : ne confondez pas groupthink (cohésion) et Abilene (fausse croyance sur les autres)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is a reason a team may outperform individuals working alone?",
+              "question_fr": "Pourquoi une équipe peut-elle surpasser des individus isolés ?",
+              "options": [
+                "Social loafing only",
+                "Synergy",
+                "Risky shift",
+                "Conformity"
+              ],
+              "options_fr": [
+                "Uniquement la paresse sociale",
+                "La synergie",
+                "Le risky shift",
+                "Le conformisme"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Synergy: output greater than the sum of individual outputs.",
+              "explanation_fr": "Synergie : production supérieure à la somme des productions individuelles."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Groupthink is reduced when a dominant leader states their preference first.",
+              "question_fr": "Le groupthink diminue quand un chef dominant annonce d'abord sa préférence.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "A dominant leader increases it; the leader should hold back.",
+              "explanation_fr": "Un chef dominant l'augmente ; il doit se retenir."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A group that decides on a much riskier course than its members would choose alone shows...",
+              "question_fr": "Un groupe qui choisit une voie bien plus risquée que ses membres seuls illustre...",
+              "options": [
+                "adjourning",
+                "groupthink only",
+                "reference group",
+                "risky shift"
+              ],
+              "options_fr": [
+                "la dissolution",
+                "uniquement le groupthink",
+                "un groupe de référence",
+                "le risky shift"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Risky shift is defined by riskier group decisions.",
+              "explanation_fr": "Le risky shift se définit par des décisions de groupe plus risquées."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch07-l2",
+      "title": "Tuckman and Belbin",
+      "title_fr": "Tuckman et Belbin",
+      "objective_fr": "Ordonner les phases de Tuckman et associer un rôle de Belbin à un comportement.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "In which Tuckman stage does a new team typically test the manager and show open conflict?",
+          "question_fr": "À quelle phase de Tuckman une nouvelle équipe teste-t-elle le chef et montre-t-elle des conflits ouverts ?",
+          "options": [
+            "Adjourning",
+            "Norming",
+            "Storming",
+            "Forming"
+          ],
+          "options_fr": [
+            "Dissolution",
+            "Normalisation",
+            "Confrontation",
+            "Formation"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Storming is the stage of conflict and testing the manager.",
+          "explanation_fr": "La confrontation est la phase de conflit et de test du chef."
+        },
+        {
+          "type": "concept",
+          "title": "Tuckman's stages",
+          "title_fr": "Les phases de Tuckman",
+          "body_md": "1. **Forming**: polite, unsure; needs direction.\n2. **Storming**: conflict, the manager is tested.\n3. **Norming**: rules agreed; control passes to the team.\n4. **Performing**: effective delivery.\n5. **Adjourning**: the team finishes or drifts on auto-pilot.\n\nNot every team goes through every stage; adjourning was added later.",
+          "body_fr_md": "1. **Forming** : poli, incertain ; besoin de direction.\n2. **Storming** : conflits, le chef est testé.\n3. **Norming** : règles acceptées ; le contrôle passe à l'équipe.\n4. **Performing** : efficacité.\n5. **Adjourning** : l'équipe se termine ou tourne en pilote automatique.\n\nToutes les équipes ne passent pas par toutes les phases ; adjourning a été ajouté ensuite.",
+          "key_terms": [
+            {
+              "en": "Forming",
+              "fr": "formation"
+            },
+            {
+              "en": "Storming",
+              "fr": "confrontation"
+            },
+            {
+              "en": "Norming",
+              "fr": "normalisation"
+            },
+            {
+              "en": "Adjourning",
+              "fr": "dissolution"
+            }
+          ],
+          "analogy_fr": "Un premier jour d'école : on se jauge, on se dispute, on s'organise, puis on joue bien."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Control starts to pass from the manager to the team during...",
+          "question_fr": "Le contrôle commence à passer du chef à l'équipe pendant...",
+          "options": [
+            "norming",
+            "storming",
+            "forming",
+            "adjourning"
+          ],
+          "options_fr": [
+            "la normalisation",
+            "la confrontation",
+            "la formation",
+            "la dissolution"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Norming: agreed rules and shared responsibility.",
+          "explanation_fr": "Normalisation : règles acceptées et responsabilité partagée."
+        },
+        {
+          "type": "concept",
+          "title": "Belbin: roles that create and decide",
+          "title_fr": "Belbin : créer et décider",
+          "body_md": "Belbin describes nine team roles. A balanced team needs a mix; one person can hold two.\n\n- **Plant**: creates ideas.\n- **Resource Investigator**: brings ideas and contacts in from outside.\n- **Monitor Evaluator**: weighs options coolly.\n- **Co-ordinator**: clarifies goals and delegates.\n- **Shaper**: drives the team, challenges.",
+          "body_fr_md": "Belbin décrit neuf rôles. Une équipe équilibrée les mélange ; une personne peut en tenir deux.\n\n- **Plant** (inventeur) : crée des idées.\n- **Resource Investigator** : ramène idées et contacts de l'extérieur.\n- **Monitor Evaluator** : pèse les options calmement.\n- **Co-ordinator** : clarifie les objectifs et délègue.\n- **Shaper** : pousse l'équipe, défie.",
+          "key_terms": [
+            {
+              "en": "Plant",
+              "fr": "inventeur"
+            },
+            {
+              "en": "Monitor Evaluator",
+              "fr": "évaluateur-contrôleur"
+            },
+            {
+              "en": "Shaper",
+              "fr": "organisateur (shaper)"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which role analyses the options and judges them without emotion?",
+          "question_fr": "Quel rôle analyse les options et les juge sans émotion ?",
+          "options": [
+            "Shaper",
+            "Plant",
+            "Monitor Evaluator",
+            "Resource Investigator"
+          ],
+          "options_fr": [
+            "Shaper",
+            "Plant",
+            "Monitor Evaluator",
+            "Resource Investigator"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Monitor Evaluator = sober analysis of options.",
+          "explanation_fr": "Monitor Evaluator = analyse sobre des options."
+        },
+        {
+          "type": "concept",
+          "title": "Belbin: roles that deliver",
+          "title_fr": "Belbin : réaliser",
+          "body_md": "- **Implementer**: turns plans into practical action.\n- **Team worker**: supports people, smooths friction.\n- **Completer Finisher**: checks details, finds errors, meets deadlines.\n- **Specialist**: deep knowledge in a narrow area.\n\nA team of nine Plants would have wonderful ideas and finish nothing: balance matters.",
+          "body_fr_md": "- **Implementer** : transforme les plans en actions concrètes.\n- **Team worker** : soutient les gens, apaise les frictions.\n- **Completer Finisher** : vérifie les détails, traque les erreurs, tient les délais.\n- **Specialist** : expertise pointue.\n\nUne équipe de neuf Plants aurait d'excellentes idées et ne finirait rien : l'équilibre compte.",
+          "key_terms": [
+            {
+              "en": "Completer Finisher",
+              "fr": "finisseur"
+            },
+            {
+              "en": "Team worker",
+              "fr": "coéquipier"
+            },
+            {
+              "en": "Implementer",
+              "fr": "réalisateur"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A member always rechecks the figures for errors before anything is released. Which role?",
+          "question_fr": "Un membre revérifie toujours les chiffres avant toute diffusion. Quel rôle ?",
+          "options": [
+            "Completer Finisher",
+            "Team worker",
+            "Co-ordinator",
+            "Implementer"
+          ],
+          "options_fr": [
+            "Completer Finisher",
+            "Team worker",
+            "Co-ordinator",
+            "Implementer"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Completer Finisher = detail, error checking, deadlines.",
+          "explanation_fr": "Completer Finisher = détail, contrôle des erreurs, délais."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Norvik Foods**. The product-launch team argues daily about priorities, the project leader is openly challenged, and two members are not speaking. Ideas are plentiful, but there is nobody checking details.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Norvik Foods**. L'équipe de lancement se dispute chaque jour sur les priorités, le chef de projet est contesté ouvertement et deux membres ne se parlent plus. Les idées abondent mais personne ne vérifie les détails.",
+          "qtype": "mcq",
+          "question": "Which description fits the team's stage and its missing role?",
+          "question_fr": "Quelle description correspond à la phase de l'équipe et au rôle manquant ?",
+          "options": [
+            "Forming; lacks a Specialist",
+            "Norming; lacks a Plant",
+            "Adjourning; lacks a Shaper",
+            "Storming; lacks a Completer Finisher"
+          ],
+          "options_fr": [
+            "Formation ; manque un Specialist",
+            "Normalisation ; manque un Plant",
+            "Dissolution ; manque un Shaper",
+            "Confrontation ; manque un Completer Finisher"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Open conflict and testing the leader = storming; no detail checking = no Completer Finisher.",
+          "explanation_fr": "Conflit ouvert et chef contesté = storming ; pas de vérification des détails = pas de Completer Finisher."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Tuckman: forming, storming, norming, performing, adjourning.",
+            "Storming = conflict; norming = control passes to the team.",
+            "Belbin has nine roles; balance matters.",
+            "Plant = ideas; Resource Investigator = outside; Monitor Evaluator = analysis; Completer Finisher = checking."
+          ],
+          "bullets_fr": [
+            "Tuckman : forming, storming, norming, performing, adjourning.",
+            "Storming = conflit ; norming = le contrôle passe à l'équipe.",
+            "Belbin : neuf rôles ; l'équilibre compte.",
+            "Plant = idées ; Resource Investigator = extérieur ; Monitor Evaluator = analyse ; Completer Finisher = vérification."
+          ],
+          "trap_fr": "Piège : Plant crée les idées, Resource Investigator les rapporte de l'extérieur."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which stage did Tuckman add after his first four?",
+              "question_fr": "Quelle phase Tuckman a-t-il ajoutée après les quatre premières ?",
+              "options": [
+                "Adjourning",
+                "Storming",
+                "Norming",
+                "Forming"
+              ],
+              "options_fr": [
+                "Adjourning",
+                "Storming",
+                "Norming",
+                "Forming"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Adjourning was added later.",
+              "explanation_fr": "Adjourning a été ajoutée plus tard."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which role brings new contacts and ideas from outside the team?",
+              "question_fr": "Quel rôle ramène contacts et idées de l'extérieur ?",
+              "options": [
+                "Plant",
+                "Implementer",
+                "Resource Investigator",
+                "Specialist"
+              ],
+              "options_fr": [
+                "Plant",
+                "Implementer",
+                "Resource Investigator",
+                "Specialist"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Resource Investigator explores outside opportunities.",
+              "explanation_fr": "Le Resource Investigator explore les opportunités externes."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Every team must pass through all of Tuckman's stages in order.",
+              "question_fr": "Toute équipe doit passer par toutes les phases de Tuckman dans l'ordre.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Not every team follows every stage.",
+              "explanation_fr": "Toutes les équipes ne suivent pas toutes les phases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch07-l3",
+      "title": "High performance, leadership and conflict",
+      "title_fr": "Haute performance, leadership et conflit",
+      "objective_fr": "Identifier les facteurs d'une équipe performante, le leadership distribué et la gestion du conflit entre groupes.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which approach manages conflict between two departments by giving both a goal that neither can reach alone?",
+          "question_fr": "Quelle approche gère un conflit entre deux services en leur donnant un objectif qu'aucun ne peut atteindre seul ?",
+          "options": [
+            "Member rotation",
+            "Third-party consultants",
+            "Confrontation",
+            "Superordinate goals"
+          ],
+          "options_fr": [
+            "Rotation des membres",
+            "Consultants tiers",
+            "Confrontation",
+            "Objectifs supraordonnés"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Superordinate goals unite groups around a shared aim.",
+          "explanation_fr": "Les objectifs supraordonnés unissent les groupes autour d'un but commun."
+        },
+        {
+          "type": "concept",
+          "title": "What makes teams high-performing",
+          "title_fr": "Ce qui rend une équipe performante",
+          "body_md": "Vaill: clear purpose, commitment, task focus, strong leadership, innovation.\nPeters and Waterman: small, limited duration, voluntary, informal communication, action-oriented.\n\nThree drivers: **composition** (right mix of people), **interpersonal dynamics** (trust, psychological safety, cohesion) and **organising knowledge**.",
+          "body_fr_md": "Vaill : but clair, engagement, focalisation sur la tâche, leadership fort, innovation.\nPeters et Waterman : petite taille, durée limitée, volontariat, communication informelle, orientation action.\n\nTrois moteurs : **composition** (bon dosage), **dynamique interpersonnelle** (confiance, sécurité psychologique, cohésion) et **organisation du savoir**.",
+          "key_terms": [
+            {
+              "en": "Psychological safety",
+              "fr": "sécurité psychologique"
+            }
+          ],
+          "analogy_fr": "Psychological safety : oser dire « je ne sais pas » sans craindre la moquerie."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is an interpersonal driver of team performance?",
+          "question_fr": "Quel est un moteur interpersonnel de performance ?",
+          "options": [
+            "Office location",
+            "Team size alone",
+            "Budget level",
+            "Trust and psychological safety"
+          ],
+          "options_fr": [
+            "Le lieu des bureaux",
+            "La seule taille de l'équipe",
+            "Le niveau de budget",
+            "Confiance et sécurité psychologique"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Trust, psychological safety and cohesion form the interpersonal dynamics.",
+          "explanation_fr": "Confiance, sécurité psychologique et cohésion forment la dynamique interpersonnelle."
+        },
+        {
+          "type": "concept",
+          "title": "Improving and measuring effectiveness",
+          "title_fr": "Améliorer et mesurer l'efficacité",
+          "body_md": "Ways to improve: team building, teamwork training, challenging goals, debriefing after tasks.\n\nMeasures: objectives achieved, member satisfaction, and efficiency indicators such as labour turnover and absenteeism.\n\n**Distributive leadership** is shared and horizontal: leadership moves to whoever has the relevant skill. It needs shared purpose, social support and voice for everyone.",
+          "body_fr_md": "Améliorer : team building, formation au travail d'équipe, objectifs ambitieux, débriefing.\n\nMesurer : objectifs atteints, satisfaction, indicateurs d'efficience comme rotation du personnel et absentéisme.\n\n**Leadership distribué** : partagé et horizontal ; il passe à celui qui a la compétence utile. Il exige but commun, soutien social et possibilité de s'exprimer.",
+          "key_terms": [
+            {
+              "en": "Distributive leadership",
+              "fr": "leadership distribué"
+            },
+            {
+              "en": "Debriefing",
+              "fr": "débriefing"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Distributive leadership is the same thing as transformational leadership.",
+          "question_fr": "Le leadership distribué est la même chose que le leadership transformationnel.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Distributive leadership is shared and horizontal; it is a different concept.",
+          "explanation_fr": "Le leadership distribué est partagé et horizontal ; c'est un autre concept."
+        },
+        {
+          "type": "concept",
+          "title": "Inter-group conflict",
+          "title_fr": "Conflit entre groupes",
+          "body_md": "Conflict arises when three things combine: **group identification**, **observable difference** between groups and **frustration**.\n\nManaging it: confrontation, third-party consultants, inter-group training, rotating members between groups, and **superordinate goals**.\n\nSuperordinate goals help manage conflict; they never cause it.",
+          "body_fr_md": "Le conflit naît de la réunion de trois éléments : **identification au groupe**, **différence observable** entre groupes et **frustration**.\n\nGestion : confrontation, consultants tiers, formation inter-groupes, rotation des membres, **objectifs supraordonnés**.\n\nLes objectifs supraordonnés aident à gérer le conflit ; ils ne le causent jamais.",
+          "key_terms": [
+            {
+              "en": "Superordinate goals",
+              "fr": "objectifs supraordonnés"
+            }
+          ],
+          "analogy_fr": "Deux équipes de foot rivales qui jouent ensemble en sélection nationale."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is NOT needed for inter-group conflict to arise?",
+          "question_fr": "Lequel n'est PAS nécessaire pour qu'un conflit entre groupes naisse ?",
+          "options": [
+            "Group identification",
+            "Observable difference",
+            "Frustration",
+            "A superordinate goal"
+          ],
+          "options_fr": [
+            "Identification au groupe",
+            "Différence observable",
+            "Frustration",
+            "Un objectif supraordonné"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A superordinate goal is a remedy, not a cause.",
+          "explanation_fr": "Un objectif supraordonné est un remède, pas une cause."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Delta Logistics**. Sales and Warehouse blame each other for late deliveries. Staff wear different coloured uniforms, rarely meet, and each team feels the other gets all the praise.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Delta Logistics**. Ventes et Entrepôt s'accusent des retards de livraison. Les équipes portent des uniformes de couleurs différentes, se rencontrent rarement et chacune estime que l'autre récolte tous les éloges.",
+          "qtype": "mcq",
+          "question": "Which action best addresses the conflict at its root?",
+          "question_fr": "Quelle action traite le mieux la racine du conflit ?",
+          "options": [
+            "Move the teams to separate buildings",
+            "Give Sales more budget",
+            "Set a shared on-time-in-full target and rotate staff between the teams",
+            "Tell each team to ignore the other"
+          ],
+          "options_fr": [
+            "Installer les équipes dans des bâtiments séparés",
+            "Donner plus de budget aux Ventes",
+            "Fixer un objectif commun de livraison complète à temps et faire tourner le personnel entre les équipes",
+            "Dire à chaque équipe d'ignorer l'autre"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "A superordinate goal plus member rotation reduce identification and frustration.",
+          "explanation_fr": "Un objectif supraordonné et la rotation réduisent l'identification et la frustration."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "High-performing teams: purpose, commitment, trust, psychological safety, strong leadership.",
+            "Measure effectiveness: objectives, satisfaction, turnover, absenteeism.",
+            "Distributive leadership = shared, horizontal.",
+            "Conflict needs identification + difference + frustration; superordinate goals help."
+          ],
+          "bullets_fr": [
+            "Équipes performantes : but, engagement, confiance, sécurité psychologique, leadership fort.",
+            "Mesurer : objectifs, satisfaction, rotation, absentéisme.",
+            "Leadership distribué = partagé, horizontal.",
+            "Conflit = identification + différence + frustration ; les objectifs supraordonnés aident."
+          ],
+          "trap_fr": "Piège : les objectifs supraordonnés résolvent le conflit, ils ne le provoquent pas."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which pair are efficiency measures of a team?",
+              "question_fr": "Quelle paire mesure l'efficience d'une équipe ?",
+              "options": [
+                "Number of Belbin roles and team size",
+                "Forming and storming",
+                "Synergy and conformity",
+                "Labour turnover and absenteeism"
+              ],
+              "options_fr": [
+                "Nombre de rôles Belbin et taille",
+                "Forming et storming",
+                "Synergie et conformisme",
+                "Rotation du personnel et absentéisme"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Turnover and absenteeism are standard efficiency indicators.",
+              "explanation_fr": "Rotation et absentéisme sont des indicateurs d'efficience standard."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which are ways to manage inter-group conflict? (select two)",
+              "question_fr": "Quelles sont des façons de gérer un conflit entre groupes ? (deux réponses)",
+              "options": [
+                "Superordinate goals",
+                "Member rotation",
+                "Stronger group identification",
+                "Increasing frustration"
+              ],
+              "options_fr": [
+                "Objectifs supraordonnés",
+                "Rotation des membres",
+                "Renforcer l'identification au groupe",
+                "Augmenter la frustration"
+              ],
+              "answer": [
+                0,
+                1
+              ],
+              "explanation_en": "Rotation and superordinate goals reduce conflict; the other two feed it.",
+              "explanation_fr": "La rotation et les objectifs supraordonnés réduisent le conflit ; les deux autres l'alimentent."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Distributive leadership needs a shared purpose and voice for all members.",
+              "question_fr": "Le leadership distribué exige un but commun et la parole pour tous.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Shared purpose, social support and voice are its conditions.",
+              "explanation_fr": "But commun, soutien social et expression sont ses conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch07-l4",
+      "title": "Team measures: absenteeism and turnover",
+      "title_fr": "Mesures d'équipe : absentéisme et rotation",
+      "objective_fr": "Calculer le taux d'absentéisme, l'effectif moyen et la rotation du personnel.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A team has 500 employee-days available and 30 days of absence. What is the absenteeism rate (%)?",
+          "question_fr": "Une équipe a 500 jours-personne disponibles et 30 jours d'absence. Quel est le taux d'absentéisme (%) ?",
+          "answer": [
+            6
+          ],
+          "tolerance": 0,
+          "unit": "%",
+          "explanation_en": "30 / 500 x 100 = 6%.",
+          "explanation_fr": "30 / 500 x 100 = 6 %."
+        },
+        {
+          "type": "concept",
+          "title": "Two efficiency indicators",
+          "title_fr": "Deux indicateurs d'efficience",
+          "body_md": "**Absenteeism rate** = days absent / days available x 100.\n**Labour turnover** = leavers / average employees x 100.\n**Average employees** = (opening + closing) / 2.\n\nBoth signal morale and team health. High values often point to poor leadership, weak cohesion or low motivation.",
+          "body_fr_md": "**Taux d'absentéisme** = jours d'absence / jours disponibles x 100.\n**Rotation** = départs / effectif moyen x 100.\n**Effectif moyen** = (initial + final) / 2.\n\nLes deux signalent moral et santé de l'équipe. Des valeurs élevées indiquent souvent un mauvais leadership, une faible cohésion ou une faible motivation.",
+          "key_terms": [
+            {
+              "en": "Labour turnover",
+              "fr": "rotation du personnel"
+            },
+            {
+              "en": "Absenteeism",
+              "fr": "absentéisme"
+            }
+          ],
+          "analogy_fr": "Comme un thermomètre : il ne soigne pas, mais il montre la fièvre."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The denominator of labour turnover is...",
+          "question_fr": "Le dénominateur de la rotation est...",
+          "options": [
+            "closing staff only",
+            "number of leavers",
+            "days available",
+            "average number of employees"
+          ],
+          "options_fr": [
+            "l'effectif final seul",
+            "le nombre de départs",
+            "les jours disponibles",
+            "l'effectif moyen"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Turnover = leavers / average employees x 100.",
+          "explanation_fr": "Rotation = départs / effectif moyen x 100."
+        },
+        {
+          "type": "worked",
+          "title": "Absenteeism and turnover",
+          "title_fr": "Absentéisme et rotation",
+          "context_md": "A department has 40 staff, each available 20 days in a month (800 employee-days) with 52 days of absence. Opening staff 38, closing staff 42, with 6 leavers.",
+          "context_fr_md": "Un service compte 40 personnes, chacune disponible 20 jours dans le mois (800 jours-personne), avec 52 jours d'absence. Effectif initial 38, final 42, 6 départs.",
+          "rows": [
+            {
+              "label": "Absenteeism rate",
+              "label_fr": "Taux d'absentéisme",
+              "formula": "52 / 800 x 100",
+              "value": 6.5,
+              "unit": "%",
+              "explain_fr": "Jours d'absence / jours disponibles.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Average staff",
+              "label_fr": "Effectif moyen",
+              "formula": "(38 + 42) / 2",
+              "value": 40,
+              "unit": "",
+              "explain_fr": "Moyenne de l'ouverture et de la clôture.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Labour turnover",
+              "label_fr": "Rotation du personnel",
+              "formula": "6 / 40 x 100",
+              "value": 15,
+              "unit": "%",
+              "explain_fr": "Départs / effectif moyen.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: another department",
+          "title_fr": "À vous : un autre service",
+          "context_md": "A department has 60 staff, each available 20 days (1,200 employee-days) with 66 days of absence. Opening staff 58, closing 62, with 9 leavers.",
+          "context_fr_md": "Un service compte 60 personnes, 20 jours chacune (1 200 jours-personne), 66 jours d'absence. Effectif initial 58, final 62, 9 départs.",
+          "rows": [
+            {
+              "label": "Absenteeism rate",
+              "label_fr": "Taux d'absentéisme",
+              "formula": "66 / 1,200 x 100",
+              "value": 5.5,
+              "unit": "%",
+              "explain_fr": "Jours d'absence / jours disponibles.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Average staff",
+              "label_fr": "Effectif moyen",
+              "formula": "(58 + 62) / 2",
+              "value": 60,
+              "unit": "",
+              "explain_fr": "Moyenne ouverture et clôture.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Labour turnover",
+              "label_fr": "Rotation du personnel",
+              "formula": "9 / 60 x 100",
+              "value": 15,
+              "unit": "%",
+              "explain_fr": "Départs / effectif moyen.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Reading the numbers",
+          "title_fr": "Interpréter les chiffres",
+          "body_md": "A rate on its own means little. Compare it with the previous period, other departments and the industry.\n\nThen ask why: pay, management style, workload or team conflict. The figure points to a problem; it does not explain it.",
+          "body_fr_md": "Un taux seul dit peu. Comparez-le à la période précédente, aux autres services et au secteur.\n\nPuis cherchez pourquoi : salaire, style de management, charge, conflit d'équipe. Le chiffre signale un problème sans l'expliquer."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Orchid Retail**. Last quarter's rate of absence in the call centre was 4%; it is now 9%, and 5 of 40 staff left (average staff 40).",
+          "scenario_fr_md": "Vous êtes le comptable de gestion d'**Orchid Retail**. Le taux d'absence du centre d'appels était de 4 % le trimestre dernier ; il est de 9 %, et 5 des 40 employés (effectif moyen 40) sont partis.",
+          "qtype": "numeric",
+          "question": "What is labour turnover (%) for the quarter?",
+          "question_fr": "Quelle est la rotation du personnel (%) du trimestre ?",
+          "answer": [
+            12.5
+          ],
+          "tolerance": 0,
+          "unit": "%",
+          "explanation_en": "5 / 40 x 100 = 12.5%.",
+          "explanation_fr": "5 / 40 x 100 = 12,5 %."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Absenteeism = days absent / days available x 100.",
+            "Average staff = (opening + closing) / 2.",
+            "Turnover = leavers / average staff x 100.",
+            "Rates point to problems; investigate the causes."
+          ],
+          "bullets_fr": [
+            "Absentéisme = jours d'absence / jours disponibles x 100.",
+            "Effectif moyen = (initial + final) / 2.",
+            "Rotation = départs / effectif moyen x 100.",
+            "Les taux signalent ; il faut chercher les causes."
+          ],
+          "trap_fr": "Piège : utilisez l'effectif moyen, pas l'effectif de fin."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Opening staff 80, closing 100, 18 leavers. Labour turnover (%)?",
+              "question_fr": "Effectif initial 80, final 100, 18 départs. Rotation (%) ?",
+              "answer": [
+                20
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "Average 90; 18 / 90 x 100 = 20%.",
+              "explanation_fr": "Moyenne 90 ; 18 / 90 x 100 = 20 %."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Days available 1,600; days absent 72. Absenteeism rate (%)?",
+              "question_fr": "Jours disponibles 1 600 ; jours d'absence 72. Taux d'absentéisme (%) ?",
+              "answer": [
+                4.5
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "72 / 1,600 x 100 = 4.5%.",
+              "explanation_fr": "72 / 1,600 x 100 = 4,5 %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A rising turnover rate proves that pay is the cause.",
+              "question_fr": "Une rotation en hausse prouve que le salaire est la cause.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Rates signal a problem; causes need investigation.",
+              "explanation_fr": "Les taux signalent ; les causes demandent une enquête."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

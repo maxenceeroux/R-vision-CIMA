@@ -1,385 +1,385 @@
 [
- {
-  "id": "mcs-ch04-001",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "numeric",
-  "difficulty": 1,
-  "question": "A 45-minute task: read 4, plan 4, reread 4. How many minutes remain for writing?",
-  "answer": [
-   33
-  ],
-  "tolerance": 0,
-  "unit": "min",
-  "explanation_en": "45 - 12 = 33 minutes.",
-  "explanation_fr": "45 - 12 = 33 minutes.",
-  "question_fr": "Tâche de 45 min : lecture 4, plan 4, relecture 4. Combien reste-t-il pour rédiger ?"
- },
- {
-  "id": "mcs-ch04-002",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "You are 5 minutes from the end and the last sub-requirement is unwritten. Best move?",
-  "options": [
-   "Write a concise answer to it now",
-   "Rewrite the introduction",
-   "Polish formatting",
-   "Stop writing"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Marks per requirement are easier to gain from a missing section than from polishing.",
-  "explanation_fr": "Les points manquants se gagnent plus facilement qu'en peaufinant.",
-  "question_fr": "À 5 minutes de la fin, la dernière sous-consigne n'est pas rédigée. Que faire ?",
-  "options_fr": [
-   "En rédiger une réponse concise maintenant",
-   "Réécrire l'introduction",
-   "Peaufiner la mise en forme",
-   "Arrêter d'écrire"
-  ]
- },
- {
-  "id": "mcs-ch04-003",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Unused time on one task carries over to the next task.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   1
-  ],
-  "explanation_en": "Time is fixed per task; finishing early gives no extra time later.",
-  "explanation_fr": "Le temps est fixé par tâche ; finir tôt n'ajoute rien après.",
-  "question_fr": "Le temps non utilisé d'une tâche se reporte sur la suivante.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch04-004",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "What share of task time is a reasonable planning budget?",
-  "options": [
-   "About 10-15 %",
-   "0 %",
-   "40 %",
-   "60 %"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "A short plan saves time overall; too long steals writing time.",
-  "explanation_fr": "Un plan court fait gagner du temps ; trop long consomme la rédaction.",
-  "question_fr": "Quelle part du temps de tâche est un budget raisonnable pour planifier ?",
-  "options_fr": [
-   "Environ 10-15 %",
-   "0 %",
-   "40 %",
-   "60 %"
-  ]
- },
- {
-  "id": "mcs-ch04-005",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "numeric",
-  "difficulty": 2,
-  "question": "A task is worth 30 marks and lasts 45 minutes. How many minutes per mark?",
-  "answer": [
-   1.5
-  ],
-  "tolerance": 0.01,
-  "unit": "min",
-  "explanation_en": "45 / 30 = 1.5 minutes per mark.",
-  "explanation_fr": "45 / 30 = 1,5 minute par point.",
-  "question_fr": "Une tâche vaut 30 points et dure 45 min. Combien de minutes par point ?"
- },
- {
-  "id": "mcs-ch04-006",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "Which training habit best prepares for time pressure?",
-  "options": [
-   "Typed answers under strict timed conditions",
-   "Reading solutions only",
-   "Untimed essays",
-   "Handwriting notes"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "The exam is typed and timed; mirror it.",
-  "explanation_fr": "L'examen est tapé et chronométré : reproduisez-le.",
-  "question_fr": "Quelle habitude d'entraînement prépare le mieux à la pression du temps ?",
-  "options_fr": [
-   "Réponses tapées en temps limité strict",
-   "Lire seulement les corrigés",
-   "Rédactions sans limite de temps",
-   "Notes manuscrites"
-  ]
- },
- {
-  "id": "mcs-ch04-007",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "multi",
-  "difficulty": 2,
-  "question": "Good uses of the scratch pad or whiteboard:",
-  "options": [
-   "Quick calculations",
-   "A 3-line answer plan",
-   "Final answer text",
-   "Key figures to cite"
-  ],
-  "answer": [
-   0,
-   1,
-   3
-  ],
-  "explanation_en": "Final text must go in the answer box, not the scratch pad.",
-  "explanation_fr": "Le texte final va dans la zone de réponse, pas sur le brouillon.",
-  "question_fr": "Bons usages du brouillon :",
-  "options_fr": [
-   "Calculs rapides",
-   "Plan en 3 lignes",
-   "Texte de la réponse finale",
-   "Chiffres clés à citer"
-  ]
- },
- {
-  "id": "mcs-ch04-008",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "You cannot finish a long calculation. What now?",
-  "options": [
-   "State method and assumptions, give the estimate, move on to interpretation",
-   "Keep calculating until time ends",
-   "Delete it",
-   "Skip the task"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Method marks and interpretation carry value even if arithmetic is incomplete.",
-  "explanation_fr": "La méthode et l'interprétation rapportent même si l'arithmétique est inachevée.",
-  "question_fr": "Vous ne finissez pas un long calcul. Que faire ?",
-  "options_fr": [
-   "Indiquer méthode et hypothèses, donner l'estimation, passer à l'interprétation",
-   "Calculer jusqu'à la fin du temps",
-   "Tout effacer",
-   "Sauter la tâche"
-  ]
- },
- {
-  "id": "mcs-ch04-009",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Writing more words always earns more marks.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   1
-  ],
-  "explanation_en": "Marks reward relevant, developed points, not volume.",
-  "explanation_fr": "Les points récompensent des idées pertinentes développées, pas le volume.",
-  "question_fr": "Écrire plus de mots rapporte toujours plus de points.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch04-010",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "numeric",
-  "difficulty": 2,
-  "question": "Four equal tasks use 180 minutes in total. If you overrun the first by 6 minutes, how many minutes does the screen give you on the second?",
-  "answer": [
-   45
-  ],
-  "tolerance": 0,
-  "unit": "min",
-  "explanation_en": "The task is cut at the limit; the second still has its 45 minutes. Overrunning only means losing content.",
-  "explanation_fr": "La tâche est coupée à la limite ; la 2e garde ses 45 min. Dépasser fait seulement perdre du contenu.",
-  "question_fr": "Quatre tâches égales sur 180 min. Si vous dépassez la 1re de 6 min, combien l'écran donne-t-il pour la 2e ?",
-  "trap": "Students assume overrun comes out of the next task. Locked sections prevent that."
- },
- {
-  "id": "mcs-ch04-011",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "Which order is best at the start of a task?",
-  "options": [
-   "Read requirements, check format, plan, write",
-   "Write immediately",
-   "Read pre-seen again fully",
-   "Check email only"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Understanding the exact ask prevents wasted writing.",
-  "explanation_fr": "Comprendre la consigne évite d'écrire pour rien.",
-  "question_fr": "Quel ordre est le meilleur au début d'une tâche ?",
-  "options_fr": [
-   "Lire les consignes, vérifier le format, planifier, rédiger",
-   "Écrire tout de suite",
-   "Relire tout le pre-seen",
-   "Voir seulement l'email"
-  ]
- },
- {
-  "id": "mcs-ch04-012",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "multi",
-  "difficulty": 2,
-  "question": "Signs you are over-investing time in one point:",
-  "options": [
-   "Third paragraph on the same argument",
-   "Other requirements untouched",
-   "Balanced coverage",
-   "Writing background nobody asked for"
-  ],
-  "answer": [
-   0,
-   1,
-   3
-  ],
-  "explanation_en": "Move on when marginal marks flatten.",
-  "explanation_fr": "Passez à la suite quand le gain de points plafonne.",
-  "question_fr": "Signes d'un sur-investissement sur un point :",
-  "options_fr": [
-   "Troisième paragraphe sur le même argument",
-   "Autres consignes non traitées",
-   "Couverture équilibrée",
-   "Contexte non demandé"
-  ]
- },
- {
-  "id": "mcs-ch04-013",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Rereading for typos in the last minutes can recover marks.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Fixing a wrong figure or unclear sentence is cheap and improves clarity.",
-  "explanation_fr": "Corriger un chiffre faux ou une phrase floue est peu coûteux et améliore la clarté.",
-  "question_fr": "Se relire pour les fautes dans les dernières minutes peut faire gagner des points.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch04-014",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "If a task has 4 sub-requirements with different marks, allocate time:",
-  "options": [
-   "In proportion to marks",
-   "Equally regardless of marks",
-   "All on the easiest",
-   "All on the last"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Mark-weighted time maximises expected score.",
-  "explanation_fr": "Un temps proportionnel aux points maximise le score espéré.",
-  "question_fr": "Si une tâche a 4 sous-consignes à points différents, répartir le temps :",
-  "options_fr": [
-   "Proportionnellement aux points",
-   "Également sans considérer les points",
-   "Tout sur la plus facile",
-   "Tout sur la dernière"
-  ]
- },
- {
-  "id": "mcs-ch04-015",
-  "subject": "MCS",
-  "chapter": 4,
-  "section": "B",
-  "topic": "Time management",
-  "type": "mcq",
-  "difficulty": 1,
-  "question": "Your breakdown shows two minutes per developed point. A 10-minute sub-requirement supports about:",
-  "options": [
-   "5 points",
-   "1 point",
-   "20 points",
-   "0 points"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "10 / 2 = 5 developed points.",
-  "explanation_fr": "10 / 2 = 5 points développés.",
-  "question_fr": "Vous visez 2 min par point développé. Une sous-consigne de 10 min permet environ :",
-  "options_fr": [
-   "5 points",
-   "1 point",
-   "20 points",
-   "0 point"
-  ]
- }
+  {
+    "id": "mcs-ch04-001",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "numeric",
+    "difficulty": 1,
+    "question": "A 45-minute task: read 4, plan 4, reread 4. How many minutes remain for writing?",
+    "answer": [
+      33
+    ],
+    "tolerance": 0,
+    "unit": "min",
+    "explanation_en": "45 - 12 = 33 minutes.",
+    "explanation_fr": "45 - 12 = 33 minutes.",
+    "question_fr": "Tâche de 45 min : lecture 4, plan 4, relecture 4. Combien reste-t-il pour rédiger ?"
+  },
+  {
+    "id": "mcs-ch04-002",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "You are 5 minutes from the end and the last sub-requirement is unwritten. Best move?",
+    "options": [
+      "Rewrite the introduction",
+      "Write a concise answer to it now",
+      "Polish formatting",
+      "Stop writing"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Marks per requirement are easier to gain from a missing section than from polishing.",
+    "explanation_fr": "Les points manquants se gagnent plus facilement qu'en peaufinant.",
+    "question_fr": "À 5 minutes de la fin, la dernière sous-consigne n'est pas rédigée. Que faire ?",
+    "options_fr": [
+      "Réécrire l'introduction",
+      "En rédiger une réponse concise maintenant",
+      "Peaufiner la mise en forme",
+      "Arrêter d'écrire"
+    ]
+  },
+  {
+    "id": "mcs-ch04-003",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Unused time on one task carries over to the next task.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Time is fixed per task; finishing early gives no extra time later.",
+    "explanation_fr": "Le temps est fixé par tâche ; finir tôt n'ajoute rien après.",
+    "question_fr": "Le temps non utilisé d'une tâche se reporte sur la suivante.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch04-004",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "What share of task time is a reasonable planning budget?",
+    "options": [
+      "0 %",
+      "About 10-15 %",
+      "60 %",
+      "40 %"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "A short plan saves time overall; too long steals writing time.",
+    "explanation_fr": "Un plan court fait gagner du temps ; trop long consomme la rédaction.",
+    "question_fr": "Quelle part du temps de tâche est un budget raisonnable pour planifier ?",
+    "options_fr": [
+      "0 %",
+      "Environ 10-15 %",
+      "60 %",
+      "40 %"
+    ]
+  },
+  {
+    "id": "mcs-ch04-005",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "A task is worth 30 marks and lasts 45 minutes. How many minutes per mark?",
+    "answer": [
+      1.5
+    ],
+    "tolerance": 0.01,
+    "unit": "min",
+    "explanation_en": "45 / 30 = 1.5 minutes per mark.",
+    "explanation_fr": "45 / 30 = 1,5 minute par point.",
+    "question_fr": "Une tâche vaut 30 points et dure 45 min. Combien de minutes par point ?"
+  },
+  {
+    "id": "mcs-ch04-006",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which training habit best prepares for time pressure?",
+    "options": [
+      "Handwriting notes",
+      "Reading solutions only",
+      "Untimed essays",
+      "Typed answers under strict timed conditions"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "The exam is typed and timed; mirror it.",
+    "explanation_fr": "L'examen est tapé et chronométré : reproduisez-le.",
+    "question_fr": "Quelle habitude d'entraînement prépare le mieux à la pression du temps ?",
+    "options_fr": [
+      "Notes manuscrites",
+      "Lire seulement les corrigés",
+      "Rédactions sans limite de temps",
+      "Réponses tapées en temps limité strict"
+    ]
+  },
+  {
+    "id": "mcs-ch04-007",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Good uses of the scratch pad or whiteboard:",
+    "options": [
+      "Key figures to cite",
+      "Final answer text",
+      "Quick calculations",
+      "A 3-line answer plan"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation_en": "Final text must go in the answer box, not the scratch pad.",
+    "explanation_fr": "Le texte final va dans la zone de réponse, pas sur le brouillon.",
+    "question_fr": "Bons usages du brouillon :",
+    "options_fr": [
+      "Chiffres clés à citer",
+      "Texte de la réponse finale",
+      "Calculs rapides",
+      "Plan en 3 lignes"
+    ]
+  },
+  {
+    "id": "mcs-ch04-008",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "You cannot finish a long calculation. What now?",
+    "options": [
+      "State method and assumptions, give the estimate, move on to interpretation",
+      "Delete it",
+      "Skip the task",
+      "Keep calculating until time ends"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Method marks and interpretation carry value even if arithmetic is incomplete.",
+    "explanation_fr": "La méthode et l'interprétation rapportent même si l'arithmétique est inachevée.",
+    "question_fr": "Vous ne finissez pas un long calcul. Que faire ?",
+    "options_fr": [
+      "Indiquer méthode et hypothèses, donner l'estimation, passer à l'interprétation",
+      "Tout effacer",
+      "Sauter la tâche",
+      "Calculer jusqu'à la fin du temps"
+    ]
+  },
+  {
+    "id": "mcs-ch04-009",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Writing more words always earns more marks.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Marks reward relevant, developed points, not volume.",
+    "explanation_fr": "Les points récompensent des idées pertinentes développées, pas le volume.",
+    "question_fr": "Écrire plus de mots rapporte toujours plus de points.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch04-010",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Four equal tasks use 180 minutes in total. If you overrun the first by 6 minutes, how many minutes does the screen give you on the second?",
+    "answer": [
+      45
+    ],
+    "tolerance": 0,
+    "unit": "min",
+    "explanation_en": "The task is cut at the limit; the second still has its 45 minutes. Overrunning only means losing content.",
+    "explanation_fr": "La tâche est coupée à la limite ; la 2e garde ses 45 min. Dépasser fait seulement perdre du contenu.",
+    "question_fr": "Quatre tâches égales sur 180 min. Si vous dépassez la 1re de 6 min, combien l'écran donne-t-il pour la 2e ?",
+    "trap": "Students assume overrun comes out of the next task. Locked sections prevent that."
+  },
+  {
+    "id": "mcs-ch04-011",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Which order is best at the start of a task?",
+    "options": [
+      "Read pre-seen again fully",
+      "Write immediately",
+      "Read requirements, check format, plan, write",
+      "Check email only"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Understanding the exact ask prevents wasted writing.",
+    "explanation_fr": "Comprendre la consigne évite d'écrire pour rien.",
+    "question_fr": "Quel ordre est le meilleur au début d'une tâche ?",
+    "options_fr": [
+      "Relire tout le pre-seen",
+      "Écrire tout de suite",
+      "Lire les consignes, vérifier le format, planifier, rédiger",
+      "Voir seulement l'email"
+    ]
+  },
+  {
+    "id": "mcs-ch04-012",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "multi",
+    "difficulty": 2,
+    "question": "Signs you are over-investing time in one point:",
+    "options": [
+      "Balanced coverage",
+      "Other requirements untouched",
+      "Third paragraph on the same argument",
+      "Writing background nobody asked for"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation_en": "Move on when marginal marks flatten.",
+    "explanation_fr": "Passez à la suite quand le gain de points plafonne.",
+    "question_fr": "Signes d'un sur-investissement sur un point :",
+    "options_fr": [
+      "Couverture équilibrée",
+      "Autres consignes non traitées",
+      "Troisième paragraphe sur le même argument",
+      "Contexte non demandé"
+    ]
+  },
+  {
+    "id": "mcs-ch04-013",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Rereading for typos in the last minutes can recover marks.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Fixing a wrong figure or unclear sentence is cheap and improves clarity.",
+    "explanation_fr": "Corriger un chiffre faux ou une phrase floue est peu coûteux et améliore la clarté.",
+    "question_fr": "Se relire pour les fautes dans les dernières minutes peut faire gagner des points.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch04-014",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "If a task has 4 sub-requirements with different marks, allocate time:",
+    "options": [
+      "In proportion to marks",
+      "All on the easiest",
+      "Equally regardless of marks",
+      "All on the last"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Mark-weighted time maximises expected score.",
+    "explanation_fr": "Un temps proportionnel aux points maximise le score espéré.",
+    "question_fr": "Si une tâche a 4 sous-consignes à points différents, répartir le temps :",
+    "options_fr": [
+      "Proportionnellement aux points",
+      "Tout sur la plus facile",
+      "Également sans considérer les points",
+      "Tout sur la dernière"
+    ]
+  },
+  {
+    "id": "mcs-ch04-015",
+    "subject": "MCS",
+    "chapter": 4,
+    "section": "B",
+    "topic": "Time management",
+    "type": "mcq",
+    "difficulty": 1,
+    "question": "Your breakdown shows two minutes per developed point. A 10-minute sub-requirement supports about:",
+    "options": [
+      "5 points",
+      "20 points",
+      "1 point",
+      "0 points"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "10 / 2 = 5 developed points.",
+    "explanation_fr": "10 / 2 = 5 points développés.",
+    "question_fr": "Vous visez 2 min par point développé. Une sous-consigne de 10 min permet environ :",
+    "options_fr": [
+      "5 points",
+      "20 points",
+      "1 point",
+      "0 point"
+    ]
+  }
 ]

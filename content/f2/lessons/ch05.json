@@ -1,0 +1,1050 @@
+{
+  "subject": "F2",
+  "chapter": 5,
+  "section": "B",
+  "title": "Leases",
+  "title_fr": "Les contrats de location",
+  "lessons": [
+    {
+      "id": "f2-ch05-l1",
+      "title": "Lease classification and the lessee",
+      "title_fr": "Classement des contrats et preneur",
+      "objective_fr": "Classer un contrat côté bailleur et calculer la dette locative du preneur.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company leases a machine for 9 of its 10 years of useful life, and pays almost the machine's whole price in rentals. Who bears most risks and rewards of ownership?",
+          "question_fr": "Une société loue une machine pendant 9 de ses 10 ans de vie et paie presque tout son prix en loyers. Qui supporte l'essentiel des risques et avantages ?",
+          "options": [
+            "The lessor",
+            "The supplier",
+            "Neither",
+            "The lessee"
+          ],
+          "options_fr": [
+            "Le bailleur",
+            "Le fournisseur",
+            "Aucun",
+            "Le preneur"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Long term and payments near fair value mean the lessee in substance owns the asset.",
+          "explanation_fr": "Durée longue et loyers proches de la valeur : le preneur est en substance propriétaire."
+        },
+        {
+          "type": "concept",
+          "title": "Lessor classification",
+          "title_fr": "Classement côté bailleur",
+          "body_md": "**Finance lease** if substantially all risks and rewards of ownership transfer. Indicators:\n- ownership transfers, or bargain purchase option\n- lease term is the **major part** of the asset's life\n- **PV of payments** is substantially all of fair value\n- specialised asset\n\nOtherwise **operating lease**.",
+          "body_fr_md": "Location-financement si l'essentiel des risques et avantages est transféré. Indices : transfert de propriété ou option d'achat avantageuse ; durée = majeure partie de la vie ; VA des loyers = quasi toute la juste valeur ; actif spécialisé. Sinon : location simple.",
+          "key_terms": [
+            {
+              "en": "Finance lease",
+              "fr": "location-financement"
+            },
+            {
+              "en": "Operating lease",
+              "fr": "location simple"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "multi",
+          "question": "Which TWO point to a FINANCE lease?",
+          "question_fr": "Lesquels indiquent une location-FINANCEMENT ?",
+          "options": [
+            "Term is a quarter of the asset's life",
+            "Lessor may cancel freely",
+            "Ownership transfers at the end",
+            "PV of payments is about 95% of fair value"
+          ],
+          "options_fr": [
+            "Durée = un quart de la vie",
+            "Bailleur peut résilier librement",
+            "Propriété transférée à la fin",
+            "VA des loyers = 95 % de la juste valeur"
+          ],
+          "answer": [
+            2,
+            3
+          ],
+          "explanation_en": "Ownership transfer and PV close to fair value indicate a finance lease.",
+          "explanation_fr": "Transfert de propriété et VA proche de la juste valeur : location-financement."
+        },
+        {
+          "type": "concept",
+          "title": "The lessee (F1 knowledge)",
+          "title_fr": "Le preneur (acquis F1)",
+          "body_md": "The lessee recognises:\n- **Lease liability** = PV of payments at the implicit rate (or incremental borrowing rate)\n- **Right-of-use (ROU) asset** = liability + initial direct costs (+ payments made at or before start)\n\nEach year: **interest = opening liability x rate**; closing = opening + interest - payment. Depreciate the ROU asset.",
+          "body_fr_md": "Le preneur comptabilise une dette locative (VA des loyers au taux implicite ou d'emprunt marginal) et un droit d'utilisation (dette + coûts directs initiaux + loyers payés avant). Chaque année : intérêt = ouverture x taux ; clôture = ouverture + intérêt - loyer. Amortissement du droit d'utilisation.",
+          "key_terms": [
+            {
+              "en": "Right-of-use asset",
+              "fr": "droit d'utilisation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Opening lease liability $50,000; rate 8%; annual payment $15,000 in arrears. Closing liability in $?",
+          "question_fr": "Dette locative d'ouverture 50 000 $ ; taux 8 % ; loyer annuel 15 000 $ à terme échu. Dette de clôture ?",
+          "answer": [
+            39000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "50,000 + 4,000 - 15,000 = 39,000.",
+          "explanation_fr": "50 000 + 4 000 - 15 000 = 39 000."
+        },
+        {
+          "type": "worked",
+          "title": "Lessee liability table",
+          "title_fr": "Tableau de la dette du preneur",
+          "context_md": "Lease liability at start $80,000; rate 10%; payments $25,000 a year in arrears.",
+          "context_fr_md": "Dette initiale 80 000 $ ; taux 10 % ; loyers de 25 000 $ par an à terme échu.",
+          "rows": [
+            {
+              "label": "Year 1 interest",
+              "label_fr": "Intérêt année 1",
+              "formula": "80,000 x 10%",
+              "value": 8000,
+              "unit": "$",
+              "explain_fr": "Ouverture x taux.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 closing",
+              "label_fr": "Clôture année 1",
+              "formula": "80,000 + 8,000 - 25,000",
+              "value": 63000,
+              "unit": "$",
+              "explain_fr": "Ouverture + intérêt - loyer.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 2 interest",
+              "label_fr": "Intérêt année 2",
+              "formula": "63,000 x 10%",
+              "value": 6300,
+              "unit": "$",
+              "explain_fr": "Nouvelle ouverture.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 2 closing",
+              "label_fr": "Clôture année 2",
+              "formula": "63,000 + 6,300 - 25,000",
+              "value": 44300,
+              "unit": "$",
+              "explain_fr": "Dette décroissante.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Tarn Co leases a lorry from a dealer for 3 years; the lorry has a 12-year life, the dealer can swap it for an equivalent one, and PV of payments is 25% of its fair value.",
+          "scenario_fr_md": "Tarn Co loue un camion à un concessionnaire pour 3 ans ; durée de vie 12 ans, le concessionnaire peut le remplacer, VA des loyers = 25 % de la juste valeur.",
+          "qtype": "mcq",
+          "question": "How does the dealer (lessor) classify it?",
+          "question_fr": "Comment le bailleur le classe-t-il ?",
+          "options": [
+            "Finance lease",
+            "Sale",
+            "Hire purchase",
+            "Operating lease"
+          ],
+          "options_fr": [
+            "Location-financement",
+            "Vente",
+            "Vente à tempérament",
+            "Location simple"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Short term and low PV mean most risks stay with the lessor.",
+          "explanation_fr": "Durée courte et VA faible : les risques restent chez le bailleur."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Lessor: finance lease if risks and rewards transfer.",
+            "Indicators: ownership, major part of life, PV near fair value.",
+            "Lessee: liability + ROU asset.",
+            "Interest = opening liability x rate."
+          ],
+          "bullets_fr": [
+            "Bailleur : location-financement si risques et avantages transférés.",
+            "Indices : propriété, majeure partie de la vie, VA proche de la juste valeur.",
+            "Preneur : dette + droit d'utilisation.",
+            "Intérêt = dette d'ouverture x taux."
+          ],
+          "trap_fr": "Piège : ne pas oublier les coûts directs initiaux dans le droit d'utilisation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "Lessors classify leases as finance or operating; lessees now use one model.",
+              "question_fr": "Les bailleurs classent finance/simple ; les preneurs utilisent un seul modèle.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "IFRS 16 keeps the dual model for lessors only.",
+              "explanation_fr": "IFRS 16 conserve les deux modèles uniquement pour les bailleurs."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Liability $40,000 at 5%, payment $10,000 in arrears. Closing in $?",
+              "question_fr": "Dette 40 000 $ à 5 %, loyer 10 000 $ à terme échu. Clôture ?",
+              "answer": [
+                32000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "40,000 + 2,000 - 10,000 = 32,000.",
+              "explanation_fr": "40 000 + 2 000 - 10 000 = 32 000."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Lease term about half the life and PV of payments 55% of fair value points to...",
+              "question_fr": "Durée = environ la moitié de la vie, VA des loyers = 55 % de la juste valeur indique...",
+              "options": [
+                "an operating lease",
+                "a grant",
+                "a sale",
+                "a finance lease"
+              ],
+              "options_fr": [
+                "une location simple",
+                "une subvention",
+                "une vente",
+                "une location-financement"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Neither test is 'substantially all'.",
+              "explanation_fr": "Aucun critère n'atteint « la quasi-totalité »."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch05-l2",
+      "title": "Operating leases: lessor accounts",
+      "title_fr": "Location simple : comptes du bailleur",
+      "objective_fr": "Étaler les loyers en ligne droite et déterminer produits à recevoir ou constatés d'avance.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A tenant pays nothing in year 1 and $18,000 in each of years 2-5. What is the fair annual income, in $, if spread evenly over the 5 years?",
+          "question_fr": "Un locataire ne paie rien l'année 1 et 18 000 $ les années 2 à 5. Quel produit annuel étalé de façon linéaire, en $ ?",
+          "answer": [
+            14400
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Total 72,000 / 5 years = 14,400.",
+          "explanation_fr": "Total 72 000 / 5 ans = 14 400."
+        },
+        {
+          "type": "concept",
+          "title": "Straight-line income",
+          "title_fr": "Produit linéaire",
+          "body_md": "The lessor **keeps and depreciates** the asset.\n\nIncome = **total rentals over the term / term**, whatever the cash timing (unless another pattern is more representative).\n\nIf income > cash: **accrued income** (receivable). If income < cash: **deferred income** (liability).",
+          "body_fr_md": "Le bailleur conserve et amortit l'actif. Produit = total des loyers sur la durée / durée, quel que soit le calendrier de cash. Si produit > cash : produit à recevoir ; si produit < cash : produit constaté d'avance.",
+          "key_terms": [
+            {
+              "en": "Accrued income",
+              "fr": "produit à recevoir"
+            },
+            {
+              "en": "Deferred income",
+              "fr": "produit constaté d'avance"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "In year 1 the lessor receives less cash than the income recognised. The difference is...",
+          "question_fr": "En année 1 le bailleur reçoit moins de cash que le produit comptabilisé. L'écart est...",
+          "options": [
+            "deferred income (liability)",
+            "equity",
+            "accrued income (asset)",
+            "an expense"
+          ],
+          "options_fr": [
+            "un produit constaté d'avance (passif)",
+            "des capitaux propres",
+            "un produit à recevoir (actif)",
+            "une charge"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Income recognised but not yet received is accrued.",
+          "explanation_fr": "Produit constaté mais non encaissé : à recevoir."
+        },
+        {
+          "type": "worked",
+          "title": "Rent-free start",
+          "title_fr": "Début gratuit",
+          "context_md": "Operating lease: 5 years; nothing in year 1, then $18,000 in each of years 2-5.",
+          "context_fr_md": "Location simple : 5 ans ; rien en année 1, puis 18 000 $ par an en années 2 à 5.",
+          "rows": [
+            {
+              "label": "Total rentals",
+              "label_fr": "Total des loyers",
+              "formula": "18,000 x 4",
+              "value": 72000,
+              "unit": "$",
+              "explain_fr": "Quatre loyers.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Annual income",
+              "label_fr": "Produit annuel",
+              "formula": "72,000 / 5",
+              "value": 14400,
+              "unit": "$",
+              "explain_fr": "Étalé sur la durée.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 accrued income",
+              "label_fr": "Produit à recevoir fin année 1",
+              "formula": "14,400 - 0",
+              "value": 14400,
+              "unit": "$",
+              "explain_fr": "Dr Produits à recevoir / Cr Produits de location.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Accrued income end of year 2",
+              "label_fr": "Produits à recevoir fin année 2",
+              "formula": "14,400 + (14,400 - 18,000)",
+              "value": 10800,
+              "unit": "$",
+              "explain_fr": "Le cash dépasse le produit : l'actif diminue de 3 600.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: rising rents",
+          "title_fr": "À vous : loyers croissants",
+          "context_md": "Lease of 4 years: rentals $10,000, $12,000, $14,000, $16,000. Asset cost $80,000, 10-year life, straight line.",
+          "context_fr_md": "Location de 4 ans : loyers 10 000, 12 000, 14 000, 16 000 $. Coût de l'actif 80 000 $, 10 ans, linéaire.",
+          "rows": [
+            {
+              "label": "Total rentals",
+              "label_fr": "Total des loyers",
+              "formula": "10,000 + 12,000 + 14,000 + 16,000",
+              "value": 52000,
+              "unit": "$",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Annual income",
+              "label_fr": "Produit annuel",
+              "formula": "52,000 / 4",
+              "value": 13000,
+              "unit": "$",
+              "explain_fr": "Étalé.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 accrued income",
+              "label_fr": "Produit à recevoir fin année 1",
+              "formula": "13,000 - 10,000",
+              "value": 3000,
+              "unit": "$",
+              "explain_fr": "Produit supérieur au cash.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Depreciation per year",
+              "label_fr": "Amortissement annuel",
+              "formula": "80,000 / 10",
+              "value": 8000,
+              "unit": "$",
+              "explain_fr": "Le bailleur amortit l'actif.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Annual profit contribution",
+              "label_fr": "Contribution au résultat",
+              "formula": "13,000 - 8,000",
+              "value": 5000,
+              "unit": "$",
+              "explain_fr": "Produit moins amortissement.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A lessor invoices $14,000 in year 1 and $18,000 in year 2 of a 2-year operating lease and records exactly those amounts as income.",
+          "scenario_fr_md": "Un bailleur facture 14 000 $ en année 1 et 18 000 $ en année 2 d'une location simple de 2 ans et les enregistre comme produits.",
+          "qtype": "mcq",
+          "question": "What should annual income be?",
+          "question_fr": "Quel doit être le produit annuel ?",
+          "options": [
+            "Nil",
+            "$32,000 in year 1",
+            "$16,000 each year",
+            "$14,000 then $18,000"
+          ],
+          "options_fr": [
+            "Rien",
+            "32 000 $ en année 1",
+            "16 000 $ chaque année",
+            "14 000 puis 18 000 $"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "(14,000 + 18,000) / 2 = 16,000.",
+          "explanation_fr": "(14 000 + 18 000) / 2 = 16 000."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Operating lease: keep and depreciate the asset.",
+            "Income = total rentals / term.",
+            "Cash differences create accrued or deferred income.",
+            "Depreciation is a cost to the lessor."
+          ],
+          "bullets_fr": [
+            "Location simple : garder et amortir l'actif.",
+            "Produit = loyers totaux / durée.",
+            "Écarts de cash : produits à recevoir ou constatés d'avance.",
+            "L'amortissement est une charge du bailleur."
+          ],
+          "trap_fr": "Piège : le cash encaissé n'est pas le produit."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "3-year lease: $0, $30,000, $30,000. Annual income in $?",
+              "question_fr": "Bail de 3 ans : 0, 30 000, 30 000 $. Produit annuel ?",
+              "answer": [
+                20000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "60,000 / 3 = 20,000.",
+              "explanation_fr": "60 000 / 3 = 20 000."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Income recognised $20,000; cash received $30,000. The difference is...",
+              "question_fr": "Produit 20 000 $ ; cash 30 000 $. L'écart est...",
+              "options": [
+                "accrued income",
+                "expense",
+                "equity",
+                "deferred income"
+              ],
+              "options_fr": [
+                "produit à recevoir",
+                "charge",
+                "capitaux propres",
+                "produit constaté d'avance"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Cash exceeds income: deferred.",
+              "explanation_fr": "Le cash dépasse le produit : constaté d'avance."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The lessor of an operating lease stops depreciating the asset.",
+              "question_fr": "Le bailleur d'une location simple cesse d'amortir l'actif.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It keeps depreciating it.",
+              "explanation_fr": "Il continue à l'amortir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch05-l3",
+      "title": "Finance leases: net investment",
+      "title_fr": "Location-financement : l'investissement net",
+      "objective_fr": "Calculer l'investissement net et dérouler le tableau de produits financiers.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A lessor under a finance lease receives rentals. Are rentals its income?",
+          "question_fr": "Un bailleur en location-financement reçoit des loyers. Sont-ils son produit ?",
+          "options": [
+            "Only the first",
+            "No: they repay capital and pay interest",
+            "Yes entirely",
+            "They are equity"
+          ],
+          "options_fr": [
+            "Seulement le premier",
+            "Non : ils remboursent le capital et paient des intérêts",
+            "Oui entièrement",
+            "Capitaux propres"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Only the interest element is income.",
+          "explanation_fr": "Seule la part d'intérêt est un produit."
+        },
+        {
+          "type": "concept",
+          "title": "Derecognise and recognise a receivable",
+          "title_fr": "Sortir l'actif, comptabiliser une créance",
+          "body_md": "Lessor **derecognises the asset** and recognises a **receivable = net investment** in the lease:\n\n**Net investment = PV of rentals not yet received + PV of guaranteed residual** (at the implicit rate).\n\nJournal: **Dr Lease receivable / Cr Asset**; difference to profit or loss.",
+          "body_fr_md": "Le bailleur sort l'actif et comptabilise une créance = investissement net = VA des loyers à recevoir + VA de la valeur résiduelle garantie, au taux implicite. Écriture : Dr Créance de location / Cr Actif ; écart au résultat.",
+          "key_terms": [
+            {
+              "en": "Net investment",
+              "fr": "investissement net"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Under a finance lease the lessor's receivable at inception equals...",
+          "question_fr": "En location-financement la créance initiale du bailleur est égale...",
+          "options": [
+            "Total undiscounted rentals",
+            "Asset cost less depreciation",
+            "PV of outstanding rentals and guaranteed residual",
+            "Fair value of the asset only"
+          ],
+          "options_fr": [
+            "Total des loyers non actualisés",
+            "Coût moins amortissement",
+            "VA des loyers restants et du résiduel garanti",
+            "Juste valeur seulement"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Net investment is discounted at the implicit rate.",
+          "explanation_fr": "L'investissement net est actualisé au taux implicite."
+        },
+        {
+          "type": "concept",
+          "title": "Finance income each year",
+          "title_fr": "Produits financiers annuels",
+          "body_md": "**Finance income = opening net investment x implicit rate.**\n\n**Closing = opening + finance income - rentals received.**\n\nJournals: Dr Receivable / Cr Finance income; Dr Cash / Cr Receivable.\n\nThe lessor **does not depreciate** the asset: it is gone.",
+          "body_fr_md": "Produit financier = investissement net d'ouverture x taux implicite. Clôture = ouverture + produit - loyers reçus. Écritures : Dr Créance / Cr Produit financier ; Dr Banque / Cr Créance. Le bailleur n'amortit pas l'actif, qui n'est plus dans ses comptes.",
+          "key_terms": [
+            {
+              "en": "Implicit rate",
+              "fr": "taux implicite"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Net investment table",
+          "title_fr": "Tableau de l'investissement net",
+          "context_md": "Lease of equipment: 5 years, $20,000 a year in arrears, implicit rate 8%, annuity factor 3.993.",
+          "context_fr_md": "Matériel loué 5 ans, 20 000 $ par an à terme échu, taux implicite 8 %, facteur d'annuité 3,993.",
+          "rows": [
+            {
+              "label": "Net investment",
+              "label_fr": "Investissement net",
+              "formula": "20,000 x 3.993",
+              "value": 79860,
+              "unit": "$",
+              "explain_fr": "VA des loyers.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 finance income",
+              "label_fr": "Produit année 1",
+              "formula": "79,860 x 8%",
+              "value": 6389,
+              "unit": "$",
+              "explain_fr": "Ouverture x taux.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 1 closing",
+              "label_fr": "Clôture année 1",
+              "formula": "79,860 + 6,389 - 20,000",
+              "value": 66249,
+              "unit": "$",
+              "explain_fr": "Ouverture + produit - loyer.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 2 finance income",
+              "label_fr": "Produit année 2",
+              "formula": "66,249 x 8%",
+              "value": 5300,
+              "unit": "$",
+              "explain_fr": "Nouvelle ouverture.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 2 closing",
+              "label_fr": "Clôture année 2",
+              "formula": "66,249 + 5,300 - 20,000",
+              "value": 51549,
+              "unit": "$",
+              "explain_fr": "Créance décroissante.",
+              "blank": false,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "3 years, $15,000 a year in arrears, implicit rate 12%, annuity factor 2.402. Asset carrying amount $30,000.",
+          "context_fr_md": "3 ans, 15 000 $ par an à terme échu, taux implicite 12 %, facteur d'annuité 2,402. Valeur comptable de l'actif 30 000 $.",
+          "rows": [
+            {
+              "label": "Net investment",
+              "label_fr": "Investissement net",
+              "formula": "15,000 x 2.402",
+              "value": 36030,
+              "unit": "$",
+              "explain_fr": "VA des loyers.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Gain on inception",
+              "label_fr": "Gain initial",
+              "formula": "36,030 - 30,000",
+              "value": 6030,
+              "unit": "$",
+              "explain_fr": "Investissement net moins valeur comptable.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 finance income",
+              "label_fr": "Produit année 1",
+              "formula": "36,030 x 12%",
+              "value": 4324,
+              "unit": "$",
+              "explain_fr": "Ouverture x taux.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 1 closing",
+              "label_fr": "Clôture année 1",
+              "formula": "36,030 + 4,324 - 15,000",
+              "value": 25354,
+              "unit": "$",
+              "explain_fr": "Clôture.",
+              "blank": true,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A lessor with a finance lease still depreciates the equipment and records all rentals as lease income.",
+          "scenario_fr_md": "Un bailleur en location-financement amortit encore le matériel et enregistre tous les loyers en produits de location.",
+          "qtype": "mcq",
+          "question": "Which is correct?",
+          "question_fr": "Qu'est-ce qui est correct ?",
+          "options": [
+            "Depreciate but ignore income",
+            "Derecognise the asset; rentals repay the receivable and only the interest part is finance income",
+            "Correct",
+            "Record equity"
+          ],
+          "options_fr": [
+            "Amortir sans produit",
+            "Sortir l'actif ; les loyers remboursent la créance, seuls les intérêts sont un produit",
+            "Correct",
+            "Capitaux propres"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Finance income = opening receivable x implicit rate.",
+          "explanation_fr": "Produit = créance d'ouverture x taux implicite."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Net investment = PV of outstanding rentals + residual.",
+            "Income = opening x implicit rate.",
+            "Closing = opening + income - rentals.",
+            "No depreciation by the lessor."
+          ],
+          "bullets_fr": [
+            "Investissement net = VA des loyers restants + résiduel.",
+            "Produit = ouverture x taux implicite.",
+            "Clôture = ouverture + produit - loyers.",
+            "Pas d'amortissement chez le bailleur."
+          ],
+          "trap_fr": "Piège : confondre loyers et produits."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "4 years, $10,000 in arrears, 10% (annuity factor 3.170). Net investment in $?",
+              "question_fr": "4 ans, 10 000 $ à terme échu, 10 % (annuité 3,170). Investissement net ?",
+              "answer": [
+                31700
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "10,000 x 3.170 = 31,700.",
+              "explanation_fr": "10 000 x 3,170 = 31 700."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Opening receivable $31,700 at 10%. Year 1 finance income in $?",
+              "question_fr": "Créance d'ouverture 31 700 $ à 10 %. Produit année 1 ?",
+              "answer": [
+                3170
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "31,700 x 10% = 3,170.",
+              "explanation_fr": "31 700 x 10 % = 3 170."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The lessor of a finance lease continues to depreciate the asset.",
+              "question_fr": "Le bailleur continue d'amortir l'actif.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Derecognised.",
+              "explanation_fr": "Il est sorti du bilan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch05-l4",
+      "title": "Residual values and rentals in advance",
+      "title_fr": "Valeurs résiduelles et loyers d'avance",
+      "objective_fr": "Intégrer une valeur résiduelle garantie et traiter des loyers payés d'avance.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "The lessee guarantees the asset will be worth $20,000 at the end. Is that amount part of the lessor's receivable?",
+          "question_fr": "Le preneur garantit que l'actif vaudra 20 000 $ à la fin. Ce montant fait-il partie de la créance du bailleur ?",
+          "options": [
+            "Only if undiscounted",
+            "No",
+            "Only if sold",
+            "Yes, discounted"
+          ],
+          "options_fr": [
+            "Seulement non actualisé",
+            "Non",
+            "Seulement si vendu",
+            "Oui, actualisé"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A guaranteed residual is an amount the lessor will receive: include its PV.",
+          "explanation_fr": "Un résiduel garanti sera reçu : on inclut sa VA."
+        },
+        {
+          "type": "concept",
+          "title": "Residual value and advance rentals",
+          "title_fr": "Valeur résiduelle et loyers d'avance",
+          "body_md": "**Guaranteed residual value**: add its PV (discounted) to the net investment.\n\n**Rentals in advance**: those already received at the start are **not** in the net investment. Only payments **not yet received** are discounted.\n\nDeposits and advance rentals already received are excluded.",
+          "body_fr_md": "Valeur résiduelle garantie : on ajoute sa VA à l'investissement net. Loyers d'avance : ceux déjà reçus au départ ne sont pas dans l'investissement net ; seuls les paiements à recevoir sont actualisés. Dépôts et loyers d'avance reçus sont exclus.",
+          "key_terms": [
+            {
+              "en": "Guaranteed residual value",
+              "fr": "valeur résiduelle garantie"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Rentals already received at the start of the lease are discounted in the net investment.",
+          "question_fr": "Les loyers déjà reçus au début du bail sont actualisés dans l'investissement net.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Only amounts not yet received are in the net investment.",
+          "explanation_fr": "Seuls les montants non encore reçus sont inclus."
+        },
+        {
+          "type": "worked",
+          "title": "Guaranteed residual",
+          "title_fr": "Résiduel garanti",
+          "context_md": "3-year lease, rentals $10,000 in arrears, guaranteed residual $20,000, implicit rate 10%. Factors: annuity 2.487, year 3 discount 0.751.",
+          "context_fr_md": "Bail de 3 ans, loyers 10 000 $ à terme échu, résiduel garanti 20 000 $, taux implicite 10 %. Facteurs : annuité 2,487, année 3 : 0,751.",
+          "rows": [
+            {
+              "label": "PV of rentals",
+              "label_fr": "VA des loyers",
+              "formula": "10,000 x 2.487",
+              "value": 24870,
+              "unit": "$",
+              "explain_fr": "Annuité.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "PV of residual",
+              "label_fr": "VA du résiduel",
+              "formula": "20,000 x 0.751",
+              "value": 15020,
+              "unit": "$",
+              "explain_fr": "Actualisé sur 3 ans.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net investment",
+              "label_fr": "Investissement net",
+              "formula": "24,870 + 15,020",
+              "value": 39890,
+              "unit": "$",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Year 1 finance income",
+              "label_fr": "Produit année 1",
+              "formula": "39,890 x 10%",
+              "value": 3989,
+              "unit": "$",
+              "explain_fr": "Ouverture x taux.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: rentals in advance",
+          "title_fr": "À vous : loyers d'avance",
+          "context_md": "3 annual rentals of $10,000, paid at the START of each year; first already received. Implicit rate 10%; discount factors 0.909 and 0.826 (use 17,355 as the exact figure).",
+          "context_fr_md": "3 loyers annuels de 10 000 $ payés en DÉBUT d'année ; le premier est déjà reçu. Taux 10 % ; facteurs 0,909 et 0,826 (valeur exacte : 17 355).",
+          "rows": [
+            {
+              "label": "Net investment after first rental",
+              "label_fr": "Investissement net après le 1er loyer",
+              "formula": "10,000 x 0.909 + 10,000 x 0.826",
+              "value": 17355,
+              "unit": "$",
+              "explain_fr": "Seuls les 2 loyers restants sont actualisés.",
+              "blank": false,
+              "tolerance": 10
+            },
+            {
+              "label": "Year 1 finance income",
+              "label_fr": "Produit année 1",
+              "formula": "17,355 x 10%",
+              "value": 1736,
+              "unit": "$",
+              "explain_fr": "Ouverture x taux.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Closing after next rental received",
+              "label_fr": "Clôture après loyer reçu",
+              "formula": "17,355 + 1,736 - 10,000",
+              "value": 9091,
+              "unit": "$",
+              "explain_fr": "Loyer reçu en début d'année 2.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 2 finance income",
+              "label_fr": "Produit année 2",
+              "formula": "9,091 x 10%",
+              "value": 909,
+              "unit": "$",
+              "explain_fr": "Nouveau solde.",
+              "blank": true,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A lessor has already collected the first $10,000 rental plus a $5,000 refundable deposit.",
+          "scenario_fr_md": "Un bailleur a déjà encaissé le premier loyer de 10 000 $ et un dépôt remboursable de 5 000 $.",
+          "qtype": "mcq",
+          "question": "Which receipts reduce the net investment calculation (excluded from PV)?",
+          "question_fr": "Quels encaissements sont exclus du calcul de la VA ?",
+          "options": [
+            "Only the deposit",
+            "Neither",
+            "Both: already received amounts are excluded",
+            "Only the rental"
+          ],
+          "options_fr": [
+            "Le dépôt seulement",
+            "Aucun",
+            "Les deux : montants déjà reçus exclus",
+            "Le loyer seulement"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Net investment covers only amounts not yet received.",
+          "explanation_fr": "L'investissement net ne couvre que les montants non encore reçus."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Add PV of the guaranteed residual to net investment.",
+            "Exclude rentals and deposits already received.",
+            "Same finance income formula afterwards.",
+            "Gain on inception = net investment - asset's carrying amount."
+          ],
+          "bullets_fr": [
+            "Ajouter la VA du résiduel garanti.",
+            "Exclure loyers et dépôts déjà reçus.",
+            "Même formule de produit financier ensuite.",
+            "Gain initial = investissement net - valeur comptable."
+          ],
+          "trap_fr": "Piège : actualiser un loyer déjà reçu."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Guaranteed residual $30,000 in 2 years at 10% (discount factor 0.826). PV in $?",
+              "question_fr": "Résiduel garanti 30 000 $ dans 2 ans à 10 % (facteur 0,826). VA ?",
+              "answer": [
+                24780
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "30,000 x 0.826 = 24,780.",
+              "explanation_fr": "30 000 x 0,826 = 24 780."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Net investment $39,890; asset carrying amount $36,000. Gain on inception in $?",
+              "question_fr": "Investissement net 39 890 $ ; valeur comptable 36 000 $. Gain initial ?",
+              "answer": [
+                3890
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "39,890 - 36,000 = 3,890.",
+              "explanation_fr": "39 890 - 36 000 = 3 890."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A refundable deposit already received is included in the net investment.",
+              "question_fr": "Un dépôt remboursable déjà reçu est inclus dans l'investissement net.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Excluded.",
+              "explanation_fr": "Exclu."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "subject": "F2",
+  "chapter": 16,
+  "section": "C",
+  "title": "Foreign subsidiaries",
+  "title_fr": "Filiales étrangères",
+  "lessons": [
+    {
+      "id": "f2-ch16-l1",
+      "title": "Which rate for which item",
+      "title_fr": "Quel cours pour quel poste",
+      "objective_fr": "Appliquer la méthode du cours de clôture aux comptes d'une filiale étrangère.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A subsidiary reports in francs (Fr); the group reports in $. Rates are quoted as Fr per $1. To convert Fr 400 to $, you:",
+          "question_fr": "Une filiale publie en francs (Fr) ; le groupe en $. Les cours sont en Fr pour 1 $. Pour convertir Fr 400 en $ :",
+          "options": [
+            "Multiply by the rate",
+            "Add the rate",
+            "Use the acquisition rate only",
+            "Divide by the rate"
+          ],
+          "options_fr": [
+            "Multiplie par le cours",
+            "Ajoute le cours",
+            "Utilise seulement le cours d'acquisition",
+            "Divise par le cours"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Rate is foreign units per $1, so $ = Fr / rate.",
+          "explanation_fr": "Le cours est en devise étrangère par 1 $, donc $ = Fr / cours."
+        },
+        {
+          "type": "concept",
+          "title": "Functional currency and closing rate method",
+          "title_fr": "Monnaie fonctionnelle et cours de clôture",
+          "body_md": "IAS 21: the functional currency is that of the entity's primary economic environment. If it differs from the group's presentation currency, translate:\n\n| Item | Rate |\n|---|---|\n| Income and expenses | **Average** |\n| Assets, liabilities, goodwill | **Closing** |\n| Equity at acquisition | Acquisition rate |",
+          "body_fr_md": "IAS 21 : la monnaie fonctionnelle est celle de l'environnement économique principal. Pour consolider, on convertit : produits et charges au cours moyen ; actifs, passifs et goodwill au cours de clôture.",
+          "key_terms": [
+            {
+              "en": "Functional currency",
+              "fr": "monnaie fonctionnelle"
+            },
+            {
+              "en": "Closing rate",
+              "fr": "cours de clôture"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which item is translated at the AVERAGE rate?",
+          "question_fr": "Quel poste est converti au cours MOYEN ?",
+          "options": [
+            "Inventory",
+            "Payables",
+            "Goodwill",
+            "Revenue"
+          ],
+          "options_fr": [
+            "Stocks",
+            "Dettes fournisseurs",
+            "Goodwill",
+            "Chiffre d'affaires"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Income statement items use the average rate.",
+          "explanation_fr": "Le compte de résultat utilise le cours moyen."
+        },
+        {
+          "type": "worked",
+          "title": "Translating: step by step",
+          "title_fr": "Conversion pas à pas",
+          "context_md": "Subsidiary profit Fr 360k (average rate Fr 4.5/$). Net assets Fr 900k and goodwill Fr 80k, closing rate Fr 4.0/$.",
+          "context_fr_md": "Résultat de la filiale Fr 360 k (moyen 4,5). Actifs nets Fr 900 k et goodwill Fr 80 k, clôture 4,0.",
+          "rows": [
+            {
+              "label": "Profit in $k",
+              "label_fr": "Résultat en k$",
+              "formula": "360 / 4.5",
+              "value": 80.0,
+              "unit": "$k",
+              "explain_fr": "Cours moyen.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Net assets in $k",
+              "label_fr": "Actifs nets en k$",
+              "formula": "900 / 4.0",
+              "value": 225.0,
+              "unit": "$k",
+              "explain_fr": "Cours de clôture.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Goodwill in $k",
+              "label_fr": "Goodwill en k$",
+              "formula": "80 / 4.0",
+              "value": 20.0,
+              "unit": "$k",
+              "explain_fr": "Cours de clôture aussi.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: translating",
+          "title_fr": "À vous : convertir",
+          "context_md": "Profit Fr 270k (average Fr 4.5/$). Net assets Fr 840k and PPE Fr 630k, closing rate Fr 4.2/$.",
+          "context_fr_md": "Résultat Fr 270 k (moyen 4,5). Actifs nets Fr 840 k et immobilisations Fr 630 k, clôture 4,2.",
+          "rows": [
+            {
+              "label": "Profit in $k",
+              "label_fr": "Résultat en k$",
+              "formula": "270 / 4.5",
+              "value": 60.0,
+              "unit": "$k",
+              "explain_fr": "Moyen.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Net assets in $k",
+              "label_fr": "Actifs nets en k$",
+              "formula": "840 / 4.2",
+              "value": 200.0,
+              "unit": "$k",
+              "explain_fr": "Clôture.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PPE in $k",
+              "label_fr": "Immobilisations en k$",
+              "formula": "630 / 4.2",
+              "value": 150.0,
+              "unit": "$k",
+              "explain_fr": "Clôture.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A fair value uplift of Fr 200k on the subsidiary's land was recognised at acquisition. The accountant leaves it out of the subsidiary's net assets before translating.",
+          "scenario_fr_md": "Une plus-value de juste valeur de Fr 200 k sur le terrain de la filiale a été constatée à l'acquisition. Le comptable l'exclut des actifs nets avant conversion.",
+          "qtype": "mcq",
+          "question": "Is this correct?",
+          "question_fr": "Est-ce correct ?",
+          "options": [
+            "No: it goes to profit or loss",
+            "No: fair value adjustments are part of net assets and translated at the closing rate",
+            "Yes: it is translated at the average rate",
+            "Yes: it is a group item only"
+          ],
+          "options_fr": [
+            "Non : en résultat",
+            "Non : les ajustements de juste valeur font partie des actifs nets, convertis au cours de clôture",
+            "Oui : converti au cours moyen",
+            "Oui : c'est un poste du groupe seul"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The adjustment belongs to the subsidiary's net assets.",
+          "explanation_fr": "L'ajustement fait partie des actifs nets de la filiale."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Rates are foreign units per $1: divide.",
+            "Income and expenses: average rate.",
+            "Assets, liabilities and goodwill: closing rate.",
+            "Fair value adjustments are translated with net assets."
+          ],
+          "bullets_fr": [
+            "Cours en devise par $1 : on divise.",
+            "Produits et charges : moyen.",
+            "Actifs, passifs, goodwill : clôture.",
+            "Ajustements de juste valeur : avec les actifs nets."
+          ],
+          "trap_fr": "Ne pas multiplier au lieu de diviser."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Profit Fr 300k, average Fr 5/$. Profit in $k?",
+              "question_fr": "Résultat Fr 300 k, moyen 5. Résultat en k$ ?",
+              "answer": [
+                60.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "300 / 5 = 60.",
+              "explanation_fr": "300 / 5 = 60."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Net assets Fr 1,000k, closing Fr 4/$. Net assets in $k?",
+              "question_fr": "Actifs nets Fr 1 000 k, clôture 4. En k$ ?",
+              "answer": [
+                250.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "1,000 / 4 = 250.",
+              "explanation_fr": "1 000 / 4 = 250."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Goodwill of a foreign subsidiary is translated at the acquisition-date rate only.",
+              "question_fr": "Le goodwill d'une filiale étrangère est converti au seul cours d'acquisition.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It is retranslated at the closing rate.",
+              "explanation_fr": "Il est reconverti au cours de clôture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch16-l2",
+      "title": "Exchange difference on net assets",
+      "title_fr": "Écart de conversion sur les actifs nets",
+      "objective_fr": "Calculer l'écart de conversion sur les actifs nets et le placer en OCI.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A subsidiary's profit is translated at the average rate and its net assets at the closing rate. What does this create?",
+          "question_fr": "Le résultat d'une filiale est converti au cours moyen et ses actifs nets au cours de clôture. Qu'est-ce que cela crée ?",
+          "options": [
+            "Nothing",
+            "A fair value gain",
+            "A tax charge",
+            "An exchange difference"
+          ],
+          "options_fr": [
+            "Rien",
+            "Un gain de juste valeur",
+            "Un impôt",
+            "Un écart de conversion"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Different rates for opening net assets, income and closing net assets leave a difference.",
+          "explanation_fr": "Des cours différents pour l'ouverture, le résultat et la clôture laissent un écart."
+        },
+        {
+          "type": "concept",
+          "title": "Computing the difference",
+          "title_fr": "Calculer l'écart",
+          "body_md": "**Exchange difference = closing net assets at closing rate - opening net assets at opening rate - income at average rate.**\n\nA positive result is a gain (foreign currency strengthened). It goes to **other comprehensive income** and the **translation reserve**, never to profit or loss. It is recycled to profit or loss on disposal.",
+          "body_fr_md": "Écart = actifs nets de clôture au cours de clôture - actifs nets d'ouverture au cours d'ouverture - résultat au cours moyen. Il va en autres éléments du résultat global et en réserve de conversion, jamais en résultat ; recyclé à la cession.",
+          "key_terms": [
+            {
+              "en": "Translation reserve",
+              "fr": "réserve de conversion"
+            },
+            {
+              "en": "Exchange difference",
+              "fr": "écart de conversion"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Where is the exchange difference on net assets recognised?",
+          "question_fr": "Où l'écart de conversion sur actifs nets est-il comptabilisé ?",
+          "options": [
+            "Profit or loss",
+            "Other comprehensive income",
+            "Directly in retained earnings, never disclosed",
+            "Share premium"
+          ],
+          "options_fr": [
+            "Résultat",
+            "Autres éléments du résultat global",
+            "Directement en report à nouveau",
+            "Prime d'émission"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "IAS 21 puts it in OCI and equity.",
+          "explanation_fr": "IAS 21 : OCI et capitaux propres."
+        },
+        {
+          "type": "worked",
+          "title": "Net assets difference: step by step",
+          "title_fr": "Écart sur actifs nets pas à pas",
+          "context_md": "Opening net assets Fr 600k (opening rate Fr 4.0/$). Income Fr 180k (average Fr 4.5). Closing net assets Fr 780k (closing Fr 3.9). In $k.",
+          "context_fr_md": "Actifs nets d'ouverture Fr 600 k (cours 4,0). Résultat Fr 180 k (moyen 4,5). Actifs nets de clôture Fr 780 k (clôture 3,9). En k$.",
+          "rows": [
+            {
+              "label": "Opening net assets",
+              "label_fr": "Actifs nets d'ouverture",
+              "formula": "600 / 4.0",
+              "value": 150.0,
+              "unit": "$k",
+              "explain_fr": "Au cours d'ouverture.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Income",
+              "label_fr": "Résultat",
+              "formula": "180 / 4.5",
+              "value": 40.0,
+              "unit": "$k",
+              "explain_fr": "Au cours moyen.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing net assets",
+              "label_fr": "Actifs nets de clôture",
+              "formula": "780 / 3.9",
+              "value": 200.0,
+              "unit": "$k",
+              "explain_fr": "Au cours de clôture.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Exchange difference (gain)",
+              "label_fr": "Écart (gain)",
+              "formula": "780 / 3.9-600 / 4.0-180 / 4.5",
+              "value": 10.0,
+              "unit": "$k",
+              "explain_fr": "Clôture - ouverture - résultat.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: net assets difference",
+          "title_fr": "À vous : écart sur actifs nets",
+          "context_md": "Opening net assets Fr 960k (Fr 4.8/$). Income Fr 240k (average Fr 4.0). Closing net assets Fr 1,200k (closing Fr 4.0). In $k.",
+          "context_fr_md": "Actifs nets d'ouverture Fr 960 k (4,8). Résultat Fr 240 k (moyen 4,0). Clôture Fr 1 200 k (4,0). En k$.",
+          "rows": [
+            {
+              "label": "Opening net assets",
+              "label_fr": "Actifs nets d'ouverture",
+              "formula": "960 / 4.8",
+              "value": 200.0,
+              "unit": "$k",
+              "explain_fr": "Ouverture.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Income",
+              "label_fr": "Résultat",
+              "formula": "240 / 4.0",
+              "value": 60.0,
+              "unit": "$k",
+              "explain_fr": "Moyen.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing net assets",
+              "label_fr": "Actifs nets de clôture",
+              "formula": "1200 / 4.0",
+              "value": 300.0,
+              "unit": "$k",
+              "explain_fr": "Clôture.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Exchange difference",
+              "label_fr": "Écart de conversion",
+              "formula": "1200 / 4.0-960 / 4.8-240 / 4.0",
+              "value": 40.0,
+              "unit": "$k",
+              "explain_fr": "Clôture - ouverture - résultat.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A finance director suggests booking the $40k exchange gain on translating the subsidiary into profit or loss 'to improve earnings'.",
+          "scenario_fr_md": "Un directeur financier propose de comptabiliser en résultat le gain de change de 40 k$ issu de la conversion de la filiale « pour améliorer le résultat ».",
+          "qtype": "mcq",
+          "question": "What do you answer?",
+          "question_fr": "Que répondez-vous ?",
+          "options": [
+            "Not allowed: it goes to OCI and the translation reserve until disposal",
+            "Allowed if material",
+            "Allowed if the gain exceeds 10% of profit",
+            "Allowed under the closing rate method"
+          ],
+          "options_fr": [
+            "Interdit : OCI et réserve de conversion jusqu'à la cession",
+            "Autorisé si significatif",
+            "Autorisé si supérieur à 10 % du résultat",
+            "Autorisé par la méthode du cours de clôture"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "IAS 21 forbids recognising it in profit or loss before disposal.",
+          "explanation_fr": "IAS 21 interdit de le comptabiliser en résultat avant la cession."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Difference = closing NA at closing rate - opening NA at opening rate - income at average rate.",
+            "It goes to OCI and the translation reserve.",
+            "It is recycled to profit or loss on disposal.",
+            "Positive = gain."
+          ],
+          "bullets_fr": [
+            "Écart = clôture - ouverture - résultat (cours respectifs).",
+            "OCI et réserve de conversion.",
+            "Recyclé en résultat à la cession.",
+            "Positif = gain."
+          ],
+          "trap_fr": "Jamais en résultat avant la cession."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Opening NA Fr 500k at 5.0; income Fr 100k at 4.0; closing NA Fr 600k at 4.0. Exchange difference in $k?",
+              "question_fr": "AN ouverture Fr 500 k à 5,0 ; résultat Fr 100 k à 4,0 ; clôture Fr 600 k à 4,0. Écart en k$ ?",
+              "answer": [
+                25.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "150 - 100 - 25 = 25.",
+              "explanation_fr": "150 - 100 - 25 = 25."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A foreign subsidiary's currency weakens. The exchange difference on net assets is likely to be:",
+              "question_fr": "La monnaie d'une filiale étrangère se déprécie. L'écart sur actifs nets sera probablement :",
+              "options": [
+                "A gain in profit",
+                "A loss in OCI",
+                "A gain in OCI",
+                "Nil"
+              ],
+              "options_fr": [
+                "Un gain en résultat",
+                "Une perte en OCI",
+                "Un gain en OCI",
+                "Nul"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Falling currency reduces the $ value of net assets.",
+              "explanation_fr": "Une monnaie en baisse réduit la valeur en $ des actifs nets."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The translation reserve is released to profit or loss when the subsidiary is sold.",
+              "question_fr": "La réserve de conversion est reprise en résultat à la cession de la filiale.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Recycling on disposal.",
+              "explanation_fr": "Recyclage à la cession."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch16-l3",
+      "title": "Goodwill difference and sharing with NCI",
+      "title_fr": "Écart sur goodwill et partage avec les NCI",
+      "objective_fr": "Calculer l'écart sur goodwill et le répartir entre parent et NCI.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Goodwill of a foreign subsidiary is held in the subsidiary's currency. When its currency strengthens, the $ value of goodwill:",
+          "question_fr": "Le goodwill d'une filiale étrangère est en devise de la filiale. Si la devise s'apprécie, sa valeur en $ :",
+          "options": [
+            "Is impaired",
+            "Falls",
+            "Rises",
+            "Does not move"
+          ],
+          "options_fr": [
+            "Est déprécié",
+            "Baisse",
+            "Augmente",
+            "Ne bouge pas"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Goodwill is retranslated at the closing rate.",
+          "explanation_fr": "Le goodwill est reconverti au cours de clôture."
+        },
+        {
+          "type": "concept",
+          "title": "Goodwill exchange difference",
+          "title_fr": "Écart de change sur goodwill",
+          "body_md": "Goodwill is an asset of the foreign operation, so is translated at **closing rate**.\n\n**Difference = closing goodwill at closing rate - opening goodwill at opening rate** (adjust for impairment at average rate if any).\n\nIt goes to OCI too.",
+          "body_fr_md": "Le goodwill est un actif de l'entité étrangère, converti au cours de clôture. Écart = goodwill de clôture au cours de clôture - goodwill d'ouverture au cours d'ouverture (impairment au cours moyen s'il y en a). Il va en OCI."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Goodwill Fr 120k. Opening rate Fr 4.0/$, closing rate Fr 3.0/$. What is the exchange difference in $k (gain positive)?",
+          "question_fr": "Goodwill Fr 120 k. Ouverture 4,0, clôture 3,0. Écart en k$ (gain positif) ?",
+          "answer": [
+            10.0
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "40 - 30 = 10.",
+          "explanation_fr": "40 - 30 = 10."
+        },
+        {
+          "type": "concept",
+          "title": "Sharing with the NCI",
+          "title_fr": "Partage avec les NCI",
+          "body_md": "Net assets difference: split by shareholding.\n\nGoodwill difference:\n- **Fair value method**: split by shareholding (NCI holds part of goodwill).\n- **Proportionate method**: all to the parent.\n\nTranslation reserve for the group = parent's share; the NCI share goes to NCI equity.",
+          "body_fr_md": "Écart sur actifs nets : réparti selon la détention. Écart sur goodwill : juste valeur = réparti avec les NCI ; quote-part = tout au parent. La part des NCI va dans les NCI."
+        },
+        {
+          "type": "worked",
+          "title": "Allocating differences",
+          "title_fr": "Répartir les écarts",
+          "context_md": "Parent owns 75%. Net assets exchange gain $40k. Goodwill exchange gain $10k. NCI at fair value. In $k.",
+          "context_fr_md": "Parent à 75 %. Gain de change sur actifs nets 40. Gain sur goodwill 10. NCI à la juste valeur. En k$.",
+          "rows": [
+            {
+              "label": "Parent: net assets",
+              "label_fr": "Parent : actifs nets",
+              "formula": "0.75 x 40",
+              "value": 30.0,
+              "unit": "$k",
+              "explain_fr": "75 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI: net assets",
+              "label_fr": "NCI : actifs nets",
+              "formula": "0.25 x 40",
+              "value": 10.0,
+              "unit": "$k",
+              "explain_fr": "25 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent: goodwill",
+              "label_fr": "Parent : goodwill",
+              "formula": "0.75 x 10",
+              "value": 7.5,
+              "unit": "$k",
+              "explain_fr": "Partagé (juste valeur).",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI: goodwill",
+              "label_fr": "NCI : goodwill",
+              "formula": "0.25 x 10",
+              "value": 2.5,
+              "unit": "$k",
+              "explain_fr": "25 %.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: proportionate method",
+          "title_fr": "À vous : quote-part",
+          "context_md": "Same figures, NCI at proportionate share of net assets.",
+          "context_fr_md": "Mêmes chiffres, NCI à la quote-part.",
+          "rows": [
+            {
+              "label": "Parent: net assets",
+              "label_fr": "Parent : actifs nets",
+              "formula": "0.75 x 40",
+              "value": 30.0,
+              "unit": "$k",
+              "explain_fr": "75 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI: net assets",
+              "label_fr": "NCI : actifs nets",
+              "formula": "0.25 x 40",
+              "value": 10.0,
+              "unit": "$k",
+              "explain_fr": "25 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Parent: goodwill",
+              "label_fr": "Parent : goodwill",
+              "formula": "10",
+              "value": 10,
+              "unit": "$k",
+              "explain_fr": "Tout au parent.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "NCI: goodwill",
+              "label_fr": "NCI : goodwill",
+              "formula": "0",
+              "value": 0,
+              "unit": "$k",
+              "explain_fr": "Rien.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Bran Co owns 80% of a foreign subsidiary. The group measures NCI at fair value. Exchange gain on goodwill is $20k. The junior assigns all of it to the parent.",
+          "scenario_fr_md": "Bran détient 80 % d'une filiale étrangère. Les NCI sont à la juste valeur. Gain de change sur goodwill : 20 k$. Le junior l'attribue entièrement au parent.",
+          "qtype": "numeric",
+          "question": "What amount should be allocated to the NCI in $k?",
+          "question_fr": "Quel montant doit revenir aux NCI en k$ ?",
+          "answer": [
+            4.0
+          ],
+          "tolerance": 0,
+          "unit": "$k",
+          "explanation_en": "20% x 20 = 4.",
+          "explanation_fr": "20 % x 20 = 4."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Goodwill is retranslated at closing rate.",
+            "Goodwill difference to OCI.",
+            "Fair value method: share with NCI.",
+            "Proportionate method: all to the parent."
+          ],
+          "bullets_fr": [
+            "Goodwill reconverti au cours de clôture.",
+            "Écart sur goodwill en OCI.",
+            "Juste valeur : partagé avec les NCI.",
+            "Quote-part : tout au parent."
+          ],
+          "trap_fr": "Ne pas donner de part de goodwill aux NCI en méthode de la quote-part."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Goodwill Fr 90k; opening rate 4.2, closing 4.5 (Fr/$). Exchange difference in $k (loss negative, 1 decimal)?",
+              "question_fr": "Goodwill Fr 90 k ; ouverture 4,2 ; clôture 4,5. Écart en k$ (perte négative, 1 décimale) ?",
+              "answer": [
+                -1.4
+              ],
+              "tolerance": 0.05,
+              "unit": "$k",
+              "explanation_en": "20.0 - 21.4 = -1.4.",
+              "explanation_fr": "20,0 - 21,4 = -1,4."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Net assets gain $60k, parent 70%. NCI share?",
+              "question_fr": "Gain sur actifs nets 60 k$, parent 70 %. Part des NCI ?",
+              "answer": [
+                18.0
+              ],
+              "tolerance": 0,
+              "unit": "$k",
+              "explanation_en": "30% x 60 = 18.",
+              "explanation_fr": "30 % x 60 = 18."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Under the proportionate method, the NCI shares the goodwill exchange difference.",
+              "question_fr": "En méthode de la quote-part, les NCI partagent l'écart sur goodwill.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Goodwill belongs to the parent only.",
+              "explanation_fr": "Le goodwill est celui du parent seul."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,19 +18,19 @@
           "question": "Budgeted output is 10,000 units but only 8,000 are made. Actual costs are below the fixed budget. Is the manager necessarily efficient?",
           "question_fr": "Production budgétée : 10 000 unités, mais 8 000 seulement sont fabriquées. Les coûts réels sont sous le budget fixe. Le manager est-il forcément efficient ?",
           "options": [
-            "No: costs should be compared with a budget flexed to 8,000 units",
             "Yes: lower cost is always good",
             "Yes: fixed budgets are best for control",
+            "No: costs should be compared with a budget flexed to 8,000 units",
             "Cannot say: budgets are irrelevant"
           ],
           "options_fr": [
-            "Non : il faut comparer à un budget flexé à 8 000 unités",
             "Oui : un coût plus bas est toujours bon",
             "Oui : le budget fixe est le meilleur pour le contrôle",
+            "Non : il faut comparer à un budget flexé à 8 000 unités",
             "Impossible : les budgets sont sans intérêt"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Lower output naturally lowers variable costs. Only a flexed budget compares like with like.",
           "explanation_fr": "Une production plus faible réduit mécaniquement les coûts variables. Seul le budget flexé compare des choses comparables."
@@ -189,19 +189,19 @@
           "question": "What is the correct assessment?",
           "question_fr": "Quelle est l'analyse correcte ?",
           "options": [
-            "The saving is false: against the flexed budget it is a $900 adverse variance",
-            "The $2,100 saving is genuine",
             "The variance is $2,100 adverse",
-            "No comparison is possible"
+            "The $2,100 saving is genuine",
+            "No comparison is possible",
+            "The saving is false: against the flexed budget it is a $900 adverse variance"
           ],
           "options_fr": [
-            "L'économie est fausse : contre le budget flexé, c'est un écart défavorable de 900 $",
-            "Les 2 100 $ d'économie sont réels",
             "L'écart est de 2 100 $ défavorable",
-            "Aucune comparaison n'est possible"
+            "Les 2 100 $ d'économie sont réels",
+            "Aucune comparaison n'est possible",
+            "L'économie est fausse : contre le budget flexé, c'est un écart défavorable de 900 $"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "Flexed cost at 3,200 units is $24,000, so $24,900 is $900 adverse.",
           "explanation_fr": "Le coût flexé à 3 200 unités est de 24 000 $ : 24 900 $ est donc 900 $ défavorable."
@@ -242,19 +242,19 @@
               "question": "Actual cost is $5,200 and the flexed budget $5,000. The variance is:",
               "question_fr": "Coût réel 5 200 $, budget flexé 5 000 $. L'écart est :",
               "options": [
-                "$200 adverse",
                 "$200 favourable",
-                "$5,000 adverse",
-                "Nil"
+                "Nil",
+                "$200 adverse",
+                "$5,000 adverse"
               ],
               "options_fr": [
-                "200 $ défavorable",
                 "200 $ favorable",
-                "5 000 $ défavorable",
-                "Nul"
+                "Nul",
+                "200 $ défavorable",
+                "5 000 $ défavorable"
               ],
               "answer": [
-                0
+                2
               ],
               "explanation_en": "Actual above flexed cost is adverse.",
               "explanation_fr": "Réel supérieur au flexé : défavorable."
@@ -332,19 +332,19 @@
           "question_fr": "Quelles DEUX sont des faiblesses des seuls indicateurs financiers ?",
           "options": [
             "They look backwards",
-            "They can encourage short-termism",
             "They are always forward-looking",
-            "They cannot be measured in $"
+            "They cannot be measured in $",
+            "They can encourage short-termism"
           ],
           "options_fr": [
             "Ils regardent en arrière",
-            "Ils peuvent encourager le court-termisme",
             "Ils sont toujours tournés vers l'avenir",
-            "Ils ne se mesurent pas en $"
+            "Ils ne se mesurent pas en $",
+            "Ils peuvent encourager le court-termisme"
           ],
           "answer": [
             0,
-            1
+            3
           ],
           "explanation_en": "Financial measures are historical and can reward short-term cuts.",
           "explanation_fr": "Les mesures financières sont historiques et peuvent récompenser des coupes de court terme."
@@ -440,19 +440,19 @@
           "question": "Where would 'on-time delivery' fit in a balanced scorecard-style classification?",
           "question_fr": "Où classerait-on la « livraison à temps » ?",
           "options": [
-            "Customer",
-            "Internal process",
             "Financial",
+            "Internal process",
+            "Customer",
             "Learning and growth"
           ],
           "options_fr": [
-            "Client",
-            "Processus internes",
             "Financier",
+            "Processus internes",
+            "Client",
             "Apprentissage"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Customers experience on-time delivery directly.",
           "explanation_fr": "Le client vit directement la livraison à temps."
@@ -518,19 +518,19 @@
               "question": "Which is a non-financial indicator?",
               "question_fr": "Lequel est un indicateur non financier ?",
               "options": [
-                "Staff turnover",
-                "Return on investment",
+                "Net profit",
                 "Gross margin",
-                "Net profit"
+                "Return on investment",
+                "Staff turnover"
               ],
               "options_fr": [
-                "Rotation du personnel",
-                "Rentabilité de l'investissement",
+                "Résultat net",
                 "Marge brute",
-                "Résultat net"
+                "Rentabilité de l'investissement",
+                "Rotation du personnel"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Staff turnover is not measured in money.",
               "explanation_fr": "La rotation du personnel ne se mesure pas en argent."
@@ -570,19 +570,19 @@
           "question": "A charity buys the same food parcels for less money. Which of the 3Es improved?",
           "question_fr": "Une association achète les mêmes colis alimentaires moins cher. Lequel des 3E s'est amélioré ?",
           "options": [
-            "Economy",
             "Efficiency",
+            "Economy",
             "Effectiveness",
             "None"
           ],
           "options_fr": [
-            "Économie",
             "Efficience",
+            "Économie",
             "Efficacité",
             "Aucun"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Economy is the cost of inputs.",
           "explanation_fr": "L'économie est le coût des ressources."
@@ -611,19 +611,19 @@
           "question": "A hospital treats more patients per nurse-hour. Which E?",
           "question_fr": "Un hôpital soigne plus de patients par heure d'infirmier. Quel E ?",
           "options": [
+            "Effectiveness",
             "Efficiency",
             "Economy",
-            "Effectiveness",
             "Equity"
           ],
           "options_fr": [
+            "Efficacité",
             "Efficience",
             "Économie",
-            "Efficacité",
             "Équité"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Output per unit of input.",
           "explanation_fr": "Résultat par unité de ressource."
@@ -638,14 +638,14 @@
           "options": [
             "Economy and efficiency improved, but effectiveness is weak",
             "All three Es improved",
-            "Effectiveness improved, economy worsened",
-            "Only efficiency is weak"
+            "Only efficiency is weak",
+            "Effectiveness improved, economy worsened"
           ],
           "options_fr": [
             "L'économie et l'efficience se sont améliorées, mais l'efficacité est faible",
             "Les trois E se sont améliorés",
-            "L'efficacité s'est améliorée, l'économie s'est dégradée",
-            "Seule l'efficience est faible"
+            "Seule l'efficience est faible",
+            "L'efficacité s'est améliorée, l'économie s'est dégradée"
           ],
           "answer": [
             0
@@ -703,14 +703,14 @@
               "options": [
                 "Effectiveness",
                 "Economy",
-                "Efficiency",
-                "Evaluation"
+                "Evaluation",
+                "Efficiency"
               ],
               "options_fr": [
                 "Efficacité",
                 "Économie",
-                "Efficience",
-                "Évaluation"
+                "Évaluation",
+                "Efficience"
               ],
               "answer": [
                 0
@@ -723,19 +723,19 @@
               "question": "A school cuts cost per textbook by switching suppliers. This is mainly:",
               "question_fr": "Une école réduit le coût par manuel en changeant de fournisseur. C'est surtout :",
               "options": [
-                "Economy",
                 "Efficiency",
                 "Effectiveness",
+                "Economy",
                 "Profit"
               ],
               "options_fr": [
-                "Économie",
                 "Efficience",
                 "Efficacité",
+                "Économie",
                 "Profit"
               ],
               "answer": [
-                0
+                2
               ],
               "explanation_en": "Lower cost of inputs.",
               "explanation_fr": "Coût des intrants réduit."
@@ -777,14 +777,14 @@
           "options": [
             "Functional",
             "Competitive",
-            "Internal",
-            "Customer"
+            "Customer",
+            "Internal"
           ],
           "options_fr": [
             "Fonctionnel",
             "Concurrentiel",
-            "Interne",
-            "Client"
+            "Client",
+            "Interne"
           ],
           "answer": [
             0
@@ -856,19 +856,19 @@
           "question": "Which TWO measures belong to the INTERNAL BUSINESS PROCESS perspective?",
           "question_fr": "Quelles DEUX mesures relèvent de la perspective PROCESSUS INTERNES ?",
           "options": [
-            "Manufacturing cycle time",
-            "Customer complaints",
+            "Employee retention",
             "Unit cost",
-            "Employee retention"
+            "Manufacturing cycle time",
+            "Customer complaints"
           ],
           "options_fr": [
-            "Temps de cycle de fabrication",
-            "Réclamations clients",
+            "Rétention des employés",
             "Coût unitaire",
-            "Rétention des employés"
+            "Temps de cycle de fabrication",
+            "Réclamations clients"
           ],
           "answer": [
-            0,
+            1,
             2
           ],
           "explanation_en": "Cycle time and unit cost describe internal processes. Complaints = customer; retention = learning and growth.",
@@ -882,19 +882,19 @@
           "question": "Which mapping to the four perspectives is correct?",
           "question_fr": "Quelle correspondance avec les quatre perspectives est correcte ?",
           "options": [
-            "ROI financial; recommendation customer; call time internal; training learning and growth",
             "ROI customer; recommendation financial; call time learning; training internal",
+            "ROI financial; recommendation customer; call time internal; training learning and growth",
             "All four are financial",
             "ROI internal; the rest customer"
           ],
           "options_fr": [
-            "ROI financier ; recommandation client ; temps d'appel processus ; formation apprentissage",
             "ROI client ; recommandation financier ; temps d'appel apprentissage ; formation processus",
+            "ROI financier ; recommandation client ; temps d'appel processus ; formation apprentissage",
             "Les quatre sont financiers",
             "ROI processus ; le reste client"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Each measure matches the perspective of its subject.",
           "explanation_fr": "Chaque mesure correspond à la perspective de son sujet."
@@ -923,19 +923,19 @@
               "question": "Time to market belongs to which perspective?",
               "question_fr": "Le délai de mise sur le marché relève de quelle perspective ?",
               "options": [
-                "Learning and growth",
+                "Internal process only",
                 "Customer",
                 "Financial",
-                "Internal process only"
+                "Learning and growth"
               ],
               "options_fr": [
-                "Apprentissage et croissance",
+                "Processus uniquement",
                 "Client",
                 "Financière",
-                "Processus uniquement"
+                "Apprentissage et croissance"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "It reflects the organisation's ability to innovate and learn.",
               "explanation_fr": "Il reflète la capacité d'innover et d'apprendre."
@@ -963,19 +963,19 @@
               "question": "Benchmarking against another division of the same group is:",
               "question_fr": "Comparer à une autre division du même groupe, c'est :",
               "options": [
-                "Internal",
-                "Functional",
                 "Competitive",
-                "Strategic"
+                "Strategic",
+                "Functional",
+                "Internal"
               ],
               "options_fr": [
-                "Interne",
-                "Fonctionnel",
                 "Concurrentiel",
-                "Stratégique"
+                "Stratégique",
+                "Fonctionnel",
+                "Interne"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Same group = internal.",
               "explanation_fr": "Même groupe = interne."

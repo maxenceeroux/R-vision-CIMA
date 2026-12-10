@@ -1,396 +1,396 @@
 [
- {
-  "id": "mcs-ch07-001",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: compare two machines with different lives and cash flows. Best tool?",
-  "options": [
-   "NPV (with equivalent annual annuity if lives differ)",
-   "Gross margin",
-   "Current ratio",
-   "SWOT only"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "NPV measures value; unequal lives need annuity equivalent. P2 tool.",
-  "explanation_fr": "La VAN mesure la valeur ; durées inégales : annuité équivalente. Outil P2.",
-  "question_fr": "Tâche : comparer deux machines de durées de vie et flux différents. Meilleur outil ?",
-  "options_fr": [
-   "VAN (annuité équivalente si durées différentes)",
-   "Marge brute",
-   "Ratio de liquidité",
-   "SWOT seul"
-  ]
- },
- {
-  "id": "mcs-ch07-002",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: choose which products to make when machine hours are short. Tool?",
-  "options": [
-   "Contribution per unit of limiting factor",
-   "Total sales",
-   "ROCE",
-   "Gearing"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Rank by contribution per scarce resource.",
-  "explanation_fr": "Classer par marge par unité de ressource rare.",
-  "question_fr": "Tâche : choisir les produits quand les heures-machine sont limitées. Outil ?",
-  "options_fr": [
-   "Marge sur coût variable par unité de facteur limitant",
-   "Ventes totales",
-   "ROCE",
-   "Endettement"
-  ]
- },
- {
-  "id": "mcs-ch07-003",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: explain why actual material cost exceeded budget. Tool?",
-  "options": [
-   "Flexed budget and price/usage variances",
-   "Balanced scorecard only",
-   "Stakeholder map",
-   "PESTEL"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Variance analysis isolates price and usage effects.",
-  "explanation_fr": "L'analyse des écarts isole prix et quantités.",
-  "question_fr": "Tâche : expliquer pourquoi le coût matières réel dépasse le budget. Outil ?",
-  "options_fr": [
-   "Budget flexé et écarts prix/quantité",
-   "Seulement tableau de bord prospectif",
-   "Cartographie des parties prenantes",
-   "PESTEL"
-  ]
- },
- {
-  "id": "mcs-ch07-004",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: assess a division manager's performance fairly, with different capital bases. Best measure?",
-  "options": [
-   "Residual income and ROI, with controllable items only",
-   "Revenue alone",
-   "Headcount",
-   "Share price"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Use controllable profit and capital-based measures.",
-  "explanation_fr": "Utiliser le profit contrôlable et des mesures liées au capital.",
-  "question_fr": "Tâche : évaluer équitablement un responsable de division avec des capitaux différents. Meilleure mesure ?",
-  "options_fr": [
-   "Résultat résiduel et ROI, sur éléments contrôlables",
-   "CA seul",
-   "Effectif",
-   "Cours de bourse"
-  ]
- },
- {
-  "id": "mcs-ch07-005",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: judge a company's liquidity and funding risk from accounts. Tool?",
-  "options": [
-   "Current/quick ratio, gearing, interest cover (F2)",
-   "Variance analysis",
-   "Target costing",
-   "Porter"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "These are F2 financial analysis ratios.",
-  "explanation_fr": "Ratios d'analyse financière F2.",
-  "question_fr": "Tâche : juger liquidité et risque de financement. Outil ?",
-  "options_fr": [
-   "Ratios de liquidité, endettement, couverture des intérêts (F2)",
-   "Analyse des écarts",
-   "Coût cible",
-   "Porter"
-  ]
- },
- {
-  "id": "mcs-ch07-006",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: analyse external threats to a new market entry. Tool?",
-  "options": [
-   "PESTEL and Porter's Five Forces (E2)",
-   "Standard costing",
-   "Cash flow forecast only",
-   "Depreciation"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "External analysis frameworks fit strategy tasks.",
-  "explanation_fr": "Les cadres d'analyse externe servent les tâches stratégiques.",
-  "question_fr": "Tâche : analyser les menaces externes d'une entrée sur un nouveau marché. Outil ?",
-  "options_fr": [
-   "PESTEL et cinq forces de Porter (E2)",
-   "Coûts standards",
-   "Seulement prévision de trésorerie",
-   "Amortissement"
-  ]
- },
- {
-  "id": "mcs-ch07-007",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: a project is running late and over budget. First useful E2 tool?",
-  "options": [
-   "Project plan review, critical path, risk register",
-   "Ratio of inventory",
-   "Price elasticity",
-   "Dividend policy"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Project management tools handle delays and overruns.",
-  "explanation_fr": "Les outils de gestion de projet traitent retards et dépassements.",
-  "question_fr": "Tâche : un projet est en retard et hors budget. Premier outil E2 utile ?",
-  "options_fr": [
-   "Revue du planning, chemin critique, registre des risques",
-   "Ratio de stocks",
-   "Élasticité-prix",
-   "Politique de dividendes"
-  ]
- },
- {
-  "id": "mcs-ch07-008",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: set a price for a new product facing a competitor. Tool?",
-  "options": [
-   "Target costing and demand-based pricing",
-   "Bank reconciliation",
-   "Consolidation",
-   "Dividend cover"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "P2 pricing tools.",
-  "explanation_fr": "Outils de prix P2.",
-  "question_fr": "Tâche : fixer le prix d'un produit nouveau face à un concurrent. Outil ?",
-  "options_fr": [
-   "Coût cible et prix selon la demande",
-   "Rapprochement bancaire",
-   "Consolidation",
-   "Couverture du dividende"
-  ]
- },
- {
-  "id": "mcs-ch07-009",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "numeric",
-  "difficulty": 2,
-  "question": "Project outlay 150,000; inflows 60,000 for 3 years; discount rate 10 % (annuity factor 2.487). NPV?",
-  "answer": [
-   -780
-  ],
-  "tolerance": 1,
-  "explanation_en": "60,000 x 2.487 = 149,220; NPV = 149,220 - 150,000 = -780.",
-  "explanation_fr": "60 000 x 2,487 = 149 220 ; VAN = 149 220 - 150 000 = -780.",
-  "question_fr": "Investissement 150 000 ; flux 60 000 pendant 3 ans ; taux 10 % (facteur 2,487). VAN ?"
- },
- {
-  "id": "mcs-ch07-010",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "The NPV in the previous example is slightly negative. Best advice?",
-  "options": [
-   "Marginal; test sensitivity and non-financial benefits before deciding",
-   "Accept at once",
-   "Ignore NPV",
-   "Reject on payback only"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Near-zero NPV invites sensitivity and strategic judgement.",
-  "explanation_fr": "Une VAN proche de zéro appelle sensibilité et jugement stratégique.",
-  "question_fr": "La VAN précédente est légèrement négative. Meilleur conseil ?",
-  "options_fr": [
-   "Limite ; tester la sensibilité et les bénéfices non financiers avant de décider",
-   "Accepter aussitôt",
-   "Ignorer la VAN",
-   "Rejeter sur le délai de récupération seul"
-  ]
- },
- {
-  "id": "mcs-ch07-011",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: report sustainability risks to investors. Pillar?",
-  "options": [
-   "F2 (sustainability reporting) with E2 stakeholder angle",
-   "P2 variances",
-   "Only E2 projects",
-   "None"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "F2 now includes sustainability reporting.",
-  "explanation_fr": "F2 inclut désormais le reporting de durabilité.",
-  "question_fr": "Tâche : informer les investisseurs des risques de durabilité. Pilier ?",
-  "options_fr": [
-   "F2 (reporting de durabilité) avec angle parties prenantes E2",
-   "Écarts P2",
-   "Seulement projets E2",
-   "Aucun"
-  ]
- },
- {
-  "id": "mcs-ch07-012",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: reduce overhead cost distortions in product costing. Tool?",
-  "options": [
-   "Activity-based costing",
-   "Break-even only",
-   "Payback",
-   "Ratio trend"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "ABC traces overheads by cost drivers.",
-  "explanation_fr": "L'ABC impute les frais indirects via les inducteurs.",
-  "question_fr": "Tâche : réduire les distorsions de frais généraux dans le calcul du coût. Outil ?",
-  "options_fr": [
-   "Coûts par activité (ABC)",
-   "Seulement seuil de rentabilité",
-   "Délai de récupération",
-   "Tendance de ratios"
-  ]
- },
- {
-  "id": "mcs-ch07-013",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "truefalse",
-  "difficulty": 1,
-  "question": "Whatever the task, use all tools you know.",
-  "options": [
-   "True",
-   "False"
-  ],
-  "answer": [
-   1
-  ],
-  "explanation_en": "Choose the tool fitting the task; extra tools waste time.",
-  "explanation_fr": "Choisir l'outil adapté ; les autres font perdre du temps.",
-  "question_fr": "Quelle que soit la tâche, utiliser tous les outils connus.",
-  "options_fr": [
-   "Vrai",
-   "Faux"
-  ]
- },
- {
-  "id": "mcs-ch07-014",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "mcq",
-  "difficulty": 2,
-  "question": "Task: negotiate with a supplier who refuses a price rise. Skills?",
-  "options": [
-   "Stakeholder power/interest analysis and negotiation (E2, people)",
-   "Depreciation methods",
-   "Bond pricing",
-   "Ratio trend"
-  ],
-  "answer": [
-   0
-  ],
-  "explanation_en": "Negotiation uses stakeholder analysis and interests.",
-  "explanation_fr": "La négociation s'appuie sur l'analyse des parties prenantes et leurs intérêts.",
-  "question_fr": "Tâche : négocier avec un fournisseur qui refuse une hausse. Compétences ?",
-  "options_fr": [
-   "Pouvoir/intérêt des parties prenantes et négociation (E2, relationnel)",
-   "Méthodes d'amortissement",
-   "Prix des obligations",
-   "Tendance de ratios"
-  ]
- },
- {
-  "id": "mcs-ch07-015",
-  "subject": "MCS",
-  "chapter": 7,
-  "section": "C",
-  "topic": "Choosing E2, P2, F2 tools",
-  "type": "numeric",
-  "difficulty": 2,
-  "question": "Residual income: divisional profit 540,000; capital employed 3,000,000; required return 12 %. RI?",
-  "answer": [
-   180000
-  ],
-  "tolerance": 1,
-  "explanation_en": "RI = 540,000 - 0.12 x 3,000,000 = 180,000.",
-  "explanation_fr": "RI = 540 000 - 0,12 x 3 000 000 = 180 000.",
-  "question_fr": "Résultat résiduel : profit 540 000 ; capital engagé 3 000 000 ; rendement exigé 12 %. RI ?"
- }
+  {
+    "id": "mcs-ch07-001",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: compare two machines with different lives and cash flows. Best tool?",
+    "options": [
+      "Gross margin",
+      "NPV (with equivalent annual annuity if lives differ)",
+      "SWOT only",
+      "Current ratio"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "NPV measures value; unequal lives need annuity equivalent. P2 tool.",
+    "explanation_fr": "La VAN mesure la valeur ; durées inégales : annuité équivalente. Outil P2.",
+    "question_fr": "Tâche : comparer deux machines de durées de vie et flux différents. Meilleur outil ?",
+    "options_fr": [
+      "Marge brute",
+      "VAN (annuité équivalente si durées différentes)",
+      "SWOT seul",
+      "Ratio de liquidité"
+    ]
+  },
+  {
+    "id": "mcs-ch07-002",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: choose which products to make when machine hours are short. Tool?",
+    "options": [
+      "Total sales",
+      "ROCE",
+      "Gearing",
+      "Contribution per unit of limiting factor"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Rank by contribution per scarce resource.",
+    "explanation_fr": "Classer par marge par unité de ressource rare.",
+    "question_fr": "Tâche : choisir les produits quand les heures-machine sont limitées. Outil ?",
+    "options_fr": [
+      "Ventes totales",
+      "ROCE",
+      "Endettement",
+      "Marge sur coût variable par unité de facteur limitant"
+    ]
+  },
+  {
+    "id": "mcs-ch07-003",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: explain why actual material cost exceeded budget. Tool?",
+    "options": [
+      "PESTEL",
+      "Balanced scorecard only",
+      "Flexed budget and price/usage variances",
+      "Stakeholder map"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Variance analysis isolates price and usage effects.",
+    "explanation_fr": "L'analyse des écarts isole prix et quantités.",
+    "question_fr": "Tâche : expliquer pourquoi le coût matières réel dépasse le budget. Outil ?",
+    "options_fr": [
+      "PESTEL",
+      "Seulement tableau de bord prospectif",
+      "Budget flexé et écarts prix/quantité",
+      "Cartographie des parties prenantes"
+    ]
+  },
+  {
+    "id": "mcs-ch07-004",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: assess a division manager's performance fairly, with different capital bases. Best measure?",
+    "options": [
+      "Share price",
+      "Headcount",
+      "Revenue alone",
+      "Residual income and ROI, with controllable items only"
+    ],
+    "answer": [
+      3
+    ],
+    "explanation_en": "Use controllable profit and capital-based measures.",
+    "explanation_fr": "Utiliser le profit contrôlable et des mesures liées au capital.",
+    "question_fr": "Tâche : évaluer équitablement un responsable de division avec des capitaux différents. Meilleure mesure ?",
+    "options_fr": [
+      "Cours de bourse",
+      "Effectif",
+      "CA seul",
+      "Résultat résiduel et ROI, sur éléments contrôlables"
+    ]
+  },
+  {
+    "id": "mcs-ch07-005",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: judge a company's liquidity and funding risk from accounts. Tool?",
+    "options": [
+      "Porter",
+      "Variance analysis",
+      "Current/quick ratio, gearing, interest cover (F2)",
+      "Target costing"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "These are F2 financial analysis ratios.",
+    "explanation_fr": "Ratios d'analyse financière F2.",
+    "question_fr": "Tâche : juger liquidité et risque de financement. Outil ?",
+    "options_fr": [
+      "Porter",
+      "Analyse des écarts",
+      "Ratios de liquidité, endettement, couverture des intérêts (F2)",
+      "Coût cible"
+    ]
+  },
+  {
+    "id": "mcs-ch07-006",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: analyse external threats to a new market entry. Tool?",
+    "options": [
+      "Cash flow forecast only",
+      "PESTEL and Porter's Five Forces (E2)",
+      "Standard costing",
+      "Depreciation"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "External analysis frameworks fit strategy tasks.",
+    "explanation_fr": "Les cadres d'analyse externe servent les tâches stratégiques.",
+    "question_fr": "Tâche : analyser les menaces externes d'une entrée sur un nouveau marché. Outil ?",
+    "options_fr": [
+      "Seulement prévision de trésorerie",
+      "PESTEL et cinq forces de Porter (E2)",
+      "Coûts standards",
+      "Amortissement"
+    ]
+  },
+  {
+    "id": "mcs-ch07-007",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: a project is running late and over budget. First useful E2 tool?",
+    "options": [
+      "Price elasticity",
+      "Ratio of inventory",
+      "Project plan review, critical path, risk register",
+      "Dividend policy"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Project management tools handle delays and overruns.",
+    "explanation_fr": "Les outils de gestion de projet traitent retards et dépassements.",
+    "question_fr": "Tâche : un projet est en retard et hors budget. Premier outil E2 utile ?",
+    "options_fr": [
+      "Élasticité-prix",
+      "Ratio de stocks",
+      "Revue du planning, chemin critique, registre des risques",
+      "Politique de dividendes"
+    ]
+  },
+  {
+    "id": "mcs-ch07-008",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: set a price for a new product facing a competitor. Tool?",
+    "options": [
+      "Consolidation",
+      "Target costing and demand-based pricing",
+      "Dividend cover",
+      "Bank reconciliation"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "P2 pricing tools.",
+    "explanation_fr": "Outils de prix P2.",
+    "question_fr": "Tâche : fixer le prix d'un produit nouveau face à un concurrent. Outil ?",
+    "options_fr": [
+      "Consolidation",
+      "Coût cible et prix selon la demande",
+      "Couverture du dividende",
+      "Rapprochement bancaire"
+    ]
+  },
+  {
+    "id": "mcs-ch07-009",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Project outlay 150,000; inflows 60,000 for 3 years; discount rate 10 % (annuity factor 2.487). NPV?",
+    "answer": [
+      -780
+    ],
+    "tolerance": 1,
+    "explanation_en": "60,000 x 2.487 = 149,220; NPV = 149,220 - 150,000 = -780.",
+    "explanation_fr": "60 000 x 2,487 = 149 220 ; VAN = 149 220 - 150 000 = -780.",
+    "question_fr": "Investissement 150 000 ; flux 60 000 pendant 3 ans ; taux 10 % (facteur 2,487). VAN ?"
+  },
+  {
+    "id": "mcs-ch07-010",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "The NPV in the previous example is slightly negative. Best advice?",
+    "options": [
+      "Reject on payback only",
+      "Accept at once",
+      "Marginal; test sensitivity and non-financial benefits before deciding",
+      "Ignore NPV"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "Near-zero NPV invites sensitivity and strategic judgement.",
+    "explanation_fr": "Une VAN proche de zéro appelle sensibilité et jugement stratégique.",
+    "question_fr": "La VAN précédente est légèrement négative. Meilleur conseil ?",
+    "options_fr": [
+      "Rejeter sur le délai de récupération seul",
+      "Accepter aussitôt",
+      "Limite ; tester la sensibilité et les bénéfices non financiers avant de décider",
+      "Ignorer la VAN"
+    ]
+  },
+  {
+    "id": "mcs-ch07-011",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: report sustainability risks to investors. Pillar?",
+    "options": [
+      "None",
+      "Only E2 projects",
+      "F2 (sustainability reporting) with E2 stakeholder angle",
+      "P2 variances"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "F2 now includes sustainability reporting.",
+    "explanation_fr": "F2 inclut désormais le reporting de durabilité.",
+    "question_fr": "Tâche : informer les investisseurs des risques de durabilité. Pilier ?",
+    "options_fr": [
+      "Aucun",
+      "Seulement projets E2",
+      "F2 (reporting de durabilité) avec angle parties prenantes E2",
+      "Écarts P2"
+    ]
+  },
+  {
+    "id": "mcs-ch07-012",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: reduce overhead cost distortions in product costing. Tool?",
+    "options": [
+      "Ratio trend",
+      "Payback",
+      "Activity-based costing",
+      "Break-even only"
+    ],
+    "answer": [
+      2
+    ],
+    "explanation_en": "ABC traces overheads by cost drivers.",
+    "explanation_fr": "L'ABC impute les frais indirects via les inducteurs.",
+    "question_fr": "Tâche : réduire les distorsions de frais généraux dans le calcul du coût. Outil ?",
+    "options_fr": [
+      "Tendance de ratios",
+      "Délai de récupération",
+      "Coûts par activité (ABC)",
+      "Seulement seuil de rentabilité"
+    ]
+  },
+  {
+    "id": "mcs-ch07-013",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "truefalse",
+    "difficulty": 1,
+    "question": "Whatever the task, use all tools you know.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": [
+      1
+    ],
+    "explanation_en": "Choose the tool fitting the task; extra tools waste time.",
+    "explanation_fr": "Choisir l'outil adapté ; les autres font perdre du temps.",
+    "question_fr": "Quelle que soit la tâche, utiliser tous les outils connus.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
+  },
+  {
+    "id": "mcs-ch07-014",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "mcq",
+    "difficulty": 2,
+    "question": "Task: negotiate with a supplier who refuses a price rise. Skills?",
+    "options": [
+      "Stakeholder power/interest analysis and negotiation (E2, people)",
+      "Depreciation methods",
+      "Bond pricing",
+      "Ratio trend"
+    ],
+    "answer": [
+      0
+    ],
+    "explanation_en": "Negotiation uses stakeholder analysis and interests.",
+    "explanation_fr": "La négociation s'appuie sur l'analyse des parties prenantes et leurs intérêts.",
+    "question_fr": "Tâche : négocier avec un fournisseur qui refuse une hausse. Compétences ?",
+    "options_fr": [
+      "Pouvoir/intérêt des parties prenantes et négociation (E2, relationnel)",
+      "Méthodes d'amortissement",
+      "Prix des obligations",
+      "Tendance de ratios"
+    ]
+  },
+  {
+    "id": "mcs-ch07-015",
+    "subject": "MCS",
+    "chapter": 7,
+    "section": "C",
+    "topic": "Choosing E2, P2, F2 tools",
+    "type": "numeric",
+    "difficulty": 2,
+    "question": "Residual income: divisional profit 540,000; capital employed 3,000,000; required return 12 %. RI?",
+    "answer": [
+      180000
+    ],
+    "tolerance": 1,
+    "explanation_en": "RI = 540,000 - 0.12 x 3,000,000 = 180,000.",
+    "explanation_fr": "RI = 540 000 - 0,12 x 3 000 000 = 180 000.",
+    "question_fr": "Résultat résiduel : profit 540 000 ; capital engagé 3 000 000 ; rendement exigé 12 %. RI ?"
+  }
 ]

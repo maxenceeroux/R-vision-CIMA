@@ -20,14 +20,14 @@
           "options": [
             "It is unchanged",
             "It rises",
-            "It falls",
-            "It doubles"
+            "It doubles",
+            "It falls"
           ],
           "options_fr": [
             "Il est inchangé",
             "Il augmente",
-            "Il baisse",
-            "Il double"
+            "Il double",
+            "Il baisse"
           ],
           "answer": [
             0
@@ -181,19 +181,19 @@
               "question": "Which is the minimum TP when there is spare capacity?",
               "question_fr": "Quel est le TP minimum en capacité libre ?",
               "options": [
-                "Variable cost",
-                "Full cost",
                 "Market price",
+                "Full cost",
+                "Variable cost",
                 "Full cost plus mark-up"
               ],
               "options_fr": [
-                "Coût variable",
-                "Coût complet",
                 "Prix du marché",
+                "Coût complet",
+                "Coût variable",
                 "Coût complet majoré"
               ],
               "answer": [
-                0
+                2
               ],
               "explanation_en": "No contribution is lost.",
               "explanation_fr": "Aucune contribution n'est perdue."
@@ -215,19 +215,19 @@
               "question": "A shadow price represents:",
               "question_fr": "Un prix fictif représente :",
               "options": [
-                "The opportunity cost of a scarce resource",
+                "Fixed overhead",
                 "A tax",
-                "The external selling price",
-                "Fixed overhead"
+                "The opportunity cost of a scarce resource",
+                "The external selling price"
               ],
               "options_fr": [
-                "Le coût d'opportunité d'une ressource rare",
+                "Les charges fixes",
                 "Un impôt",
-                "Le prix de vente externe",
-                "Les charges fixes"
+                "Le coût d'opportunité d'une ressource rare",
+                "Le prix de vente externe"
               ],
               "answer": [
-                0
+                2
               ],
               "explanation_en": "It measures the contribution lost per unit of the scarce resource.",
               "explanation_fr": "Il mesure la contribution perdue par unité de ressource rare."
@@ -249,19 +249,19 @@
           "question": "The buyer can buy externally at $45 and its net marginal revenue is $38. What is the maximum transfer price?",
           "question_fr": "L'acheteur peut acheter à l'extérieur à 45 $ et son revenu marginal net est de 38 $. Quel est le prix de cession maximum ?",
           "options": [
-            "$38",
-            "$45",
             "$83",
+            "$45",
+            "$38",
             "$41.50"
           ],
           "options_fr": [
-            "38 $",
-            "45 $",
             "83 $",
+            "45 $",
+            "38 $",
             "41,50 $"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Maximum = lower of external price and net marginal revenue. Above $38 the buyer loses on each unit.",
           "explanation_fr": "Maximum = le plus bas du prix externe et du revenu marginal net. Au-delà de 38 $, l'acheteur perd sur chaque unité."
@@ -442,19 +442,19 @@
           "question": "What is the sensible conclusion?",
           "question_fr": "Quelle est la conclusion raisonnable ?",
           "options": [
-            "The transfer should go ahead at a price between $31 and $32",
             "B should buy externally at $36",
-            "S should sell at full cost",
-            "No decision is possible"
+            "No decision is possible",
+            "The transfer should go ahead at a price between $31 and $32",
+            "S should sell at full cost"
           ],
           "options_fr": [
-            "Le transfert doit avoir lieu à un prix entre 31 $ et 32 $",
             "B doit acheter à l'extérieur à 36 $",
-            "S doit vendre au coût complet",
-            "Aucune décision possible"
+            "Aucune décision possible",
+            "Le transfert doit avoir lieu à un prix entre 31 $ et 32 $",
+            "S doit vendre au coût complet"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "The range is positive, so internal supply benefits the group.",
           "explanation_fr": "La fourchette est positive : l'approvisionnement interne profite au groupe."
@@ -495,19 +495,19 @@
               "question": "Net marginal revenue equals:",
               "question_fr": "Le revenu marginal net est égal :",
               "options": [
-                "Final price less further variable costs",
-                "External price less variable cost",
                 "Full cost plus margin",
-                "Fixed overhead per unit"
+                "Fixed overhead per unit",
+                "Final price less further variable costs",
+                "External price less variable cost"
               ],
               "options_fr": [
-                "Au prix final moins les coûts variables supplémentaires",
-                "Au prix externe moins le coût variable",
                 "Au coût complet plus la marge",
-                "Aux charges fixes unitaires"
+                "Aux charges fixes unitaires",
+                "Au prix final moins les coûts variables supplémentaires",
+                "Au prix externe moins le coût variable"
               ],
               "answer": [
-                0
+                2
               ],
               "explanation_en": "It is what the buyer nets from each unit after its own processing costs.",
               "explanation_fr": "C'est ce que l'acheteur retire de chaque unité après ses propres coûts."
@@ -547,19 +547,19 @@
           "question": "Which method charges the buyer a unit price equal to marginal cost plus a fixed periodic fee?",
           "question_fr": "Quelle méthode facture à l'acheteur un prix unitaire égal au coût marginal plus une redevance fixe par période ?",
           "options": [
-            "Two-part tariff",
-            "Dual pricing",
             "Market based",
-            "Negotiated"
+            "Dual pricing",
+            "Negotiated",
+            "Two-part tariff"
           ],
           "options_fr": [
-            "Tarif binôme",
-            "Prix double",
             "Fondé sur le marché",
-            "Négocié"
+            "Prix double",
+            "Négocié",
+            "Tarif binôme"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "Two-part tariff = marginal cost per unit plus a fixed fee.",
           "explanation_fr": "Tarif binôme = coût marginal par unité + redevance fixe."
@@ -590,14 +590,14 @@
           "options": [
             "Actual cost passes the seller's inefficiency to the buyer",
             "Standard cost is always higher",
-            "Actual cost is illegal",
-            "Standard cost includes tax"
+            "Standard cost includes tax",
+            "Actual cost is illegal"
           ],
           "options_fr": [
             "Le coût réel transmet les inefficiences du vendeur à l'acheteur",
             "Le coût standard est toujours plus élevé",
-            "Le coût réel est illégal",
-            "Le coût standard inclut l'impôt"
+            "Le coût standard inclut l'impôt",
+            "Le coût réel est illégal"
           ],
           "answer": [
             0
@@ -676,19 +676,19 @@
               "question": "A TP at full cost plus 25% mark-up when the seller has spare capacity may cause:",
               "question_fr": "Un TP au coût complet + 25 % avec capacité libre chez le vendeur peut provoquer :",
               "options": [
-                "Rejection of orders that benefit the group",
-                "Higher group profit always",
                 "No effect",
-                "Tax evasion"
+                "Higher group profit always",
+                "Tax evasion",
+                "Rejection of orders that benefit the group"
               ],
               "options_fr": [
-                "Le rejet de commandes utiles au groupe",
-                "Toujours plus de profit pour le groupe",
                 "Aucun effet",
-                "De l'évasion fiscale"
+                "Toujours plus de profit pour le groupe",
+                "De l'évasion fiscale",
+                "Le rejet de commandes utiles au groupe"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "The buyer sees a cost above the group's true marginal cost.",
               "explanation_fr": "L'acheteur voit un coût supérieur au vrai coût marginal du groupe."
@@ -716,19 +716,19 @@
               "question": "In a two-part tariff the fixed fee covers:",
               "question_fr": "Dans un tarif binôme, la redevance fixe couvre :",
               "options": [
-                "The seller's fixed costs and some profit",
                 "The buyer's variable costs",
-                "Import duty",
-                "Nothing"
+                "The seller's fixed costs and some profit",
+                "Nothing",
+                "Import duty"
               ],
               "options_fr": [
-                "Les coûts fixes du vendeur et une part de profit",
                 "Les coûts variables de l'acheteur",
-                "Les droits d'importation",
-                "Rien"
+                "Les coûts fixes du vendeur et une part de profit",
+                "Rien",
+                "Les droits d'importation"
               ],
               "answer": [
-                0
+                1
               ],
               "explanation_en": "The unit price is at marginal cost, so the fee recovers fixed costs and profit.",
               "explanation_fr": "Le prix unitaire est au coût marginal : la redevance récupère coûts fixes et profit."
@@ -750,19 +750,19 @@
           "question": "A group wants to move profit from a 35%-tax country to a 15%-tax country. In which direction should it move the TP?",
           "question_fr": "Un groupe veut déplacer du profit d'un pays à 35 % d'impôt vers un pays à 15 %. Dans quel sens doit-il fixer le TP ?",
           "options": [
-            "Make the TP high into the high-tax country's cost",
-            "Make the TP low into the high-tax country",
             "Ignore tax",
-            "Pay in cash"
+            "Pay in cash",
+            "Make the TP low into the high-tax country",
+            "Make the TP high into the high-tax country's cost"
           ],
           "options_fr": [
-            "TP élevé : charge pour le pays à fort impôt",
-            "TP bas vers le pays à fort impôt",
             "Ignorer l'impôt",
-            "Payer en espèces"
+            "Payer en espèces",
+            "TP bas vers le pays à fort impôt",
+            "TP élevé : charge pour le pays à fort impôt"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "A high price charged to the high-tax buyer raises its costs and cuts taxable profit there; the seller in the low-tax country books the profit.",
           "explanation_fr": "Un prix élevé facturé à l'acheteur du pays fortement taxé augmente ses charges et réduit son bénéfice imposable ; le vendeur du pays peu taxé encaisse le profit."
@@ -791,19 +791,19 @@
           "question": "Which is illegal?",
           "question_fr": "Laquelle est illégale ?",
           "options": [
-            "Tax evasion",
             "Tax avoidance",
-            "Arm's length pricing",
-            "Using standard cost"
+            "Tax evasion",
+            "Using standard cost",
+            "Arm's length pricing"
           ],
           "options_fr": [
-            "La fraude fiscale",
             "L'optimisation fiscale",
-            "Le prix de pleine concurrence",
-            "L'usage du coût standard"
+            "La fraude fiscale",
+            "L'usage du coût standard",
+            "Le prix de pleine concurrence"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Evasion breaks the law; avoidance uses it.",
           "explanation_fr": "La fraude viole la loi ; l'optimisation l'utilise."
@@ -930,19 +930,19 @@
               "question": "An arm's length price is:",
               "question_fr": "Un prix de pleine concurrence est :",
               "options": [
-                "The price independent parties would agree",
                 "The lowest possible price",
-                "The seller's full cost",
-                "A price set by head office"
+                "The price independent parties would agree",
+                "A price set by head office",
+                "The seller's full cost"
               ],
               "options_fr": [
-                "Le prix que conviendraient des parties indépendantes",
                 "Le prix le plus bas possible",
-                "Le coût complet du vendeur",
-                "Un prix fixé par le siège"
+                "Le prix que conviendraient des parties indépendantes",
+                "Un prix fixé par le siège",
+                "Le coût complet du vendeur"
               ],
               "answer": [
-                0
+                1
               ],
               "explanation_en": "Tax authorities compare with market prices.",
               "explanation_fr": "Les autorités fiscales comparent aux prix de marché."

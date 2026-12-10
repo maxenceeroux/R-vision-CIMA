@@ -1,0 +1,853 @@
+{
+  "subject": "F2",
+  "chapter": 9,
+  "section": "B",
+  "title": "Income taxes (IAS 12)",
+  "title_fr": "Impôts sur le résultat (IAS 12)",
+  "lessons": [
+    {
+      "id": "f2-ch09-l1",
+      "title": "Current tax in the accounts",
+      "title_fr": "L'impôt exigible dans les comptes",
+      "objective_fr": "Calculer le bénéfice imposable, l'impôt exigible et l'ajustement de l'exercice précédent.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Profit before tax is $100,000. Depreciation of $20,000 is not tax-deductible, but capital allowances of $30,000 are. Is taxable profit above or below $100,000?",
+          "question_fr": "Le résultat avant impôt est 100 000 $. L'amortissement de 20 000 $ n'est pas déductible mais les amortissements fiscaux de 30 000 $ le sont. Le bénéfice imposable est-il supérieur ou inférieur à 100 000 $ ?",
+          "options": [
+            "Below",
+            "Cannot say",
+            "Above",
+            "Equal"
+          ],
+          "options_fr": [
+            "Inférieur",
+            "Impossible à dire",
+            "Supérieur",
+            "Égal"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Add back 20,000 and deduct 30,000: taxable profit is $90,000.",
+          "explanation_fr": "On réintègre 20 000 et on déduit 30 000 : 90 000 $."
+        },
+        {
+          "type": "concept",
+          "title": "From accounting profit to taxable profit",
+          "title_fr": "Du résultat comptable au bénéfice imposable",
+          "body_md": "**Taxable profit = profit before tax + disallowable expenses + depreciation - capital allowances +/- other adjustments.**\n\n**Current tax = taxable profit x tax rate.**\n\nDepreciation is added back because tax law gives **capital allowances** instead. Fines and entertainment are permanently disallowed.",
+          "body_fr_md": "Bénéfice imposable = résultat avant impôt + charges non déductibles + amortissement comptable - amortissements fiscaux. Impôt exigible = bénéfice imposable x taux. Amortissement réintégré car le fisc accorde des amortissements fiscaux. Amendes et réceptions : non déductibles.",
+          "key_terms": [
+            {
+              "en": "Taxable profit",
+              "fr": "bénéfice imposable"
+            },
+            {
+              "en": "Capital allowances",
+              "fr": "amortissements fiscaux"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Profit before tax $250,000; depreciation $30,000; capital allowances $45,000; no other adjustments; rate 20%. Current tax?",
+          "question_fr": "Résultat avant impôt 250 000 $ ; amortissement 30 000 $ ; amortissements fiscaux 45 000 $ ; taux 20 %. Impôt exigible ?",
+          "answer": [
+            47000
+          ],
+          "tolerance": 0,
+          "explanation_en": "Taxable profit 235,000 x 20% = $47,000.",
+          "explanation_fr": "Bénéfice imposable 235 000 x 20 % = 47 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Prior-year adjustment and the journal",
+          "title_fr": "Ajustement N-1 et écriture",
+          "body_md": "Last year's estimate was probably wrong. The difference goes through **this year's** charge (no restatement):\n- **Under-provision**: add to the charge.\n- **Over-provision**: deduct from the charge.\n\n**Dr Tax expense / Cr Current tax payable.**",
+          "body_fr_md": "L'estimation de l'an dernier est rarement exacte. L'écart passe dans la charge de l'exercice courant (pas de retraitement). Sous-provision : on ajoute. Sur-provision : on déduit. Dr Charge d'impôt / Cr Dette d'impôt exigible.",
+          "key_terms": [
+            {
+              "en": "Over-provision",
+              "fr": "excès de provision"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Last year's tax was estimated at $30,000 but the final bill is $34,000. How does the $4,000 affect this year's charge?",
+          "question_fr": "L'impôt de l'an dernier était estimé à 30 000 $ mais la facture finale est 34 000 $. Effet des 4 000 $ sur la charge de cette année ?",
+          "options": [
+            "No effect",
+            "Reduces it",
+            "Increases it",
+            "Restates last year"
+          ],
+          "options_fr": [
+            "Aucun effet",
+            "La réduit",
+            "L'augmente",
+            "Retraite l'an dernier"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Under-provision is added to the current year's charge.",
+          "explanation_fr": "La sous-provision s'ajoute à la charge de l'exercice."
+        },
+        {
+          "type": "worked",
+          "title": "Current tax and the charge",
+          "title_fr": "Impôt exigible et charge",
+          "context_md": "Brava Co: profit before tax $520,000 after depreciation $64,000 and entertainment $12,000. Capital allowances $88,000. Rate 20%. Last year's tax was under-provided by $6,000.",
+          "context_fr_md": "Brava Co : résultat avant impôt 520 000 $ après amortissement 64 000 $ et réceptions 12 000 $. Amortissements fiscaux 88 000 $. Taux 20 %. Impôt N-1 sous-provisionné de 6 000 $.",
+          "rows": [
+            {
+              "label": "Taxable profit",
+              "label_fr": "Bénéfice imposable",
+              "formula": "520,000+64,000+12,000-88,000",
+              "value": 508000,
+              "unit": "$",
+              "explain_fr": "Réintégrer amortissement et réceptions, déduire les amortissements fiscaux.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Current tax",
+              "label_fr": "Impôt exigible",
+              "formula": "(520,000+64,000+12,000-88,000) x 0.2",
+              "value": 101600,
+              "unit": "$",
+              "explain_fr": "Bénéfice imposable x 20 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Charge in P&L (current only)",
+              "label_fr": "Charge en résultat (exigible seul)",
+              "formula": "(520,000+64,000+12,000-88,000) x 0.2+6,000",
+              "value": 107600,
+              "unit": "$",
+              "explain_fr": "Plus la sous-provision N-1. Dr Tax expense 107,600 / Cr Tax payable 107,600.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: over-provision",
+          "title_fr": "À vous : sur-provision",
+          "context_md": "Lanta Co: profit before tax $300,000 after depreciation $40,000 and fines $5,000. Capital allowances $55,000. Rate 30%. Last year's tax was over-provided by $4,000.",
+          "context_fr_md": "Lanta Co : résultat avant impôt 300 000 $ après amortissement 40 000 $ et amendes 5 000 $. Amortissements fiscaux 55 000 $. Taux 30 %. Impôt N-1 sur-provisionné de 4 000 $.",
+          "rows": [
+            {
+              "label": "Taxable profit",
+              "label_fr": "Bénéfice imposable",
+              "formula": "300,000+40,000+5,000-55,000",
+              "value": 290000,
+              "unit": "$",
+              "explain_fr": "Mêmes retraitements.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Current tax",
+              "label_fr": "Impôt exigible",
+              "formula": "(300,000+40,000+5,000-55,000) x 0.3",
+              "value": 87000,
+              "unit": "$",
+              "explain_fr": "x 30 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Charge in P&L (current only)",
+              "label_fr": "Charge en résultat (exigible seul)",
+              "formula": "(300,000+40,000+5,000-55,000) x 0.3-4,000",
+              "value": 83000,
+              "unit": "$",
+              "explain_fr": "On déduit la sur-provision.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Payment and the liability",
+          "title_fr": "Paiement et dette",
+          "body_md": "Tax paid during the year (instalments) reduces the payable. **Closing payable** = opening payable + charge for current year (and adjustments) - cash paid.\n\nThe liability is **current**. Deferred tax is separate and non-current.",
+          "body_fr_md": "Les acomptes versés réduisent la dette. Dette finale = dette initiale + charge - paiements. La dette est courante ; l'impôt différé est à part et non courant."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Doro Co. Taxable profit is $200,000 at 25%. The opening tax payable was $44,000 and the actual settlement of last year's tax was $46,500 cash, paid in this year.",
+          "scenario_fr_md": "Vous êtes comptable chez Doro Co. Bénéfice imposable 200 000 $ à 25 %. Dette d'impôt initiale 44 000 $ ; règlement de l'impôt N-1 : 46 500 $ payés cette année.",
+          "qtype": "mcq",
+          "question": "What is the total current tax charge in profit or loss for the year?",
+          "question_fr": "Quelle est la charge d'impôt exigible totale de l'exercice ?",
+          "options": [
+            "$47,500",
+            "$50,000",
+            "$52,500",
+            "$46,500"
+          ],
+          "options_fr": [
+            "47 500 $",
+            "50 000 $",
+            "52 500 $",
+            "46 500 $"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "200,000 x 25% = 50,000, plus under-provision 46,500 - 44,000 = 2,500: $52,500.",
+          "explanation_fr": "50 000 + sous-provision de 2 500 = 52 500 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Taxable profit: add back depreciation and disallowables, deduct capital allowances.",
+            "Current tax = taxable profit x rate.",
+            "Prior-year under-provision is added, over-provision deducted.",
+            "Dr Tax expense / Cr Tax payable."
+          ],
+          "bullets_fr": [
+            "Bénéfice imposable : réintégrer amortissement et non déductibles, déduire amortissements fiscaux.",
+            "Impôt exigible = base x taux.",
+            "Sous-provision ajoutée, sur-provision déduite.",
+            "Dr Charge d'impôt / Cr Dette d'impôt."
+          ],
+          "trap_fr": "Piège : soustraire une sous-provision au lieu de l'ajouter."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Profit before tax $180,000; depreciation $20,000; capital allowances $26,000; rate 25%. Current tax?",
+              "question_fr": "Résultat avant impôt 180 000 $ ; amortissement 20 000 $ ; fiscaux 26 000 $ ; taux 25 %. Impôt exigible ?",
+              "answer": [
+                43500
+              ],
+              "tolerance": 0,
+              "explanation_en": "174,000 x 25% = $43,500.",
+              "explanation_fr": "174 000 x 25 % = 43 500 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which item is a permanent difference?",
+              "question_fr": "Quel élément est une différence permanente ?",
+              "options": [
+                "Depreciation vs capital allowances",
+                "Fines",
+                "Revaluation gain",
+                "Warranty provision"
+              ],
+              "options_fr": [
+                "Amortissement vs fiscal",
+                "Amendes",
+                "Plus-value de réévaluation",
+                "Provision pour garantie"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Fines are never deductible: no deferred tax.",
+              "explanation_fr": "Les amendes ne sont jamais déductibles : pas d'impôt différé."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Current tax $60,000 and an over-provision of $3,500 from last year. Total current tax charge?",
+              "question_fr": "Impôt exigible 60 000 $ et sur-provision de 3 500 $. Charge d'impôt exigible totale ?",
+              "answer": [
+                56500
+              ],
+              "tolerance": 0,
+              "explanation_en": "60,000 - 3,500 = $56,500.",
+              "explanation_fr": "60 000 - 3 500 = 56 500 $.",
+              "unit": "$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch09-l2",
+      "title": "Deferred tax: carrying amount vs tax base",
+      "title_fr": "Impôt différé : valeur comptable vs base fiscale",
+      "objective_fr": "Calculer une différence temporelle et la variation d'impôt différé.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which is likely to create a deferred tax LIABILITY?",
+          "question_fr": "Qu'est-ce qui crée probablement un passif d'impôt différé ?",
+          "options": [
+            "Tax relief given faster than depreciation",
+            "A warranty provision",
+            "Depreciation faster than tax relief",
+            "Fines"
+          ],
+          "options_fr": [
+            "Allègement fiscal plus rapide que l'amortissement",
+            "Une provision pour garantie",
+            "Amortissement plus rapide que l'allègement fiscal",
+            "Des amendes"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Faster tax relief now means more tax later when it reverses.",
+          "explanation_fr": "Un allègement plus rapide aujourd'hui = plus d'impôt plus tard."
+        },
+        {
+          "type": "concept",
+          "title": "The balance sheet method",
+          "title_fr": "La méthode du bilan",
+          "body_md": "For each asset and liability compare **carrying amount (CA)** with **tax base (TB)**.\n\n- Asset CA > TB: **taxable** difference, **deferred tax liability**.\n- Asset CA < TB: **deductible** difference, **deferred tax asset** (if future profit probable).\n\n**Deferred tax = temporary difference x tax rate.**",
+          "body_fr_md": "Pour chaque actif/passif, comparer valeur comptable et base fiscale. Actif : VC > BF = différence imposable = passif d'IDF ; VC < BF = différence déductible = actif d'IDF (si bénéfices futurs probables). IDF = différence x taux.",
+          "key_terms": [
+            {
+              "en": "Tax base",
+              "fr": "base fiscale"
+            },
+            {
+              "en": "Temporary difference",
+              "fr": "différence temporelle"
+            }
+          ],
+          "analogy_fr": "La base fiscale est la valeur que le fisc « voit » encore à déduire."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Plant: carrying amount $300,000, tax base $220,000, rate 25%. Deferred tax liability?",
+          "question_fr": "Machine : VC 300 000 $, base fiscale 220 000 $, taux 25 %. Passif d'impôt différé ?",
+          "answer": [
+            20000
+          ],
+          "tolerance": 0,
+          "explanation_en": "80,000 x 25% = $20,000.",
+          "explanation_fr": "80 000 x 25 % = 20 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Liabilities and the DTA",
+          "title_fr": "Passifs et actif d'IDF",
+          "body_md": "**Tax base of a liability = CA - amounts deductible in future.**\n\nA provision of $40,000 deductible only when paid: TB = nil. Deductible difference $40,000, **DTA = $40,000 x rate**, recognised only if future taxable profit is probable.\n\nNo discounting. Use the rate enacted (or substantively enacted) at the reporting date.",
+          "body_fr_md": "Base fiscale d'un passif = VC - montants déductibles à l'avenir. Provision de 40 000 $ déductible au paiement : BF nulle ; différence déductible 40 000 ; AID = 40 000 x taux, si bénéfice futur probable. Pas d'actualisation ; taux adopté à la clôture.",
+          "key_terms": [
+            {
+              "en": "Deductible difference",
+              "fr": "différence déductible"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A provision of $60,000 is deductible only when paid. At 25%, the deferred tax is...",
+          "question_fr": "Provision de 60 000 $ déductible seulement au paiement. À 25 %, l'impôt différé est...",
+          "options": [
+            "A liability of $15,000",
+            "An asset of $60,000",
+            "An asset of $15,000 (if profits are probable)",
+            "Nil"
+          ],
+          "options_fr": [
+            "Un passif de 15 000 $",
+            "Un actif de 60 000 $",
+            "Un actif de 15 000 $ (si bénéfices probables)",
+            "Nul"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "60,000 x 25% = 15,000 DTA.",
+          "explanation_fr": "60 000 x 25 % = 15 000 $ d'actif."
+        },
+        {
+          "type": "worked",
+          "title": "Deferred tax movement on plant",
+          "title_fr": "Variation d'IDF sur une machine",
+          "context_md": "Mesa Co has plant with carrying amount $250,000 and tax base $180,000. Rate 25%. Opening deferred tax liability $12,000.",
+          "context_fr_md": "Mesa Co a une machine de VC 250 000 $ et base fiscale 180 000 $. Taux 25 %. Passif d'IDF initial 12 000 $.",
+          "rows": [
+            {
+              "label": "Temporary difference",
+              "label_fr": "Différence temporelle",
+              "formula": "250,000-180,000",
+              "value": 70000,
+              "unit": "$",
+              "explain_fr": "VC - BF.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing DTL",
+              "label_fr": "IDF passif final",
+              "formula": "(250,000-180,000) x 0.25",
+              "value": 17500,
+              "unit": "$",
+              "explain_fr": "Différence x taux.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Charge for the year",
+              "label_fr": "Charge de l'exercice",
+              "formula": "(250,000-180,000) x 0.25-12,000",
+              "value": 5500,
+              "unit": "$",
+              "explain_fr": "On comptabilise la VARIATION : Dr Tax expense / Cr DTL 5,500.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: another plant",
+          "title_fr": "À vous : une autre machine",
+          "context_md": "Pila Co has plant with carrying amount $300,000 and tax base $210,000. Rate 20%. Opening DTL $15,000.",
+          "context_fr_md": "Pila Co : machine de VC 300 000 $, base fiscale 210 000 $. Taux 20 %. IDF passif initial 15 000 $.",
+          "rows": [
+            {
+              "label": "Temporary difference",
+              "label_fr": "Différence temporelle",
+              "formula": "300,000-210,000",
+              "value": 90000,
+              "unit": "$",
+              "explain_fr": "VC - BF.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing DTL",
+              "label_fr": "IDF passif final",
+              "formula": "(300,000-210,000) x 0.2",
+              "value": 18000,
+              "unit": "$",
+              "explain_fr": "x 20 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Charge for the year",
+              "label_fr": "Charge de l'exercice",
+              "formula": "(300,000-210,000) x 0.2-15,000",
+              "value": 3000,
+              "unit": "$",
+              "explain_fr": "Variation seulement.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Rate changes and offset",
+          "title_fr": "Changement de taux et compensation",
+          "body_md": "If the enacted rate changes, remeasure the whole balance; the effect goes to P&L (unless it relates to OCI items).\n\nDeferred tax assets and liabilities are **offset** only if there is a legal right to set off current tax and they relate to the same tax authority.",
+          "body_fr_md": "Si le taux adopté change, on réévalue tout le solde, l'effet va en résultat (sauf éléments OCI). Compensation actif/passif seulement avec droit légal de compenser l'impôt exigible et même administration fiscale."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Tula Co. Its equipment has CA $400,000 and TB $320,000. Tula's year-end DTL is currently carried at $16,000 and the rate is 25%.",
+          "scenario_fr_md": "Vous êtes comptable chez Tula Co. Un équipement a une VC de 400 000 $ et une base de 320 000 $. L'IDF passif comptabilisé est 16 000 $ ; taux 25 %.",
+          "qtype": "mcq",
+          "question": "What adjustment is needed?",
+          "question_fr": "Quel ajustement est nécessaire ?",
+          "options": [
+            "Increase DTL by $20,000",
+            "Increase DTL by $4,000",
+            "None",
+            "Decrease DTL by $4,000"
+          ],
+          "options_fr": [
+            "Augmenter de 20 000 $",
+            "Augmenter de 4 000 $",
+            "Aucun",
+            "Diminuer de 4 000 $"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Required DTL = 80,000 x 25% = 20,000; carried 16,000; increase 4,000.",
+          "explanation_fr": "IDF requis = 20 000 ; comptabilisé 16 000 ; hausse de 4 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Compare carrying amount with tax base, item by item.",
+            "Asset CA > TB: DTL. Deductible difference: DTA (if profits probable).",
+            "Deferred tax = difference x enacted rate; no discounting.",
+            "Book the movement, not the closing balance."
+          ],
+          "bullets_fr": [
+            "Comparer VC et base fiscale, poste par poste.",
+            "VC > BF : passif d'IDF. Différence déductible : actif si bénéfices probables.",
+            "IDF = différence x taux adopté ; pas d'actualisation.",
+            "Comptabiliser la variation, pas le solde."
+          ],
+          "trap_fr": "Piège : passer tout le solde de clôture en charge au lieu de la variation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "CA $500,000; TB $350,000; rate 30%. Closing DTL?",
+              "question_fr": "VC 500 000 $ ; BF 350 000 $ ; taux 30 %. IDF passif final ?",
+              "answer": [
+                45000
+              ],
+              "tolerance": 0,
+              "explanation_en": "150,000 x 30% = $45,000.",
+              "explanation_fr": "150 000 x 30 % = 45 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Opening DTL $20,000, closing $32,000. P&L deferred tax charge (no OCI items)?",
+              "question_fr": "IDF initial 20 000 $, final 32 000 $. Charge d'impôt différé (sans OCI) ?",
+              "answer": [
+                12000
+              ],
+              "tolerance": 0,
+              "explanation_en": "Movement = $12,000.",
+              "explanation_fr": "Variation = 12 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Deferred tax balances are discounted to present value.",
+              "question_fr": "Les soldes d'impôt différé sont actualisés.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "IAS 12 prohibits discounting.",
+              "explanation_fr": "IAS 12 interdit l'actualisation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch09-l3",
+      "title": "Total tax charge and revaluations",
+      "title_fr": "Charge d'impôt totale et réévaluations",
+      "objective_fr": "Assembler la charge fiscale et placer l'impôt différé de réévaluation en OCI.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A revaluation gain on land is credited to OCI. Where should the related deferred tax charge go?",
+          "question_fr": "Une plus-value de réévaluation d'un terrain est en OCI. Où va la charge d'impôt différé associée ?",
+          "options": [
+            "Retained earnings directly",
+            "Not recognised",
+            "Profit or loss",
+            "OCI"
+          ],
+          "options_fr": [
+            "Réserves directement",
+            "Non comptabilisé",
+            "Résultat",
+            "OCI"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Tax follows the underlying item.",
+          "explanation_fr": "L'impôt suit l'élément sous-jacent."
+        },
+        {
+          "type": "concept",
+          "title": "Total tax charge",
+          "title_fr": "La charge d'impôt totale",
+          "body_md": "**P&L tax charge = current tax +/- prior-year adjustment + movement in deferred tax recognised in P&L.**\n\nEntry: **Dr Tax expense / Cr Current tax payable / Cr (Dr) Deferred tax.**\n\nDeferred tax linked to items taken to OCI is booked in OCI, not P&L.",
+          "body_fr_md": "Charge de résultat = impôt exigible +/- ajustement N-1 + variation d'IDF passée en résultat. Écriture : Dr Charge / Cr Dette exigible / Cr (Dr) IDF. L'IDF lié à des éléments en OCI va en OCI.",
+          "key_terms": [
+            {
+              "en": "Tax expense",
+              "fr": "charge d'impôt"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Current tax $70,000; deferred tax movement through P&L $9,000 (increase in liability). P&L tax charge?",
+          "question_fr": "Impôt exigible 70 000 $ ; variation d'IDF en résultat 9 000 $ (hausse du passif). Charge d'impôt ?",
+          "answer": [
+            79000
+          ],
+          "tolerance": 0,
+          "explanation_en": "70,000 + 9,000 = $79,000.",
+          "explanation_fr": "70 000 + 9 000 = 79 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Revaluation and deferred tax",
+          "title_fr": "Réévaluation et impôt différé",
+          "body_md": "Revaluing an asset above cost creates a taxable temporary difference (tax base unchanged).\n\nGain 80,000 at 25%: **Dr Revaluation surplus (OCI) 20,000 / Cr Deferred tax liability 20,000.** The net surplus is 60,000.",
+          "body_fr_md": "Réévaluer un actif au-dessus du coût crée une différence imposable (base fiscale inchangée). Gain 80 000 à 25 % : Dr Surplus (OCI) 20 000 / Cr IDF passif 20 000. Surplus net : 60 000.",
+          "key_terms": [
+            {
+              "en": "Revaluation surplus",
+              "fr": "écart de réévaluation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Land revalued up by $120,000, rate 20%. Deferred tax charged to OCI?",
+          "question_fr": "Terrain réévalué de +120 000 $, taux 20 %. IDF imputé sur l'OCI ?",
+          "answer": [
+            24000
+          ],
+          "tolerance": 0,
+          "explanation_en": "120,000 x 20% = $24,000.",
+          "explanation_fr": "120 000 x 20 % = 24 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Building the full charge",
+          "title_fr": "Construire la charge complète",
+          "context_md": "Nuvo Co: current tax $85,000. Opening DTL $40,000. At year end the plant temporary difference is $220,000 and land has been revalued by $80,000. Rate 25%.",
+          "context_fr_md": "Nuvo Co : impôt exigible 85 000 $. IDF passif initial 40 000 $. En fin d'année, différence temporelle sur la machine 220 000 $ et terrain réévalué de 80 000 $. Taux 25 %.",
+          "rows": [
+            {
+              "label": "DTL on plant",
+              "label_fr": "IDF sur machine",
+              "formula": "220,000 x 0.25",
+              "value": 55000,
+              "unit": "$",
+              "explain_fr": "Différence x taux.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "DTL on land revaluation (OCI)",
+              "label_fr": "IDF sur réévaluation (OCI)",
+              "formula": "80,000 x 0.25",
+              "value": 20000,
+              "unit": "$",
+              "explain_fr": "Va en OCI : Dr Surplus / Cr IDF.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing DTL",
+              "label_fr": "IDF final",
+              "formula": "220,000 x 0.25+80,000 x 0.25",
+              "value": 75000,
+              "unit": "$",
+              "explain_fr": "Machine + terrain.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Deferred tax in P&L",
+              "label_fr": "IDF en résultat",
+              "formula": "220,000 x 0.25-40,000",
+              "value": 15000,
+              "unit": "$",
+              "explain_fr": "Variation sur la machine seulement : 55,000 - 40,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total P&L tax charge",
+              "label_fr": "Charge d'impôt totale en résultat",
+              "formula": "85,000+220,000 x 0.25-40,000",
+              "value": 100000,
+              "unit": "$",
+              "explain_fr": "Exigible + IDF en résultat. Dr Tax expense 100,000 / Cr Tax payable 85,000 / Cr DTL 15,000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: same structure",
+          "title_fr": "À vous : même structure",
+          "context_md": "Orla Co: current tax $60,000. Opening DTL $30,000. Plant temporary difference at year end $160,000; land revalued up by $50,000. Rate 20%.",
+          "context_fr_md": "Orla Co : impôt exigible 60 000 $. IDF initial 30 000 $. Différence sur machine 160 000 $ ; terrain réévalué de 50 000 $. Taux 20 %.",
+          "rows": [
+            {
+              "label": "DTL on plant",
+              "label_fr": "IDF sur machine",
+              "formula": "160,000 x 0.2",
+              "value": 32000,
+              "unit": "$",
+              "explain_fr": "x 20 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "DTL on land revaluation (OCI)",
+              "label_fr": "IDF sur réévaluation (OCI)",
+              "formula": "50,000 x 0.2",
+              "value": 10000,
+              "unit": "$",
+              "explain_fr": "En OCI.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing DTL",
+              "label_fr": "IDF final",
+              "formula": "160,000 x 0.2+50,000 x 0.2",
+              "value": 42000,
+              "unit": "$",
+              "explain_fr": "Total.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Deferred tax in P&L",
+              "label_fr": "IDF en résultat",
+              "formula": "160,000 x 0.2-30,000",
+              "value": 2000,
+              "unit": "$",
+              "explain_fr": "Variation machine.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Total P&L tax charge",
+              "label_fr": "Charge d'impôt totale",
+              "formula": "60,000+160,000 x 0.2-30,000",
+              "value": 62000,
+              "unit": "$",
+              "explain_fr": "Exigible + IDF résultat.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Presentation",
+          "title_fr": "Présentation",
+          "body_md": "Deferred tax is shown as **non-current** whatever the reversal date. The tax charge appears in P&L; deferred tax on OCI items appears within OCI.\n\nDisclose a reconciliation of the tax charge to accounting profit x rate.",
+          "body_fr_md": "L'impôt différé est toujours non courant. La charge figure en résultat ; l'IDF des éléments OCI figure en OCI. Information : rapprochement entre charge réelle et résultat x taux."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Vedo Co. The draft accounts debit the full $20,000 deferred tax on a building revaluation to the tax expense in profit or loss.",
+          "scenario_fr_md": "Vous êtes comptable chez Vedo Co. Le projet de comptes débite en charge d'impôt en résultat les 20 000 $ d'IDF liés à la réévaluation d'un bâtiment.",
+          "qtype": "mcq",
+          "question": "What is the correction?",
+          "question_fr": "Quelle correction ?",
+          "options": [
+            "Debit the revaluation surplus (OCI)",
+            "Credit current tax",
+            "Leave it in P&L",
+            "Delete the deferred tax"
+          ],
+          "options_fr": [
+            "Débiter le surplus de réévaluation (OCI)",
+            "Créditer l'impôt exigible",
+            "Laisser en résultat",
+            "Supprimer l'IDF"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The tax relates to an OCI item, so it is recognised in OCI.",
+          "explanation_fr": "L'impôt concerne un élément OCI : il va en OCI."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "P&L charge = current tax +/- prior-year adjustment + deferred tax movement (P&L part).",
+            "Revaluation deferred tax goes to OCI.",
+            "Deferred tax is non-current; offset only with legal right and same authority.",
+            "Journal: Dr Tax expense / Cr Tax payable / Cr DTL."
+          ],
+          "bullets_fr": [
+            "Charge = exigible +/- N-1 + variation d'IDF (part résultat).",
+            "IDF de réévaluation en OCI.",
+            "IDF non courant ; compensation avec droit légal et même administration.",
+            "Dr Charge / Cr Dette exigible / Cr IDF."
+          ],
+          "trap_fr": "Piège : imputer en résultat l'IDF d'une réévaluation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Current tax $40,000; DTL up by $6,000 (P&L); prior-year over-provision $2,000. P&L charge?",
+              "question_fr": "Impôt exigible 40 000 $ ; IDF +6 000 $ (résultat) ; sur-provision N-1 2 000 $. Charge ?",
+              "answer": [
+                44000
+              ],
+              "tolerance": 0,
+              "explanation_en": "40,000 + 6,000 - 2,000 = $44,000.",
+              "explanation_fr": "40 000 + 6 000 - 2 000 = 44 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Building revalued up by $200,000 at 30%. Deferred tax in OCI?",
+              "question_fr": "Bâtiment réévalué de +200 000 $ à 30 %. IDF en OCI ?",
+              "answer": [
+                60000
+              ],
+              "tolerance": 0,
+              "explanation_en": "200,000 x 30% = $60,000.",
+              "explanation_fr": "200 000 x 30 % = 60 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Deferred tax liabilities are classified as current if they reverse within 12 months.",
+              "question_fr": "Les passifs d'IDF sont courants s'ils se renversent sous 12 mois.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Deferred tax is always non-current.",
+              "explanation_fr": "L'impôt différé est toujours non courant."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,1022 +1,1022 @@
 {
- "subject": "P2",
- "chapter": 3,
- "section": "A",
- "title": "Costing techniques: target costing, value analysis, value chain, life-cycle costing",
- "title_fr": "Techniques de coûts : coût cible, analyse de la valeur, chaîne de valeur, coût de cycle de vie",
- "lessons": [
-  {
-   "id": "p2-ch03-l1",
-   "title": "Target costing",
-   "title_fr": "Le coût cible",
-   "objective_fr": "Calculer un coût cible et le coût maximal d'un composant.",
-   "minutes": 5,
-   "steps": [
+  "subject": "P2",
+  "chapter": 3,
+  "section": "A",
+  "title": "Costing techniques: target costing, value analysis, value chain, life-cycle costing",
+  "title_fr": "Techniques de coûts : coût cible, analyse de la valeur, chaîne de valeur, coût de cycle de vie",
+  "lessons": [
     {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A company sells in a very competitive market. Its new product costs $63 to make, but the market will pay only $66 and the required profit is $6. What should the company do first?",
-     "question_fr": "Une entreprise vend sur un marché très concurrentiel. Son nouveau produit coûte 63 $ à fabriquer, le marché n'accepte que 66 $ et le profit exigé est de 6 $. Que faire en premier ?",
-     "options": [
-      "Raise the price to $69",
-      "Reduce the profit requirement to $3",
-      "Redesign to cut the cost to $60",
-      "Launch anyway"
-     ],
-     "options_fr": [
-      "Monter le prix à 69 $",
-      "Baisser le profit exigé à 3 $",
-      "Revoir la conception pour viser 60 $",
-      "Lancer quand même"
-     ],
-     "answer": [
-      2
-     ],
-     "explanation_en": "Target costing starts from the market price. Price - profit = $60 target cost, so close the gap through cost.",
-     "explanation_fr": "Le coût cible part du prix du marché. Prix - profit = 60 $, donc on comble l'écart par les coûts."
+      "id": "p2-ch03-l1",
+      "title": "Target costing",
+      "title_fr": "Le coût cible",
+      "objective_fr": "Calculer un coût cible et le coût maximal d'un composant.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A company sells in a very competitive market. Its new product costs $63 to make, but the market will pay only $66 and the required profit is $6. What should the company do first?",
+          "question_fr": "Une entreprise vend sur un marché très concurrentiel. Son nouveau produit coûte 63 $ à fabriquer, le marché n'accepte que 66 $ et le profit exigé est de 6 $. Que faire en premier ?",
+          "options": [
+            "Launch anyway",
+            "Reduce the profit requirement to $3",
+            "Raise the price to $69",
+            "Redesign to cut the cost to $60"
+          ],
+          "options_fr": [
+            "Lancer quand même",
+            "Baisser le profit exigé à 3 $",
+            "Monter le prix à 69 $",
+            "Revoir la conception pour viser 60 $"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Target costing starts from the market price. Price - profit = $60 target cost, so close the gap through cost.",
+          "explanation_fr": "Le coût cible part du prix du marché. Prix - profit = 60 $, donc on comble l'écart par les coûts."
+        },
+        {
+          "type": "concept",
+          "title": "Price first, cost second",
+          "title_fr": "Le prix d'abord, le coût ensuite",
+          "body_md": "**Target cost = target price - required profit**, set **before** design.\n\nThe market sets the price (pull), so the cost is the variable. A cross-functional team designs to hit it. About **80-90% of costs are locked in at design**, so the effort belongs there.\n\n**Cost gap = estimated cost - target cost.** Close it through cost, not price or margin.",
+          "body_fr_md": "Coût cible = prix cible - profit exigé, fixé avant la conception. Le marché fixe le prix, donc le coût est l'inconnue. Une équipe pluridisciplinaire conçoit pour l'atteindre. 80 à 90 % des coûts sont figés à la conception : c'est là qu'on agit. Écart de coût = coût estimé - coût cible, à combler par les coûts, pas par le prix ou la marge.",
+          "key_terms": [
+            {
+              "en": "Target cost",
+              "fr": "coût cible"
+            },
+            {
+              "en": "Cost gap",
+              "fr": "écart de coût"
+            }
+          ],
+          "analogy_fr": "Fixer son budget courses avant d'aller au magasin, pas après avoir rempli le caddie."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Target costing is mainly...",
+          "question_fr": "Le coût cible est principalement...",
+          "options": [
+            "a control tool for variances",
+            "reactive: cost plus mark-up",
+            "used only after launch",
+            "proactive and market-driven"
+          ],
+          "options_fr": [
+            "un outil de calcul des écarts",
+            "réactif : coût plus marge",
+            "utilisé seulement après lancement",
+            "proactif et piloté par le marché"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Standard costing is reactive cost-plus; target costing starts from the market.",
+          "explanation_fr": "Le coût standard est réactif (coût majoré) ; le coût cible part du marché."
+        },
+        {
+          "type": "concept",
+          "title": "Mark-up or margin?",
+          "title_fr": "Taux de marque ou marge ?",
+          "body_md": "Read the wording:\n- **Mark-up 20% on cost**: price = cost x 1.2, so **cost = price / 1.2**.\n- **Margin 20% on price**: profit = 20% of price, so **cost = price x 0.8**.\n\nWith a **process loss** of 10%, input needed is net / 0.9 (divide by yield), not net x 1.1.",
+          "body_fr_md": "Taux de marque sur le coût 20 % : prix = coût x 1,2, donc coût = prix / 1,2. Marge de 20 % sur le prix : coût = prix x 0,8. Avec une perte de 10 % au traitement, la matière à acheter = net / 0,9 (on divise par le rendement), pas net x 1,1."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Price $90. Required margin is 20% of the selling price. What is the target cost?",
+          "question_fr": "Prix 90 $. Marge exigée : 20 % du prix de vente. Quel coût cible ?",
+          "answer": [
+            72
+          ],
+          "tolerance": 0,
+          "explanation_en": "90 x (1 - 0.2) = $72. A mark-up of 20% on cost would give 90 / 1.2 = $75.",
+          "explanation_fr": "90 x (1 - 0,2) = 72 $. Un taux de marque de 20 % sur le coût donnerait 90 / 1,2 = 75 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Maximum labour rate",
+          "title_fr": "Taux horaire maximal de main-d'œuvre",
+          "context_md": "Price $108; required margin 25% on price. Material: 27 net, with a 10% process loss. Labour: 3 hours per unit.",
+          "context_fr_md": "Prix 108 $ ; marge exigée 25 % du prix. Matière : 27 net, avec 10 % de perte. Main-d'œuvre : 3 heures par unité.",
+          "rows": [
+            {
+              "label": "Target cost",
+              "label_fr": "Coût cible",
+              "formula": "108 x (1 - 0.25)",
+              "value": 81,
+              "unit": "$",
+              "explain_fr": "Marge sur le prix : on multiplie par 0,75.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Material cost",
+              "label_fr": "Coût matière",
+              "formula": "27 / 0.9",
+              "value": 30,
+              "unit": "$",
+              "explain_fr": "On divise par le rendement de 90 %.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Left for labour",
+              "label_fr": "Reste pour la main-d'œuvre",
+              "formula": "81 - 30",
+              "value": 51,
+              "unit": "$",
+              "explain_fr": "Coût cible moins matière.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Maximum labour rate",
+              "label_fr": "Taux horaire maximal",
+              "formula": "51 / 3",
+              "value": 17,
+              "unit": "$/hour",
+              "explain_fr": "Divisé par 3 heures.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: cost gap",
+          "title_fr": "À vous : écart de coût",
+          "context_md": "Price $66; mark-up 10% on cost. Material 36 net with a 10% process loss. Labour 2 hours per unit. Estimated cost of the current design: $63.",
+          "context_fr_md": "Prix 66 $ ; taux de marque 10 % sur le coût. Matière 36 net, perte 10 %. Main-d'œuvre 2 heures par unité. Coût estimé du design actuel : 63 $.",
+          "rows": [
+            {
+              "label": "Target cost",
+              "label_fr": "Coût cible",
+              "formula": "66 / 1.1",
+              "value": 60,
+              "unit": "$",
+              "explain_fr": "Marque sur le coût : on divise par 1,1.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Material cost",
+              "label_fr": "Coût matière",
+              "formula": "36 / 0.9",
+              "value": 40,
+              "unit": "$",
+              "explain_fr": "Divisé par le rendement.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Maximum labour rate",
+              "label_fr": "Taux horaire maximal",
+              "formula": "(60 - 40) / 2",
+              "value": 10,
+              "unit": "$/hour",
+              "explain_fr": "Reste / heures.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost gap",
+              "label_fr": "Écart de coût",
+              "formula": "63 - 60",
+              "value": 3,
+              "unit": "$",
+              "explain_fr": "Coût estimé moins coût cible.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Lumio Lighting. The target cost of a new lamp is $60 and the first design is estimated at $63. A manager suggests lowering the required profit to hide the gap.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Lumio Lighting. Le coût cible d'une nouvelle lampe est de 60 $ ; le premier design est estimé à 63 $. Un manager propose de baisser le profit exigé pour masquer l'écart.",
+          "qtype": "mcq",
+          "question": "Which is the best response?",
+          "question_fr": "Quelle est la meilleure réponse ?",
+          "options": [
+            "Raise the price by $3",
+            "Cancel target costing",
+            "Reject: redesign (fewer parts, cheaper materials, productivity) to cut $3",
+            "Agree: the gap disappears"
+          ],
+          "options_fr": [
+            "Augmenter le prix de 3 $",
+            "Abandonner le coût cible",
+            "Refuser : revoir le design (moins de pièces, matières moins chères, productivité) pour gagner 3 $",
+            "D'accord : l'écart disparaît"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The gap must be closed through cost, not by reducing margin or raising price.",
+          "explanation_fr": "L'écart se comble par les coûts, pas en rognant la marge ni en montant le prix."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Target cost = price - required profit, set before design.",
+            "Cost gap = estimated cost - target cost; close it via cost.",
+            "Mark-up on cost: divide by (1 + m). Margin on price: multiply by (1 - m).",
+            "Process loss: divide by the yield."
+          ],
+          "bullets_fr": [
+            "Coût cible = prix - profit exigé, avant la conception.",
+            "Écart = coût estimé - coût cible ; on le comble par les coûts.",
+            "Marque sur le coût : diviser par (1 + m). Marge sur prix : multiplier par (1 - m).",
+            "Perte : diviser par le rendement."
+          ],
+          "trap_fr": "Piège : 90 / 1,2 = 75 mais 90 x 0,8 = 72."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Price $150, mark-up 25% on cost. Target cost?",
+              "question_fr": "Prix 150 $, taux de marque 25 % sur le coût. Coût cible ?",
+              "answer": [
+                120
+              ],
+              "tolerance": 0,
+              "explanation_en": "150 / 1.25 = $120.",
+              "explanation_fr": "150 / 1,25 = 120 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Net material $45 with a 10% process loss. What must be bought per unit?",
+              "question_fr": "Matière nette 45 $ avec 10 % de perte. Que faut-il acheter par unité ?",
+              "answer": [
+                50
+              ],
+              "tolerance": 0,
+              "explanation_en": "45 / 0.9 = $50.",
+              "explanation_fr": "45 / 0,9 = 50 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Target costing allows the company to close a cost gap by raising its selling price in a competitive market.",
+              "question_fr": "Le coût cible permet de combler un écart en augmentant le prix dans un marché concurrentiel.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The market price is fixed; the gap is closed through cost.",
+              "explanation_fr": "Le prix est imposé par le marché ; l'écart se comble par les coûts."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "concept",
-     "title": "Price first, cost second",
-     "title_fr": "Le prix d'abord, le coût ensuite",
-     "body_md": "**Target cost = target price - required profit**, set **before** design.\n\nThe market sets the price (pull), so the cost is the variable. A cross-functional team designs to hit it. About **80-90% of costs are locked in at design**, so the effort belongs there.\n\n**Cost gap = estimated cost - target cost.** Close it through cost, not price or margin.",
-     "body_fr_md": "Coût cible = prix cible - profit exigé, fixé avant la conception. Le marché fixe le prix, donc le coût est l'inconnue. Une équipe pluridisciplinaire conçoit pour l'atteindre. 80 à 90 % des coûts sont figés à la conception : c'est là qu'on agit. Écart de coût = coût estimé - coût cible, à combler par les coûts, pas par le prix ou la marge.",
-     "key_terms": [
-      {
-       "en": "Target cost",
-       "fr": "coût cible"
-      },
-      {
-       "en": "Cost gap",
-       "fr": "écart de coût"
-      }
-     ],
-     "analogy_fr": "Fixer son budget courses avant d'aller au magasin, pas après avoir rempli le caddie."
+      "id": "p2-ch03-l2",
+      "title": "Value analysis and functional analysis",
+      "title_fr": "Analyse de la valeur et analyse fonctionnelle",
+      "objective_fr": "Calculer un ratio de valeur et décider quelle fonction revoir.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A customer cares a lot about a product's battery life but little about its colour options. Yet 30% of the cost goes into colour options. What does this suggest?",
+          "question_fr": "Un client tient beaucoup à l'autonomie de la batterie mais peu aux options de couleur. Pourtant 30 % du coût va aux couleurs. Que cela suggère-t-il ?",
+          "options": [
+            "Colour options are good value",
+            "Battery life should be cut",
+            "Colour options cost too much compared with their value to customers",
+            "Nothing can be learned"
+          ],
+          "options_fr": [
+            "Les couleurs sont un bon investissement",
+            "Il faut réduire l'autonomie",
+            "Les couleurs coûtent trop cher par rapport à leur valeur pour le client",
+            "On n'en tire rien"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Cost should follow value to the customer. Here it does not.",
+          "explanation_fr": "Le coût doit suivre la valeur perçue par le client. Ici ce n'est pas le cas."
+        },
+        {
+          "type": "concept",
+          "title": "Value analysis vs value engineering",
+          "title_fr": "Analyse vs ingénierie de la valeur",
+          "body_md": "**Value analysis**: reviews **existing** products to remove cost without losing function.\n**Value engineering**: applies the same thinking to **new** products at design.\n\nFour values: **cost** (what it costs us), **exchange** (price it fetches), **use** (function) and **esteem** (prestige). Keep use and esteem value, cut cost value.",
+          "body_fr_md": "Analyse de la valeur : revue des produits existants pour retirer des coûts sans perdre de fonction. Ingénierie de la valeur : même démarche pour les nouveaux produits, à la conception. Quatre valeurs : de coût, d'échange (prix obtenu), d'usage (fonction) et d'estime (prestige). On garde usage et estime, on réduit le coût.",
+          "key_terms": [
+            {
+              "en": "Esteem value",
+              "fr": "valeur d'estime"
+            },
+            {
+              "en": "Value engineering",
+              "fr": "ingénierie de la valeur"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Value engineering applies to...",
+          "question_fr": "L'ingénierie de la valeur s'applique...",
+          "options": [
+            "only services",
+            "finished goods in stock",
+            "existing products",
+            "new products at design stage"
+          ],
+          "options_fr": [
+            "seulement aux services",
+            "aux produits finis en stock",
+            "aux produits existants",
+            "aux nouveaux produits en conception"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Value analysis = existing; value engineering = new.",
+          "explanation_fr": "Analyse = existant ; ingénierie = nouveau."
+        },
+        {
+          "type": "concept",
+          "title": "Functional analysis",
+          "title_fr": "L'analyse fonctionnelle",
+          "body_md": "The product's **functions** become the cost objects.\n\n**Function target cost = target cost x customer weighting**\n**Value ratio = function target cost / function expected cost**\n\nRatio below 1: the function costs too much for its worth. **Modify, replace or remove it.** Ratio above 1: good value (or possibly under-delivering).",
+          "body_fr_md": "Les fonctions du produit deviennent les objets de coût. Coût cible de la fonction = coût cible x pondération client. Ratio de valeur = coût cible de la fonction / coût prévu de la fonction. Un ratio inférieur à 1 : la fonction coûte trop cher pour sa valeur : la modifier, remplacer ou supprimer. Supérieur à 1 : bon rapport (ou fonction peut-être sous-dotée).",
+          "key_terms": [
+            {
+              "en": "Value ratio",
+              "fr": "ratio de valeur"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A function has target cost $30 and expected cost $40. What is the value ratio?",
+          "question_fr": "Une fonction a un coût cible de 30 $ et un coût prévu de 40 $. Quel ratio de valeur ?",
+          "answer": [
+            0.75
+          ],
+          "tolerance": 0.01,
+          "explanation_en": "30 / 40 = 0.75: below 1, so too costly.",
+          "explanation_fr": "30 / 40 = 0,75 : inférieur à 1, donc trop coûteuse."
+        },
+        {
+          "type": "worked",
+          "title": "Value ratios by function",
+          "title_fr": "Ratios de valeur par fonction",
+          "context_md": "Total target cost $60. Customer weightings: Looks 40%, Durability 35%, Features 25%. Expected costs: Looks $28, Durability $18, Features $14.",
+          "context_fr_md": "Coût cible total 60 $. Pondérations clients : Aspect 40 %, Durabilité 35 %, Fonctions 25 %. Coûts prévus : Aspect 28 $, Durabilité 18 $, Fonctions 14 $.",
+          "rows": [
+            {
+              "label": "Target cost: Looks",
+              "label_fr": "Coût cible : Aspect",
+              "formula": "60 x 40%",
+              "value": 24,
+              "unit": "$",
+              "explain_fr": "Pondération x coût cible.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Value ratio: Looks",
+              "label_fr": "Ratio : Aspect",
+              "formula": "24 / 28",
+              "value": 0.857,
+              "unit": "",
+              "explain_fr": "Inférieur à 1 : trop cher.",
+              "blank": false,
+              "tolerance": 0.001
+            },
+            {
+              "label": "Target cost: Durability",
+              "label_fr": "Coût cible : Durabilité",
+              "formula": "60 x 35%",
+              "value": 21,
+              "unit": "$",
+              "explain_fr": "Pondération x coût cible.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Value ratio: Durability",
+              "label_fr": "Ratio : Durabilité",
+              "formula": "21 / 18",
+              "value": 1.167,
+              "unit": "",
+              "explain_fr": "Supérieur à 1 : bon rapport.",
+              "blank": false,
+              "tolerance": 0.001
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: another product",
+          "title_fr": "À vous : un autre produit",
+          "context_md": "Total target cost $100. Weightings: Speed 50%, Comfort 30%, Style 20%. Expected costs: Speed $40, Comfort $36, Style $24.",
+          "context_fr_md": "Coût cible total 100 $. Pondérations : Vitesse 50 %, Confort 30 %, Style 20 %. Coûts prévus : Vitesse 40 $, Confort 36 $, Style 24 $.",
+          "rows": [
+            {
+              "label": "Target cost: Speed",
+              "label_fr": "Coût cible : Vitesse",
+              "formula": "100 x 50%",
+              "value": 50,
+              "unit": "$",
+              "explain_fr": "Pondération x coût cible.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Value ratio: Speed",
+              "label_fr": "Ratio : Vitesse",
+              "formula": "50 / 40",
+              "value": 1.25,
+              "unit": "",
+              "explain_fr": "Bon rapport.",
+              "blank": true,
+              "tolerance": 0.001
+            },
+            {
+              "label": "Target cost: Comfort",
+              "label_fr": "Coût cible : Confort",
+              "formula": "100 x 30%",
+              "value": 30,
+              "unit": "$",
+              "explain_fr": "Pondération x coût cible.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Value ratio: Comfort",
+              "label_fr": "Ratio : Confort",
+              "formula": "30 / 36",
+              "value": 0.833,
+              "unit": "",
+              "explain_fr": "Inférieur à 1 : à revoir.",
+              "blank": true,
+              "tolerance": 0.001
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Brava Bikes. Functional analysis shows the 'Style' function of your commuter bike has a value ratio of 0.83, whereas 'Speed' scores 1.25.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Brava Bikes. L'analyse fonctionnelle montre que la fonction « Style » de votre vélo urbain a un ratio de valeur de 0,83, contre 1,25 pour « Vitesse ».",
+          "qtype": "mcq",
+          "question": "Where should the engineers look first?",
+          "question_fr": "Où les ingénieurs doivent-ils regarder en premier ?",
+          "options": [
+            "Neither: ratios above 0.8 are fine",
+            "Raise the price of Speed",
+            "Speed: its ratio is highest",
+            "Style: it costs more than customers value it"
+          ],
+          "options_fr": [
+            "Aucun : au-dessus de 0,8 c'est bon",
+            "Augmenter le prix de la vitesse",
+            "La vitesse : ratio le plus élevé",
+            "Le style : il coûte plus que ce que valent les clients"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A ratio below 1 means expected cost exceeds target value. Modify, replace or remove.",
+          "explanation_fr": "Un ratio inférieur à 1 : coût prévu supérieur à la valeur cible. Modifier, remplacer, supprimer."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Value analysis: existing products. Value engineering: new products.",
+            "4 values: cost, exchange, use, esteem.",
+            "Function target cost = target cost x customer weighting.",
+            "Value ratio below 1: modify, replace or remove the function."
+          ],
+          "bullets_fr": [
+            "Analyse : produits existants. Ingénierie : nouveaux produits.",
+            "4 valeurs : coût, échange, usage, estime.",
+            "Coût cible de la fonction = coût cible x pondération client.",
+            "Ratio < 1 : modifier, remplacer ou supprimer la fonction."
+          ],
+          "trap_fr": "Piège : le ratio se calcule cible / prévu, pas l'inverse."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Target cost $80; a function has weighting 25%. What is its target cost?",
+              "question_fr": "Coût cible 80 $ ; une fonction pèse 25 %. Son coût cible ?",
+              "answer": [
+                20
+              ],
+              "tolerance": 0,
+              "explanation_en": "80 x 0.25 = $20.",
+              "explanation_fr": "80 x 0,25 = 20 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which value does value analysis try to keep?",
+              "question_fr": "Quelle valeur l'analyse de la valeur cherche-t-elle à conserver ?",
+              "options": [
+                "Exchange value only",
+                "Cost value",
+                "None",
+                "Use and esteem value"
+              ],
+              "options_fr": [
+                "Valeur d'échange seulement",
+                "Valeur de coût",
+                "Aucune",
+                "Valeur d'usage et d'estime"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Cut cost, keep what customers value.",
+              "explanation_fr": "On réduit le coût en gardant ce que le client valorise."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A value ratio of 1.2 means the function costs more than customers value it.",
+              "question_fr": "Un ratio de valeur de 1,2 signifie que la fonction coûte plus que sa valeur pour les clients.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Above 1 means expected cost is below the target value: good value.",
+              "explanation_fr": "Supérieur à 1 : coût prévu inférieur à la valeur cible : bon rapport."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Target costing is mainly...",
-     "question_fr": "Le coût cible est principalement...",
-     "options": [
-      "reactive: cost plus mark-up",
-      "proactive and market-driven",
-      "used only after launch",
-      "a control tool for variances"
-     ],
-     "options_fr": [
-      "réactif : coût plus marge",
-      "proactif et piloté par le marché",
-      "utilisé seulement après lancement",
-      "un outil de calcul des écarts"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Standard costing is reactive cost-plus; target costing starts from the market.",
-     "explanation_fr": "Le coût standard est réactif (coût majoré) ; le coût cible part du marché."
+      "id": "p2-ch03-l3",
+      "title": "The value chain",
+      "title_fr": "La chaîne de valeur",
+      "objective_fr": "Classer les activités de Porter et appliquer Shank et Govindarajan.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which is a PRIMARY activity in Porter's value chain?",
+          "question_fr": "Quelle est une activité PRINCIPALE dans la chaîne de valeur de Porter ?",
+          "options": [
+            "Outbound logistics",
+            "Procurement",
+            "Human resource management",
+            "Technology development"
+          ],
+          "options_fr": [
+            "Logistique externe",
+            "Achats",
+            "Gestion des ressources humaines",
+            "Développement technologique"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Procurement, HRM, technology and infrastructure are support activities.",
+          "explanation_fr": "Achats, RH, technologie et infrastructure sont des activités de soutien."
+        },
+        {
+          "type": "concept",
+          "title": "Porter's value chain",
+          "title_fr": "La chaîne de valeur de Porter",
+          "body_md": "**Primary activities** (make and deliver): inbound logistics, operations, outbound logistics, marketing and sales, service.\n\n**Support activities**: procurement, technology development, human resource management, firm infrastructure.\n\nThe aim is **cost leadership** or **differentiation**: find where the firm creates value, and where it wastes it.",
+          "body_fr_md": "Activités principales (fabriquer et livrer) : logistique interne, opérations, logistique externe, marketing et ventes, service. Activités de soutien : achats, développement technologique, gestion des ressources humaines, infrastructure. Objectif : leadership par les coûts ou différenciation, en repérant où l'entreprise crée ou perd de la valeur.",
+          "key_terms": [
+            {
+              "en": "Primary activity",
+              "fr": "activité principale"
+            },
+            {
+              "en": "Support activity",
+              "fr": "activité de soutien"
+            }
+          ],
+          "analogy_fr": "Une pizzeria : pétrir, cuire, livrer (principal) ; payer la farine, recruter, entretenir le four (soutien)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Receiving and storing raw materials is part of...",
+          "question_fr": "Réceptionner et stocker les matières premières relève de...",
+          "options": [
+            "service",
+            "operations",
+            "outbound logistics",
+            "inbound logistics"
+          ],
+          "options_fr": [
+            "du service",
+            "des opérations",
+            "la logistique externe",
+            "la logistique interne"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Inbound logistics = receiving, storing, handling inputs.",
+          "explanation_fr": "Logistique interne = réception, stockage, manutention des intrants."
+        },
+        {
+          "type": "concept",
+          "title": "Beyond the firm: Shank and Govindarajan",
+          "title_fr": "Au-delà de l'entreprise : Shank et Govindarajan",
+          "body_md": "Strategic cost analysis in three steps:\n1. Identify the **industry value chain** (suppliers, firm, distributors, customers) and the firm's share of its value.\n2. Diagnose the **cost drivers** of each activity.\n3. Build a **sustainable cost advantage**: control the drivers better, or re-configure the chain.\n\nLinks with suppliers and customers can cut cost for everyone.",
+          "body_fr_md": "Analyse stratégique des coûts en trois étapes : (1) identifier la chaîne de valeur du secteur (fournisseurs, entreprise, distributeurs, clients) et la part de valeur de l'entreprise ; (2) diagnostiquer les inducteurs de coût de chaque activité ; (3) bâtir un avantage de coût durable, en maîtrisant mieux les inducteurs ou en reconfigurant la chaîne. Les liens avec fournisseurs et clients peuvent réduire les coûts de tous."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The first step of Shank and Govindarajan's approach is to...",
+          "question_fr": "La première étape de Shank et Govindarajan est de...",
+          "options": [
+            "diagnose cost drivers",
+            "identify the industry value chain",
+            "build a sustainable cost advantage",
+            "cut headcount"
+          ],
+          "options_fr": [
+            "diagnostiquer les inducteurs",
+            "identifier la chaîne de valeur du secteur",
+            "bâtir un avantage de coût durable",
+            "réduire les effectifs"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Order: identify chain, diagnose drivers, build advantage.",
+          "explanation_fr": "Ordre : identifier la chaîne, diagnostiquer les inducteurs, bâtir l'avantage."
+        },
+        {
+          "type": "concept",
+          "title": "Using the chain",
+          "title_fr": "Utiliser la chaîne",
+          "body_md": "Cost leadership: cut cost in activities customers do not value. Differentiation: invest where customers see uniqueness (service, design).\n\nExamples: share a warehouse with a supplier (inbound logistics), pool purchasing (procurement), automate order handling (operations).",
+          "body_fr_md": "Leadership par les coûts : réduire les coûts des activités que le client ne valorise pas. Différenciation : investir là où le client voit une singularité (service, design). Exemples : partager un entrepôt avec un fournisseur (logistique interne), mutualiser les achats, automatiser le traitement des commandes."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Tidewell Foods. Rivals win on after-sales service. Your costs are high in outbound logistics because of many small deliveries.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Tidewell Foods. Les concurrents gagnent grâce au service après-vente. Vos coûts sont élevés en logistique externe à cause des nombreuses petites livraisons.",
+          "qtype": "mcq",
+          "question": "Which is a value chain response?",
+          "question_fr": "Quelle est une réponse fondée sur la chaîne de valeur ?",
+          "options": [
+            "Raise prices",
+            "Group deliveries with customers to cut outbound logistics cost",
+            "Cut all support activities",
+            "Stop selling"
+          ],
+          "options_fr": [
+            "Augmenter les prix",
+            "Regrouper les livraisons avec les clients pour réduire la logistique externe",
+            "Supprimer toutes les activités de soutien",
+            "Arrêter de vendre"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The driver is delivery frequency. Working with customers re-configures that part of the chain.",
+          "explanation_fr": "L'inducteur est la fréquence de livraison. Travailler avec les clients reconfigure cette partie de la chaîne."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Primary: inbound, operations, outbound, marketing and sales, service.",
+            "Support: procurement, technology, HRM, infrastructure.",
+            "Aim: cost leadership or differentiation.",
+            "Shank and Govindarajan: industry chain, cost drivers, sustainable advantage."
+          ],
+          "bullets_fr": [
+            "Principales : logistique interne, opérations, logistique externe, marketing et ventes, service.",
+            "Soutien : achats, technologie, RH, infrastructure.",
+            "But : leadership par les coûts ou différenciation.",
+            "Shank et Govindarajan : chaîne du secteur, inducteurs, avantage durable."
+          ],
+          "trap_fr": "Piège : les achats sont une activité de soutien ; la logistique interne, une activité principale."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Technology development is a...",
+              "question_fr": "Le développement technologique est une activité...",
+              "options": [
+                "non-value activity",
+                "support activity",
+                "cost driver",
+                "primary activity"
+              ],
+              "options_fr": [
+                "sans valeur",
+                "de soutien",
+                "un inducteur",
+                "principale"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Support activity.",
+              "explanation_fr": "Activité de soutien."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which are primary activities? (select all that apply)",
+              "question_fr": "Lesquelles sont des activités principales ? (plusieurs réponses)",
+              "options": [
+                "Operations",
+                "Service",
+                "Marketing and sales",
+                "Procurement"
+              ],
+              "options_fr": [
+                "Opérations",
+                "Service",
+                "Marketing et ventes",
+                "Achats"
+              ],
+              "answer": [
+                0,
+                1,
+                2
+              ],
+              "explanation_en": "Procurement supports all the primary activities.",
+              "explanation_fr": "Les achats soutiennent toutes les activités principales."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Shank and Govindarajan look only inside the firm's own activities.",
+              "question_fr": "Shank et Govindarajan ne regardent que les activités internes de l'entreprise.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They start with the whole industry value chain, including suppliers and customers.",
+              "explanation_fr": "Ils partent de toute la chaîne du secteur, fournisseurs et clients compris."
+            }
+          ]
+        }
+      ]
     },
     {
-     "type": "concept",
-     "title": "Mark-up or margin?",
-     "title_fr": "Taux de marque ou marge ?",
-     "body_md": "Read the wording:\n- **Mark-up 20% on cost**: price = cost x 1.2, so **cost = price / 1.2**.\n- **Margin 20% on price**: profit = 20% of price, so **cost = price x 0.8**.\n\nWith a **process loss** of 10%, input needed is net / 0.9 (divide by yield), not net x 1.1.",
-     "body_fr_md": "Taux de marque sur le coût 20 % : prix = coût x 1,2, donc coût = prix / 1,2. Marge de 20 % sur le prix : coût = prix x 0,8. Avec une perte de 10 % au traitement, la matière à acheter = net / 0,9 (on divise par le rendement), pas net x 1,1."
-    },
-    {
-     "type": "check",
-     "qtype": "numeric",
-     "question": "Price $90. Required margin is 20% of the selling price. What is the target cost?",
-     "question_fr": "Prix 90 $. Marge exigée : 20 % du prix de vente. Quel coût cible ?",
-     "answer": [
-      72
-     ],
-     "tolerance": 0,
-     "explanation_en": "90 x (1 - 0.2) = $72. A mark-up of 20% on cost would give 90 / 1.2 = $75.",
-     "explanation_fr": "90 x (1 - 0,2) = 72 $. Un taux de marque de 20 % sur le coût donnerait 90 / 1,2 = 75 $.",
-     "unit": "$"
-    },
-    {
-     "type": "worked",
-     "title": "Maximum labour rate",
-     "title_fr": "Taux horaire maximal de main-d'œuvre",
-     "context_md": "Price $108; required margin 25% on price. Material: 27 net, with a 10% process loss. Labour: 3 hours per unit.",
-     "context_fr_md": "Prix 108 $ ; marge exigée 25 % du prix. Matière : 27 net, avec 10 % de perte. Main-d'œuvre : 3 heures par unité.",
-     "rows": [
-      {
-       "label": "Target cost",
-       "label_fr": "Coût cible",
-       "formula": "108 x (1 - 0.25)",
-       "value": 81,
-       "unit": "$",
-       "explain_fr": "Marge sur le prix : on multiplie par 0,75.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Material cost",
-       "label_fr": "Coût matière",
-       "formula": "27 / 0.9",
-       "value": 30,
-       "unit": "$",
-       "explain_fr": "On divise par le rendement de 90 %.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Left for labour",
-       "label_fr": "Reste pour la main-d'œuvre",
-       "formula": "81 - 30",
-       "value": 51,
-       "unit": "$",
-       "explain_fr": "Coût cible moins matière.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Maximum labour rate",
-       "label_fr": "Taux horaire maximal",
-       "formula": "51 / 3",
-       "value": 17,
-       "unit": "$/hour",
-       "explain_fr": "Divisé par 3 heures.",
-       "blank": false,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: cost gap",
-     "title_fr": "À vous : écart de coût",
-     "context_md": "Price $66; mark-up 10% on cost. Material 36 net with a 10% process loss. Labour 2 hours per unit. Estimated cost of the current design: $63.",
-     "context_fr_md": "Prix 66 $ ; taux de marque 10 % sur le coût. Matière 36 net, perte 10 %. Main-d'œuvre 2 heures par unité. Coût estimé du design actuel : 63 $.",
-     "rows": [
-      {
-       "label": "Target cost",
-       "label_fr": "Coût cible",
-       "formula": "66 / 1.1",
-       "value": 60,
-       "unit": "$",
-       "explain_fr": "Marque sur le coût : on divise par 1,1.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Material cost",
-       "label_fr": "Coût matière",
-       "formula": "36 / 0.9",
-       "value": 40,
-       "unit": "$",
-       "explain_fr": "Divisé par le rendement.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Maximum labour rate",
-       "label_fr": "Taux horaire maximal",
-       "formula": "(60 - 40) / 2",
-       "value": 10,
-       "unit": "$/hour",
-       "explain_fr": "Reste / heures.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Cost gap",
-       "label_fr": "Écart de coût",
-       "formula": "63 - 60",
-       "value": 3,
-       "unit": "$",
-       "explain_fr": "Coût estimé moins coût cible.",
-       "blank": true,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Lumio Lighting. The target cost of a new lamp is $60 and the first design is estimated at $63. A manager suggests lowering the required profit to hide the gap.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Lumio Lighting. Le coût cible d'une nouvelle lampe est de 60 $ ; le premier design est estimé à 63 $. Un manager propose de baisser le profit exigé pour masquer l'écart.",
-     "qtype": "mcq",
-     "question": "Which is the best response?",
-     "question_fr": "Quelle est la meilleure réponse ?",
-     "options": [
-      "Agree: the gap disappears",
-      "Reject: redesign (fewer parts, cheaper materials, productivity) to cut $3",
-      "Raise the price by $3",
-      "Cancel target costing"
-     ],
-     "options_fr": [
-      "D'accord : l'écart disparaît",
-      "Refuser : revoir le design (moins de pièces, matières moins chères, productivité) pour gagner 3 $",
-      "Augmenter le prix de 3 $",
-      "Abandonner le coût cible"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "The gap must be closed through cost, not by reducing margin or raising price.",
-     "explanation_fr": "L'écart se comble par les coûts, pas en rognant la marge ni en montant le prix."
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Target cost = price - required profit, set before design.",
-      "Cost gap = estimated cost - target cost; close it via cost.",
-      "Mark-up on cost: divide by (1 + m). Margin on price: multiply by (1 - m).",
-      "Process loss: divide by the yield."
-     ],
-     "bullets_fr": [
-      "Coût cible = prix - profit exigé, avant la conception.",
-      "Écart = coût estimé - coût cible ; on le comble par les coûts.",
-      "Marque sur le coût : diviser par (1 + m). Marge sur prix : multiplier par (1 - m).",
-      "Perte : diviser par le rendement."
-     ],
-     "trap_fr": "Piège : 90 / 1,2 = 75 mais 90 x 0,8 = 72."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "Price $150, mark-up 25% on cost. Target cost?",
-       "question_fr": "Prix 150 $, taux de marque 25 % sur le coût. Coût cible ?",
-       "answer": [
-        120
-       ],
-       "tolerance": 0,
-       "explanation_en": "150 / 1.25 = $120.",
-       "explanation_fr": "150 / 1,25 = 120 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "numeric",
-       "question": "Net material $45 with a 10% process loss. What must be bought per unit?",
-       "question_fr": "Matière nette 45 $ avec 10 % de perte. Que faut-il acheter par unité ?",
-       "answer": [
-        50
-       ],
-       "tolerance": 0,
-       "explanation_en": "45 / 0.9 = $50.",
-       "explanation_fr": "45 / 0,9 = 50 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "truefalse",
-       "question": "Target costing allows the company to close a cost gap by raising its selling price in a competitive market.",
-       "question_fr": "Le coût cible permet de combler un écart en augmentant le prix dans un marché concurrentiel.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "The market price is fixed; the gap is closed through cost.",
-       "explanation_fr": "Le prix est imposé par le marché ; l'écart se comble par les coûts."
-      }
-     ]
+      "id": "p2-ch03-l4",
+      "title": "Life-cycle costing",
+      "title_fr": "Le coût sur le cycle de vie",
+      "objective_fr": "Calculer un coût de cycle de vie par unité et expliquer les leviers du cycle de vie.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Roughly what share of a product's total lifetime cost is locked in by decisions made at the design stage?",
+          "question_fr": "À peu près quelle part du coût total d'un produit est déterminée dès la conception ?",
+          "options": [
+            "10-20%",
+            "50%",
+            "30-40%",
+            "80-90%"
+          ],
+          "options_fr": [
+            "10-20 %",
+            "50 %",
+            "30-40 %",
+            "80-90 %"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "About 80-90% of costs are committed at design, even though little is spent yet.",
+          "explanation_fr": "Environ 80 à 90 % des coûts sont engagés dès la conception, même si peu est dépensé."
+        },
+        {
+          "type": "concept",
+          "title": "All costs, from cradle to grave",
+          "title_fr": "Tous les coûts, du berceau à la tombe",
+          "body_md": "**Life-cycle costing** accumulates **all costs** from inception to abandonment: design, development, production, marketing, distribution, service, decommissioning.\n\nProduct stages: development, introduction (reach critical mass), growth, maturity, decline.\n\n**Life-cycle cost per unit = total lifetime cost / total lifetime units.**",
+          "body_fr_md": "Le coût de cycle de vie cumule tous les coûts de la conception à l'abandon : conception, développement, production, marketing, distribution, service, démantèlement. Étapes du produit : développement, lancement (masse critique), croissance, maturité, déclin. Coût de cycle de vie par unité = coût total sur la vie / unités totales sur la vie.",
+          "key_terms": [
+            {
+              "en": "Life-cycle costing",
+              "fr": "coût sur le cycle de vie"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Life-cycle costing includes...",
+          "question_fr": "Le coût de cycle de vie inclut...",
+          "options": [
+            "only variable costs",
+            "design and decommissioning costs too",
+            "only production costs",
+            "only costs after launch"
+          ],
+          "options_fr": [
+            "seulement les coûts variables",
+            "aussi les coûts de conception et de démantèlement",
+            "seulement la production",
+            "seulement les coûts après lancement"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It covers inception to abandonment.",
+          "explanation_fr": "Il couvre la conception jusqu'à l'abandon."
+        },
+        {
+          "type": "worked",
+          "title": "Life-cycle cost per unit",
+          "title_fr": "Coût de cycle de vie par unité",
+          "context_md": "Product Z over its life: design $120,000; production $540,000; marketing $150,000; decommissioning $30,000. Lifetime sales: 60,000 units.",
+          "context_fr_md": "Produit Z sur sa vie : conception 120 000 $ ; production 540 000 $ ; marketing 150 000 $ ; démantèlement 30 000 $. Ventes totales : 60 000 unités.",
+          "rows": [
+            {
+              "label": "Total lifetime cost",
+              "label_fr": "Coût total de vie",
+              "formula": "120,000 + 540,000 + 150,000 + 30,000",
+              "value": 840000,
+              "unit": "$",
+              "explain_fr": "On additionne toutes les phases.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost per unit",
+              "label_fr": "Coût par unité",
+              "formula": "840,000 / 60,000",
+              "value": 14,
+              "unit": "$",
+              "explain_fr": "Divisé par les unités totales.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: product W",
+          "title_fr": "À vous : produit W",
+          "context_md": "Product W: design $200,000; production $900,000; distribution $250,000; decommissioning $50,000. Lifetime sales 70,000 units.",
+          "context_fr_md": "Produit W : conception 200 000 $ ; production 900 000 $ ; distribution 250 000 $ ; démantèlement 50 000 $. Ventes totales 70 000 unités.",
+          "rows": [
+            {
+              "label": "Total lifetime cost",
+              "label_fr": "Coût total de vie",
+              "formula": "200,000 + 900,000 + 250,000 + 50,000",
+              "value": 1400000,
+              "unit": "$",
+              "explain_fr": "Somme des phases.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost per unit",
+              "label_fr": "Coût par unité",
+              "formula": "1,400,000 / 70,000",
+              "value": 20,
+              "unit": "$",
+              "explain_fr": "Total / unités.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "How to maximise return",
+          "title_fr": "Comment maximiser le rendement",
+          "body_md": "- **Design costs out**: most cost is fixed at design.\n- **Minimise time to market**: earlier sales, longer life.\n- **Lengthen the life cycle**: staggered launches, new uses.\n\nAvoid a portfolio where all products are at the same stage: cash flow becomes uneven.\n\nExtensions: **customer** life cycle (loyal customers get more profitable) and **asset** life-cycle costing (total cost of ownership, discounted).",
+          "body_fr_md": "Concevoir pour réduire les coûts ; raccourcir le délai de mise sur le marché ; allonger la vie du produit (lancements échelonnés, nouveaux usages). Éviter un portefeuille où tous les produits sont au même stade. Extensions : cycle de vie client (clients fidèles plus rentables) et coût total de possession d'un actif (actualisé)."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at Orbis Devices. A new tablet's lifetime cost is $840,000 for 60,000 units. A late launch would cut the sales life from 4 years to 3 years and lifetime sales to 48,000 units, with the same cost.",
+          "scenario_fr_md": "Vous êtes contrôleur de gestion chez Orbis Devices. Une nouvelle tablette coûte 840 000 $ sur sa vie pour 60 000 unités. Un lancement tardif ramènerait la vie commerciale de 4 à 3 ans et les ventes à 48 000 unités, pour le même coût.",
+          "qtype": "numeric",
+          "question": "What would the life-cycle cost per unit become?",
+          "question_fr": "Quel serait le coût de cycle de vie par unité ?",
+          "answer": [
+            17.5
+          ],
+          "tolerance": 0.01,
+          "explanation_en": "840,000 / 48,000 = $17.50, up from $14. Time to market matters.",
+          "explanation_fr": "840 000 / 48 000 = 17,50 $, contre 14 $. Le délai de mise sur le marché compte.",
+          "unit": "$"
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Life-cycle cost = all costs from inception to abandonment.",
+            "Cost per unit = total lifetime cost / lifetime units.",
+            "80-90% of cost is locked at design.",
+            "Shorten time to market and lengthen the life cycle."
+          ],
+          "bullets_fr": [
+            "Coût de cycle de vie = tous les coûts de la conception à l'abandon.",
+            "Coût unitaire = coût total / unités totales.",
+            "80-90 % du coût est figé à la conception.",
+            "Raccourcir le délai de lancement, allonger le cycle."
+          ],
+          "trap_fr": "Piège : n'oubliez pas conception et démantèlement dans le total."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Lifetime costs total $600,000 for 25,000 units. Cost per unit?",
+              "question_fr": "Coûts de vie 600 000 $ pour 25 000 unités. Coût par unité ?",
+              "answer": [
+                24
+              ],
+              "tolerance": 0,
+              "explanation_en": "600,000 / 25,000 = $24.",
+              "explanation_fr": "600 000 / 25 000 = 24 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which action lengthens a product's life cycle?",
+              "question_fr": "Quelle action allonge le cycle de vie ?",
+              "options": [
+                "Cutting marketing at introduction",
+                "Launching all products at once",
+                "Finding new uses for the product",
+                "Delaying launch"
+              ],
+              "options_fr": [
+                "Réduire le marketing au lancement",
+                "Lancer tous les produits en même temps",
+                "Trouver de nouveaux usages",
+                "Retarder le lancement"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "New uses and staggered launches extend the life.",
+              "explanation_fr": "Nouveaux usages et lancements échelonnés prolongent la vie."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A portfolio with all products in the decline stage is healthy.",
+              "question_fr": "Un portefeuille où tous les produits sont en déclin est sain.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Products should be spread across stages to balance cash flow.",
+              "explanation_fr": "Les produits doivent être répartis sur plusieurs stades pour équilibrer la trésorerie."
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "p2-ch03-l2",
-   "title": "Value analysis and functional analysis",
-   "title_fr": "Analyse de la valeur et analyse fonctionnelle",
-   "objective_fr": "Calculer un ratio de valeur et décider quelle fonction revoir.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "A customer cares a lot about a product's battery life but little about its colour options. Yet 30% of the cost goes into colour options. What does this suggest?",
-     "question_fr": "Un client tient beaucoup à l'autonomie de la batterie mais peu aux options de couleur. Pourtant 30 % du coût va aux couleurs. Que cela suggère-t-il ?",
-     "options": [
-      "Colour options are good value",
-      "Colour options cost too much compared with their value to customers",
-      "Battery life should be cut",
-      "Nothing can be learned"
-     ],
-     "options_fr": [
-      "Les couleurs sont un bon investissement",
-      "Les couleurs coûtent trop cher par rapport à leur valeur pour le client",
-      "Il faut réduire l'autonomie",
-      "On n'en tire rien"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Cost should follow value to the customer. Here it does not.",
-     "explanation_fr": "Le coût doit suivre la valeur perçue par le client. Ici ce n'est pas le cas."
-    },
-    {
-     "type": "concept",
-     "title": "Value analysis vs value engineering",
-     "title_fr": "Analyse vs ingénierie de la valeur",
-     "body_md": "**Value analysis**: reviews **existing** products to remove cost without losing function.\n**Value engineering**: applies the same thinking to **new** products at design.\n\nFour values: **cost** (what it costs us), **exchange** (price it fetches), **use** (function) and **esteem** (prestige). Keep use and esteem value, cut cost value.",
-     "body_fr_md": "Analyse de la valeur : revue des produits existants pour retirer des coûts sans perdre de fonction. Ingénierie de la valeur : même démarche pour les nouveaux produits, à la conception. Quatre valeurs : de coût, d'échange (prix obtenu), d'usage (fonction) et d'estime (prestige). On garde usage et estime, on réduit le coût.",
-     "key_terms": [
-      {
-       "en": "Esteem value",
-       "fr": "valeur d'estime"
-      },
-      {
-       "en": "Value engineering",
-       "fr": "ingénierie de la valeur"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Value engineering applies to...",
-     "question_fr": "L'ingénierie de la valeur s'applique...",
-     "options": [
-      "existing products",
-      "new products at design stage",
-      "only services",
-      "finished goods in stock"
-     ],
-     "options_fr": [
-      "aux produits existants",
-      "aux nouveaux produits en conception",
-      "seulement aux services",
-      "aux produits finis en stock"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "Value analysis = existing; value engineering = new.",
-     "explanation_fr": "Analyse = existant ; ingénierie = nouveau."
-    },
-    {
-     "type": "concept",
-     "title": "Functional analysis",
-     "title_fr": "L'analyse fonctionnelle",
-     "body_md": "The product's **functions** become the cost objects.\n\n**Function target cost = target cost x customer weighting**\n**Value ratio = function target cost / function expected cost**\n\nRatio below 1: the function costs too much for its worth. **Modify, replace or remove it.** Ratio above 1: good value (or possibly under-delivering).",
-     "body_fr_md": "Les fonctions du produit deviennent les objets de coût. Coût cible de la fonction = coût cible x pondération client. Ratio de valeur = coût cible de la fonction / coût prévu de la fonction. Un ratio inférieur à 1 : la fonction coûte trop cher pour sa valeur : la modifier, remplacer ou supprimer. Supérieur à 1 : bon rapport (ou fonction peut-être sous-dotée).",
-     "key_terms": [
-      {
-       "en": "Value ratio",
-       "fr": "ratio de valeur"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "numeric",
-     "question": "A function has target cost $30 and expected cost $40. What is the value ratio?",
-     "question_fr": "Une fonction a un coût cible de 30 $ et un coût prévu de 40 $. Quel ratio de valeur ?",
-     "answer": [
-      0.75
-     ],
-     "tolerance": 0.01,
-     "explanation_en": "30 / 40 = 0.75: below 1, so too costly.",
-     "explanation_fr": "30 / 40 = 0,75 : inférieur à 1, donc trop coûteuse."
-    },
-    {
-     "type": "worked",
-     "title": "Value ratios by function",
-     "title_fr": "Ratios de valeur par fonction",
-     "context_md": "Total target cost $60. Customer weightings: Looks 40%, Durability 35%, Features 25%. Expected costs: Looks $28, Durability $18, Features $14.",
-     "context_fr_md": "Coût cible total 60 $. Pondérations clients : Aspect 40 %, Durabilité 35 %, Fonctions 25 %. Coûts prévus : Aspect 28 $, Durabilité 18 $, Fonctions 14 $.",
-     "rows": [
-      {
-       "label": "Target cost: Looks",
-       "label_fr": "Coût cible : Aspect",
-       "formula": "60 x 40%",
-       "value": 24,
-       "unit": "$",
-       "explain_fr": "Pondération x coût cible.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Value ratio: Looks",
-       "label_fr": "Ratio : Aspect",
-       "formula": "24 / 28",
-       "value": 0.857,
-       "unit": "",
-       "explain_fr": "Inférieur à 1 : trop cher.",
-       "blank": false,
-       "tolerance": 0.001
-      },
-      {
-       "label": "Target cost: Durability",
-       "label_fr": "Coût cible : Durabilité",
-       "formula": "60 x 35%",
-       "value": 21,
-       "unit": "$",
-       "explain_fr": "Pondération x coût cible.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Value ratio: Durability",
-       "label_fr": "Ratio : Durabilité",
-       "formula": "21 / 18",
-       "value": 1.167,
-       "unit": "",
-       "explain_fr": "Supérieur à 1 : bon rapport.",
-       "blank": false,
-       "tolerance": 0.001
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: another product",
-     "title_fr": "À vous : un autre produit",
-     "context_md": "Total target cost $100. Weightings: Speed 50%, Comfort 30%, Style 20%. Expected costs: Speed $40, Comfort $36, Style $24.",
-     "context_fr_md": "Coût cible total 100 $. Pondérations : Vitesse 50 %, Confort 30 %, Style 20 %. Coûts prévus : Vitesse 40 $, Confort 36 $, Style 24 $.",
-     "rows": [
-      {
-       "label": "Target cost: Speed",
-       "label_fr": "Coût cible : Vitesse",
-       "formula": "100 x 50%",
-       "value": 50,
-       "unit": "$",
-       "explain_fr": "Pondération x coût cible.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Value ratio: Speed",
-       "label_fr": "Ratio : Vitesse",
-       "formula": "50 / 40",
-       "value": 1.25,
-       "unit": "",
-       "explain_fr": "Bon rapport.",
-       "blank": true,
-       "tolerance": 0.001
-      },
-      {
-       "label": "Target cost: Comfort",
-       "label_fr": "Coût cible : Confort",
-       "formula": "100 x 30%",
-       "value": 30,
-       "unit": "$",
-       "explain_fr": "Pondération x coût cible.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Value ratio: Comfort",
-       "label_fr": "Ratio : Confort",
-       "formula": "30 / 36",
-       "value": 0.833,
-       "unit": "",
-       "explain_fr": "Inférieur à 1 : à revoir.",
-       "blank": true,
-       "tolerance": 0.001
-      }
-     ]
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Brava Bikes. Functional analysis shows the 'Style' function of your commuter bike has a value ratio of 0.83, whereas 'Speed' scores 1.25.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Brava Bikes. L'analyse fonctionnelle montre que la fonction « Style » de votre vélo urbain a un ratio de valeur de 0,83, contre 1,25 pour « Vitesse ».",
-     "qtype": "mcq",
-     "question": "Where should the engineers look first?",
-     "question_fr": "Où les ingénieurs doivent-ils regarder en premier ?",
-     "options": [
-      "Style: it costs more than customers value it",
-      "Speed: its ratio is highest",
-      "Neither: ratios above 0.8 are fine",
-      "Raise the price of Speed"
-     ],
-     "options_fr": [
-      "Le style : il coûte plus que ce que valent les clients",
-      "La vitesse : ratio le plus élevé",
-      "Aucun : au-dessus de 0,8 c'est bon",
-      "Augmenter le prix de la vitesse"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation_en": "A ratio below 1 means expected cost exceeds target value. Modify, replace or remove.",
-     "explanation_fr": "Un ratio inférieur à 1 : coût prévu supérieur à la valeur cible. Modifier, remplacer, supprimer."
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Value analysis: existing products. Value engineering: new products.",
-      "4 values: cost, exchange, use, esteem.",
-      "Function target cost = target cost x customer weighting.",
-      "Value ratio below 1: modify, replace or remove the function."
-     ],
-     "bullets_fr": [
-      "Analyse : produits existants. Ingénierie : nouveaux produits.",
-      "4 valeurs : coût, échange, usage, estime.",
-      "Coût cible de la fonction = coût cible x pondération client.",
-      "Ratio < 1 : modifier, remplacer ou supprimer la fonction."
-     ],
-     "trap_fr": "Piège : le ratio se calcule cible / prévu, pas l'inverse."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "Target cost $80; a function has weighting 25%. What is its target cost?",
-       "question_fr": "Coût cible 80 $ ; une fonction pèse 25 %. Son coût cible ?",
-       "answer": [
-        20
-       ],
-       "tolerance": 0,
-       "explanation_en": "80 x 0.25 = $20.",
-       "explanation_fr": "80 x 0,25 = 20 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "mcq",
-       "question": "Which value does value analysis try to keep?",
-       "question_fr": "Quelle valeur l'analyse de la valeur cherche-t-elle à conserver ?",
-       "options": [
-        "Cost value",
-        "Use and esteem value",
-        "Exchange value only",
-        "None"
-       ],
-       "options_fr": [
-        "Valeur de coût",
-        "Valeur d'usage et d'estime",
-        "Valeur d'échange seulement",
-        "Aucune"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "Cut cost, keep what customers value.",
-       "explanation_fr": "On réduit le coût en gardant ce que le client valorise."
-      },
-      {
-       "qtype": "truefalse",
-       "question": "A value ratio of 1.2 means the function costs more than customers value it.",
-       "question_fr": "Un ratio de valeur de 1,2 signifie que la fonction coûte plus que sa valeur pour les clients.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "Above 1 means expected cost is below the target value: good value.",
-       "explanation_fr": "Supérieur à 1 : coût prévu inférieur à la valeur cible : bon rapport."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p2-ch03-l3",
-   "title": "The value chain",
-   "title_fr": "La chaîne de valeur",
-   "objective_fr": "Classer les activités de Porter et appliquer Shank et Govindarajan.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "Which is a PRIMARY activity in Porter's value chain?",
-     "question_fr": "Quelle est une activité PRINCIPALE dans la chaîne de valeur de Porter ?",
-     "options": [
-      "Procurement",
-      "Human resource management",
-      "Outbound logistics",
-      "Technology development"
-     ],
-     "options_fr": [
-      "Achats",
-      "Gestion des ressources humaines",
-      "Logistique externe",
-      "Développement technologique"
-     ],
-     "answer": [
-      2
-     ],
-     "explanation_en": "Procurement, HRM, technology and infrastructure are support activities.",
-     "explanation_fr": "Achats, RH, technologie et infrastructure sont des activités de soutien."
-    },
-    {
-     "type": "concept",
-     "title": "Porter's value chain",
-     "title_fr": "La chaîne de valeur de Porter",
-     "body_md": "**Primary activities** (make and deliver): inbound logistics, operations, outbound logistics, marketing and sales, service.\n\n**Support activities**: procurement, technology development, human resource management, firm infrastructure.\n\nThe aim is **cost leadership** or **differentiation**: find where the firm creates value, and where it wastes it.",
-     "body_fr_md": "Activités principales (fabriquer et livrer) : logistique interne, opérations, logistique externe, marketing et ventes, service. Activités de soutien : achats, développement technologique, gestion des ressources humaines, infrastructure. Objectif : leadership par les coûts ou différenciation, en repérant où l'entreprise crée ou perd de la valeur.",
-     "key_terms": [
-      {
-       "en": "Primary activity",
-       "fr": "activité principale"
-      },
-      {
-       "en": "Support activity",
-       "fr": "activité de soutien"
-      }
-     ],
-     "analogy_fr": "Une pizzeria : pétrir, cuire, livrer (principal) ; payer la farine, recruter, entretenir le four (soutien)."
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Receiving and storing raw materials is part of...",
-     "question_fr": "Réceptionner et stocker les matières premières relève de...",
-     "options": [
-      "inbound logistics",
-      "operations",
-      "outbound logistics",
-      "service"
-     ],
-     "options_fr": [
-      "la logistique interne",
-      "des opérations",
-      "la logistique externe",
-      "du service"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation_en": "Inbound logistics = receiving, storing, handling inputs.",
-     "explanation_fr": "Logistique interne = réception, stockage, manutention des intrants."
-    },
-    {
-     "type": "concept",
-     "title": "Beyond the firm: Shank and Govindarajan",
-     "title_fr": "Au-delà de l'entreprise : Shank et Govindarajan",
-     "body_md": "Strategic cost analysis in three steps:\n1. Identify the **industry value chain** (suppliers, firm, distributors, customers) and the firm's share of its value.\n2. Diagnose the **cost drivers** of each activity.\n3. Build a **sustainable cost advantage**: control the drivers better, or re-configure the chain.\n\nLinks with suppliers and customers can cut cost for everyone.",
-     "body_fr_md": "Analyse stratégique des coûts en trois étapes : (1) identifier la chaîne de valeur du secteur (fournisseurs, entreprise, distributeurs, clients) et la part de valeur de l'entreprise ; (2) diagnostiquer les inducteurs de coût de chaque activité ; (3) bâtir un avantage de coût durable, en maîtrisant mieux les inducteurs ou en reconfigurant la chaîne. Les liens avec fournisseurs et clients peuvent réduire les coûts de tous."
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "The first step of Shank and Govindarajan's approach is to...",
-     "question_fr": "La première étape de Shank et Govindarajan est de...",
-     "options": [
-      "build a sustainable cost advantage",
-      "diagnose cost drivers",
-      "identify the industry value chain",
-      "cut headcount"
-     ],
-     "options_fr": [
-      "bâtir un avantage de coût durable",
-      "diagnostiquer les inducteurs",
-      "identifier la chaîne de valeur du secteur",
-      "réduire les effectifs"
-     ],
-     "answer": [
-      2
-     ],
-     "explanation_en": "Order: identify chain, diagnose drivers, build advantage.",
-     "explanation_fr": "Ordre : identifier la chaîne, diagnostiquer les inducteurs, bâtir l'avantage."
-    },
-    {
-     "type": "concept",
-     "title": "Using the chain",
-     "title_fr": "Utiliser la chaîne",
-     "body_md": "Cost leadership: cut cost in activities customers do not value. Differentiation: invest where customers see uniqueness (service, design).\n\nExamples: share a warehouse with a supplier (inbound logistics), pool purchasing (procurement), automate order handling (operations).",
-     "body_fr_md": "Leadership par les coûts : réduire les coûts des activités que le client ne valorise pas. Différenciation : investir là où le client voit une singularité (service, design). Exemples : partager un entrepôt avec un fournisseur (logistique interne), mutualiser les achats, automatiser le traitement des commandes."
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Tidewell Foods. Rivals win on after-sales service. Your costs are high in outbound logistics because of many small deliveries.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Tidewell Foods. Les concurrents gagnent grâce au service après-vente. Vos coûts sont élevés en logistique externe à cause des nombreuses petites livraisons.",
-     "qtype": "mcq",
-     "question": "Which is a value chain response?",
-     "question_fr": "Quelle est une réponse fondée sur la chaîne de valeur ?",
-     "options": [
-      "Group deliveries with customers to cut outbound logistics cost",
-      "Stop selling",
-      "Cut all support activities",
-      "Raise prices"
-     ],
-     "options_fr": [
-      "Regrouper les livraisons avec les clients pour réduire la logistique externe",
-      "Arrêter de vendre",
-      "Supprimer toutes les activités de soutien",
-      "Augmenter les prix"
-     ],
-     "answer": [
-      0
-     ],
-     "explanation_en": "The driver is delivery frequency. Working with customers re-configures that part of the chain.",
-     "explanation_fr": "L'inducteur est la fréquence de livraison. Travailler avec les clients reconfigure cette partie de la chaîne."
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Primary: inbound, operations, outbound, marketing and sales, service.",
-      "Support: procurement, technology, HRM, infrastructure.",
-      "Aim: cost leadership or differentiation.",
-      "Shank and Govindarajan: industry chain, cost drivers, sustainable advantage."
-     ],
-     "bullets_fr": [
-      "Principales : logistique interne, opérations, logistique externe, marketing et ventes, service.",
-      "Soutien : achats, technologie, RH, infrastructure.",
-      "But : leadership par les coûts ou différenciation.",
-      "Shank et Govindarajan : chaîne du secteur, inducteurs, avantage durable."
-     ],
-     "trap_fr": "Piège : les achats sont une activité de soutien ; la logistique interne, une activité principale."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "mcq",
-       "question": "Technology development is a...",
-       "question_fr": "Le développement technologique est une activité...",
-       "options": [
-        "primary activity",
-        "support activity",
-        "non-value activity",
-        "cost driver"
-       ],
-       "options_fr": [
-        "principale",
-        "de soutien",
-        "sans valeur",
-        "un inducteur"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "Support activity.",
-       "explanation_fr": "Activité de soutien."
-      },
-      {
-       "qtype": "multi",
-       "question": "Which are primary activities? (select all that apply)",
-       "question_fr": "Lesquelles sont des activités principales ? (plusieurs réponses)",
-       "options": [
-        "Operations",
-        "Marketing and sales",
-        "Procurement",
-        "Service"
-       ],
-       "options_fr": [
-        "Opérations",
-        "Marketing et ventes",
-        "Achats",
-        "Service"
-       ],
-       "answer": [
-        0,
-        1,
-        3
-       ],
-       "explanation_en": "Procurement supports all the primary activities.",
-       "explanation_fr": "Les achats soutiennent toutes les activités principales."
-      },
-      {
-       "qtype": "truefalse",
-       "question": "Shank and Govindarajan look only inside the firm's own activities.",
-       "question_fr": "Shank et Govindarajan ne regardent que les activités internes de l'entreprise.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "They start with the whole industry value chain, including suppliers and customers.",
-       "explanation_fr": "Ils partent de toute la chaîne du secteur, fournisseurs et clients compris."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "p2-ch03-l4",
-   "title": "Life-cycle costing",
-   "title_fr": "Le coût sur le cycle de vie",
-   "objective_fr": "Calculer un coût de cycle de vie par unité et expliquer les leviers du cycle de vie.",
-   "minutes": 5,
-   "steps": [
-    {
-     "type": "pretest",
-     "qtype": "mcq",
-     "question": "Roughly what share of a product's total lifetime cost is locked in by decisions made at the design stage?",
-     "question_fr": "À peu près quelle part du coût total d'un produit est déterminée dès la conception ?",
-     "options": [
-      "10-20%",
-      "30-40%",
-      "50%",
-      "80-90%"
-     ],
-     "options_fr": [
-      "10-20 %",
-      "30-40 %",
-      "50 %",
-      "80-90 %"
-     ],
-     "answer": [
-      3
-     ],
-     "explanation_en": "About 80-90% of costs are committed at design, even though little is spent yet.",
-     "explanation_fr": "Environ 80 à 90 % des coûts sont engagés dès la conception, même si peu est dépensé."
-    },
-    {
-     "type": "concept",
-     "title": "All costs, from cradle to grave",
-     "title_fr": "Tous les coûts, du berceau à la tombe",
-     "body_md": "**Life-cycle costing** accumulates **all costs** from inception to abandonment: design, development, production, marketing, distribution, service, decommissioning.\n\nProduct stages: development, introduction (reach critical mass), growth, maturity, decline.\n\n**Life-cycle cost per unit = total lifetime cost / total lifetime units.**",
-     "body_fr_md": "Le coût de cycle de vie cumule tous les coûts de la conception à l'abandon : conception, développement, production, marketing, distribution, service, démantèlement. Étapes du produit : développement, lancement (masse critique), croissance, maturité, déclin. Coût de cycle de vie par unité = coût total sur la vie / unités totales sur la vie.",
-     "key_terms": [
-      {
-       "en": "Life-cycle costing",
-       "fr": "coût sur le cycle de vie"
-      }
-     ]
-    },
-    {
-     "type": "check",
-     "qtype": "mcq",
-     "question": "Life-cycle costing includes...",
-     "question_fr": "Le coût de cycle de vie inclut...",
-     "options": [
-      "only production costs",
-      "design and decommissioning costs too",
-      "only costs after launch",
-      "only variable costs"
-     ],
-     "options_fr": [
-      "seulement la production",
-      "aussi les coûts de conception et de démantèlement",
-      "seulement les coûts après lancement",
-      "seulement les coûts variables"
-     ],
-     "answer": [
-      1
-     ],
-     "explanation_en": "It covers inception to abandonment.",
-     "explanation_fr": "Il couvre la conception jusqu'à l'abandon."
-    },
-    {
-     "type": "worked",
-     "title": "Life-cycle cost per unit",
-     "title_fr": "Coût de cycle de vie par unité",
-     "context_md": "Product Z over its life: design $120,000; production $540,000; marketing $150,000; decommissioning $30,000. Lifetime sales: 60,000 units.",
-     "context_fr_md": "Produit Z sur sa vie : conception 120 000 $ ; production 540 000 $ ; marketing 150 000 $ ; démantèlement 30 000 $. Ventes totales : 60 000 unités.",
-     "rows": [
-      {
-       "label": "Total lifetime cost",
-       "label_fr": "Coût total de vie",
-       "formula": "120,000 + 540,000 + 150,000 + 30,000",
-       "value": 840000,
-       "unit": "$",
-       "explain_fr": "On additionne toutes les phases.",
-       "blank": false,
-       "tolerance": 0
-      },
-      {
-       "label": "Cost per unit",
-       "label_fr": "Coût par unité",
-       "formula": "840,000 / 60,000",
-       "value": 14,
-       "unit": "$",
-       "explain_fr": "Divisé par les unités totales.",
-       "blank": false,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "worked",
-     "title": "Your turn: product W",
-     "title_fr": "À vous : produit W",
-     "context_md": "Product W: design $200,000; production $900,000; distribution $250,000; decommissioning $50,000. Lifetime sales 70,000 units.",
-     "context_fr_md": "Produit W : conception 200 000 $ ; production 900 000 $ ; distribution 250 000 $ ; démantèlement 50 000 $. Ventes totales 70 000 unités.",
-     "rows": [
-      {
-       "label": "Total lifetime cost",
-       "label_fr": "Coût total de vie",
-       "formula": "200,000 + 900,000 + 250,000 + 50,000",
-       "value": 1400000,
-       "unit": "$",
-       "explain_fr": "Somme des phases.",
-       "blank": true,
-       "tolerance": 0
-      },
-      {
-       "label": "Cost per unit",
-       "label_fr": "Coût par unité",
-       "formula": "1,400,000 / 70,000",
-       "value": 20,
-       "unit": "$",
-       "explain_fr": "Total / unités.",
-       "blank": true,
-       "tolerance": 0
-      }
-     ]
-    },
-    {
-     "type": "concept",
-     "title": "How to maximise return",
-     "title_fr": "Comment maximiser le rendement",
-     "body_md": "- **Design costs out**: most cost is fixed at design.\n- **Minimise time to market**: earlier sales, longer life.\n- **Lengthen the life cycle**: staggered launches, new uses.\n\nAvoid a portfolio where all products are at the same stage: cash flow becomes uneven.\n\nExtensions: **customer** life cycle (loyal customers get more profitable) and **asset** life-cycle costing (total cost of ownership, discounted).",
-     "body_fr_md": "Concevoir pour réduire les coûts ; raccourcir le délai de mise sur le marché ; allonger la vie du produit (lancements échelonnés, nouveaux usages). Éviter un portefeuille où tous les produits sont au même stade. Extensions : cycle de vie client (clients fidèles plus rentables) et coût total de possession d'un actif (actualisé)."
-    },
-    {
-     "type": "case",
-     "scenario_md": "You are the management accountant at Orbis Devices. A new tablet's lifetime cost is $840,000 for 60,000 units. A late launch would cut the sales life from 4 years to 3 years and lifetime sales to 48,000 units, with the same cost.",
-     "scenario_fr_md": "Vous êtes contrôleur de gestion chez Orbis Devices. Une nouvelle tablette coûte 840 000 $ sur sa vie pour 60 000 unités. Un lancement tardif ramènerait la vie commerciale de 4 à 3 ans et les ventes à 48 000 unités, pour le même coût.",
-     "qtype": "numeric",
-     "question": "What would the life-cycle cost per unit become?",
-     "question_fr": "Quel serait le coût de cycle de vie par unité ?",
-     "answer": [
-      17.5
-     ],
-     "tolerance": 0.01,
-     "explanation_en": "840,000 / 48,000 = $17.50, up from $14. Time to market matters.",
-     "explanation_fr": "840 000 / 48 000 = 17,50 $, contre 14 $. Le délai de mise sur le marché compte.",
-     "unit": "$"
-    },
-    {
-     "type": "recap",
-     "bullets_en": [
-      "Life-cycle cost = all costs from inception to abandonment.",
-      "Cost per unit = total lifetime cost / lifetime units.",
-      "80-90% of cost is locked at design.",
-      "Shorten time to market and lengthen the life cycle."
-     ],
-     "bullets_fr": [
-      "Coût de cycle de vie = tous les coûts de la conception à l'abandon.",
-      "Coût unitaire = coût total / unités totales.",
-      "80-90 % du coût est figé à la conception.",
-      "Raccourcir le délai de lancement, allonger le cycle."
-     ],
-     "trap_fr": "Piège : n'oubliez pas conception et démantèlement dans le total."
-    },
-    {
-     "type": "quiz",
-     "questions": [
-      {
-       "qtype": "numeric",
-       "question": "Lifetime costs total $600,000 for 25,000 units. Cost per unit?",
-       "question_fr": "Coûts de vie 600 000 $ pour 25 000 unités. Coût par unité ?",
-       "answer": [
-        24
-       ],
-       "tolerance": 0,
-       "explanation_en": "600,000 / 25,000 = $24.",
-       "explanation_fr": "600 000 / 25 000 = 24 $.",
-       "unit": "$"
-      },
-      {
-       "qtype": "mcq",
-       "question": "Which action lengthens a product's life cycle?",
-       "question_fr": "Quelle action allonge le cycle de vie ?",
-       "options": [
-        "Finding new uses for the product",
-        "Launching all products at once",
-        "Delaying launch",
-        "Cutting marketing at introduction"
-       ],
-       "options_fr": [
-        "Trouver de nouveaux usages",
-        "Lancer tous les produits en même temps",
-        "Retarder le lancement",
-        "Réduire le marketing au lancement"
-       ],
-       "answer": [
-        0
-       ],
-       "explanation_en": "New uses and staggered launches extend the life.",
-       "explanation_fr": "Nouveaux usages et lancements échelonnés prolongent la vie."
-      },
-      {
-       "qtype": "truefalse",
-       "question": "A portfolio with all products in the decline stage is healthy.",
-       "question_fr": "Un portefeuille où tous les produits sont en déclin est sain.",
-       "options": [
-        "True",
-        "False"
-       ],
-       "options_fr": [
-        "Vrai",
-        "Faux"
-       ],
-       "answer": [
-        1
-       ],
-       "explanation_en": "Products should be spread across stages to balance cash flow.",
-       "explanation_fr": "Les produits doivent être répartis sur plusieurs stades pour équilibrer la trésorerie."
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

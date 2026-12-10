@@ -1,0 +1,701 @@
+{
+  "subject": "MCS",
+  "chapter": 1,
+  "section": "A",
+  "title": "MCS: format, scoring and core activities",
+  "title_fr": "MCS : format, notation et activités clés",
+  "lessons": [
+    {
+      "id": "mcs-ch01-l1",
+      "title": "What the MCS really is",
+      "title_fr": "Ce qu'est vraiment le MCS",
+      "objective_fr": "Décrire le format du MCS : examen écrit, rôle de Finance Manager, tâches chronométrées et verrouillées.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "The Management Case Study is best described as:",
+          "question_fr": "Le Management Case Study se décrit le mieux comme :",
+          "options": [
+            "An oral interview with an examiner",
+            "A written exam where you act as a manager in a fictional company",
+            "A calculation-only paper",
+            "A multiple-choice test of E2, P2 and F2 formulas"
+          ],
+          "options_fr": [
+            "Un entretien oral avec un examinateur",
+            "Un examen écrit où l'on joue un manager dans une entreprise fictive",
+            "Une épreuve de calculs uniquement",
+            "Un QCM sur les formules E2, P2 et F2"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "You write emails, memos and reports in role, marked by humans. It is not a formula test.",
+          "explanation_fr": "On rédige emails, notes et rapports dans un rôle, corrigés par des humains. Ce n'est pas un test de formules."
+        },
+        {
+          "type": "concept",
+          "title": "A role, not a quiz",
+          "title_fr": "Un rôle, pas un QCM",
+          "body_md": "In the MCS you are a **Finance Manager** in a fictional organisation. You answer tasks as that person: emails to a director, memos to a board, briefing notes.\n\nThe case is **synoptic**: E2, P2 and F2 knowledge mix inside one scenario. You never see a label like 'this is a P2 question'.\n\nMarkers reward *application to this case*, not recited theory.",
+          "body_fr_md": "Au MCS vous êtes **Finance Manager** d'une organisation fictive. Vous répondez aux tâches sous ce rôle (email, note, rapport). Le cas est **synoptique** : E2, P2 et F2 se mêlent, sans étiquette. On récompense l'application au cas, pas la théorie récitée.",
+          "key_terms": [
+            {
+              "en": "synoptic",
+              "fr": "synoptique"
+            },
+            {
+              "en": "role",
+              "fr": "rôle"
+            }
+          ],
+          "analogy_fr": "Comme un acteur : on ne récite pas le manuel de théâtre, on joue la scène."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "True or false: because the exam is synoptic, each task is labelled with the pillar (E2, P2 or F2) it tests.",
+          "question_fr": "Vrai ou faux : l'examen étant synoptique, chaque tâche indique le pilier (E2, P2 ou F2) qu'elle teste.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Tasks are not labelled. You must recognise which tools fit the scenario.",
+          "explanation_fr": "Les tâches ne sont pas étiquetées. C'est à vous de reconnaître les outils adaptés."
+        },
+        {
+          "type": "concept",
+          "title": "Pre-seen, unseen, locked",
+          "title_fr": "Pre-seen, unseen, verrouillé",
+          "body_md": "**Pre-seen** material is published weeks before: you study it. **Unseen** material (new emails, news, requests) arrives in the exam and often changes the facts.\n\nTasks are **timed and locked**. When you submit, or time runs out, you cannot go back. Total time is 3 hours.\n\nFormat note: sources differ (3 sections of 60 min, or 4 tasks of 45 min). Check the current candidate guide.",
+          "body_fr_md": "Le **pre-seen** est publié des semaines avant : on l'étudie. L'**unseen** arrive le jour J et change souvent les faits. Les tâches sont **chronométrées et verrouillées** : pas de retour en arrière. Durée totale : 3 h. Les sources divergent (3 sections de 60 min ou 4 tâches de 45 min) : vérifiez le guide en vigueur.",
+          "key_terms": [
+            {
+              "en": "pre-seen",
+              "fr": "dossier pré-publié"
+            },
+            {
+              "en": "unseen material",
+              "fr": "informations inédites"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "At 11:40 you notice a mistake in your answer to task 1, which you submitted 20 minutes ago. What can you do?",
+          "question_fr": "À 11 h 40, vous voyez une erreur dans la tâche 1 soumise il y a 20 minutes. Que pouvez-vous faire ?",
+          "options": [
+            "Nothing: the task is locked, so focus on the current one",
+            "Reopen task 1 from the menu",
+            "Ask the invigilator to unlock it",
+            "Mention the correction in task 2 and hope it counts"
+          ],
+          "options_fr": [
+            "Rien : la tâche est verrouillée, concentrez-vous sur la courante",
+            "Rouvrir la tâche 1 depuis le menu",
+            "Demander au surveillant de la déverrouiller",
+            "La signaler dans la tâche 2 en espérant des points"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Tasks cannot be reopened. Notes about task 1 in task 2 earn no marks for task 1.",
+          "explanation_fr": "Les tâches ne se rouvrent pas. Une note sur la tâche 1 dans la tâche 2 ne rapporte rien pour la tâche 1."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. The CEO, Anna Lindqvist, emails you in the exam: 'Our battery supplier has just raised prices by 6%. Tell me what it means for us.' You have 45 minutes for three sub-requirements.\n\nWhich opening would a marker reward most?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. La DG, Anna Lindqvist, vous écrit pendant l'examen : « Notre fournisseur de batteries augmente ses prix de 6 %. Dites-moi ce que cela signifie pour nous. » Vous avez 45 minutes pour trois sous-consignes.\n\nQuelle ouverture un correcteur récompenserait-il le plus ?",
+          "qtype": "mcq",
+          "question": "Which opening would score best?",
+          "question_fr": "Quelle ouverture obtiendrait le plus de points ?",
+          "options": [
+            "\"Dear Anna, thank you for your email. I hope you are well. I have read it carefully and will now respond.\"",
+            "\"Supply chain management is the coordination of suppliers, producers and customers. There are several theories...\"",
+            "\"Anna, 6% on cell purchases of about 20m adds 1.2m a year, cutting group margin by about 1 point. I recommend we renegotiate and review pricing; details below.\"",
+            "\"Price rises are bad for any company and should be avoided.\""
+          ],
+          "options_fr": [
+            "« Chère Anna, merci pour votre email. J'espère que vous allez bien. Je l'ai lu avec attention et vais y répondre. »",
+            "« La gestion de la chaîne d'approvisionnement est la coordination... Il existe plusieurs théories... »",
+            "« Anna, 6 % sur environ 20 m d'achats de cellules ajoute 1,2 m par an et réduit la marge du groupe d'environ 1 point. Je recommande de renégocier et de revoir les prix ; détails ci-dessous. »",
+            "« Les hausses de prix sont mauvaises pour toute entreprise et doivent être évitées. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "It applies a case figure, states the so-what and a recommendation. The others are theory, filler or a generic claim.",
+          "explanation_fr": "Elle applique un chiffre du cas, donne l'effet et une recommandation. Les autres sont de la théorie, du remplissage ou une généralité."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Revenue is about 112m. Compare two ways to prepare for the exam.\n\nWhich preparation matches how the MCS is marked?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Le CA est d'environ 112 m. Comparez deux façons de se préparer.\n\nLaquelle correspond à la manière dont le MCS est noté ?",
+          "qtype": "mcq",
+          "question": "Which preparation is best?",
+          "question_fr": "Quelle préparation est la meilleure ?",
+          "options": [
+            "Learn model answers to past cases word for word",
+            "Rehearse answering realistic tasks on Kestrel-type cases, in role, typed and timed",
+            "Only revise calculations, because writing is not marked",
+            "Memorise textbook definitions of every E2, P2 and F2 term"
+          ],
+          "options_fr": [
+            "Apprendre par cœur des corrigés de cas passés",
+            "S'entraîner à répondre à des tâches réalistes de type Kestrel, dans le rôle, au clavier et chronométré",
+            "Réviser seulement les calculs, car la rédaction n'est pas notée",
+            "Mémoriser les définitions de manuel de tous les termes E2, P2, F2"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Marks reward application and written communication under time pressure, so practise exactly that.",
+          "explanation_fr": "Les points récompensent l'application et la communication écrite sous contrainte de temps : on s'entraîne exactement à cela."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "The MCS is a written, human-marked, synoptic exam in the role of Finance Manager.",
+            "Pre-seen is studied; unseen arrives on the day and changes facts.",
+            "Tasks are timed and locked: no going back.",
+            "Marks reward application to the case, not theory."
+          ],
+          "bullets_fr": [
+            "Le MCS est un examen écrit, synoptique, corrigé par des humains, dans le rôle de Finance Manager.",
+            "Le pre-seen s'étudie ; l'unseen arrive le jour J et change les faits.",
+            "Tâches chronométrées et verrouillées : pas de retour.",
+            "Les points récompensent l'application au cas, pas la théorie."
+          ],
+          "trap_fr": "Piège : traiter le MCS comme un test de connaissances."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Who is the reader of your answers in the exam?",
+              "question_fr": "Qui est le lecteur de vos réponses à l'examen ?",
+              "options": [
+                "The people named in the task, such as the FD or CEO",
+                "A student of accounting",
+                "Nobody: only the marker matters",
+                "The exam software"
+              ],
+              "options_fr": [
+                "Les personnages de la tâche (DF, DG...)",
+                "Un étudiant en comptabilité",
+                "Personne : seul le correcteur compte",
+                "Le logiciel d'examen"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "You write for the task's reader; the marker judges whether you did.",
+              "explanation_fr": "Vous écrivez pour le lecteur de la tâche ; le correcteur juge si vous l'avez fait."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO true statements about unseen material.",
+              "question_fr": "Choisissez DEUX affirmations vraies sur l'unseen.",
+              "options": [
+                "It can be ignored if you prepared the pre-seen",
+                "It can change or update pre-seen facts",
+                "It is published six weeks before",
+                "It arrives in the exam"
+              ],
+              "options_fr": [
+                "On peut l'ignorer si on a préparé le pre-seen",
+                "Il peut modifier les faits du pre-seen",
+                "Il est publié six semaines avant",
+                "Il arrive pendant l'examen"
+              ],
+              "answer": [
+                1,
+                3
+              ],
+              "explanation_en": "Unseen news is new and can update the picture. Ignoring it is a classic mistake.",
+              "explanation_fr": "L'unseen est nouveau et peut changer le tableau. L'ignorer est une erreur classique."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: spare time on task 1 can be carried over to task 2.",
+              "question_fr": "Vrai ou faux : le temps restant à la tâche 1 se reporte sur la tâche 2.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Time per task is fixed; unused time is lost.",
+              "explanation_fr": "Le temps par tâche est fixe ; le temps inutilisé est perdu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch01-l2",
+      "title": "Scoring and the pass mark",
+      "title_fr": "Notation et seuil de réussite",
+      "objective_fr": "Connaître l'échelle 0-150, le seuil de 80 et ce que cela implique pour la stratégie de réponse.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "The MCS is scored out of 150 with a pass mark of 80. Roughly what percentage is that?",
+          "question_fr": "Le MCS est noté sur 150 avec un seuil à 80. À peu près quel pourcentage ?",
+          "options": [
+            "80%",
+            "70%",
+            "53%",
+            "60%"
+          ],
+          "options_fr": [
+            "80 %",
+            "70 %",
+            "53 %",
+            "60 %"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "80 / 150 = 53.3%. You do not need perfection.",
+          "explanation_fr": "80 / 150 = 53,3 %. Pas besoin de perfection."
+        },
+        {
+          "type": "concept",
+          "title": "The pass mark",
+          "title_fr": "Le seuil",
+          "body_md": "Pass mark = 80 / 150 = **53.3%**. You pass by collecting solid marks across *all* tasks, not by writing one perfect answer.\n\nMarkers look for the **4i**: Information (case facts), Insight (what they mean), Influence (justify and persuade), Impact (clear recommendation).\n\nBecause marks are earned point by point, a decent attempt at every sub-requirement beats a brilliant answer to one.",
+          "body_fr_md": "Seuil = 80 / 150 = **53,3 %**. On réussit en accumulant des points sur *toutes* les tâches. Les correcteurs cherchent les **4i** : Information (faits du cas), Insight (leur sens), Influence (justifier, convaincre), Impact (recommandation claire). Les points viennent point par point : une tentative correcte partout vaut mieux qu'une réponse brillante à une seule consigne.",
+          "key_terms": [
+            {
+              "en": "pass mark",
+              "fr": "seuil de réussite"
+            },
+            {
+              "en": "4i",
+              "fr": "4i"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A candidate scores 90 out of 150. By how many marks does she exceed the pass mark?",
+          "question_fr": "Une candidate obtient 90 sur 150. De combien de points dépasse-t-elle le seuil ?",
+          "answer": [
+            10
+          ],
+          "tolerance": 0,
+          "unit": "marks",
+          "explanation_en": "90 - 80 = 10.",
+          "explanation_fr": "90 - 80 = 10."
+        },
+        {
+          "type": "concept",
+          "title": "Marks come from points",
+          "title_fr": "Les points viennent des arguments",
+          "body_md": "A 40-mark task is not marked on 'overall impression'. It has a set of creditworthy points: a calculation, an application, a risk, a recommendation.\n\nEach point that links theory to **Kestrel's own numbers** scores. A well-developed point (point, evidence, explanation, so what) scores more than three bare bullet fragments.\n\nAim for steady output: roughly one developed point every 2-3 minutes.",
+          "body_fr_md": "Une tâche de 40 points n'est pas notée à l'impression générale : elle a une liste de points valorisables (calcul, application, risque, recommandation). Chaque point relié aux **chiffres de Kestrel** rapporte. Un point développé (point, preuve, explication, conséquence) vaut plus que trois fragments. Visez environ un point développé toutes les 2-3 minutes."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which gives the marker the easiest points to credit?",
+          "question_fr": "Qu'est-ce qui donne au correcteur les points les plus faciles à créditer ?",
+          "options": [
+            "A definition of each technique",
+            "Several separate, developed points each tied to a case fact",
+            "One very long paragraph mixing every idea",
+            "A copy of the pre-seen text"
+          ],
+          "options_fr": [
+            "Une définition de chaque technique",
+            "Plusieurs points distincts et développés, chacun lié à un fait du cas",
+            "Un seul très long paragraphe mélangeant toutes les idées",
+            "Une copie du texte du pre-seen"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Separate developed points are easy to find and credit.",
+          "explanation_fr": "Des points distincts et développés se repèrent et se créditent facilement."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc. Tom Reyes (Sales Director) asks: 'Should we match a rival's 8% discount on motors?' You have written two answers with 20 minutes left.\n\nWhich would score more?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc. Tom Reyes (directeur commercial) demande : « Doit-on s'aligner sur la remise de 8 % d'un concurrent sur les moteurs ? » Vous avez deux réponses possibles avec 20 minutes restantes.\n\nLaquelle rapporterait le plus ?",
+          "qtype": "mcq",
+          "question": "Which answer earns more marks?",
+          "question_fr": "Quelle réponse rapporte le plus de points ?",
+          "options": [
+            "\"Discounting is a pricing strategy used by many firms.\"",
+            "\"Not yet. An 8% cut lowers unit contribution sharply, so volume must rise by far more than 8% just to break even. I recommend a targeted offer to key customers instead, and a margin review next month.\"",
+            "\"It depends.\"",
+            "\"Yes, because competitors do it.\""
+          ],
+          "options_fr": [
+            "« La remise est une stratégie de prix utilisée par de nombreuses entreprises. »",
+            "« Pas encore. Une remise de 8 % réduit fortement la marge unitaire, donc le volume doit augmenter bien plus de 8 % pour simplement équilibrer. Je recommande une offre ciblée aux clients clés et une revue de marge le mois prochain. »",
+            "« Cela dépend. »",
+            "« Oui, car les concurrents le font. »"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It gives a view, a reason linked to the business and a next step. The others are empty, generic or unsupported.",
+          "explanation_fr": "Elle donne un avis, une raison liée à l'activité et une suite. Les autres sont vides, générales ou non étayées."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "You have 5 minutes left and one sub-requirement untouched. Best move?",
+          "question_fr": "Il vous reste 5 minutes et une sous-consigne non traitée. Meilleure option ?",
+          "options": [
+            "Skip it: partial answers earn nothing",
+            "Polish the earlier answers",
+            "Write only a title",
+            "Write a short, focused answer to it"
+          ],
+          "options_fr": [
+            "L'ignorer : les réponses partielles ne rapportent rien",
+            "Peaufiner les réponses précédentes",
+            "Écrire seulement un titre",
+            "Rédiger une réponse courte et ciblée"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Early marks on a requirement are cheap; a short answer collects them.",
+          "explanation_fr": "Les premiers points d'une consigne sont faciles ; une réponse courte les capte."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Pass mark 80/150 = 53.3%.",
+            "Spread effort across every sub-requirement.",
+            "Marks come from developed points tied to case facts (4i).",
+            "A short answer beats a blank."
+          ],
+          "bullets_fr": [
+            "Seuil 80/150 = 53,3 %.",
+            "Répartissez l'effort sur chaque sous-consigne.",
+            "Les points viennent de points développés liés aux faits du cas (4i).",
+            "Une réponse courte vaut mieux qu'un blanc."
+          ],
+          "trap_fr": "Piège : viser la perfection sur une tâche et sacrifier les autres."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "The pass mark is 80 out of 150. What is it as a percentage (1 decimal place)?",
+              "question_fr": "Le seuil est 80 sur 150. Quel pourcentage (1 décimale) ?",
+              "answer": [
+                53.3
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "80 / 150 = 53.3%.",
+              "explanation_fr": "80 / 150 = 53,3 %."
+            },
+            {
+              "qtype": "mcq",
+              "question": "What does the second 'i' in 4i stand for?",
+              "question_fr": "Que signifie le deuxième « i » de 4i ?",
+              "options": [
+                "Information",
+                "Insight",
+                "Influence",
+                "Impact"
+              ],
+              "options_fr": [
+                "Information",
+                "Insight (éclairage)",
+                "Influence",
+                "Impact"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Information, Insight, Influence, Impact.",
+              "explanation_fr": "Information, Insight, Influence, Impact."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: a full-marks answer on one task can fully compensate for blank answers on two others.",
+              "question_fr": "Vrai ou faux : une réponse parfaite à une tâche compense entièrement deux tâches laissées blanches.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Each task has its own mark ceiling, so blanks cost points you cannot recover elsewhere.",
+              "explanation_fr": "Chaque tâche a son plafond de points : les blancs coûtent des points irrécupérables ailleurs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch01-l3",
+      "title": "The five core activities",
+      "title_fr": "Les cinq activités clés",
+      "objective_fr": "Associer une tâche à sa core activity (A à E) et ne négliger aucune.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which is NOT one of the five MCS core activities?",
+          "question_fr": "Laquelle n'est PAS l'une des cinq activités clés du MCS ?",
+          "options": [
+            "Measure performance",
+            "Manage stakeholders",
+            "Statutory audit of subsidiaries",
+            "Add value (evaluate opportunities)"
+          ],
+          "options_fr": [
+            "Mesurer la performance",
+            "Gérer les parties prenantes",
+            "Audit légal des filiales",
+            "Créer de la valeur (évaluer des opportunités)"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The five are: add value, implement decisions, manage performance and costs, measure performance, manage stakeholders.",
+          "explanation_fr": "Les cinq : créer de la valeur, mettre en œuvre les décisions, piloter performance et coûts, mesurer la performance, gérer les parties prenantes."
+        },
+        {
+          "type": "concept",
+          "title": "A to E",
+          "title_fr": "De A à E",
+          "body_md": "Each core activity weighs **15-25%** of marks.\n\n- **A** Add value: investment, pricing, business model\n- **B** Implement decisions: projects, change\n- **C** Manage performance and costs: budgets, variances\n- **D** Measure performance: ratios, KPIs, ROI/RI\n- **E** Manage stakeholders: reporting, ethics, negotiation, conflict\n\nNone can be skipped: a weak E can sink an otherwise strong paper.",
+          "body_fr_md": "Chaque activité clé pèse **15 à 25 %**. A : créer de la valeur (investissement, prix, modèle) ; B : mettre en œuvre (projets, changement) ; C : piloter performance et coûts (budgets, écarts) ; D : mesurer la performance (ratios, KPI, ROI/RI) ; E : parties prenantes (reporting, éthique, négociation, conflit). Aucune ne peut être sautée.",
+          "key_terms": [
+            {
+              "en": "core activity",
+              "fr": "activité clé"
+            },
+            {
+              "en": "stakeholder",
+              "fr": "partie prenante"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A task asks you to brief the board on a project running late and over budget. Which core activity is mainly tested?",
+          "question_fr": "Une tâche demande de briefer le conseil sur un projet en retard et en dépassement. Quelle activité clé est surtout testée ?",
+          "options": [
+            "B: implement decisions",
+            "None: it is just writing",
+            "A: add value",
+            "D: measure performance"
+          ],
+          "options_fr": [
+            "B : mettre en œuvre les décisions",
+            "Aucune : c'est juste de la rédaction",
+            "A : créer de la valeur",
+            "D : mesurer la performance"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Delivering a project is activity B; stakeholder messaging (E) is also touched.",
+          "explanation_fr": "Livrer un projet relève de B ; la communication aux parties prenantes (E) est aussi touchée."
+        },
+        {
+          "type": "concept",
+          "title": "Spot the activity, pick the toolbox",
+          "title_fr": "Repérer l'activité, choisir les outils",
+          "body_md": "Naming the core activity helps you choose the toolkit.\n\n- Opportunity or option to choose? Think A: NPV, risk, strategic fit.\n- Late, overspent or changing? Think B and C: plan, variances, controls.\n- Measure or compare units? Think D: ratios, RI.\n- People disagree or pressure is applied? Think E: stakeholders, ethics.\n\nA single task often mixes two.",
+          "body_fr_md": "Nommer l'activité aide à choisir la boîte à outils. Option à choisir : A (VAN, risque, cohérence stratégique). Retard, dépassement, changement : B et C (plan, écarts, contrôles). Mesurer ou comparer : D (ratios, RI). Désaccord ou pression : E (parties prenantes, éthique). Une tâche mêle souvent deux activités."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Anna Lindqvist asks for a short note on how the Batteries division should be judged fairly against Motors. Best pair of core activities?",
+          "question_fr": "Anna Lindqvist demande une note sur la manière de juger équitablement Batteries par rapport à Motors. Quel couple d'activités ?",
+          "options": [
+            "A only",
+            "B only",
+            "C and A",
+            "D (measure performance) and E (stakeholders)"
+          ],
+          "options_fr": [
+            "A seulement",
+            "B seulement",
+            "C et A",
+            "D (mesurer la performance) et E (parties prenantes)"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Fair divisional comparison is measurement (D) and managing the managers' views (E).",
+          "explanation_fr": "Comparer équitablement des divisions relève de la mesure (D) et de la gestion des points de vue (E)."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Tasks you might see: (1) assess a 4m investment in a new motor line; (2) explain why gross margin fell; (3) handle Priya Nair's complaint about unfair targets.\n\nA candidate writes only calculations for all three. Where will she lose the most marks?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâches possibles : (1) évaluer un investissement de 4 m dans une nouvelle ligne ; (2) expliquer la baisse de marge brute ; (3) traiter la plainte de Priya Nair sur des objectifs injustes.\n\nUne candidate ne fait que des calculs pour les trois. Où perd-elle le plus de points ?",
+          "qtype": "mcq",
+          "question": "Where is the biggest loss?",
+          "question_fr": "Où la perte est-elle la plus forte ?",
+          "options": [
+            "Task 2: margins cannot be calculated",
+            "Task 3: stakeholder handling needs tone, empathy and a proposed solution, not figures",
+            "She loses nothing: calculations always earn full marks",
+            "Task 1: NPV is never needed"
+          ],
+          "options_fr": [
+            "Tâche 2 : on ne peut pas calculer les marges",
+            "Tâche 3 : gérer une partie prenante demande ton, empathie et solution, pas des chiffres",
+            "Elle ne perd rien : les calculs rapportent toujours le maximum",
+            "Tâche 1 : la VAN n'est jamais utile"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "People tasks (activity E) are won with communication and judgement; numbers alone miss those marks.",
+          "explanation_fr": "Les tâches humaines (activité E) se gagnent par la communication et le jugement ; les chiffres seuls les ratent."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. You wrote this to the FD about the new motor line: 'NPV is +0.4m.' Nothing else.\n\nWhat is the best way to strengthen it?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Vous avez écrit au DF sur la nouvelle ligne : « VAN = +0,4 m. » Rien d'autre.\n\nComment le renforcer au mieux ?",
+          "qtype": "mcq",
+          "question": "How should it be improved?",
+          "question_fr": "Comment l'améliorer ?",
+          "options": [
+            "Repeat the figure in bold",
+            "Add the definition of NPV",
+            "Add the history of discounted cash flow",
+            "Add the decision rule, one key risk (e.g. demand or cost of capital) and a recommendation"
+          ],
+          "options_fr": [
+            "Répéter le chiffre en gras",
+            "Ajouter la définition de la VAN",
+            "Ajouter l'histoire des flux actualisés",
+            "Ajouter la règle de décision, un risque clé (demande, coût du capital) et une recommandation"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A figure alone is Information; insight, risk and a recommendation lift it to Impact.",
+          "explanation_fr": "Un chiffre seul reste de l'Information ; l'analyse, le risque et la recommandation montent jusqu'à l'Impact."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Five core activities: A add value, B implement, C manage performance and costs, D measure performance, E stakeholders.",
+            "Each weighs 15-25%: none can be skipped.",
+            "Name the activity to choose the right toolbox.",
+            "Numbers alone rarely earn the people or recommendation marks."
+          ],
+          "bullets_fr": [
+            "Cinq activités : A créer de la valeur, B mettre en œuvre, C piloter performance et coûts, D mesurer, E parties prenantes.",
+            "Chacune pèse 15-25 % : aucune ne se saute.",
+            "Nommer l'activité guide le choix des outils.",
+            "Les chiffres seuls ratent les points de communication et de recommandation."
+          ],
+          "trap_fr": "Piège : négliger E parce qu'elle semble « molle »."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "True or false: stakeholder management can be ignored because it is not worth marks.",
+              "question_fr": "Vrai ou faux : la gestion des parties prenantes peut être ignorée car elle ne rapporte pas de points.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Activity E weighs 15-25% like the others.",
+              "explanation_fr": "L'activité E pèse 15-25 % comme les autres."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A task asks you to evaluate a pricing option for a new battery. Which activity?",
+              "question_fr": "Une tâche demande d'évaluer une option de prix pour une nouvelle batterie. Quelle activité ?",
+              "options": [
+                "B: implement",
+                "A: add value",
+                "D: measure",
+                "E: stakeholders"
+              ],
+              "options_fr": [
+                "B : mettre en œuvre",
+                "A : créer de la valeur",
+                "D : mesurer",
+                "E : parties prenantes"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Pricing and opportunity evaluation sit in activity A.",
+              "explanation_fr": "Prix et évaluation d'opportunités relèvent de A."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO features that make a strong MCS answer.",
+              "question_fr": "Choisissez DEUX caractéristiques d'une bonne réponse MCS.",
+              "options": [
+                "Ends with a clear recommendation",
+                "Repeats the question",
+                "Lists every theory from the syllabus",
+                "Uses case facts and figures"
+              ],
+              "options_fr": [
+                "Se termine par une recommandation claire",
+                "Répète la question",
+                "Liste toutes les théories du programme",
+                "Utilise des faits et chiffres du cas"
+              ],
+              "answer": [
+                0,
+                3
+              ],
+              "explanation_en": "Application and recommendation earn marks; lists and repetition do not.",
+              "explanation_fr": "Application et recommandation rapportent ; listes et répétition non."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

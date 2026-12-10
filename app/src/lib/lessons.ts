@@ -88,6 +88,12 @@ export interface LessonResult {
   total: number
   xp: number
   completed_at: string | null
+  /** Nombre de passages terminés (lesson_progress.attempts_count). */
+  attempts?: number
+  /** Dernière modification (fusion « le plus récent gagne » des métadonnées). */
+  updated_at?: string
+  subject?: string
+  chapter?: number
 }
 export type ProgressMap = Record<string, LessonResult>
 

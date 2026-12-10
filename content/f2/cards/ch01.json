@@ -9,22 +9,22 @@
     "difficulty": 1,
     "question": "A company is wound up. After secured creditors are paid, which of the following correctly lists the order in which the remaining providers of finance are repaid?",
     "options": [
-      "Ordinary shareholders, then preference shareholders, then unsecured creditors",
       "Unsecured creditors, then preference shareholders, then ordinary shareholders",
       "Preference shareholders, then unsecured creditors, then ordinary shareholders",
-      "Unsecured creditors, then ordinary shareholders, then preference shareholders"
+      "Unsecured creditors, then ordinary shareholders, then preference shareholders",
+      "Ordinary shareholders, then preference shareholders, then unsecured creditors"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Creditors (debt) always rank ahead of any shareholders. Preference shareholders rank above ordinary shareholders, who are the residual owners and are paid last.",
     "explanation_fr": "Les créanciers passent avant tous les actionnaires. Les actionnaires privilégiés passent avant les actionnaires ordinaires, propriétaires résiduels payés en dernier.",
     "question_fr": "Une société est liquidée. Une fois les créanciers garantis payés, quel ordre de remboursement des autres apporteurs de fonds est correct ?",
     "options_fr": [
-      "Actionnaires ordinaires, puis actionnaires privilégiés, puis créanciers chirographaires",
       "Créanciers chirographaires, puis actionnaires privilégiés, puis actionnaires ordinaires",
       "Actionnaires privilégiés, puis créanciers chirographaires, puis actionnaires ordinaires",
-      "Créanciers chirographaires, puis actionnaires ordinaires, puis actionnaires privilégiés"
+      "Créanciers chirographaires, puis actionnaires ordinaires, puis actionnaires privilégiés",
+      "Actionnaires ordinaires, puis actionnaires privilégiés, puis créanciers chirographaires"
     ],
     "trap": "Croire que les actions de préférence sont de la dette et passent avant les créanciers : elles restent des actions."
   },
@@ -40,8 +40,8 @@
     "options": [
       "Participating",
       "Cumulative",
-      "Convertible",
-      "Redeemable"
+      "Redeemable",
+      "Convertible"
     ],
     "answer": [
       1
@@ -52,8 +52,8 @@
     "options_fr": [
       "Participatives (participating)",
       "Cumulatives (cumulative)",
-      "Convertibles (convertible)",
-      "Remboursables (redeemable)"
+      "Remboursables (redeemable)",
+      "Convertibles (convertible)"
     ],
     "trap": "Confondre cumulative (dividendes reportés) et participating (dividende variable en plus)."
   },
@@ -92,22 +92,22 @@
     "difficulty": 1,
     "question": "An investor sells shares she holds in a listed company to another investor through the stock exchange. Which function of the capital market does this illustrate?",
     "options": [
-      "Primary function, because new finance is raised",
-      "Secondary function, because existing securities are traded between investors",
       "Primary function, because the company receives the sale proceeds",
-      "Secondary function, because the company issues new shares"
+      "Primary function, because new finance is raised",
+      "Secondary function, because the company issues new shares",
+      "Secondary function, because existing securities are traded between investors"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "The primary function is to let companies raise new finance. The secondary function is to let investors trade existing securities. The company receives nothing from a trade between investors.",
     "explanation_fr": "La fonction primaire permet aux sociétés de lever des fonds. La fonction secondaire permet aux investisseurs d'échanger des titres existants. La société ne reçoit rien lors d'un échange entre investisseurs.",
     "question_fr": "Une investisseuse vend à un autre investisseur, via la Bourse, des actions qu'elle détient dans une société cotée. Quelle fonction du marché des capitaux est illustrée ?",
     "options_fr": [
-      "Fonction primaire, car de nouveaux fonds sont levés",
-      "Fonction secondaire, car des titres existants s'échangent entre investisseurs",
       "Fonction primaire, car la société reçoit le produit de la vente",
-      "Fonction secondaire, car la société émet de nouvelles actions"
+      "Fonction primaire, car de nouveaux fonds sont levés",
+      "Fonction secondaire, car la société émet de nouvelles actions",
+      "Fonction secondaire, car des titres existants s'échangent entre investisseurs"
     ],
     "trap": "Penser que la société encaisse le produit d'une revente entre investisseurs."
   },
@@ -226,22 +226,22 @@
     "difficulty": 2,
     "question": "Which TWO of the following are advantages of obtaining a stock exchange listing?",
     "options": [
-      "The market gives a more accurate valuation of the company",
       "Reporting requirements become lighter",
       "Shares become easier to buy and sell",
+      "The market gives a more accurate valuation of the company",
       "The original owners' control is protected from dilution"
     ],
     "answer": [
-      0,
+      1,
       2
     ],
     "explanation_en": "A listing gives a market valuation and a mechanism to trade shares. Disadvantages: costs, more onerous reporting, and possible dilution of the original owners' control.",
     "explanation_fr": "La cotation donne une valorisation de marché et un mécanisme d'échange des titres. Inconvénients : coûts, information financière plus lourde et dilution possible du contrôle des fondateurs.",
     "question_fr": "Lesquels des éléments suivants constituent des avantages d'une introduction en bourse (deux réponses) ?",
     "options_fr": [
-      "Le marché fournit une valorisation plus fiable de la société",
       "Les obligations d'information deviennent plus légères",
       "Les actions deviennent plus faciles à acheter et vendre",
+      "Le marché fournit une valorisation plus fiable de la société",
       "Le contrôle des propriétaires d'origine est protégé contre la dilution"
     ],
     "trap": "Croire que la cotation allège l'information financière : c'est l'inverse."
@@ -257,20 +257,20 @@
     "question": "A listed company wants to raise new equity quickly and cheaply, without offering the shares to the general public. Which method best fits?",
     "options": [
       "An initial public offering",
-      "A placing with institutional investors",
       "A tender offer to the public",
+      "A placing with institutional investors",
       "A bonus issue"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "In a placing, shares are issued directly to chosen institutions. It is quicker and cheaper than a public offer. An IPO is for a first listing, and a bonus issue raises no cash.",
     "explanation_fr": "Lors d'un placement, les actions sont émises directement à des institutions choisies : plus rapide et moins cher qu'une offre publique. L'IPO sert à une première cotation, et une attribution gratuite ne lève pas de fonds.",
     "question_fr": "Une société cotée veut lever rapidement et à moindre coût de nouveaux fonds propres, sans offrir les actions au grand public. Quelle méthode convient le mieux ?",
     "options_fr": [
       "Une introduction en bourse (IPO)",
-      "Un placement privé (placing) auprès d'investisseurs institutionnels",
       "Une offre à prix minimum ouverte au public",
+      "Un placement privé (placing) auprès d'investisseurs institutionnels",
       "Une attribution gratuite d'actions (bonus issue)"
     ],
     "trap": "Choisir l'IPO alors que la société est déjà cotée."
@@ -285,22 +285,22 @@
     "difficulty": 2,
     "question": "A finance director states: 'We have $4m of retained earnings, so we can fund the new $3m project internally.' What is the flaw in this reasoning?",
     "options": [
-      "Retained earnings can only be used to pay dividends",
       "Retained earnings are accumulated profit, not cash, so cash must actually be available",
-      "Retained earnings must always be matched by new share issues",
-      "Internal finance cannot be used for projects over $1m"
+      "Retained earnings can only be used to pay dividends",
+      "Internal finance cannot be used for projects over $1m",
+      "Retained earnings must always be matched by new share issues"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Retained earnings represent profit accumulated over time, which may already be invested in assets. Only available cash can fund a project internally.",
     "explanation_fr": "Les bénéfices non distribués sont des profits accumulés, déjà investis en grande partie dans des actifs. Seule la trésorerie disponible peut financer un projet en interne.",
     "question_fr": "Un directeur financier affirme : « Nous avons 4 M$ de réserves, donc nous pouvons financer en interne le nouveau projet de 3 M$. » Où est l'erreur de raisonnement ?",
     "options_fr": [
-      "Les réserves ne peuvent servir qu'à payer des dividendes",
       "Les réserves sont des bénéfices accumulés, pas de la trésorerie : il faut disposer de liquidités",
-      "Les réserves doivent toujours être compensées par de nouvelles émissions d'actions",
-      "Le financement interne est impossible au-delà de 1 M$"
+      "Les réserves ne peuvent servir qu'à payer des dividendes",
+      "Le financement interne est impossible au-delà de 1 M$",
+      "Les réserves doivent toujours être compensées par de nouvelles émissions d'actions"
     ],
     "trap": "Assimiler « retained earnings » à de la trésorerie disponible."
   },
@@ -340,21 +340,21 @@
     "question": "Which of the following is an example of a covenant a lender might include in a loan agreement?",
     "options": [
       "The borrower must pay a higher coupon if profits rise",
-      "The borrower may not pay dividends above a stated limit",
+      "The borrower may repay the loan at any time without penalty",
       "The lender may convert the loan into shares at any time",
-      "The borrower may repay the loan at any time without penalty"
+      "The borrower may not pay dividends above a stated limit"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Covenants restrict management actions to protect the lender: dividend limits, minimum ratios, limits on further debt, and reporting obligations. A conversion right is a feature of convertible debt, not a covenant.",
     "explanation_fr": "Les covenants limitent les actions de la direction pour protéger le prêteur : plafonds de dividendes, ratios minimaux, limites d'endettement supplémentaire, obligations d'information. Un droit de conversion relève de la dette convertible.",
     "question_fr": "Lequel des éléments suivants est un exemple de clause restrictive (covenant) qu'un prêteur peut inclure dans un contrat de prêt ?",
     "options_fr": [
       "L'emprunteur doit payer un coupon plus élevé si les bénéfices augmentent",
-      "L'emprunteur ne peut pas verser de dividendes au-delà d'un plafond fixé",
+      "L'emprunteur peut rembourser le prêt à tout moment sans pénalité",
       "Le prêteur peut convertir le prêt en actions à tout moment",
-      "L'emprunteur peut rembourser le prêt à tout moment sans pénalité"
+      "L'emprunteur ne peut pas verser de dividendes au-delà d'un plafond fixé"
     ],
     "trap": "Prendre une clause favorable à l'emprunteur pour un covenant."
   },
@@ -368,9 +368,9 @@
     "difficulty": 2,
     "question": "Which TWO statements about a sale and leaseback arrangement are correct?",
     "options": [
-      "It releases cash tied up in property while the company keeps using the asset",
-      "The company keeps any future capital gain on the asset",
       "It is typically used for good quality assets such as high street buildings",
+      "The company keeps any future capital gain on the asset",
+      "It releases cash tied up in property while the company keeps using the asset",
       "The company stops having any obligation to pay for the use of the asset"
     ],
     "answer": [
@@ -381,9 +381,9 @@
     "explanation_fr": "Des liquidités sont obtenues sans perdre l'usage de l'actif, généralement sur de l'immobilier de qualité. Mais les plus-values futures sont abandonnées et des loyers doivent être payés.",
     "question_fr": "Quelles affirmations sur une cession-bail (sale and leaseback) sont exactes (deux réponses) ?",
     "options_fr": [
-      "Elle libère de la trésorerie immobilisée dans l'immobilier tout en conservant l'usage de l'actif",
-      "La société conserve toute plus-value future sur l'actif",
       "Elle concerne typiquement des actifs de bonne qualité comme des immeubles commerciaux",
+      "La société conserve toute plus-value future sur l'actif",
+      "Elle libère de la trésorerie immobilisée dans l'immobilier tout en conservant l'usage de l'actif",
       "La société n'a plus aucune obligation de payer l'usage de l'actif"
     ],
     "trap": "Croire que la société conserve la plus-value alors que l'actif a été vendu."
@@ -399,8 +399,8 @@
     "question": "How does a warrant attached to a bond differ from the conversion right in a convertible bond?",
     "options": [
       "The warrant can be detached and traded separately from the bond",
-      "The warrant must be exercised on the redemption date",
       "The warrant gives the right to sell shares at a fixed price",
+      "The warrant must be exercised on the redemption date",
       "The warrant can only be held by the issuing company"
     ],
     "answer": [
@@ -411,8 +411,8 @@
     "question_fr": "En quoi un bon de souscription (warrant) attaché à une obligation diffère-t-il du droit de conversion d'une obligation convertible ?",
     "options_fr": [
       "Le warrant peut être détaché et négocié séparément de l'obligation",
-      "Le warrant doit être exercé à la date de remboursement",
       "Le warrant donne le droit de vendre des actions à prix fixe",
+      "Le warrant doit être exercé à la date de remboursement",
       "Le warrant ne peut être détenu que par la société émettrice"
     ],
     "trap": "Confondre option d'achat (warrant) et option de vente."
@@ -448,11 +448,11 @@
     "options": [
       "High annual dividends",
       "Interest on a secured loan",
-      "A capital gain when it exits, for example through an IPO",
-      "Management fees paid by the investee"
+      "Management fees paid by the investee",
+      "A capital gain when it exits, for example through an IPO"
     ],
     "answer": [
-      2
+      3
     ],
     "explanation_en": "Venture capitalists accept low dividends and aim to realise a capital gain on exit, commonly via a flotation of the company.",
     "explanation_fr": "Les capital-risqueurs acceptent peu de dividendes et visent une plus-value à la sortie, souvent via l'introduction en bourse de la société.",
@@ -460,8 +460,8 @@
     "options_fr": [
       "De dividendes annuels élevés",
       "Des intérêts d'un prêt garanti",
-      "D'une plus-value lors de sa sortie, par exemple via une IPO",
-      "De commissions de gestion payées par la société financée"
+      "De commissions de gestion payées par la société financée",
+      "D'une plus-value lors de sa sortie, par exemple via une IPO"
     ],
     "trap": "Penser que le rendement vient des dividendes comme pour un investisseur classique."
   },
@@ -475,22 +475,22 @@
     "difficulty": 2,
     "question": "Which of the following statements about government grants as a source of finance is correct?",
     "options": [
-      "They must be repaid with interest at the end of the project",
-      "They do not need to be repaid and are often linked to job creation or regional policy",
       "They are only available to listed companies",
-      "They give the government ordinary voting rights"
+      "They give the government ordinary voting rights",
+      "They do not need to be repaid and are often linked to job creation or regional policy",
+      "They must be repaid with interest at the end of the project"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Grants are not repaid and are often tied to technology, job creation or regional policy. They matter most to small and medium-sized unlisted businesses.",
     "explanation_fr": "Les subventions ne sont pas remboursées et sont souvent liées à la technologie, à l'emploi ou à la politique régionale. Elles comptent surtout pour les PME non cotées.",
     "question_fr": "Laquelle des affirmations suivantes sur les subventions publiques (grants) comme source de financement est exacte ?",
     "options_fr": [
-      "Elles doivent être remboursées avec intérêts à la fin du projet",
-      "Elles n'ont pas à être remboursées et sont souvent liées à l'emploi ou à la politique régionale",
       "Elles ne sont accessibles qu'aux sociétés cotées",
-      "Elles donnent à l'État des droits de vote ordinaires"
+      "Elles donnent à l'État des droits de vote ordinaires",
+      "Elles n'ont pas à être remboursées et sont souvent liées à l'emploi ou à la politique régionale",
+      "Elles doivent être remboursées avec intérêts à la fin du projet"
     ],
     "trap": "Assimiler une subvention à un prêt."
   },
@@ -504,22 +504,22 @@
     "difficulty": 2,
     "question": "Compared with equity finance, which of the following is a disadvantage of long-term debt finance for the issuing company?",
     "options": [
-      "Interest is tax deductible",
-      "Interest and capital repayments are an obligation, whether or not profits are made",
+      "The cost is usually lower than the cost of equity",
       "Lenders have no voting rights",
-      "The cost is usually lower than the cost of equity"
+      "Interest and capital repayments are an obligation, whether or not profits are made",
+      "Interest is tax deductible"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Debt creates a non-discretionary commitment and a risk of default and withdrawal of finance. Tax relief, no loss of control and lower cost are advantages.",
     "explanation_fr": "La dette crée un engagement obligatoire et un risque de défaut et de retrait des fonds. La déductibilité, l'absence de perte de contrôle et le coût plus faible sont des avantages.",
     "question_fr": "Par rapport aux fonds propres, lequel des éléments suivants est un inconvénient du financement par dette long terme pour la société émettrice ?",
     "options_fr": [
-      "Les intérêts sont déductibles fiscalement",
-      "Les intérêts et remboursements sont une obligation, que la société fasse ou non des bénéfices",
+      "Le coût est généralement inférieur à celui des fonds propres",
       "Les prêteurs n'ont pas de droit de vote",
-      "Le coût est généralement inférieur à celui des fonds propres"
+      "Les intérêts et remboursements sont une obligation, que la société fasse ou non des bénéfices",
+      "Les intérêts sont déductibles fiscalement"
     ],
     "trap": "Retenir un avantage de la dette comme inconvénient."
   },
@@ -533,22 +533,22 @@
     "difficulty": 1,
     "question": "Which of the following is a consequence of a company being quoted on a recognised stock exchange?",
     "options": [
-      "It can access capital markets to raise new equity and debt",
+      "It is automatically free from covenants",
       "It no longer needs to publish financial statements",
-      "Its shares cannot be traded between investors",
-      "It is automatically free from covenants"
+      "It can access capital markets to raise new equity and debt",
+      "Its shares cannot be traded between investors"
     ],
     "answer": [
-      0
+      2
     ],
     "explanation_en": "A listing gives access to a large pool of investors for new equity or marketable debt, and makes shares marketable. Reporting obligations increase.",
     "explanation_fr": "La cotation ouvre l'accès à un large bassin d'investisseurs pour de nouveaux titres de capital ou de dette négociable et rend les actions négociables. Les obligations d'information augmentent.",
     "question_fr": "Lequel des éléments suivants est une conséquence de la cotation d'une société sur une bourse reconnue ?",
     "options_fr": [
-      "Elle peut accéder aux marchés de capitaux pour lever fonds propres et dette",
+      "Elle est automatiquement libérée de tout covenant",
       "Elle n'a plus à publier d'états financiers",
-      "Ses actions ne peuvent pas être échangées entre investisseurs",
-      "Elle est automatiquement libérée de tout covenant"
+      "Elle peut accéder aux marchés de capitaux pour lever fonds propres et dette",
+      "Ses actions ne peuvent pas être échangées entre investisseurs"
     ],
     "trap": "Penser qu'une cotation allège les obligations de publication."
   }

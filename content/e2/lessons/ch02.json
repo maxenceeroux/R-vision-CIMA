@@ -1,0 +1,649 @@
+{
+  "subject": "E2",
+  "chapter": 2,
+  "section": "A",
+  "title": "Alternative approaches to business models",
+  "title_fr": "Approches alternatives des modèles économiques",
+  "lessons": [
+    {
+      "id": "e2-ch02-l1",
+      "title": "The four aspects of a business model",
+      "title_fr": "Les quatre volets d'un modèle économique",
+      "objective_fr": "Nommer les quatre volets et définir la valeur.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A bakery chain sources quality flour with its suppliers and bakes in its shops. Which part of a business model is this mainly?",
+          "question_fr": "Une chaîne de boulangeries s'approvisionne en bonne farine auprès de ses fournisseurs et cuit en magasin. Quel volet du modèle est-ce surtout ?",
+          "options": [
+            "Sharing the surplus",
+            "Delivering value",
+            "Creating value"
+          ],
+          "options_fr": [
+            "Partager le surplus",
+            "Livrer la valeur",
+            "Créer la valeur"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Partners, resources and processes = creating value.",
+          "explanation_fr": "Partenaires, ressources, processus = créer la valeur."
+        },
+        {
+          "type": "concept",
+          "title": "Four aspects",
+          "title_fr": "Quatre volets",
+          "body_md": "A **business model** explains how a firm makes money and delivers value at suitable cost. Four linked aspects:\n1. **Define** value\n2. **Create** value\n3. **Deliver** value\n4. **Capture and share** residual value\n\nThey must align with each other and with the ecosystem.",
+          "body_fr_md": "Un **modèle économique** explique comment une entreprise gagne de l'argent et livre de la valeur à un coût adapté. Quatre volets liés :\n1. **Définir** la valeur\n2. **Créer** la valeur\n3. **Livrer** la valeur\n4. **Capter et partager** la valeur résiduelle\n\nIls doivent être cohérents entre eux et avec l'écosystème.",
+          "key_terms": [
+            {
+              "en": "business model",
+              "fr": "modèle économique"
+            },
+            {
+              "en": "residual value",
+              "fr": "valeur résiduelle"
+            }
+          ],
+          "analogy_fr": "Recette de cuisine : choisir le plat, cuisiner, servir, puis se répartir les restes."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which list gives the four aspects in order?",
+          "question_fr": "Quelle liste donne les quatre volets dans l'ordre ?",
+          "options": [
+            "Plan, do, check, act",
+            "Define, create, deliver, capture and share",
+            "Price, cost, profit, cash"
+          ],
+          "options_fr": [
+            "Planifier, faire, vérifier, agir",
+            "Définir, créer, livrer, capter et partager",
+            "Prix, coût, profit, trésorerie"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Define, create, deliver, capture/share.",
+          "explanation_fr": "Définir, créer, livrer, capter/partager."
+        },
+        {
+          "type": "concept",
+          "title": "What is value?",
+          "title_fr": "Qu'est-ce que la valeur ?",
+          "body_md": "Value can be financial or non-financial, tangible or intangible, past, present or future, short or long term.\n\n**Price, cost, profit and cash are measures or stores of value, not value itself.** Cutting training lifts profit now but can destroy long-term value.",
+          "body_fr_md": "La valeur peut être financière ou non, tangible ou intangible, passée, présente ou future, à court ou long terme.\n\n**Prix, coût, profit et trésorerie mesurent ou stockent la valeur, ils ne sont pas la valeur.** Couper la formation augmente le profit maintenant mais peut détruire la valeur à long terme.",
+          "key_terms": [
+            {
+              "en": "tangible / intangible",
+              "fr": "tangible / intangible"
+            },
+            {
+              "en": "long-term value",
+              "fr": "valeur à long terme"
+            }
+          ],
+          "analogy_fr": "Un jardin : couper l'arrosage économise de l'eau aujourd'hui mais tue les fleurs."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Profit is the same thing as value.",
+          "question_fr": "Le profit est la même chose que la valeur.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Profit is one measure of value only.",
+          "explanation_fr": "Le profit n'est qu'une mesure de la valeur."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the finance manager at Cleanly, a cleaning firm. To hit this year's profit target the board proposes to halve staff training, knowing service quality will slip next year.",
+          "scenario_fr_md": "Vous êtes responsable financier chez Cleanly, société de nettoyage. Pour atteindre le profit de l'année, le conseil propose de réduire de moitié la formation, sachant que la qualité de service baissera l'an prochain.",
+          "qtype": "mcq",
+          "question": "What does this illustrate?",
+          "question_fr": "Qu'illustre cette décision ?",
+          "options": [
+            "Short-term profit can destroy long-term value",
+            "Profit always equals value",
+            "Training is a delivery channel"
+          ],
+          "options_fr": [
+            "Un profit à court terme peut détruire la valeur à long terme",
+            "Le profit égale toujours la valeur",
+            "La formation est un canal de livraison"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Value has a time dimension.",
+          "explanation_fr": "La valeur a une dimension temporelle."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Four aspects: define, create, deliver, capture/share.",
+            "Value is wider than price, cost, profit or cash.",
+            "Short-term gains can destroy long-term value."
+          ],
+          "bullets_fr": [
+            "Quatre volets : définir, créer, livrer, capter/partager.",
+            "La valeur dépasse prix, coût, profit ou trésorerie.",
+            "Les gains à court terme peuvent détruire la valeur à long terme."
+          ],
+          "trap_fr": "Creating = partenaires, ressources, processus ; delivering = segments et canaux."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which belongs to DELIVERING value?",
+              "question_fr": "Lequel relève de la LIVRAISON de valeur ?",
+              "options": [
+                "Customer segments and channels",
+                "Dividends",
+                "Partners and resources"
+              ],
+              "options_fr": [
+                "Segments de clientèle et canaux",
+                "Dividendes",
+                "Partenaires et ressources"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Segments and channels deliver.",
+              "explanation_fr": "Segments et canaux livrent."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Value has both financial and non-financial dimensions.",
+              "question_fr": "La valeur a des dimensions financières et non financières.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Brand, trust and skills are non-financial value.",
+              "explanation_fr": "Marque, confiance et compétences sont de la valeur non financière."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Cash flow is best described as...",
+              "question_fr": "Les flux de trésorerie sont mieux décrits comme...",
+              "options": [
+                "A customer segment",
+                "A measure or store of value",
+                "The definition of value"
+              ],
+              "options_fr": [
+                "Un segment de clientèle",
+                "Une mesure ou réserve de valeur",
+                "La définition de la valeur"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Cash is a store of value.",
+              "explanation_fr": "La trésorerie est une réserve de valeur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch02-l2",
+      "title": "Stakeholders: who matters most?",
+      "title_fr": "Parties prenantes : qui compte le plus ?",
+      "objective_fr": "Classer les parties prenantes (Mendelow, pouvoir-légitimité-urgence).",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A tax authority has little interest in your strategy but can act if it sees a compliance risk. How should you treat it?",
+          "question_fr": "Une administration fiscale s'intéresse peu à votre stratégie mais peut agir en cas de risque de conformité. Comment la traiter ?",
+          "options": [
+            "Minimal effort",
+            "Key player",
+            "Keep satisfied"
+          ],
+          "options_fr": [
+            "Effort minimal",
+            "Acteur clé",
+            "La tenir satisfaite"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "High power, low interest = keep satisfied.",
+          "explanation_fr": "Pouvoir élevé, intérêt faible = tenir satisfait."
+        },
+        {
+          "type": "concept",
+          "title": "Mendelow's matrix",
+          "title_fr": "La matrice de Mendelow",
+          "body_md": "A **stakeholder** can affect or be affected by the firm (Freeman).\n\n| | Low interest | High interest |\n|---|---|---|\n| High power | Keep satisfied | Key player |\n| Low power | Minimal effort | Keep informed |",
+          "body_fr_md": "Une **partie prenante** peut influencer l'entreprise ou être affectée par elle (Freeman).\n\n| | Intérêt faible | Intérêt élevé |\n|---|---|---|\n| Pouvoir élevé | Tenir satisfait | Acteur clé |\n| Pouvoir faible | Effort minimal | Tenir informé |",
+          "key_terms": [
+            {
+              "en": "stakeholder",
+              "fr": "partie prenante"
+            },
+            {
+              "en": "key player",
+              "fr": "acteur clé"
+            }
+          ],
+          "analogy_fr": "Le propriétaire d'un immeuble (pouvoir) et les locataires (intérêt)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Employees keen to influence plans but with no decision power are...",
+          "question_fr": "Des salariés désireux d'influencer les plans mais sans pouvoir de décision sont...",
+          "options": [
+            "Keep informed",
+            "Minimal effort",
+            "Key players"
+          ],
+          "options_fr": [
+            "À tenir informés",
+            "Effort minimal",
+            "Acteurs clés"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Low power, high interest = keep informed.",
+          "explanation_fr": "Pouvoir faible, intérêt élevé = tenir informé."
+        },
+        {
+          "type": "concept",
+          "title": "Value-based ranking",
+          "title_fr": "Classement par la valeur",
+          "body_md": "Rank stakeholders on **power, legitimacy, urgency**.\n\nFour steps: **identify** stakeholders, **rank** them, **establish needs**, **formulate value propositions**.\n\nCustomers give loyalty, suppliers give resources, investors give capital.",
+          "body_fr_md": "Classez les parties prenantes selon **pouvoir, légitimité, urgence**.\n\nQuatre étapes : **identifier**, **classer**, **établir les besoins**, **formuler des propositions de valeur**.\n\nLes clients apportent la fidélité, les fournisseurs les ressources, les investisseurs le capital.",
+          "key_terms": [
+            {
+              "en": "legitimacy",
+              "fr": "légitimité"
+            },
+            {
+              "en": "value proposition",
+              "fr": "proposition de valeur"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "After ranking stakeholders, the next step is to...",
+          "question_fr": "Après le classement des parties prenantes, l'étape suivante est de...",
+          "options": [
+            "Pay dividends",
+            "Establish their needs",
+            "Identify them"
+          ],
+          "options_fr": [
+            "Verser des dividendes",
+            "Établir leurs besoins",
+            "Les identifier"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Identify, rank, needs, propositions.",
+          "explanation_fr": "Identifier, classer, besoins, propositions."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are strategy lead at Kiosko, a coffee chain planning a loyalty app. Stakeholders: customers, baristas, bean suppliers, investors, the local council (which licenses stalls but rarely follows the chain's plans).",
+          "scenario_fr_md": "Vous êtes responsable stratégie chez Kiosko, chaîne de cafés qui prépare une appli de fidélité. Parties prenantes : clients, baristas, fournisseurs de grains, investisseurs, mairie (qui délivre les licences mais suit peu les projets).",
+          "qtype": "mcq",
+          "question": "Where does the council sit and what approach fits?",
+          "question_fr": "Où se situe la mairie et quelle approche ?",
+          "options": [
+            "Key player",
+            "Keep informed",
+            "High power, low interest: keep satisfied"
+          ],
+          "options_fr": [
+            "Acteur clé",
+            "Tenir informée",
+            "Pouvoir élevé, intérêt faible : tenir satisfaite"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Licensing power but low interest.",
+          "explanation_fr": "Pouvoir de licence mais faible intérêt."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Mendelow: power x interest gives four treatments.",
+            "Ranking uses power, legitimacy, urgency.",
+            "Four steps: identify, rank, needs, value propositions."
+          ],
+          "bullets_fr": [
+            "Mendelow : pouvoir x intérêt donne quatre traitements.",
+            "Classement : pouvoir, légitimité, urgence.",
+            "Quatre étapes : identifier, classer, besoins, propositions."
+          ],
+          "trap_fr": "Un régulateur (pouvoir élevé, intérêt faible) est « tenir satisfait », pas « acteur clé »."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "A major shareholder with high power and high interest is a...",
+              "question_fr": "Un actionnaire majeur à pouvoir et intérêt élevés est un...",
+              "options": [
+                "Key player",
+                "Keep informed",
+                "Minimal effort"
+              ],
+              "options_fr": [
+                "Acteur clé",
+                "À tenir informé",
+                "Effort minimal"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "High/high = key player.",
+              "explanation_fr": "Élevé/élevé = acteur clé."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which THREE attributes rank stakeholders for value creation?",
+              "question_fr": "Quels attributs servent à classer les parties prenantes ?",
+              "options": [
+                "Age",
+                "Power",
+                "Legitimacy",
+                "Urgency"
+              ],
+              "options_fr": [
+                "Ancienneté",
+                "Pouvoir",
+                "Légitimité",
+                "Urgence"
+              ],
+              "answer": [
+                1,
+                2,
+                3
+              ],
+              "explanation_en": "Power, legitimacy, urgency.",
+              "explanation_fr": "Pouvoir, légitimité, urgence."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Suppliers mainly contribute custom and cash flow, and expect resources in return.",
+              "question_fr": "Les fournisseurs attendent surtout du chiffre d'affaires et des flux réguliers et apportent des ressources.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Suppliers give resources, need custom and cash flow.",
+              "explanation_fr": "Les fournisseurs apportent des ressources et veulent des commandes et des flux de trésorerie."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch02-l3",
+      "title": "Delivering, capturing and sharing value",
+      "title_fr": "Livrer, capter et partager la valeur",
+      "objective_fr": "Segmenter, choisir des canaux, séparer coûts et revenus, partager le surplus.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A retailer's channels (shop, website, app) do not connect with each other. What is the likely risk?",
+          "question_fr": "Les canaux d'un détaillant (magasin, site, appli) ne communiquent pas. Quel risque ?",
+          "options": [
+            "Brand reputation and customer satisfaction may erode",
+            "None",
+            "Costs fall automatically"
+          ],
+          "options_fr": [
+            "La réputation et la satisfaction client peuvent s'éroder",
+            "Aucun",
+            "Les coûts baissent automatiquement"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Channels must be integrated.",
+          "explanation_fr": "Les canaux doivent être intégrés."
+        },
+        {
+          "type": "concept",
+          "title": "Segments and channels",
+          "title_fr": "Segments et canaux",
+          "body_md": "Delivery = **customer segments** + **channels**.\n\nGood segments are **measurable, mutually exclusive, stable, substantial, easy to understand**.\n\nChannels must be **integrated** or advantage erodes.",
+          "body_fr_md": "Livrer = **segments de clientèle** + **canaux**.\n\nUn bon segment est **mesurable, exclusif, stable, substantiel, facile à comprendre**.\n\nLes canaux doivent être **intégrés** sinon l'avantage s'érode.",
+          "key_terms": [
+            {
+              "en": "customer segment",
+              "fr": "segment de clientèle"
+            },
+            {
+              "en": "channel",
+              "fr": "canal"
+            }
+          ],
+          "analogy_fr": "Un restaurant qui prend réservations par téléphone, site et appli sans agenda commun."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is NOT a criterion for a useful segment?",
+          "question_fr": "Lequel n'est PAS un critère de segment utile ?",
+          "options": [
+            "It must be secret",
+            "Stable",
+            "Measurable"
+          ],
+          "options_fr": [
+            "Il doit être secret",
+            "Stable",
+            "Mesurable"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Measurable, exclusive, stable, substantial, understandable.",
+          "explanation_fr": "Mesurable, exclusif, stable, substantiel, compréhensible."
+        },
+        {
+          "type": "concept",
+          "title": "Cost, revenue, surplus",
+          "title_fr": "Coûts, revenus, surplus",
+          "body_md": "**Cost model** drivers: process efficiency, activity levels, resources consumed, price of resources.\n\n**Revenue model**: how and when customers pay, plus **collection policy**.\n\n**Surplus** = revenue from delivering value - cost of creating it. It is shared as tax, dividends, executive pay or retained income.",
+          "body_fr_md": "Le **modèle de coûts** dépend de : efficience des processus, niveaux d'activité, ressources consommées, prix des ressources.\n\nLe **modèle de revenus** : comment et quand les clients paient, plus la **politique de recouvrement**.\n\n**Surplus** = revenus de la livraison - coût de création. Il est partagé : impôts, dividendes, rémunération des dirigeants, bénéfices non distribués.",
+          "key_terms": [
+            {
+              "en": "cost model",
+              "fr": "modèle de coûts"
+            },
+            {
+              "en": "revenue model",
+              "fr": "modèle de revenus"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Collection policy (chasing customer payments) belongs to the...",
+          "question_fr": "La politique de recouvrement relève du...",
+          "options": [
+            "Mendelow matrix",
+            "Cost model",
+            "Revenue model"
+          ],
+          "options_fr": [
+            "Matrice de Mendelow",
+            "Modèle de coûts",
+            "Modèle de revenus"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Collection = revenue model.",
+          "explanation_fr": "Recouvrement = modèle de revenus."
+        },
+        {
+          "type": "concept",
+          "title": "Five models",
+          "title_fr": "Cinq modèles",
+          "body_md": "Christison and Choo: **mission** (why), **business** (what), **value**, **operating** (how: processes, data, technology, people, governance) and **transformation** (change).\n\nBusiness model = WHAT; operating model = HOW.",
+          "body_fr_md": "Christison et Choo : modèle de **mission** (pourquoi), **business** (quoi), **valeur**, **opérationnel** (comment : processus, données, technologie, personnes, gouvernance) et **transformation** (changement).\n\nModèle économique = QUOI ; modèle opérationnel = COMMENT.",
+          "key_terms": [
+            {
+              "en": "operating model",
+              "fr": "modèle opérationnel"
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are advising Brightfield, a solar installer. Its board asks how to treat the $2m annual surplus: pay shareholders, raise bonuses, or keep it for new vans.",
+          "scenario_fr_md": "Vous conseillez Brightfield, installateur solaire. Le conseil se demande que faire du surplus annuel de 2 M$ : dividendes, primes ou achat de fourgons.",
+          "qtype": "mcq",
+          "question": "These options are examples of...",
+          "question_fr": "Ces options sont des exemples de...",
+          "options": [
+            "Channel integration",
+            "Creating value",
+            "Sharing residual value"
+          ],
+          "options_fr": [
+            "Intégration des canaux",
+            "Création de valeur",
+            "Partage de la valeur résiduelle"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Surplus is shared as dividends, pay, retained income, tax.",
+          "explanation_fr": "Le surplus est partagé : dividendes, rémunérations, réserves, impôts."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Deliver: segments (5 criteria) and integrated channels.",
+            "Cost model vs revenue model (collection = revenue).",
+            "Surplus is shared: tax, dividends, pay, retained income.",
+            "Business model = WHAT; operating model = HOW."
+          ],
+          "bullets_fr": [
+            "Livrer : segments (5 critères) et canaux intégrés.",
+            "Modèle de coûts vs de revenus (recouvrement = revenus).",
+            "Le surplus est partagé : impôts, dividendes, rémunérations, réserves.",
+            "Modèle économique = QUOI ; opérationnel = COMMENT."
+          ],
+          "trap_fr": "Ne pas mettre un élément du modèle de revenus dans le modèle de coûts."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which model describes HOW the business runs?",
+              "question_fr": "Quel modèle décrit COMMENT l'entreprise fonctionne ?",
+              "options": [
+                "Operating model",
+                "Value model",
+                "Mission model"
+              ],
+              "options_fr": [
+                "Modèle opérationnel",
+                "Modèle de valeur",
+                "Modèle de mission"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Operating = how.",
+              "explanation_fr": "Opérationnel = comment."
+            },
+            {
+              "qtype": "multi",
+              "question": "Which TWO are normal ways of sharing residual value?",
+              "question_fr": "Lesquels sont deux façons normales de partager la valeur résiduelle ?",
+              "options": [
+                "Tax",
+                "Dividends",
+                "Channel integration"
+              ],
+              "options_fr": [
+                "Impôts",
+                "Dividendes",
+                "Intégration des canaux"
+              ],
+              "answer": [
+                0,
+                1
+              ],
+              "explanation_en": "Tax, dividends, pay, retained income.",
+              "explanation_fr": "Impôts, dividendes, salaires, réserves."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Value is captured when the customer pays for the value delivered.",
+              "question_fr": "La valeur est captée quand le client paie la valeur livrée.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Capture follows delivery via the revenue model.",
+              "explanation_fr": "La captation suit la livraison via le modèle de revenus."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -9,22 +9,22 @@
     "difficulty": 2,
     "question": "Verano plc has invested $2,400,000 in a new kitchen appliance and requires a 15% annual return on this investment. The market price is set at $78 per unit and sales of 12,000 units a year are expected. What is the target cost per unit?",
     "options": [
+      "$63.00",
       "$30.00",
       "$48.00",
-      "$63.00",
       "$66.30"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Required profit = 15% x $2,400,000 = $360,000, or $30 per unit (360,000/12,000). Target cost = 78 - 30 = $48.00.",
     "explanation_fr": "Profit requis = 15 % x 2 400 000 = 360 000 $, soit 30 $ par unité. Coût cible = 78 - 30 = 48,00 $.",
     "trap": "66,30 $ : on applique 15 % au prix (marge sur prix) au lieu du rendement exigé sur l'investissement. 30,00 $ : c'est le profit unitaire, pas le coût.",
     "question_fr": "Verano plc a investi 2 400 000 $ dans un nouvel appareil électroménager et exige un rendement annuel de 15 % sur cet investissement. Le prix de marché est fixé à 78 $ l'unité et les ventes attendues sont de 12 000 unités par an. Quel est le coût cible (target cost) par unité ?",
     "options_fr": [
+      "63,00 $",
       "30,00 $",
       "48,00 $",
-      "63,00 $",
       "66,30 $"
     ]
   },
@@ -76,22 +76,22 @@
     "difficulty": 1,
     "question": "A firm in a competitive market with demanding shareholders finds a cost gap on a new product. Which action is a legitimate way to close the gap?",
     "options": [
-      "Increase the selling price",
-      "Accept a lower profit margin",
+      "Reduce the selling price to win volume",
       "Redesign the product to use fewer, standard components",
-      "Reduce the selling price to win volume"
+      "Accept a lower profit margin",
+      "Increase the selling price"
     ],
     "answer": [
-      2
+      1
     ],
     "explanation_en": "In target costing the price is set by the market and the margin by shareholders, so the gap must be closed through cost: redesign, value engineering, cheaper materials, standard parts or productivity gains.",
     "explanation_fr": "Le prix est fixé par le marché et la marge par les actionnaires : l'écart se comble par les coûts (re-conception, analyse de la valeur, composants standards, productivité).",
     "question_fr": "Une entreprise sur un marché concurrentiel, avec des actionnaires exigeants, constate un écart de coût sur un nouveau produit. Quelle action est un moyen légitime de combler cet écart ?",
     "options_fr": [
-      "Augmenter le prix de vente",
-      "Accepter une marge bénéficiaire plus faible",
+      "Baisser le prix de vente pour gagner du volume",
       "Repenser le produit pour utiliser des composants moins nombreux et standardisés",
-      "Baisser le prix de vente pour gagner du volume"
+      "Accepter une marge bénéficiaire plus faible",
+      "Augmenter le prix de vente"
     ]
   },
   {
@@ -104,22 +104,22 @@
     "difficulty": 1,
     "question": "Which statement correctly contrasts target costing with standard costing?",
     "options": [
-      "Target costing is an internal, reactive cost control tool; standard costing is market-driven",
-      "Target costing starts from a market price and is a proactive cost reduction tool; standard costing is an internal cost control tool",
+      "Standard costing is applied before design; target costing after production starts",
       "Both start from a market price and subtract a profit margin",
-      "Standard costing is applied before design; target costing after production starts"
+      "Target costing starts from a market price and is a proactive cost reduction tool; standard costing is an internal cost control tool",
+      "Target costing is an internal, reactive cost control tool; standard costing is market-driven"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Target costing is a pull approach: market price minus required profit gives the cost ceiling before design. Standard costing is a push, internal, reactive control tool: cost plus mark-up gives the price.",
     "explanation_fr": "Coût cible : approche tirée par le marché, proactive, réduction des coûts avant conception. Coût standard : outil interne, réactif, de contrôle (coût + marge = prix).",
     "question_fr": "Quelle affirmation oppose correctement le coût cible (target costing) et le coût standard (standard costing) ?",
     "options_fr": [
-      "Le coût cible est un outil interne et réactif de maîtrise des coûts ; le coût standard est orienté marché",
-      "Le coût cible part d'un prix de marché et est un outil proactif de réduction des coûts ; le coût standard est un outil interne de maîtrise des coûts",
+      "Le coût standard est appliqué avant la conception ; le coût cible après le début de la production",
       "Les deux partent d'un prix de marché et en soustraient une marge bénéficiaire",
-      "Le coût standard est appliqué avant la conception ; le coût cible après le début de la production"
+      "Le coût cible part d'un prix de marché et est un outil proactif de réduction des coûts ; le coût standard est un outil interne de maîtrise des coûts",
+      "Le coût cible est un outil interne et réactif de maîtrise des coûts ; le coût standard est orienté marché"
     ]
   },
   {
@@ -132,26 +132,26 @@
     "difficulty": 2,
     "question": "Which of the following are features of target costing? Select ALL that apply.",
     "options": [
-      "A cross-functional team including marketing, design and purchasing",
-      "The target is set before major development costs are incurred",
-      "The target is set once at the start of production and rarely reviewed",
       "Focus on what the product should cost in the long term",
-      "The cost is based on production information only"
+      "The cost is based on production information only",
+      "A cross-functional team including marketing, design and purchasing",
+      "The target is set once at the start of production and rarely reviewed",
+      "The target is set before major development costs are incurred"
     ],
     "answer": [
       0,
-      1,
-      3
+      2,
+      4
     ],
     "explanation_en": "Target costing uses a team approach, is set before development costs are committed, and focuses on the long-term cost with continuous reduction. Infrequent review and a production-only basis describe standard costs.",
     "explanation_fr": "Coût cible : équipe pluridisciplinaire, fixé avant d'engager les coûts de développement, vision long terme. Révision rare et base production seule = coût standard.",
     "question_fr": "Parmi les éléments suivants, lesquels sont des caractéristiques du coût cible ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Une équipe pluridisciplinaire incluant le marketing, la conception et les achats",
-      "La cible est fixée avant que d'importants coûts de développement ne soient engagés",
-      "La cible est fixée une seule fois au début de la production et rarement revue",
       "L'accent est mis sur ce que le produit devrait coûter à long terme",
-      "Le coût repose uniquement sur les informations de production"
+      "Le coût repose uniquement sur les informations de production",
+      "Une équipe pluridisciplinaire incluant le marketing, la conception et les achats",
+      "La cible est fixée une seule fois au début de la production et rarement revue",
+      "La cible est fixée avant que d'importants coûts de développement ne soient engagés"
     ]
   },
   {
@@ -188,22 +188,22 @@
     "difficulty": 2,
     "question": "Why are the savings from target costing usually larger than those from Kaizen costing?",
     "options": [
-      "Kaizen applies only to fixed costs",
-      "Target costing acts at the design stage, where most of a product's costs are locked in",
+      "Target costing ignores the selling price",
       "Kaizen targets are set annually rather than monthly",
-      "Target costing ignores the selling price"
+      "Kaizen applies only to fixed costs",
+      "Target costing acts at the design stage, where most of a product's costs are locked in"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Target costing works at the design stage, when around 80 to 90% of costs are committed. Kaizen costing works during manufacturing, when the design is fixed, so savings are smaller and incremental.",
     "explanation_fr": "Le coût cible agit à la conception, où 80 à 90 % des coûts sont engagés. Le Kaizen agit en production, design figé : gains plus faibles et progressifs.",
     "question_fr": "Pourquoi les économies issues du coût cible sont-elles généralement plus importantes que celles du coût Kaizen ?",
     "options_fr": [
-      "Le Kaizen ne s'applique qu'aux coûts fixes",
-      "Le coût cible agit au stade de la conception, où la plupart des coûts d'un produit sont déjà engagés (locked in)",
+      "Le coût cible ignore le prix de vente",
       "Les objectifs Kaizen sont fixés annuellement plutôt que mensuellement",
-      "Le coût cible ignore le prix de vente"
+      "Le Kaizen ne s'applique qu'aux coûts fixes",
+      "Le coût cible agit au stade de la conception, où la plupart des coûts d'un produit sont déjà engagés (locked in)"
     ]
   },
   {
@@ -216,22 +216,22 @@
     "difficulty": 2,
     "question": "What is 'Genka Kaizen' in Japanese cost management?",
     "options": [
+      "A method of pricing based on full cost plus a mark-up",
       "A value engineering method used at the concept design stage",
-      "Continued target cost reduction during production, with targets reset regularly (often every six months or monthly)",
       "A Japanese name for standard costing",
-      "A method of pricing based on full cost plus a mark-up"
+      "Continued target cost reduction during production, with targets reset regularly (often every six months or monthly)"
     ],
     "answer": [
-      1
+      3
     ],
     "explanation_en": "Once production starts, target costing continues as Genka Kaizen: cost reduction targets for fixed and variable costs are reset frequently, and a committee helps managers who miss their targets.",
     "explanation_fr": "Après le lancement, le coût cible se poursuit en Genka Kaizen : objectifs de réduction (fixes et variables) révisés fréquemment pendant la production.",
     "question_fr": "Qu'est-ce que le « Genka Kaizen » dans la gestion des coûts japonaise ?",
     "options_fr": [
+      "Une méthode de fixation des prix fondée sur le coût complet majoré d'une marge",
       "Une méthode d'ingénierie de la valeur utilisée au stade de la conception du concept",
-      "La poursuite de la réduction du coût cible pendant la production, avec des objectifs redéfinis régulièrement (souvent tous les six mois ou tous les mois)",
       "Un nom japonais pour le coût standard",
-      "Une méthode de fixation des prix fondée sur le coût complet majoré d'une marge"
+      "La poursuite de la réduction du coût cible pendant la production, avec des objectifs redéfinis régulièrement (souvent tous les six mois ou tous les mois)"
     ]
   },
   {
@@ -244,22 +244,22 @@
     "difficulty": 1,
     "question": "What is the difference between value analysis and value engineering?",
     "options": [
-      "Value analysis applies to existing products; value engineering to products not yet in production",
       "Value analysis applies to new products; value engineering to existing products",
+      "There is no difference; the terms are used only in different industries",
       "Value analysis concerns services only; value engineering concerns manufactured goods",
-      "There is no difference; the terms are used only in different industries"
+      "Value analysis applies to existing products; value engineering to products not yet in production"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Both seek to deliver the required function and quality at lowest cost. Value analysis reviews existing products; value engineering is applied at design, before production.",
     "explanation_fr": "Même objectif (fonction et qualité au moindre coût). Analyse de la valeur = produits existants ; ingénierie de la valeur = produits pas encore fabriqués.",
     "question_fr": "Quelle est la différence entre l'analyse de la valeur (value analysis) et l'ingénierie de la valeur (value engineering) ?",
     "options_fr": [
-      "L'analyse de la valeur s'applique aux produits existants ; l'ingénierie de la valeur aux produits pas encore en production",
       "L'analyse de la valeur s'applique aux nouveaux produits ; l'ingénierie de la valeur aux produits existants",
+      "Il n'y a aucune différence ; les termes sont simplement utilisés dans des secteurs différents",
       "L'analyse de la valeur concerne uniquement les services ; l'ingénierie de la valeur les biens manufacturés",
-      "Il n'y a aucune différence ; les termes sont simplement utilisés dans des secteurs différents"
+      "L'analyse de la valeur s'applique aux produits existants ; l'ingénierie de la valeur aux produits pas encore en production"
     ]
   },
   {
@@ -274,11 +274,11 @@
     "options": [
       "Cost value",
       "Use value",
-      "Esteem value",
-      "Exchange value"
+      "Exchange value",
+      "Esteem value"
     ],
     "answer": [
-      3
+      2
     ],
     "explanation_en": "Exchange value is the price customers will pay. Cost value is the producer's cost, use value is the product's function, and esteem value is the prestige of ownership.",
     "explanation_fr": "Valeur d'échange = prix payé. Valeur de coût = coût de fabrication ; valeur d'usage = fonction ; valeur d'estime = prestige.",
@@ -286,8 +286,8 @@
     "options_fr": [
       "Valeur de coût (cost value)",
       "Valeur d'usage (use value)",
-      "Valeur d'estime (esteem value)",
-      "Valeur d'échange (exchange value)"
+      "Valeur d'échange (exchange value)",
+      "Valeur d'estime (esteem value)"
     ]
   },
   {
@@ -300,10 +300,10 @@
     "difficulty": 2,
     "question": "A luxury pen maker carries out value analysis. What should it aim for?",
     "options": [
-      "Reduce esteem value to cut costs",
-      "Keep use and esteem value while reducing cost value",
       "Increase cost value to support a premium price",
-      "Reduce exchange value to gain market share"
+      "Keep use and esteem value while reducing cost value",
+      "Reduce exchange value to gain market share",
+      "Reduce esteem value to cut costs"
     ],
     "answer": [
       1
@@ -312,10 +312,10 @@
     "explanation_fr": "Garder l'usage et l'estime auxquels tient le client, tout en baissant le coût : meilleure relation valeur/coût.",
     "question_fr": "Un fabricant de stylos de luxe mène une analyse de la valeur. Quel doit être son objectif ?",
     "options_fr": [
-      "Réduire la valeur d'estime pour diminuer les coûts",
-      "Préserver la valeur d'usage et la valeur d'estime tout en réduisant la valeur de coût",
       "Augmenter la valeur de coût pour justifier un prix premium",
-      "Réduire la valeur d'échange pour gagner des parts de marché"
+      "Préserver la valeur d'usage et la valeur d'estime tout en réduisant la valeur de coût",
+      "Réduire la valeur d'échange pour gagner des parts de marché",
+      "Réduire la valeur d'estime pour diminuer les coûts"
     ]
   },
   {
@@ -346,23 +346,23 @@
     "difficulty": 2,
     "question": "The heart-rate sensor function has a target cost of $72 but its expected cost is $90. What is its value ratio and the appropriate action?",
     "options": [
-      "1.25; keep the function as it is",
-      "0.80; modify, find an alternative way to provide it, or eliminate the function",
+      "1.25; reduce spending on other functions instead",
       "0.80; increase the selling price of the watch",
-      "1.25; reduce spending on other functions instead"
+      "0.80; modify, find an alternative way to provide it, or eliminate the function",
+      "1.25; keep the function as it is"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Value ratio = target cost (value) / expected cost = 72/90 = 0.80. Below 1, the function costs more than customers value it, so it should be modified, re-evaluated or eliminated.",
     "explanation_fr": "Ratio de valeur = 72 / 90 = 0,80. Inférieur à 1 : la fonction coûte plus que sa valeur pour le client. Il faut la modifier, trouver une alternative ou la supprimer.",
     "trap": "1,25 : ratio inversé (coût / valeur).",
     "question_fr": "La fonction capteur de fréquence cardiaque a un coût cible de 72 $ mais son coût prévu est de 90 $. Quel est son ratio de valeur (value ratio) et l'action appropriée ?",
     "options_fr": [
-      "1,25 ; conserver la fonction telle quelle",
-      "0,80 ; modifier la fonction, trouver un autre moyen de la fournir ou la supprimer",
+      "1,25 ; réduire plutôt les dépenses sur les autres fonctions",
       "0,80 ; augmenter le prix de vente de la montre",
-      "1,25 ; réduire plutôt les dépenses sur les autres fonctions"
+      "0,80 ; modifier la fonction, trouver un autre moyen de la fournir ou la supprimer",
+      "1,25 ; conserver la fonction telle quelle"
     ]
   },
   {
@@ -376,15 +376,15 @@
     "question": "Which of the following are SUPPORT activities in Porter's value chain? Select ALL that apply.",
     "options": [
       "Procurement",
-      "Outbound logistics",
-      "Human resource management",
-      "Operations",
       "Firm infrastructure",
-      "Technology development"
+      "Operations",
+      "Outbound logistics",
+      "Technology development",
+      "Human resource management"
     ],
     "answer": [
       0,
-      2,
+      1,
       4,
       5
     ],
@@ -394,11 +394,11 @@
     "question_fr": "Parmi les suivantes, lesquelles sont des activités de SOUTIEN (support activities) de la chaîne de valeur de Porter ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
       "Approvisionnements",
-      "Logistique externe",
-      "Gestion des ressources humaines",
-      "Production",
       "Infrastructure de l'entreprise",
-      "Développement technologique"
+      "Production",
+      "Logistique externe",
+      "Développement technologique",
+      "Gestion des ressources humaines"
     ]
   },
   {
@@ -411,10 +411,10 @@
     "difficulty": 2,
     "question": "A garden-equipment maker runs a finished-goods warehouse and schedules its own delivery vans to customers. In Porter's value chain these are part of:",
     "options": [
+      "Procurement",
       "Inbound logistics",
-      "Operations",
       "Outbound logistics",
-      "Procurement"
+      "Operations"
     ],
     "answer": [
       2
@@ -424,10 +424,10 @@
     "trap": "Logistique amont : elle concerne la réception et le stockage des intrants, pas des produits finis.",
     "question_fr": "Un fabricant de matériel de jardin exploite un entrepôt de produits finis et planifie ses propres camionnettes de livraison vers les clients. Dans la chaîne de valeur de Porter, ces éléments relèvent de :",
     "options_fr": [
+      "Les approvisionnements (procurement)",
       "La logistique interne (inbound logistics)",
-      "La production (operations)",
       "La logistique externe (outbound logistics)",
-      "Les approvisionnements (procurement)"
+      "La production (operations)"
     ]
   },
   {
@@ -440,22 +440,22 @@
     "difficulty": 2,
     "question": "Shank and Govindarajan suggest a three-step method for strategic value chain analysis. Which is the correct sequence?",
     "options": [
-      "Diagnose cost drivers; identify the industry value chain; set prices",
       "Identify the industry value chain and assign costs, revenues and assets; diagnose the cost drivers of each activity; develop sustainable cost advantage",
-      "Benchmark competitors; outsource support activities; cut headcount",
-      "Develop cost advantage; identify activities; diagnose drivers"
+      "Diagnose cost drivers; identify the industry value chain; set prices",
+      "Develop cost advantage; identify activities; diagnose drivers",
+      "Benchmark competitors; outsource support activities; cut headcount"
     ],
     "answer": [
-      1
+      0
     ],
     "explanation_en": "Step 1: identify the industry value chain and assign costs, revenues and assets to activities. Step 2: diagnose the cost drivers of each activity. Step 3: build sustainable cost advantage by controlling drivers better than rivals or reconfiguring the chain.",
     "explanation_fr": "1) Identifier la chaîne de valeur du secteur et y affecter coûts, revenus, actifs. 2) Diagnostiquer les inducteurs de chaque activité. 3) Créer un avantage de coût durable.",
     "question_fr": "Shank et Govindarajan proposent une méthode en trois étapes pour l'analyse stratégique de la chaîne de valeur. Quelle est la séquence correcte ?",
     "options_fr": [
-      "Diagnostiquer les inducteurs de coûts ; identifier la chaîne de valeur du secteur ; fixer les prix",
       "Identifier la chaîne de valeur du secteur et y affecter coûts, produits et actifs ; diagnostiquer les inducteurs de coûts de chaque activité ; développer un avantage de coût durable",
-      "Se comparer aux concurrents (benchmarking) ; externaliser les activités de soutien ; réduire les effectifs",
-      "Développer un avantage de coût ; identifier les activités ; diagnostiquer les inducteurs"
+      "Diagnostiquer les inducteurs de coûts ; identifier la chaîne de valeur du secteur ; fixer les prix",
+      "Développer un avantage de coût ; identifier les activités ; diagnostiquer les inducteurs",
+      "Se comparer aux concurrents (benchmarking) ; externaliser les activités de soutien ; réduire les effectifs"
     ]
   },
   {
@@ -506,13 +506,13 @@
     "difficulty": 2,
     "question": "Which of the following statements about life-cycle costing are TRUE? Select ALL that apply.",
     "options": [
-      "It can help allocate resources to non-production activities, e.g. less marketing for a mature product",
       "Planning and design costs are excluded from life-cycle cost",
       "Lower costs can be achieved by designing costs out of the product early",
-      "It compares actual costs with a life-cycle cost budget for the product"
+      "It compares actual costs with a life-cycle cost budget for the product",
+      "It can help allocate resources to non-production activities, e.g. less marketing for a mature product"
     ],
     "answer": [
-      0,
+      1,
       2,
       3
     ],
@@ -520,10 +520,10 @@
     "explanation_fr": "Le coût sur cycle de vie inclut tout, de la conception à l'abandon. Il aide à allouer les ressources, pousse à éliminer les coûts dès la conception et suit le réel par rapport à un budget de cycle de vie.",
     "question_fr": "Parmi les affirmations suivantes sur le coût du cycle de vie (life-cycle costing), lesquelles sont VRAIES ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
-      "Il peut aider à allouer les ressources aux activités hors production, p. ex. moins de marketing pour un produit en maturité",
       "Les coûts de planification et de conception sont exclus du coût du cycle de vie",
       "Des coûts plus faibles peuvent être obtenus en éliminant les coûts dès la conception du produit",
-      "Il compare les coûts réels à un budget de coût du cycle de vie du produit"
+      "Il compare les coûts réels à un budget de coût du cycle de vie du produit",
+      "Il peut aider à allouer les ressources aux activités hors production, p. ex. moins de marketing pour un produit en maturité"
     ]
   },
   {
@@ -588,22 +588,22 @@
     "difficulty": 1,
     "question": "Which of the following is NOT one of the three factors to manage in order to maximise a product's return over its life cycle?",
     "options": [
-      "Design costs out of the product",
       "Minimise the time to market",
+      "Delay the launch until competitors have tested the market",
       "Maximise the length of the life cycle",
-      "Delay the launch until competitors have tested the market"
+      "Design costs out of the product"
     ],
     "answer": [
-      3
+      1
     ],
     "explanation_en": "The three factors are: design costs out, minimise time to market, and maximise the length of the life cycle. Delaying the launch shortens the profitable period and gives rivals an advantage.",
     "explanation_fr": "Les trois leviers : éliminer les coûts dès la conception, réduire le délai de mise sur le marché, allonger le cycle de vie. Retarder le lancement profite aux concurrents.",
     "question_fr": "Lequel des éléments suivants ne fait PAS partie des trois facteurs à gérer pour maximiser le rendement d'un produit sur son cycle de vie ?",
     "options_fr": [
-      "Éliminer les coûts dès la conception du produit",
       "Réduire au minimum le délai de mise sur le marché",
+      "Retarder le lancement jusqu'à ce que les concurrents aient testé le marché",
       "Maximiser la durée du cycle de vie",
-      "Retarder le lancement jusqu'à ce que les concurrents aient testé le marché"
+      "Éliminer les coûts dès la conception du produit"
     ]
   },
   {
@@ -616,22 +616,22 @@
     "difficulty": 2,
     "question": "An insurer incurs high costs to check and register each new policyholder. What does customer life-cycle analysis suggest?",
     "options": [
-      "New customers should be avoided because they are loss-making",
-      "Profitability per customer tends to rise the longer the customer stays, so retention strategies are valuable",
       "Each customer should be costed only in the year of acquisition",
-      "Customer costs should be treated as facility-sustaining"
+      "Customer costs should be treated as facility-sustaining",
+      "Profitability per customer tends to rise the longer the customer stays, so retention strategies are valuable",
+      "New customers should be avoided because they are loss-making"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Acquisition costs are recovered over time, and customers tend to become more profitable the longer they stay, up to a plateau. Retention through good service and benefits therefore adds value, and a customer's lifetime can be discounted like an investment.",
     "explanation_fr": "Les coûts d'acquisition se récupèrent avec le temps et un client fidèle devient plus rentable (jusqu'à un plateau). La fidélisation crée de la valeur ; la « vie » du client s'actualise comme un investissement.",
     "question_fr": "Un assureur supporte des coûts élevés pour vérifier et enregistrer chaque nouvel assuré. Que suggère l'analyse du cycle de vie client (customer life-cycle analysis) ?",
     "options_fr": [
-      "Il faut éviter les nouveaux clients car ils sont déficitaires",
-      "La rentabilité par client tend à augmenter avec la durée de la relation, donc les stratégies de fidélisation sont précieuses",
       "Chaque client ne doit être évalué en coût que l'année de son acquisition",
-      "Les coûts clients doivent être traités comme des coûts de niveau site"
+      "Les coûts clients doivent être traités comme des coûts de niveau site",
+      "La rentabilité par client tend à augmenter avec la durée de la relation, donc les stratégies de fidélisation sont précieuses",
+      "Il faut éviter les nouveaux clients car ils sont déficitaires"
     ]
   },
   {

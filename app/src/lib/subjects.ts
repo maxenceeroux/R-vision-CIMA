@@ -1,12 +1,12 @@
 /**
- * Configuration par matière (P2, E2, F2, MCS) et matière sélectionnée (réglage local).
+ * Configuration par matière (P2, E2, F2, MCS) et matière sélectionnée (réglage du compte).
  *
  * Sources : sommaires Kaplan (work/text/<s>/study.txt) et pondérations « Content weighting »
  * des Exam Kits (work/text/<s>/kit.txt), cohérentes avec les CGMA Exam Blueprints 2026-27.
  * Format Objective Test commun : 60 questions, 90 minutes, seuil 100/150.
  */
-import { useSyncExternalStore } from 'react'
 import type { Section } from '../content/types'
+import { getSettings, updateSettings, useSettings } from '../state/store'
 
 export type SubjectId = 'P2' | 'E2' | 'F2' | 'MCS'
 export type TableId = 'pv' | 'annuity' | 'normal' | 'f2formulas'
@@ -176,45 +176,19 @@ export function chapterTitle(id: string, n: number): string | undefined {
   return subjectConfig(id).chapters.find((c) => c.n === n)?.title
 }
 
-// ---------- matière sélectionnée (réglage local, par appareil) ----------
-
-const KEY = 'cima:v1:subject'
-const listeners = new Set<() => void>()
-
-function readSubject(): SubjectId {
-  try {
-    const v = localStorage.getItem(KEY)
-    return isSubjectId(v) ? v : 'P2'
-  } catch {
-    return 'P2'
-  }
-}
-
-let current: SubjectId = readSubject()
+// ---------- matière sélectionnée (réglage du compte : profiles.settings.subject) ----------
 
 export function getSubject(): SubjectId {
-  return current
+  const v = getSettings().subject
+  return isSubjectId(v) ? v : 'P2'
 }
 
 export function setSubject(id: SubjectId): void {
-  if (id === current) return
-  current = id
-  try {
-    localStorage.setItem(KEY, id)
-  } catch {
-    /* stockage indisponible : réglage gardé en mémoire */
-  }
-  listeners.forEach((l) => l())
+  if (id !== getSubject()) updateSettings({ subject: id })
 }
 
-/** Matière sélectionnée, réactive. */
+/** Matière sélectionnée, réactive (suit le compte connecté). */
 export function useSubject(): [SubjectId, (id: SubjectId) => void] {
-  const v = useSyncExternalStore(
-    (l) => {
-      listeners.add(l)
-      return () => listeners.delete(l)
-    },
-    () => current,
-  )
-  return [v, setSubject]
+  const v = useSettings().subject
+  return [isSubjectId(v) ? v : 'P2', setSubject]
 }

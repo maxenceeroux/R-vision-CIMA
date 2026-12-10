@@ -10,6 +10,7 @@ import { Icon, type IconName } from '../components/Icon'
 import { Dialog } from '../components/Dialog'
 import { Field, GoalPicker, UsernameField, useUsernameCheck } from '../components/profile/fields'
 import { AvatarCropper } from '../components/profile/AvatarCropper'
+import { NewPasswordForm } from './ResetPassword'
 
 type Img = (ImageBitmap | HTMLImageElement) & { width: number; height: number }
 
@@ -166,6 +167,48 @@ function ProfileForm() {
   )
 }
 
+function SecurityPanel() {
+  const [open, setOpen] = useState(false)
+  const [done, setDone] = useState(false)
+  return (
+    <Panel>
+      <h2 className="font-semibold">Sécurité</h2>
+      <p className="mt-1 text-sm text-muted">Choisis un nouveau mot de passe (8 caractères minimum). Il remplace l’ancien sur tous tes appareils.</p>
+      {done && (
+        <p role="status" className="mt-3 rounded-xl bg-ok-soft px-3 py-2 text-sm text-ok">
+          Mot de passe modifié.
+        </p>
+      )}
+      {open ? (
+        <div className="mt-4">
+          <NewPasswordForm
+            submitLabel="Changer le mot de passe"
+            onDone={() => {
+              setOpen(false)
+              setDone(true)
+            }}
+          />
+          <Button variant="ghost" className="mt-2 w-full" onClick={() => setOpen(false)}>
+            Annuler
+          </Button>
+        </div>
+      ) : (
+        <Button
+          variant="secondary"
+          className="mt-4 w-full"
+          aria-expanded={open}
+          onClick={() => {
+            setDone(false)
+            setOpen(true)
+          }}
+        >
+          Changer mon mot de passe
+        </Button>
+      )}
+    </Panel>
+  )
+}
+
 function GuestProfile() {
   const { enabled, signOut } = useAuth()
   return (
@@ -238,6 +281,8 @@ export default function Profile() {
             <ProfileForm />
           </Panel>
 
+          <SecurityPanel />
+
           <Panel>
             <h2 className="font-semibold">Compte</h2>
             <dl className="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
@@ -246,7 +291,7 @@ export default function Profile() {
               <dt className="text-muted">Code de classe</dt>
               <dd className="font-medium tracking-widest">{classCode || 'Aucun'}</dd>
             </dl>
-            <p className="mt-2 text-xs text-muted">Le code de classe ne peut pas être modifié. Pour changer de classe ou de mot de passe, contacte l’admin de ta classe.</p>
+            <p className="mt-2 text-xs text-muted">Le code de classe ne peut pas être modifié. Pour changer de classe, contacte l’admin de ta classe.</p>
             <Button variant="secondary" className="mt-4 w-full" onClick={() => void signOut()}>
               <Icon name="user" size={18} />
               Déconnexion

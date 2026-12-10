@@ -1,0 +1,1007 @@
+{
+  "subject": "F2",
+  "chapter": 7,
+  "section": "B",
+  "title": "Provisions and contingencies",
+  "title_fr": "Provisions et éventualités",
+  "lessons": [
+    {
+      "id": "f2-ch07-l1",
+      "title": "Provisions, contingent liabilities and assets",
+      "title_fr": "Provisions, passifs et actifs éventuels",
+      "objective_fr": "Appliquer les critères de IAS 37 et la grille de probabilité.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A customer has sued a company. Lawyers say the company will probably lose and the damages can be estimated. Should a liability be booked?",
+          "question_fr": "Un client poursuit une société. Les avocats pensent qu'elle perdra probablement et que le montant est estimable. Faut-il comptabiliser un passif ?",
+          "options": [
+            "No, nothing",
+            "Yes, a provision",
+            "Only after judgment",
+            "No, disclosure only"
+          ],
+          "options_fr": [
+            "Non, rien",
+            "Oui, une provision",
+            "Après le jugement",
+            "Non, annexe seulement"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Present obligation, probable outflow and reliable estimate: provision.",
+          "explanation_fr": "Obligation actuelle, sortie probable, estimation fiable : provision."
+        },
+        {
+          "type": "concept",
+          "title": "When to recognise a provision",
+          "title_fr": "Quand comptabiliser une provision",
+          "body_md": "A **provision** is a liability of uncertain timing or amount. Recognise it only if **all three**:\n1. a **present obligation** (legal or **constructive**) from a **past event**\n2. a **probable** outflow (more likely than not)\n3. a **reliable estimate**\n\nConstructive obligation: valid expectation created by past practice or published policy.",
+          "body_fr_md": "Une provision est un passif d'échéance ou de montant incertain. Conditions cumulatives : 1. obligation actuelle (juridique ou implicite) née d'un événement passé ; 2. sortie probable (plus probable qu'improbable) ; 3. estimation fiable. Obligation implicite : attente légitime créée par une pratique passée ou une politique publiée.",
+          "key_terms": [
+            {
+              "en": "Provision",
+              "fr": "provision"
+            },
+            {
+              "en": "Constructive obligation",
+              "fr": "obligation implicite"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is NOT required for a provision?",
+          "question_fr": "Laquelle n'est PAS requise pour une provision ?",
+          "options": [
+            "A past event",
+            "A probable outflow",
+            "A board resolution",
+            "A reliable estimate"
+          ],
+          "options_fr": [
+            "Un événement passé",
+            "Une sortie probable",
+            "Une décision du conseil",
+            "Une estimation fiable"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "A board decision alone creates no obligation.",
+          "explanation_fr": "Une décision du conseil seule ne crée pas d'obligation."
+        },
+        {
+          "type": "concept",
+          "title": "Contingent items: the grid",
+          "title_fr": "Éléments éventuels : la grille",
+          "body_md": "| Likelihood | Liability | Asset |\n|---|---|---|\n| Virtually certain | Recognise | Recognise |\n| Probable | Provision | Disclose |\n| Possible | Disclose | Nothing |\n| Remote | Nothing | Nothing |\n\nContingent assets need a **higher** threshold than liabilities.",
+          "body_fr_md": "Quasi certain : passif et actif comptabilisés. Probable : provision / annexe pour l'actif. Possible : annexe / rien. Faible : rien / rien. Les actifs éventuels exigent un seuil plus élevé que les passifs.",
+          "key_terms": [
+            {
+              "en": "Contingent liability",
+              "fr": "passif éventuel"
+            },
+            {
+              "en": "Contingent asset",
+              "fr": "actif éventuel"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A company expects a probable inflow from a legal claim it has made. It should...",
+          "question_fr": "Une société attend probablement un gain d'une action en justice qu'elle a engagée. Elle doit...",
+          "options": [
+            "disclose a contingent asset",
+            "book a provision",
+            "recognise the asset",
+            "do nothing"
+          ],
+          "options_fr": [
+            "mentionner un actif éventuel en annexe",
+            "constituer une provision",
+            "comptabiliser l'actif",
+            "ne rien faire"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Probable inflow: disclose only; recognise only if virtually certain.",
+          "explanation_fr": "Entrée probable : annexe ; comptabilisation seulement si quasi certaine."
+        },
+        {
+          "type": "case",
+          "scenario_md": "Corvo plc's published policy is to refund customers for faulty goods even beyond the legal warranty. It has always done so. At year end $40,000 of such refunds relate to goods already sold and are likely to be claimed.",
+          "scenario_fr_md": "La politique publiée de Corvo plc est de rembourser les produits défectueux au-delà de la garantie légale, ce qu'elle a toujours fait. En fin d'année 40 000 $ de remboursements concernent des ventes passées et seront probablement réclamés.",
+          "qtype": "mcq",
+          "question": "Treatment?",
+          "question_fr": "Traitement ?",
+          "options": [
+            "Disclose only",
+            "Provision of $40,000: constructive obligation",
+            "Nothing: no legal duty",
+            "Reduce revenue by half"
+          ],
+          "options_fr": [
+            "Annexe seulement",
+            "Provision de 40 000 $ : obligation implicite",
+            "Rien : pas d'obligation légale",
+            "Réduire le produit de moitié"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Past practice and a published policy create a constructive obligation.",
+          "explanation_fr": "La pratique passée et la politique publiée créent une obligation implicite."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Provision: present obligation, probable outflow, reliable estimate.",
+            "Constructive obligations count.",
+            "Probable liability: provision; possible: disclose.",
+            "Contingent assets: recognise only if virtually certain."
+          ],
+          "bullets_fr": [
+            "Provision : obligation actuelle, sortie probable, estimation fiable.",
+            "Les obligations implicites comptent.",
+            "Passif probable : provision ; possible : annexe.",
+            "Actif éventuel : seulement si quasi certain."
+          ],
+          "trap_fr": "Piège : une décision du conseil n'est pas une obligation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "A contingent asset is recognised when its inflow is probable.",
+              "question_fr": "Un actif éventuel est comptabilisé quand l'entrée est probable.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Only when virtually certain.",
+              "explanation_fr": "Seulement quand quasi certaine."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A possible (not probable) obligation is...",
+              "question_fr": "Une obligation possible (non probable) est...",
+              "options": [
+                "ignored",
+                "disclosed",
+                "provided",
+                "an asset"
+              ],
+              "options_fr": [
+                "ignorée",
+                "mentionnée en annexe",
+                "provisionnée",
+                "un actif"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Contingent liability: disclose unless remote.",
+              "explanation_fr": "Passif éventuel : annexe sauf si faible."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Law will change after the year end, forcing a clean-up. At year end is there an obligation?",
+              "question_fr": "Une loi changera après la clôture et imposera une dépollution. À la clôture y a-t-il une obligation ?",
+              "options": [
+                "No",
+                "Yes",
+                "Only for assets",
+                "Only if probable"
+              ],
+              "options_fr": [
+                "Non",
+                "Oui",
+                "Pour les actifs",
+                "Si probable"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "No past event at the year-end date.",
+              "explanation_fr": "Pas d'événement passé à la date de clôture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch07-l2",
+      "title": "Measuring provisions",
+      "title_fr": "Évaluer les provisions",
+      "objective_fr": "Calculer une valeur attendue, actualiser une provision et passer la désactualisation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "1,000 units: 10% need a $50 repair, the rest none. What is the expected repair cost in $?",
+          "question_fr": "1 000 unités : 10 % nécessitent une réparation de 50 $, les autres rien. Coût attendu en $ ?",
+          "answer": [
+            5000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "1,000 x 10% x 50 = 5,000.",
+          "explanation_fr": "1 000 x 10 % x 50 = 5 000."
+        },
+        {
+          "type": "concept",
+          "title": "Best estimate",
+          "title_fr": "Meilleure estimation",
+          "body_md": "Measure at the **best estimate** of the cost to settle.\n\n- Many similar items (e.g. warranties): **expected value = sum of probability x cost**\n- A single obligation: the **most likely** outcome\n\nIf the time value is material, **discount** the cash flows; each year the discount **unwinds** and is charged as a **finance cost**.",
+          "body_fr_md": "Meilleure estimation du coût de règlement. Beaucoup d'éléments semblables (garanties) : valeur attendue = somme probabilité x coût ; obligation unique : issue la plus probable. Si l'effet du temps est significatif, on actualise ; chaque année la désactualisation est une charge financière.",
+          "key_terms": [
+            {
+              "en": "Expected value",
+              "fr": "valeur attendue"
+            },
+            {
+              "en": "Unwinding",
+              "fr": "désactualisation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "For a single lawsuit, the provision is based on...",
+          "question_fr": "Pour un seul procès, la provision repose sur...",
+          "options": [
+            "the most likely outcome",
+            "expected value",
+            "the highest figure",
+            "the lowest figure"
+          ],
+          "options_fr": [
+            "l'issue la plus probable",
+            "la valeur attendue",
+            "le chiffre le plus haut",
+            "le plus bas"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Single obligation: most likely outcome.",
+          "explanation_fr": "Obligation unique : issue la plus probable."
+        },
+        {
+          "type": "worked",
+          "title": "Expected value",
+          "title_fr": "Valeur attendue",
+          "context_md": "Sales of 5,000 units: 8% will need a minor repair costing $30; 3% a major repair costing $120; the rest none.",
+          "context_fr_md": "Ventes de 5 000 unités : 8 % nécessiteront une réparation mineure à 30 $ ; 3 % une majeure à 120 $ ; le reste rien.",
+          "rows": [
+            {
+              "label": "Minor repairs",
+              "label_fr": "Réparations mineures",
+              "formula": "5,000 x 8% x 30",
+              "value": 12000,
+              "unit": "$",
+              "explain_fr": "400 unités x 30.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Major repairs",
+              "label_fr": "Réparations majeures",
+              "formula": "5,000 x 3% x 120",
+              "value": 18000,
+              "unit": "$",
+              "explain_fr": "150 unités x 120.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Warranty provision",
+              "label_fr": "Provision pour garantie",
+              "formula": "12,000 + 18,000",
+              "value": 30000,
+              "unit": "$",
+              "explain_fr": "Dr Charge / Cr Provision 30 000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Discounting and unwinding",
+          "title_fr": "Actualisation et désactualisation",
+          "context_md": "Ness Co must pay $500,000 in 3 years. Discount rate 8%.",
+          "context_fr_md": "Ness Co doit payer 500 000 $ dans 3 ans. Taux d'actualisation 8 %.",
+          "rows": [
+            {
+              "label": "Initial provision",
+              "label_fr": "Provision initiale",
+              "formula": "500,000 / 1.08^3",
+              "value": 396916,
+              "unit": "$",
+              "explain_fr": "Valeur actuelle.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 1 unwinding",
+              "label_fr": "Désactualisation année 1",
+              "formula": "396,916 x 8%",
+              "value": 31753,
+              "unit": "$",
+              "explain_fr": "Charge financière.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Provision at end of year 1",
+              "label_fr": "Provision fin année 1",
+              "formula": "396,916 + 31,753",
+              "value": 428669,
+              "unit": "$",
+              "explain_fr": "Dr Charge financière / Cr Provision.",
+              "blank": true,
+              "tolerance": 1
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Quaid Co must pay $2,000,000 in 2 years. Rate 5%.",
+          "context_fr_md": "Quaid Co doit payer 2 000 000 $ dans 2 ans. Taux 5 %.",
+          "rows": [
+            {
+              "label": "Initial provision",
+              "label_fr": "Provision initiale",
+              "formula": "2,000,000 / 1.05^2",
+              "value": 1814059,
+              "unit": "$",
+              "explain_fr": "Valeur actuelle.",
+              "blank": false,
+              "tolerance": 1
+            },
+            {
+              "label": "Year 1 unwinding",
+              "label_fr": "Désactualisation année 1",
+              "formula": "1,814,059 x 5%",
+              "value": 90703,
+              "unit": "$",
+              "explain_fr": "Charge financière.",
+              "blank": true,
+              "tolerance": 1
+            },
+            {
+              "label": "Provision at end of year 1",
+              "label_fr": "Provision fin année 1",
+              "formula": "1,814,059 + 90,703",
+              "value": 1904762,
+              "unit": "$",
+              "explain_fr": "= 2 000 000 / 1,05.",
+              "blank": true,
+              "tolerance": 2
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A director proposes to record the provision at $500,000 undiscounted 'to be prudent'. The payment is in 3 years and the effect of discounting is material.",
+          "scenario_fr_md": "Un administrateur propose de provisionner 500 000 $ sans actualiser, « par prudence ». Le paiement est dans 3 ans et l'effet est significatif.",
+          "qtype": "mcq",
+          "question": "What does IAS 37 require?",
+          "question_fr": "Que demande IAS 37 ?",
+          "options": [
+            "Equity treatment",
+            "Present value, with unwinding as finance cost",
+            "Undiscounted amount",
+            "Zero until paid"
+          ],
+          "options_fr": [
+            "Capitaux propres",
+            "Valeur actuelle, désactualisation en charge financière",
+            "Montant non actualisé",
+            "Zéro jusqu'au paiement"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Discount if material.",
+          "explanation_fr": "Actualiser si significatif."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Many items: expected value; one item: most likely outcome.",
+            "Discount when time value is material.",
+            "Unwinding: opening provision x rate, finance cost.",
+            "Closing = opening + unwinding - amounts used."
+          ],
+          "bullets_fr": [
+            "Plusieurs éléments : valeur attendue ; un seul : plus probable.",
+            "Actualiser si significatif.",
+            "Désactualisation : provision d'ouverture x taux.",
+            "Clôture = ouverture + désactualisation - utilisations."
+          ],
+          "trap_fr": "Piège : oublier la désactualisation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "2,000 units; 5% need a $80 repair. Provision in $?",
+              "question_fr": "2 000 unités ; 5 % nécessitent 80 $. Provision ?",
+              "answer": [
+                8000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "2,000 x 5% x 80 = 8,000.",
+              "explanation_fr": "2 000 x 5 % x 80 = 8 000."
+            },
+            {
+              "qtype": "numeric",
+              "question": "$1,000,000 in 3 years at 6% (factor 0.840). PV in $?",
+              "question_fr": "1 000 000 $ dans 3 ans à 6 % (facteur 0,840). VA ?",
+              "answer": [
+                840000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "1,000,000 x 0.840.",
+              "explanation_fr": "1 000 000 x 0,840."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The unwinding of discount is charged to operating expenses.",
+              "question_fr": "La désactualisation est une charge d'exploitation.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It is a finance cost.",
+              "explanation_fr": "C'est une charge financière."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch07-l3",
+      "title": "Restructuring, onerous contracts and future losses",
+      "title_fr": "Restructuration, contrats onéreux et pertes futures",
+      "objective_fr": "Identifier les coûts provisionnables d'une restructuration et d'un contrat onéreux.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A board decides at year end to close a factory, but has told nobody. Is there a provision?",
+          "question_fr": "Le conseil décide en fin d'année de fermer une usine mais n'en informe personne. Y a-t-il une provision ?",
+          "options": [
+            "Yes",
+            "No",
+            "Half",
+            "Only for wages"
+          ],
+          "options_fr": [
+            "Oui",
+            "Non",
+            "Moitié",
+            "Salaires seulement"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "No valid expectation has been created yet.",
+          "explanation_fr": "Aucune attente légitime n'est encore créée."
+        },
+        {
+          "type": "concept",
+          "title": "Restructuring",
+          "title_fr": "Restructuration",
+          "body_md": "Provide only if there is a **detailed formal plan** AND it has been **announced** (or implementation has begun).\n\nInclude **direct costs**: redundancy, contract termination penalties.\nExclude: retraining, relocation, marketing, future operating losses.",
+          "body_fr_md": "Provision seulement s'il y a un plan formel détaillé ET qu'il est annoncé (ou en cours d'exécution). Coûts directs : indemnités de licenciement, pénalités de rupture. Exclus : reconversion, déménagement, marketing, pertes d'exploitation futures.",
+          "key_terms": [
+            {
+              "en": "Restructuring",
+              "fr": "restructuration"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which restructuring cost can be provided for?",
+          "question_fr": "Quel coût de restructuration peut être provisionné ?",
+          "options": [
+            "Retraining staff",
+            "Relocating staff",
+            "Marketing a new image",
+            "Redundancy payments"
+          ],
+          "options_fr": [
+            "Reconversion",
+            "Déménagement",
+            "Marketing",
+            "Indemnités de licenciement"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Only costs directly arising and necessarily entailed.",
+          "explanation_fr": "Seuls les coûts directement liés et nécessaires."
+        },
+        {
+          "type": "worked",
+          "title": "Restructuring provision",
+          "title_fr": "Provision de restructuration",
+          "context_md": "Plan announced: redundancy $900,000; contract termination penalties $250,000; retraining $120,000; relocation $80,000; marketing $60,000.",
+          "context_fr_md": "Plan annoncé : licenciements 900 000 $ ; pénalités de rupture 250 000 $ ; reconversion 120 000 $ ; déménagement 80 000 $ ; marketing 60 000 $.",
+          "rows": [
+            {
+              "label": "Provided: redundancy",
+              "label_fr": "Provisionné : licenciements",
+              "formula": "900,000",
+              "value": 900000,
+              "unit": "$",
+              "explain_fr": "Coût direct.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Provided: penalties",
+              "label_fr": "Provisionné : pénalités",
+              "formula": "250,000",
+              "value": 250000,
+              "unit": "$",
+              "explain_fr": "Coût direct.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Provision",
+              "label_fr": "Provision",
+              "formula": "900,000 + 250,000",
+              "value": 1150000,
+              "unit": "$",
+              "explain_fr": "Reconversion, déménagement et marketing exclus (260 000).",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Onerous contracts",
+          "title_fr": "Contrats onéreux",
+          "body_md": "An **onerous contract** has unavoidable costs exceeding its benefits. Provide for the **lower** of:\n- the cost of **fulfilling** it (net loss from continuing)\n- the cost of **exiting** it (penalty)\n\n**No provision for future operating losses**: there is no past obligating event.",
+          "body_fr_md": "Contrat onéreux : les coûts inévitables dépassent les avantages. Provision = le plus faible de : coût d'exécution (perte nette) ou coût de sortie (pénalité). Aucune provision pour pertes d'exploitation futures.",
+          "key_terms": [
+            {
+              "en": "Onerous contract",
+              "fr": "contrat onéreux"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Onerous lease",
+          "title_fr": "Bail onéreux",
+          "context_md": "Rand Co has a 4-year lease on a factory it no longer uses. Remaining rentals cost $200,000 (no sublet possible). It could exit by paying a penalty of $150,000.",
+          "context_fr_md": "Rand Co a un bail de 4 ans sur une usine inutilisée. Loyers restants 200 000 $ (sous-location impossible). Sortie possible en payant 150 000 $.",
+          "rows": [
+            {
+              "label": "Cost of fulfilling",
+              "label_fr": "Coût d'exécution",
+              "formula": "200,000",
+              "value": 200000,
+              "unit": "$",
+              "explain_fr": "Payer tous les loyers.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of exiting",
+              "label_fr": "Coût de sortie",
+              "formula": "150,000",
+              "value": 150000,
+              "unit": "$",
+              "explain_fr": "Pénalité.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Provision",
+              "label_fr": "Provision",
+              "formula": "min(200,000, 150,000)",
+              "value": 150000,
+              "unit": "$",
+              "explain_fr": "Le plus faible des deux.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Ena plc forecasts operating losses of $300,000 next year in its retail division and wants to provide for them now.",
+          "scenario_fr_md": "Ena plc prévoit des pertes d'exploitation de 300 000 $ l'an prochain dans sa division commerce et veut les provisionner.",
+          "qtype": "mcq",
+          "question": "Is that allowed?",
+          "question_fr": "Est-ce permis ?",
+          "options": [
+            "Yes",
+            "No: no past obligating event; future operating losses are not provided",
+            "Yes if probable",
+            "Yes if announced"
+          ],
+          "options_fr": [
+            "Oui",
+            "Non : pas d'événement passé ; pas de provision pour pertes futures",
+            "Oui si probable",
+            "Oui si annoncé"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "IAS 37 prohibits provisions for future operating losses.",
+          "explanation_fr": "IAS 37 interdit les provisions pour pertes d'exploitation futures."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Restructuring: formal plan plus announcement.",
+            "Provide direct costs only.",
+            "Onerous contract: lower of fulfilling and exiting.",
+            "No provision for future operating losses."
+          ],
+          "bullets_fr": [
+            "Restructuration : plan formel et annonce.",
+            "Coûts directs seulement.",
+            "Contrat onéreux : plus faible entre exécution et sortie.",
+            "Pas de provision pour pertes futures."
+          ],
+          "trap_fr": "Piège : provisionner reconversion ou marketing."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Plan announced: redundancy $400,000; relocation $100,000; penalties $50,000. Provision in $?",
+              "question_fr": "Plan annoncé : licenciements 400 000 $ ; déménagement 100 000 $ ; pénalités 50 000 $. Provision ?",
+              "answer": [
+                450000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "400,000 + 50,000.",
+              "explanation_fr": "400 000 + 50 000."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Cost of fulfilling $90,000; cost of exiting $60,000. Provision in $?",
+              "question_fr": "Coût d'exécution 90 000 $ ; de sortie 60 000 $. Provision ?",
+              "answer": [
+                60000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "Lower of the two.",
+              "explanation_fr": "Le plus faible."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A board decision alone is enough for a restructuring provision.",
+              "question_fr": "Une décision du conseil suffit pour provisionner.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Announcement or start needed.",
+              "explanation_fr": "Annonce ou début d'exécution nécessaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch07-l4",
+      "title": "Decommissioning provisions",
+      "title_fr": "Provisions de démantèlement",
+      "objective_fr": "Capitaliser le coût de démantèlement actualisé et passer la désactualisation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "An oil platform must be dismantled in 10 years under licence. Is there a present obligation as soon as it is built?",
+          "question_fr": "Une plateforme devra être démantelée dans 10 ans selon sa licence. Y a-t-il une obligation dès la construction ?",
+          "options": [
+            "Only in year 10",
+            "Yes",
+            "Only if profitable",
+            "No"
+          ],
+          "options_fr": [
+            "En année 10",
+            "Oui",
+            "Si rentable",
+            "Non"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Construction is the past event.",
+          "explanation_fr": "La construction est l'événement passé."
+        },
+        {
+          "type": "concept",
+          "title": "Decommissioning",
+          "title_fr": "Démantèlement",
+          "body_md": "At acquisition:\n**Dr Asset / Cr Provision** with the **PV** of the dismantling cost.\n\nAsset cost = purchase price + PV of dismantling, depreciated over its life.\nEach year: **Dr Finance cost / Cr Provision** (opening provision x discount rate).\n\nThe depreciation charge is **not** the unwinding.",
+          "body_fr_md": "À l'acquisition : Dr Actif / Cr Provision pour la valeur actuelle du coût de démantèlement. Coût de l'actif = prix + VA du démantèlement, amorti sur sa durée. Chaque année : Dr Charge financière / Cr Provision (provision d'ouverture x taux). L'amortissement n'est pas la désactualisation.",
+          "key_terms": [
+            {
+              "en": "Decommissioning",
+              "fr": "démantèlement"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The yearly unwinding of a decommissioning provision is debited to...",
+          "question_fr": "La désactualisation annuelle est débitée en...",
+          "options": [
+            "the asset",
+            "finance cost",
+            "equity",
+            "revenue"
+          ],
+          "options_fr": [
+            "l'actif",
+            "charges financières",
+            "capitaux propres",
+            "produits"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It is a finance cost.",
+          "explanation_fr": "C'est une charge financière."
+        },
+        {
+          "type": "worked",
+          "title": "Platform",
+          "title_fr": "Plateforme",
+          "context_md": "Cost $6,000,000; PV of dismantling $1,500,000; discount rate 8%; life 10 years.",
+          "context_fr_md": "Coût 6 000 000 $ ; VA du démantèlement 1 500 000 $ ; taux 8 % ; durée 10 ans.",
+          "rows": [
+            {
+              "label": "Asset cost",
+              "label_fr": "Coût de l'actif",
+              "formula": "6,000,000 + 1,500,000",
+              "value": 7500000,
+              "unit": "$",
+              "explain_fr": "Prix + VA du démantèlement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Annual depreciation",
+              "label_fr": "Amortissement annuel",
+              "formula": "7,500,000 / 10",
+              "value": 750000,
+              "unit": "$",
+              "explain_fr": "Linéaire.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount, end of year 1",
+              "label_fr": "Valeur comptable fin année 1",
+              "formula": "7,500,000 - 750,000",
+              "value": 6750000,
+              "unit": "$",
+              "explain_fr": "Après amortissement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Unwinding year 1",
+              "label_fr": "Désactualisation année 1",
+              "formula": "1,500,000 x 8%",
+              "value": 120000,
+              "unit": "$",
+              "explain_fr": "Charge financière.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Provision, end of year 1",
+              "label_fr": "Provision fin année 1",
+              "formula": "1,500,000 + 120,000",
+              "value": 1620000,
+              "unit": "$",
+              "explain_fr": "Provision croissante.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Cost $4,000,000; PV of dismantling $800,000; rate 5%; life 8 years.",
+          "context_fr_md": "Coût 4 000 000 $ ; VA du démantèlement 800 000 $ ; taux 5 % ; durée 8 ans.",
+          "rows": [
+            {
+              "label": "Asset cost",
+              "label_fr": "Coût de l'actif",
+              "formula": "4,000,000 + 800,000",
+              "value": 4800000,
+              "unit": "$",
+              "explain_fr": "Prix + VA.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Annual depreciation",
+              "label_fr": "Amortissement annuel",
+              "formula": "4,800,000 / 8",
+              "value": 600000,
+              "unit": "$",
+              "explain_fr": "Linéaire.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Unwinding year 1",
+              "label_fr": "Désactualisation année 1",
+              "formula": "800,000 x 5%",
+              "value": 40000,
+              "unit": "$",
+              "explain_fr": "Charge financière.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Provision, end of year 1",
+              "label_fr": "Provision fin année 1",
+              "formula": "800,000 + 40,000",
+              "value": 840000,
+              "unit": "$",
+              "explain_fr": "Provision.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "The accountant debits the year's $40,000 unwinding to the asset's cost.",
+          "scenario_fr_md": "Le comptable débite les 40 000 $ de désactualisation en coût de l'actif.",
+          "qtype": "mcq",
+          "question": "What should happen?",
+          "question_fr": "Que faut-il faire ?",
+          "options": [
+            "Charge to finance cost",
+            "Reduce the provision",
+            "Credit equity",
+            "Correct"
+          ],
+          "options_fr": [
+            "Charge en frais financiers",
+            "Réduire la provision",
+            "Créditer les capitaux propres",
+            "Correct"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Unwinding is expensed as finance cost.",
+          "explanation_fr": "La désactualisation est une charge financière."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Dr Asset / Cr Provision at PV.",
+            "Depreciate asset including dismantling cost.",
+            "Unwinding to finance cost.",
+            "Provision grows to the future cost."
+          ],
+          "bullets_fr": [
+            "Dr Actif / Cr Provision à la VA.",
+            "Amortir l'actif y compris le démantèlement.",
+            "Désactualisation en charges financières.",
+            "La provision croît jusqu'au coût futur."
+          ],
+          "trap_fr": "Piège : confondre amortissement et désactualisation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Price $3,000,000; PV of dismantling $500,000. Asset cost in $?",
+              "question_fr": "Prix 3 000 000 $ ; VA du démantèlement 500 000 $. Coût de l'actif ?",
+              "answer": [
+                3500000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "3,000,000 + 500,000.",
+              "explanation_fr": "3 000 000 + 500 000."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Provision $500,000 at 6%. Year 1 unwinding in $?",
+              "question_fr": "Provision 500 000 $ à 6 %. Désactualisation année 1 ?",
+              "answer": [
+                30000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "500,000 x 6%.",
+              "explanation_fr": "500 000 x 6 %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The dismantling provision is credited to the asset account.",
+              "question_fr": "La provision de démantèlement est créditée au compte de l'actif.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Credit Provision.",
+              "explanation_fr": "On crédite la provision."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

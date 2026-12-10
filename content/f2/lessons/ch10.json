@@ -1,0 +1,900 @@
+{
+  "subject": "F2",
+  "chapter": 10,
+  "section": "B",
+  "title": "Foreign currency transactions (IAS 21)",
+  "title_fr": "Opérations en devises (IAS 21)",
+  "lessons": [
+    {
+      "id": "f2-ch10-l1",
+      "title": "Foreign payables and receivables",
+      "title_fr": "Dettes et créances en devises",
+      "objective_fr": "Convertir une transaction en devise, la réévaluer à la clôture et répartir l'écart entre deux exercices.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "You owe a supplier euros. Over the period the euro becomes more expensive in dollars. Do you make a gain or a loss?",
+          "question_fr": "Vous devez des euros à un fournisseur. L'euro devient plus cher en dollars. Gain ou perte ?",
+          "options": [
+            "Gain",
+            "Neither",
+            "Depends on tax",
+            "Loss"
+          ],
+          "options_fr": [
+            "Gain",
+            "Aucun",
+            "Selon l'impôt",
+            "Perte"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The payable costs more dollars: an exchange loss.",
+          "explanation_fr": "La dette coûte plus de dollars : perte de change."
+        },
+        {
+          "type": "concept",
+          "title": "Functional currency and spot rate",
+          "title_fr": "Monnaie fonctionnelle et cours du jour",
+          "body_md": "**Functional currency** = currency of the primary economic environment (sales prices, costs, financing). **Presentation currency** is a free choice.\n\nInitial recognition: **spot rate** at the transaction date (an average rate if a close approximation).\n\nQuotes like **'€1.80 per $1'**: **divide** euros by the rate to get dollars.",
+          "body_fr_md": "Monnaie fonctionnelle = environnement économique principal (prix, coûts, financement). Monnaie de présentation = libre. Initialement : cours du jour (ou cours moyen si proche). Cotation « 1,80 € pour 1 $ » : on DIVISE les euros par le taux.",
+          "key_terms": [
+            {
+              "en": "Functional currency",
+              "fr": "monnaie fonctionnelle"
+            },
+            {
+              "en": "Spot rate",
+              "fr": "cours comptant"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "A purchase of €270,000 is made when the rate is €1.80 per $1. Initial amount in $?",
+          "question_fr": "Achat de 270 000 € quand le taux est 1,80 € pour 1 $. Montant initial en $ ?",
+          "answer": [
+            150000
+          ],
+          "tolerance": 0,
+          "explanation_en": "270,000 / 1.80 = $150,000.",
+          "explanation_fr": "270 000 / 1,80 = 150 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "concept",
+          "title": "Monetary items at the closing rate",
+          "title_fr": "Éléments monétaires au cours de clôture",
+          "body_md": "At the year end **monetary items** (cash, receivables, payables, loans) are retranslated at the **closing rate**. The difference goes to **profit or loss**.\n\nPayable up in $ = **loss**; receivable up in $ = **gain**.\n\nOn settlement, a further difference arises between the closing value and the cash paid: it falls in the **next** year if settled then.",
+          "body_fr_md": "À la clôture, les éléments monétaires sont convertis au cours de clôture ; l'écart va en résultat. Dette qui monte en $ = perte ; créance qui monte = gain. Au règlement, un nouvel écart se constate sur l'exercice du paiement.",
+          "key_terms": [
+            {
+              "en": "Monetary item",
+              "fr": "élément monétaire"
+            },
+            {
+              "en": "Closing rate",
+              "fr": "cours de clôture"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Where is an exchange difference on a trade payable normally recognised?",
+          "question_fr": "Où comptabilise-t-on normalement l'écart de change d'une dette fournisseur ?",
+          "options": [
+            "Equity directly",
+            "OCI",
+            "Profit or loss",
+            "Added to inventory cost"
+          ],
+          "options_fr": [
+            "Capitaux propres directement",
+            "OCI",
+            "Résultat",
+            "Ajouté au coût du stock"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Monetary item differences go to profit or loss.",
+          "explanation_fr": "Écarts sur éléments monétaires : en résultat."
+        },
+        {
+          "type": "worked",
+          "title": "A payable across two years",
+          "title_fr": "Une dette sur deux exercices",
+          "context_md": "Tavo Co buys goods on credit for €360,000 on 1 November when the rate is 1.80. At the year end (31 December) the rate is 1.60. The payable is settled on 31 January at 1.50.",
+          "context_fr_md": "Tavo Co achète à crédit pour 360 000 € le 1er novembre au taux 1,80. À la clôture (31 décembre), taux 1,60. Règlement le 31 janvier à 1,50.",
+          "rows": [
+            {
+              "label": "Initial amount in $",
+              "label_fr": "Montant initial en $",
+              "formula": "360,000/1.8",
+              "value": 200000,
+              "unit": "$",
+              "explain_fr": "Dr Purchases 200,000 / Cr Payables 200,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing payable in $",
+              "label_fr": "Dette de clôture en $",
+              "formula": "360,000/1.6",
+              "value": 225000,
+              "unit": "$",
+              "explain_fr": "Cours de clôture.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Exchange loss, year 1",
+              "label_fr": "Perte de change, année 1",
+              "formula": "360,000/1.6-360,000/1.8",
+              "value": 25000,
+              "unit": "$",
+              "explain_fr": "Dr Exchange loss / Cr Payables 25,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Settlement cash in $",
+              "label_fr": "Décaissement en $",
+              "formula": "360,000/1.5",
+              "value": 240000,
+              "unit": "$",
+              "explain_fr": "Au cours de règlement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Further loss, year 2",
+              "label_fr": "Perte complémentaire, année 2",
+              "formula": "360,000/1.5-360,000/1.6",
+              "value": 15000,
+              "unit": "$",
+              "explain_fr": "Dr Payables 225,000 + Dr Loss 15,000 / Cr Cash 240,000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: another payable",
+          "title_fr": "À vous : une autre dette",
+          "context_md": "Rima Co buys goods for €150,000 on 1 November at 2.00. Year end rate 1.875. Settled the next year at 1.50.",
+          "context_fr_md": "Rima Co achète pour 150 000 € le 1er novembre à 2,00. Taux de clôture 1,875. Règlement l'an suivant à 1,50.",
+          "rows": [
+            {
+              "label": "Initial amount in $",
+              "label_fr": "Montant initial en $",
+              "formula": "150,000/2",
+              "value": 75000,
+              "unit": "$",
+              "explain_fr": "Dr Purchases / Cr Payables.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Closing payable in $",
+              "label_fr": "Dette de clôture en $",
+              "formula": "150,000/1.875",
+              "value": 80000,
+              "unit": "$",
+              "explain_fr": "Taux de clôture.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Exchange loss, year 1",
+              "label_fr": "Perte de change, année 1",
+              "formula": "150,000/1.875-150,000/2",
+              "value": 5000,
+              "unit": "$",
+              "explain_fr": "Dette qui monte = perte.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Further loss, year 2",
+              "label_fr": "Perte complémentaire, année 2",
+              "formula": "150,000/1.5-150,000/1.875",
+              "value": 20000,
+              "unit": "$",
+              "explain_fr": "Règlement - clôture.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Receivables mirror payables",
+          "title_fr": "Les créances en miroir",
+          "body_md": "A receivable that rises in $ gives a **gain**; one that falls gives a **loss**.\n\nSame method: spot rate at sale, closing rate at year end, settlement rate on payment. **Revenue stays at the spot-rate amount**; only the exchange difference is separate.",
+          "body_fr_md": "Une créance qui monte en $ donne un gain, qui baisse une perte. Même méthode : cours du jour à la vente, cours de clôture, cours de règlement. Le chiffre d'affaires reste au cours du jour ; l'écart est isolé."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Salo Co. It sold goods for €240,000 at rate 2.00. At year end the rate is 1.60 and the customer has not paid.",
+          "scenario_fr_md": "Vous êtes comptable chez Salo Co. Vente de 240 000 € au taux 2,00. À la clôture, taux 1,60, client non réglé.",
+          "qtype": "mcq",
+          "question": "What is the exchange difference at year end?",
+          "question_fr": "Quel est l'écart de change à la clôture ?",
+          "options": [
+            "Loss of $30,000",
+            "Gain of $30,000",
+            "Gain of $120,000",
+            "No difference"
+          ],
+          "options_fr": [
+            "Perte de 30 000 $",
+            "Gain de 30 000 $",
+            "Gain de 120 000 $",
+            "Aucun écart"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Receivable 150,000 versus initial 120,000: gain 30,000.",
+          "explanation_fr": "Créance 150 000 contre 120 000 initialement : gain de 30 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Initial entry at the spot rate; with 'foreign per $1' quotes, divide.",
+            "Monetary items retranslated at closing rate; differences to P&L.",
+            "Payable up in $ = loss; receivable up in $ = gain.",
+            "Settlement creates a second difference in the settlement year."
+          ],
+          "bullets_fr": [
+            "Écriture initiale au cours du jour ; cotation « devise pour 1 $ » : diviser.",
+            "Éléments monétaires au cours de clôture ; écarts en résultat.",
+            "Dette en hausse = perte ; créance en hausse = gain.",
+            "Le règlement crée un second écart sur l'exercice du paiement."
+          ],
+          "trap_fr": "Piège : multiplier au lieu de diviser (ou l'inverse) selon le sens de la cotation."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "€90,000 receivable booked at 1.50. Closing rate 1.20. Exchange gain?",
+              "question_fr": "Créance de 90 000 € comptabilisée à 1,50. Cours de clôture 1,20. Gain de change ?",
+              "answer": [
+                15000
+              ],
+              "tolerance": 0,
+              "explanation_en": "75,000 - 60,000 = $15,000.",
+              "explanation_fr": "75 000 - 60 000 = 15 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "€210,000 payable booked at 1.75. Closing rate 1.50. Exchange loss?",
+              "question_fr": "Dette de 210 000 € comptabilisée à 1,75. Clôture 1,50. Perte de change ?",
+              "answer": [
+                20000
+              ],
+              "tolerance": 0,
+              "explanation_en": "140,000 - 120,000 = $20,000.",
+              "explanation_fr": "140 000 - 120 000 = 20 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "In which year is the settlement difference recognised if settlement occurs after the year end?",
+              "question_fr": "Dans quel exercice l'écart de règlement est-il constaté si le règlement est postérieur à la clôture ?",
+              "options": [
+                "The settlement year",
+                "The purchase year",
+                "Never",
+                "Spread over both"
+              ],
+              "options_fr": [
+                "L'exercice de règlement",
+                "L'exercice d'achat",
+                "Jamais",
+                "Réparti sur les deux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "The further difference is recognised in the year of settlement.",
+              "explanation_fr": "Le nouvel écart est constaté lors de l'exercice du règlement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch10-l2",
+      "title": "Cash, inventory and other balances",
+      "title_fr": "Trésorerie, stocks et autres soldes",
+      "objective_fr": "Distinguer éléments monétaires et non monétaires et appliquer le bon cours.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "At year end, a machine bought for €400,000 in a foreign currency (at 2.00) is shown in dollars at which amount if the closing rate is 1.60?",
+          "question_fr": "À la clôture, une machine achetée 400 000 € (à 2,00) est présentée en dollars à quel montant si le cours de clôture est 1,60 ?",
+          "options": [
+            "$800,000",
+            "$200,000",
+            "$250,000",
+            "$640,000"
+          ],
+          "options_fr": [
+            "800 000 $",
+            "200 000 $",
+            "250 000 $",
+            "640 000 $"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Non-monetary at cost: historical rate, 400,000/2.00 = 200,000.",
+          "explanation_fr": "Non monétaire au coût : cours historique, 400 000/2,00 = 200 000."
+        },
+        {
+          "type": "concept",
+          "title": "Monetary or not?",
+          "title_fr": "Monétaire ou non ?",
+          "body_md": "**Monetary**: cash, receivables, payables, loans: right/obligation to a **fixed number of currency units**. Retranslate at the closing rate.\n\n**Non-monetary at cost** (PPE, inventory at cost, prepayments, goodwill): historical rate, **never retranslated**.\n\n**Non-monetary at fair value or NRV**: rate when that value was measured.",
+          "body_fr_md": "Monétaires : trésorerie, créances, dettes, emprunts (nombre fixe d'unités monétaires) : cours de clôture. Non monétaires au coût (immobilisations, stocks, charges constatées d'avance, goodwill) : cours historique, jamais réévalués. Non monétaires à la juste valeur/VNR : cours de la date d'évaluation.",
+          "key_terms": [
+            {
+              "en": "Non-monetary item",
+              "fr": "élément non monétaire"
+            },
+            {
+              "en": "Historical rate",
+              "fr": "cours historique"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is a monetary item?",
+          "question_fr": "Lequel est un élément monétaire ?",
+          "options": [
+            "Inventory at cost",
+            "A prepayment",
+            "A bank loan",
+            "Goodwill"
+          ],
+          "options_fr": [
+            "Stock au coût",
+            "Une charge constatée d'avance",
+            "Un emprunt bancaire",
+            "Le goodwill"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "A loan is repayable in fixed currency units.",
+          "explanation_fr": "Un emprunt est remboursable en unités monétaires fixes."
+        },
+        {
+          "type": "concept",
+          "title": "Inventory at the lower of cost and NRV",
+          "title_fr": "Stock au plus bas du coût et de la VNR",
+          "body_md": "Convert **cost** at the date of purchase and **NRV** at the rate when NRV is measured (closing rate), then take the **lower in dollars**.\n\nTesting only in foreign currency may hide a write-down caused by the exchange rate.",
+          "body_fr_md": "On convertit le coût au cours d'achat et la VNR au cours de la date de mesure (clôture), puis on retient le plus bas en dollars. Tester seulement en devise peut cacher une dépréciation liée au change.",
+          "key_terms": [
+            {
+              "en": "Net realisable value (NRV)",
+              "fr": "valeur nette de réalisation"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Cost €90,000 bought at 1.50; NRV €84,000, closing rate 1.20. Inventory value in $ (lower of cost and NRV)?",
+          "question_fr": "Coût 90 000 € acheté à 1,50 ; VNR 84 000 €, clôture 1,20. Valeur du stock en $ (plus bas) ?",
+          "answer": [
+            60000
+          ],
+          "tolerance": 0,
+          "explanation_en": "Cost 60,000; NRV 70,000; take the lower: $60,000.",
+          "explanation_fr": "Coût 60 000 ; VNR 70 000 ; on retient 60 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Bank account and machine",
+          "title_fr": "Compte en euros et machine",
+          "context_md": "Kora Co has a euro bank account of €90,000 opened at rate 1.50 (closing rate 1.20). It also bought a machine for €480,000 at 2.00, depreciated over 8 years from purchase, one full year elapsed.",
+          "context_fr_md": "Kora Co détient un compte de 90 000 € ouvert au taux 1,50 (clôture 1,20). Elle a aussi acheté une machine 480 000 € à 2,00, amortie sur 8 ans, un an écoulé.",
+          "rows": [
+            {
+              "label": "Bank account at opening",
+              "label_fr": "Compte à l'ouverture",
+              "formula": "90,000/1.5",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "Taux historique.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Bank account at closing rate",
+              "label_fr": "Compte au cours de clôture",
+              "formula": "90,000/1.2",
+              "value": 75000,
+              "unit": "$",
+              "explain_fr": "Monétaire : cours de clôture.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Exchange gain",
+              "label_fr": "Gain de change",
+              "formula": "90,000/1.2-90,000/1.5",
+              "value": 15000,
+              "unit": "$",
+              "explain_fr": "En résultat : Dr Bank / Cr Exchange gain 15,000.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Machine cost in $",
+              "label_fr": "Coût de la machine en $",
+              "formula": "480,000/2",
+              "value": 240000,
+              "unit": "$",
+              "explain_fr": "Non monétaire au coût : jamais retraité.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Annual depreciation",
+              "label_fr": "Amortissement annuel",
+              "formula": "480,000/2/8",
+              "value": 30000,
+              "unit": "$",
+              "explain_fr": "Calculé sur le coût historique en $.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: bank and machine",
+          "title_fr": "À vous : compte et machine",
+          "context_md": "Vero Co has a euro bank account of €120,000 opened at rate 2.00 (closing rate 1.60), and a machine bought for €600,000 at 2.00, depreciated over 10 years, one full year elapsed.",
+          "context_fr_md": "Vero Co détient un compte de 120 000 € ouvert à 2,00 (clôture 1,60) et une machine achetée 600 000 € à 2,00, amortie sur 10 ans, un an écoulé.",
+          "rows": [
+            {
+              "label": "Bank account at opening",
+              "label_fr": "Compte à l'ouverture",
+              "formula": "120,000/2",
+              "value": 60000,
+              "unit": "$",
+              "explain_fr": "Taux historique.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Bank account at closing rate",
+              "label_fr": "Compte au cours de clôture",
+              "formula": "120,000/1.6",
+              "value": 75000,
+              "unit": "$",
+              "explain_fr": "Cours de clôture.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Exchange gain",
+              "label_fr": "Gain de change",
+              "formula": "120,000/1.6-120,000/2",
+              "value": 15000,
+              "unit": "$",
+              "explain_fr": "En résultat.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount of machine at year end",
+              "label_fr": "VNC de la machine fin d'année",
+              "formula": "600,000/2-600,000/2/10",
+              "value": 270000,
+              "unit": "$",
+              "explain_fr": "Coût historique - 1 an d'amortissement.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Retranslating at the wrong rate",
+          "title_fr": "Le mauvais cours",
+          "body_md": "Common errors: retranslating PPE or inventory at cost at the closing rate; using the **closing** rate for the initial entry; forgetting that an exchange loss on a monetary item is **profit or loss**, not part of the asset's cost.\n\nRule of thumb: **monetary = closing rate, non-monetary at cost = historical rate**.",
+          "body_fr_md": "Erreurs courantes : réévaluer immobilisations ou stocks au coût au cours de clôture ; utiliser le cours de clôture à l'entrée ; intégrer la perte de change d'un élément monétaire au coût de l'actif. Règle : monétaire = clôture ; non monétaire au coût = historique."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Pavo Co. A junior has retranslated inventory bought for €60,000 at 2.00 (carried $30,000) at the closing rate of 1.50, giving $40,000, and booked a $10,000 gain.",
+          "scenario_fr_md": "Vous êtes comptable chez Pavo Co. Un junior a converti au cours de clôture 1,50 un stock acheté 60 000 € à 2,00 (30 000 $), obtenant 40 000 $ et un gain de 10 000 $.",
+          "qtype": "mcq",
+          "question": "What is the correct inventory value (NRV is well above cost)?",
+          "question_fr": "Quelle est la bonne valeur du stock (VNR bien supérieure au coût) ?",
+          "options": [
+            "$40,000",
+            "$60,000",
+            "$20,000",
+            "$30,000"
+          ],
+          "options_fr": [
+            "40 000 $",
+            "60 000 $",
+            "20 000 $",
+            "30 000 $"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Inventory at cost keeps its historical rate: $30,000 and no gain.",
+          "explanation_fr": "Stock au coût : cours historique, 30 000 $, pas de gain."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Monetary items at closing rate, differences to P&L.",
+            "Non-monetary at cost: historical rate, never retranslated.",
+            "Inventory: lower of cost (historical) and NRV (rate at NRV date), in dollars.",
+            "Depreciate foreign assets on the historical dollar cost."
+          ],
+          "bullets_fr": [
+            "Monétaires au cours de clôture, écarts en résultat.",
+            "Non monétaires au coût : cours historique.",
+            "Stock : plus bas du coût et de la VNR, en dollars.",
+            "Amortir sur le coût historique en dollars."
+          ],
+          "trap_fr": "Piège : mettre l'écart de change d'un actif au coût dans le résultat."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Euro loan €100,000 booked at 2.00, closing 1.60. Exchange loss?",
+              "question_fr": "Emprunt de 100 000 € comptabilisé à 2,00, clôture 1,60. Perte de change ?",
+              "answer": [
+                12500
+              ],
+              "tolerance": 0,
+              "explanation_en": "62,500 - 50,000 = $12,500.",
+              "explanation_fr": "62 500 - 50 000 = 12 500 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "numeric",
+              "question": "Prepayment €40,000 paid at rate 1.60. Dollar value at year end when the closing rate is 1.25?",
+              "question_fr": "Charge constatée d'avance de 40 000 € payée au taux 1,60. Valeur en $ à la clôture (taux 1,25) ?",
+              "answer": [
+                25000
+              ],
+              "tolerance": 0,
+              "explanation_en": "Non-monetary: 40,000 / 1.60 = $25,000.",
+              "explanation_fr": "Non monétaire : 40 000 / 1,60 = 25 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Property, plant and equipment at cost are retranslated at the closing rate.",
+              "question_fr": "Les immobilisations au coût sont converties au cours de clôture.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "They stay at the historical rate.",
+              "explanation_fr": "Elles restent au cours historique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch10-l3",
+      "title": "Assets at fair value",
+      "title_fr": "Actifs à la juste valeur",
+      "objective_fr": "Traiter l'écart de change d'un actif non monétaire évalué à la juste valeur.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A foreign property carried at fair value rises in value, with the gain recognised in OCI. Where does the exchange element of that gain go?",
+          "question_fr": "Un immeuble étranger à la juste valeur monte, le gain étant en OCI. Où va la part due au change ?",
+          "options": [
+            "Profit or loss",
+            "It is ignored",
+            "OCI",
+            "Retained earnings"
+          ],
+          "options_fr": [
+            "Résultat",
+            "Ignorée",
+            "OCI",
+            "Réserves"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "The exchange part follows the gain, here OCI.",
+          "explanation_fr": "La part de change suit le gain, ici l'OCI."
+        },
+        {
+          "type": "concept",
+          "title": "Fair value items",
+          "title_fr": "Éléments à la juste valeur",
+          "body_md": "For non-monetary items at **fair value**, translate the fair value at the rate **when it was measured**.\n\nThe total change in dollars (revaluation + exchange) is booked **where the gain would be booked**: **OCI** for a revaluation surplus, **profit or loss** for fair value through P&L.",
+          "body_fr_md": "Pour les éléments non monétaires à la juste valeur, on convertit la juste valeur au cours de la date de mesure. Variation totale en $ (réévaluation + change) imputée là où le gain l'est : OCI pour un surplus de réévaluation, résultat pour la JV par résultat.",
+          "key_terms": [
+            {
+              "en": "Fair value",
+              "fr": "juste valeur"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A foreign land is revalued with the gain in OCI. The exchange difference included in the total change goes to...",
+          "question_fr": "Un terrain étranger est réévalué avec gain en OCI. L'écart de change inclus va...",
+          "options": [
+            "Nowhere",
+            "OCI",
+            "Both equally",
+            "Profit or loss"
+          ],
+          "options_fr": [
+            "Nulle part",
+            "En OCI",
+            "Pour moitié aux deux",
+            "En résultat"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Follows the gain, so OCI.",
+          "explanation_fr": "Suit le gain : OCI."
+        },
+        {
+          "type": "concept",
+          "title": "Calculation steps",
+          "title_fr": "Étapes de calcul",
+          "body_md": "1. Carrying amount in $ (historical, less depreciation).\n2. Fair value in foreign currency / rate at valuation date.\n3. **Revaluation gain = new $ value - carrying amount.** All in OCI.\n\nDepreciation afterwards uses the new revalued $ amount.",
+          "body_fr_md": "1. VNC en $ (historique, nette d'amortissement). 2. Juste valeur en devise / cours à la date d'évaluation. 3. Gain = nouvelle valeur en $ - VNC, entièrement en OCI. L'amortissement porte ensuite sur le nouveau montant en $."
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Land bought for €200,000 at 2.00; fair value €240,000 at rate 1.60. Gain in OCI?",
+          "question_fr": "Terrain acheté 200 000 € à 2,00 ; juste valeur 240 000 € au taux 1,60. Gain en OCI ?",
+          "answer": [
+            50000
+          ],
+          "tolerance": 0,
+          "explanation_en": "150,000 - 100,000 = $50,000.",
+          "explanation_fr": "150 000 - 100 000 = 50 000 $.",
+          "unit": "$"
+        },
+        {
+          "type": "worked",
+          "title": "Revaluing a foreign property",
+          "title_fr": "Réévaluer un immeuble étranger",
+          "context_md": "Heda Co bought a property for €600,000 at 2.00 (land, not depreciated). At year end it is valued at €690,000 and the rate is 1.50.",
+          "context_fr_md": "Heda Co a acheté un immeuble (terrain, non amorti) 600 000 € à 2,00. À la clôture, valeur 690 000 € et taux 1,50.",
+          "rows": [
+            {
+              "label": "Carrying amount in $",
+              "label_fr": "VNC en $",
+              "formula": "600,000/2",
+              "value": 300000,
+              "unit": "$",
+              "explain_fr": "Coût historique.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Fair value in $",
+              "label_fr": "Juste valeur en $",
+              "formula": "690,000/1.5",
+              "value": 460000,
+              "unit": "$",
+              "explain_fr": "Au cours de la date de valeur.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Gain recognised in OCI",
+              "label_fr": "Gain en OCI",
+              "formula": "690,000/1.5-600,000/2",
+              "value": 160000,
+              "unit": "$",
+              "explain_fr": "Dr Property 160,000 / Cr Revaluation surplus (OCI) 160,000, change inclus.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: depreciable asset",
+          "title_fr": "À vous : actif amortissable",
+          "context_md": "Ilex Co bought a building for €800,000 at 2.00, depreciated over 20 years; one year has passed. It is revalued at €1,200,000 when the rate is 1.50.",
+          "context_fr_md": "Ilex Co a acheté un bâtiment 800 000 € à 2,00, amorti sur 20 ans ; un an écoulé. Valeur actuelle 1 200 000 € au taux 1,50.",
+          "rows": [
+            {
+              "label": "Cost in $",
+              "label_fr": "Coût en $",
+              "formula": "800,000/2",
+              "value": 400000,
+              "unit": "$",
+              "explain_fr": "Historique.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Carrying amount in $ after 1 year",
+              "label_fr": "VNC en $ après 1 an",
+              "formula": "800,000/2 x 19/20",
+              "value": 380000,
+              "unit": "$",
+              "explain_fr": "Coût x 19/20.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Fair value in $",
+              "label_fr": "Juste valeur en $",
+              "formula": "1,200,000/1.5",
+              "value": 800000,
+              "unit": "$",
+              "explain_fr": "Cours d'évaluation.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Gain in OCI",
+              "label_fr": "Gain en OCI",
+              "formula": "1,200,000/1.5-800,000/2 x 19/20",
+              "value": 420000,
+              "unit": "$",
+              "explain_fr": "JV - VNC.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Presentation vs functional currency",
+          "title_fr": "Présentation vs fonctionnelle",
+          "body_md": "Presentation currency can differ from functional currency; translation into presentation currency is a separate step (group accounts). In this chapter all entries are in the **functional currency**.",
+          "body_fr_md": "La monnaie de présentation peut différer de la fonctionnelle ; la conversion est une autre étape (comptes de groupe). Ici, toutes les écritures sont en monnaie fonctionnelle."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the accountant at Nemo Co. Its foreign inventory at cost costs €50,000 (rate 1.25 on purchase). NRV is €48,000 at the closing rate of 1.60.",
+          "scenario_fr_md": "Vous êtes comptable chez Nemo Co. Stock étranger au coût de 50 000 € (taux 1,25 à l'achat). VNR 48 000 € au cours de clôture 1,60.",
+          "qtype": "mcq",
+          "question": "What is the inventory value in $ at year end?",
+          "question_fr": "Quelle est la valeur du stock en $ à la clôture ?",
+          "options": [
+            "$38,400",
+            "$60,000",
+            "$40,000",
+            "$30,000"
+          ],
+          "options_fr": [
+            "38 400 $",
+            "60 000 $",
+            "40 000 $",
+            "30 000 $"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Cost 50,000/1.25 = 40,000; NRV 48,000/1.60 = 30,000. Lower: $30,000.",
+          "explanation_fr": "Coût 40 000 ; VNR 30 000. On retient 30 000 $."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Fair value items: translate at the date of valuation.",
+            "Total $ change is recognised where the gain is (OCI for revaluation).",
+            "Depreciate afterwards on the revalued $ amount.",
+            "Cost-based items stay at historical rate."
+          ],
+          "bullets_fr": [
+            "JV : convertir à la date d'évaluation.",
+            "Variation totale en $ là où se trouve le gain (OCI).",
+            "Amortir ensuite sur le nouveau montant en $.",
+            "Éléments au coût : cours historique."
+          ],
+          "trap_fr": "Piège : séparer l'écart de change en résultat pour un actif réévalué en OCI."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Land: cost €300,000 at 2.00; fair value €330,000 at 1.50. Revaluation gain?",
+              "question_fr": "Terrain : coût 300 000 € à 2,00 ; juste valeur 330 000 € à 1,50. Gain ?",
+              "answer": [
+                70000
+              ],
+              "tolerance": 0,
+              "explanation_en": "220,000 - 150,000 = $70,000.",
+              "explanation_fr": "220 000 - 150 000 = 70 000 $.",
+              "unit": "$"
+            },
+            {
+              "qtype": "mcq",
+              "question": "The exchange part of a revaluation gain on non-monetary fair value assets is recognised in...",
+              "question_fr": "La part de change du gain de réévaluation d'un actif non monétaire à la JV est comptabilisée...",
+              "options": [
+                "Profit or loss always",
+                "Inventory cost",
+                "OCI if the gain is in OCI",
+                "Not at all"
+              ],
+              "options_fr": [
+                "Toujours en résultat",
+                "Dans le coût du stock",
+                "En OCI si le gain est en OCI",
+                "Pas du tout"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "It follows the gain.",
+              "explanation_fr": "Elle suit le gain."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Presentation currency must equal functional currency.",
+              "question_fr": "La monnaie de présentation doit être égale à la fonctionnelle.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It is a free choice.",
+              "explanation_fr": "C'est un libre choix."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "subject": "MCS",
+  "chapter": 5,
+  "section": "B",
+  "title": "Structure of a good answer",
+  "title_fr": "Structurer une bonne réponse",
+  "lessons": [
+    {
+      "id": "mcs-ch05-l1",
+      "title": "The 4i ladder",
+      "title_fr": "L'échelle des 4i",
+      "objective_fr": "Monter de l'information à l'impact dans une réponse.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which sentence shows INSIGHT rather than mere information?",
+          "question_fr": "Quelle phrase montre de l'INSIGHT et non une simple information ?",
+          "options": [
+            "\"Margin fell because casing costs rose faster than prices.\"",
+            "\"Margin is a ratio.\"",
+            "\"Margin fell from 11% to 9%.\"",
+            "\"The company makes motors.\""
+          ],
+          "options_fr": [
+            "« La marge a baissé car le coût des boîtiers a crû plus vite que les prix. »",
+            "« La marge est un ratio. »",
+            "« La marge est passée de 11 % à 9 %. »",
+            "« L'entreprise fabrique des moteurs. »"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Insight explains why or what it means.",
+          "explanation_fr": "L'insight explique le pourquoi ou le sens."
+        },
+        {
+          "type": "concept",
+          "title": "Information, Insight, Influence, Impact",
+          "title_fr": "Information, Insight, Influence, Impact",
+          "body_md": "- **Information**: relevant case facts and figures.\n- **Insight**: what they mean, causes and links.\n- **Influence**: justify and persuade the reader, with both sides.\n- **Impact**: a clear recommendation and next step.\n\nMost weak answers stop at Information. Each climb adds marks.",
+          "body_fr_md": "**Information** : faits et chiffres pertinents du cas. **Insight** : leur sens, causes et liens. **Influence** : justifier et convaincre, en pesant les deux côtés. **Impact** : recommandation claire et prochaine étape. Les réponses faibles s'arrêtent à l'Information ; chaque marche rapporte des points.",
+          "key_terms": [
+            {
+              "en": "insight",
+              "fr": "éclairage / analyse"
+            },
+            {
+              "en": "influence",
+              "fr": "persuasion"
+            },
+            {
+              "en": "impact",
+              "fr": "portée"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "\"We should pause the battery plant until the debt ratio is back below 40%, and I will update the board in March.\" Which 'i' is this?",
+          "question_fr": "« Pausons l'usine de batteries tant que le ratio de dette n'est pas repassé sous 40 %, et je mettrai le conseil à jour en mars. » Quel « i » ?",
+          "options": [
+            "Impact",
+            "Insight",
+            "Information",
+            "None"
+          ],
+          "options_fr": [
+            "Impact",
+            "Insight",
+            "Information",
+            "Aucun"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Clear recommendation plus next step.",
+          "explanation_fr": "Recommandation claire et prochaine étape."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Debt rose from 20m to 32m while ROCE fell to 10.5%. Anna asks: 'Can we afford the 6m plant?'\n\nWhich answer climbs the whole 4i ladder?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. La dette est passée de 20 m à 32 m et le ROCE est tombé à 10,5 %. Anna demande : « Peut-on se permettre l'usine de 6 m ? »\n\nQuelle réponse monte toute l'échelle 4i ?",
+          "qtype": "mcq",
+          "question": "Which answer is best?",
+          "question_fr": "Quelle réponse est la meilleure ?",
+          "options": [
+            "\"Debt is already 32m (up 12m) and ROCE is 10.5%, so extra borrowing would tighten covenants and lower returns. The plant has strategic value, but I recommend phasing it over two years and reviewing at year-end.\"",
+            "\"Debt is 32m and ROCE is 10.5%.\"",
+            "\"Gearing is the proportion of debt to capital.\"",
+            "\"Maybe.\""
+          ],
+          "options_fr": [
+            "« La dette est déjà de 32 m (+12 m) et le ROCE de 10,5 % : emprunter encore resserrerait les covenants et réduirait les rendements. L'usine a une valeur stratégique, mais je recommande de l'étaler sur deux ans avec revue en fin d'année. »",
+            "« La dette est de 32 m et le ROCE de 10,5 %. »",
+            "« Le gearing est la part de la dette dans le capital. »",
+            "« Peut-être. »"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Facts, meaning, balanced view and decision: all four i's.",
+          "explanation_fr": "Faits, sens, vue équilibrée et décision : les quatre i."
+        },
+        {
+          "type": "concept",
+          "title": "Influence means both sides",
+          "title_fr": "Influence : les deux côtés",
+          "body_md": "Influence is not one-sided selling. Briefly show the main argument against your recommendation, then explain why you still hold it.\n\nUseful phrases: 'Although...', 'The main risk is...', 'This can be mitigated by...'.\n\nState **assumptions and limitations**: it shows judgement and costs only a line.",
+          "body_fr_md": "L'influence n'est pas de la vente à sens unique. Montrez brièvement le principal argument contre votre recommandation, puis pourquoi vous la maintenez. Formules : « Bien que... », « Le principal risque est... », « On peut l'atténuer en... ». Énoncez **hypothèses et limites** : cela montre du jugement pour une seule ligne."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which sentence adds Influence?",
+          "question_fr": "Quelle phrase ajoute de l'Influence ?",
+          "options": [
+            "\"I think so.\"",
+            "\"The plant is in Dunmore.\"",
+            "\"Capex is 6m.\"",
+            "\"Although capex is high, the risk is mitigated by phasing, so I still recommend going ahead.\""
+          ],
+          "options_fr": [
+            "« Je pense que oui. »",
+            "« L'usine est à Dunmore. »",
+            "« Le capex est de 6 m. »",
+            "« Bien que le capex soit élevé, le risque est atténué par l'étalement ; je recommande donc d'y aller. »"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "It weighs a counter-argument and still concludes.",
+          "explanation_fr": "Elle pèse un contre-argument et conclut quand même."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Information: case facts. Insight: meaning. Influence: both sides. Impact: decision.",
+            "Weak answers stop at Information.",
+            "Add a limitation or assumption in one line.",
+            "End on a clear next step."
+          ],
+          "bullets_fr": [
+            "Information : faits. Insight : sens. Influence : deux côtés. Impact : décision.",
+            "Les réponses faibles s'arrêtent à l'Information.",
+            "Ajoutez une limite ou hypothèse en une ligne.",
+            "Terminez par une prochaine étape claire."
+          ],
+          "trap_fr": "Piège : empiler des faits sans jamais dire ce qu'ils signifient."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which 'i' is about the recommendation?",
+              "question_fr": "Quel « i » concerne la recommandation ?",
+              "options": [
+                "Information",
+                "Influence",
+                "Impact",
+                "Insight"
+              ],
+              "options_fr": [
+                "Information",
+                "Influence",
+                "Impact",
+                "Insight"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Impact = decision and next step.",
+              "explanation_fr": "Impact = décision et suite."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: an answer with many facts but no meaning earns high marks.",
+              "question_fr": "Vrai ou faux : une réponse pleine de faits sans signification rapporte beaucoup.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Facts without insight stay at the bottom of the ladder.",
+              "explanation_fr": "Les faits sans insight restent en bas de l'échelle."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO phrases that show good judgement.",
+              "question_fr": "Choisissez DEUX formules qui montrent du jugement.",
+              "options": [
+                "\"Everyone knows this is correct.\"",
+                "\"This assumes input prices stay flat.\"",
+                "\"No risks exist.\"",
+                "\"The main risk is demand, which we can test with a pilot.\""
+              ],
+              "options_fr": [
+                "« Tout le monde sait que c'est juste. »",
+                "« Cela suppose des prix d'achat stables. »",
+                "« Il n'y a aucun risque. »",
+                "« Le principal risque est la demande, testable par un pilote. »"
+              ],
+              "answer": [
+                1,
+                3
+              ],
+              "explanation_en": "Risks and assumptions show judgement.",
+              "explanation_fr": "Risques et hypothèses montrent du jugement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch05-l2",
+      "title": "Point, evidence, explanation, so what",
+      "title_fr": "Point, preuve, explication, conséquence",
+      "objective_fr": "Rédiger un paragraphe qui marque : le modèle PEES avec données du cas.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which paragraph is more likely to earn marks?",
+          "question_fr": "Quel paragraphe a le plus de chances de rapporter des points ?",
+          "options": [
+            "One that states a point and backs it with a case figure",
+            "One that lists general theory",
+            "One that repeats the question",
+            "One that is very long"
+          ],
+          "options_fr": [
+            "Celui qui énonce un point étayé par un chiffre du cas",
+            "Celui qui énumère de la théorie",
+            "Celui qui répète la question",
+            "Celui qui est très long"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Case-linked points are credited.",
+          "explanation_fr": "Les points liés au cas sont crédités."
+        },
+        {
+          "type": "concept",
+          "title": "PEES",
+          "title_fr": "PEES",
+          "body_md": "One short paragraph per point:\n\n- **Point**: the claim.\n- **Evidence**: a case fact or figure.\n- **Explanation**: why it matters.\n- **So what**: consequence or action.\n\nExample: 'Outsource casings (P). External price 6.20 vs 7.10 internal (E). Lower unit cost raises margin (E). Saving of 225,000 a year justifies a trial (S).'",
+          "body_fr_md": "Un court paragraphe par point : **Point** (l'affirmation), **Evidence** (fait ou chiffre du cas), **Explanation** (pourquoi c'est important), **So what** (conséquence ou action). Exemple : « Externaliser les boîtiers (P). Prix externe 6,20 contre 7,10 en interne (E). Un coût unitaire plus bas améliore la marge (E). Une économie de 225 000 par an justifie un essai (S). »",
+          "key_terms": [
+            {
+              "en": "evidence",
+              "fr": "preuve"
+            },
+            {
+              "en": "so what",
+              "fr": "conséquence"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "In 'Dunmore runs at 68% utilisation, so fixed costs are spread thinly; consider consolidating shifts', which part is the 'Evidence'?",
+          "question_fr": "Dans « Dunmore tourne à 68 % d'utilisation, donc les coûts fixes sont mal répartis ; envisager de regrouper les équipes », quelle partie est l'« Evidence » ?",
+          "options": [
+            "Consider consolidating shifts",
+            "68% utilisation",
+            "Dunmore",
+            "Fixed costs are spread thinly"
+          ],
+          "options_fr": [
+            "Envisager de regrouper les équipes",
+            "68 % d'utilisation",
+            "Dunmore",
+            "Les coûts fixes sont mal répartis"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "The figure from the case is the evidence.",
+          "explanation_fr": "Le chiffre du cas est la preuve."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Task: 'Should KD outsource casing production?' Internal cost is 7.10 a casing and an external quote is 6.20, for 250,000 casings a year.\n\nWhich answer would score more?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Tâche : « KD doit-il externaliser la production de boîtiers ? » Le coût interne est de 7,10 par boîtier et le devis externe de 6,20, pour 250 000 boîtiers par an.\n\nQuelle réponse rapporterait le plus ?",
+          "qtype": "mcq",
+          "question": "Which answer is stronger?",
+          "question_fr": "Quelle réponse est la plus forte ?",
+          "options": [
+            "\"Outsourcing can reduce costs. It also has risks.\"",
+            "\"Compare costs and decide.\"",
+            "\"Outsource on a 12-month trial. The quote of 6.20 is 0.90 below our 7.10, saving 225,000 a year on 250,000 units. The risk is quality, so include an audit clause and keep a fallback line.\"",
+            "\"Outsourcing is the transfer of activities to a third party.\""
+          ],
+          "options_fr": [
+            "« L'externalisation peut réduire les coûts. Elle a aussi des risques. »",
+            "« Comparer les coûts et décider. »",
+            "« Externaliser en essai de 12 mois. Le devis de 6,20 est 0,90 sous nos 7,10, soit 225 000 d'économie par an sur 250 000 unités. Le risque est la qualité : clause d'audit et ligne de secours. »",
+            "« L'externalisation est le transfert d'activités à un tiers. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Figures from the case, a risk and a decision.",
+          "explanation_fr": "Chiffres du cas, un risque et une décision."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which addition most improves \"Outsourcing saves money\"?",
+          "question_fr": "Quel ajout améliore le plus « L'externalisation fait économiser de l'argent » ?",
+          "options": [
+            "\"... as everyone knows.\"",
+            "\"... maybe.\"",
+            "\"... 0.90 a unit, or 225,000 a year, so margin improves by about 0.2 points.\"",
+            "\"... in theory.\""
+          ],
+          "options_fr": [
+            "« ... comme chacun sait. »",
+            "« ... peut-être. »",
+            "« ... 0,90 par unité, soit 225 000 par an, donc la marge gagne environ 0,2 point. »",
+            "« ... en théorie. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Specific numbers turn a claim into evidence. (225,000 / 112m is about 0.2%.)",
+          "explanation_fr": "Les chiffres précis transforment une affirmation en preuve. (225 000 / 112 m = environ 0,2 %.)"
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. You have one minute to improve a weak sentence: 'KD should improve its pricing.'\n\nWhich rewrite scores best?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Vous avez une minute pour améliorer une phrase faible : « KD devrait améliorer sa politique de prix. »\n\nQuelle réécriture rapporte le plus ?",
+          "qtype": "mcq",
+          "question": "Best rewrite?",
+          "question_fr": "Meilleure réécriture ?",
+          "options": [
+            "\"Raise motor prices 3% for the premium range, where rivals are 5% dearer; on 40m of premium revenue this adds 1.2m of profit a year if volume holds, so test it on two key accounts first.\"",
+            "\"KD must price better.\"",
+            "\"Review pricing.\"",
+            "\"Pricing is key.\""
+          ],
+          "options_fr": [
+            "« Augmenter de 3 % les prix de la gamme premium, où les rivaux sont 5 % plus chers ; sur 40 m de CA premium, 1,2 m de profit par an si le volume tient, à tester d'abord sur deux comptes clés. »",
+            "« KD doit mieux fixer ses prix. »",
+            "« Revoir les prix. »",
+            "« Le prix est essentiel. »"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Specific action, evidence and a test step.",
+          "explanation_fr": "Action précise, preuve et étape de test."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "PEES: point, evidence, explanation, so what.",
+            "One short paragraph per point.",
+            "Every point needs a case fact.",
+            "Generic claims score little."
+          ],
+          "bullets_fr": [
+            "PEES : point, preuve, explication, conséquence.",
+            "Un court paragraphe par point.",
+            "Chaque point a besoin d'un fait du cas.",
+            "Les généralités rapportent peu."
+          ],
+          "trap_fr": "Piège : lister toute la théorie (ex. tout Porter) sans l'appliquer."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "What does the 'S' in PEES stand for?",
+              "question_fr": "Que représente le second « S » de PEES ?",
+              "options": [
+                "Source",
+                "So what",
+                "Summary",
+                "Strategy"
+              ],
+              "options_fr": [
+                "Source",
+                "So what (conséquence)",
+                "Résumé",
+                "Stratégie"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "The so what links to a consequence or action.",
+              "explanation_fr": "Le so what mène à une conséquence ou action."
+            },
+            {
+              "qtype": "numeric",
+              "question": "External price 6.20, internal 7.10, 250,000 units. Annual saving?",
+              "question_fr": "Prix externe 6,20, interne 7,10, 250 000 unités. Économie annuelle ?",
+              "answer": [
+                225000
+              ],
+              "tolerance": 0,
+              "unit": "£",
+              "explanation_en": "(7.10 - 6.20) x 250,000 = 225,000.",
+              "explanation_fr": "(7,10 - 6,20) x 250 000 = 225 000."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "True or false: a generic point worth the same as a case-linked point.",
+              "question_fr": "Vrai ou faux : un point générique vaut autant qu'un point lié au cas.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Case-linked points are worth much more.",
+              "explanation_fr": "Un point lié au cas vaut bien plus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcs-ch05-l3",
+      "title": "Answer first, right format",
+      "title_fr": "Réponse d'abord, bon format",
+      "objective_fr": "Structurer une réponse : recommandation en tête, format respecté, équilibre.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Where should the recommendation appear in a busy reader's email?",
+          "question_fr": "Où placer la recommandation dans un email destiné à un lecteur pressé ?",
+          "options": [
+            "Only at the very end",
+            "At the start, then support it",
+            "In the middle, hidden",
+            "Nowhere"
+          ],
+          "options_fr": [
+            "Seulement à la toute fin",
+            "Au début, puis l'étayer",
+            "Au milieu, discrète",
+            "Nulle part"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Lead with the answer.",
+          "explanation_fr": "Commencez par la réponse."
+        },
+        {
+          "type": "concept",
+          "title": "The skeleton",
+          "title_fr": "Le squelette",
+          "body_md": "**Recommendation -> 3 reasons (each with case data) -> risks and limits -> next steps.**\n\nFor an **email**: subject line, greeting, answer, reasons, sign-off.\nFor a **memo**: To/From/Date/Subject and short headed sections.\nFor a **report**: headings and a summary up front.\n\nAn over-long introduction repeating the question wastes time.",
+          "body_fr_md": "**Recommandation -> 3 raisons (avec données du cas) -> risques et limites -> prochaines étapes.** Email : objet, salutation, réponse, raisons, formule de fin. Note : À/De/Date/Objet et courtes sections titrées. Rapport : titres et synthèse en tête. Une longue introduction qui répète la question fait perdre du temps.",
+          "key_terms": [
+            {
+              "en": "recommendation",
+              "fr": "recommandation"
+            },
+            {
+              "en": "next steps",
+              "fr": "prochaines étapes"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is the right order?",
+          "question_fr": "Quel est le bon ordre ?",
+          "options": [
+            "Risks only",
+            "Reasons, theory, risks, recommendation hidden",
+            "Recommendation, reasons, risks, next steps",
+            "Next steps, definitions, reasons"
+          ],
+          "options_fr": [
+            "Risques seulement",
+            "Raisons, théorie, risques, recommandation cachée",
+            "Recommandation, raisons, risques, prochaines étapes",
+            "Prochaines étapes, définitions, raisons"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Answer first, then justify.",
+          "explanation_fr": "La réponse d'abord, puis la justification."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Marcus Hale asks by email whether KD should accept a 3-year contract with a new cell supplier. You have prepared three reasons and one risk.\n\nWhich opening paragraph is best?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Marcus Hale demande par email si KD doit accepter un contrat de 3 ans avec un nouveau fournisseur de cellules. Vous avez trois raisons et un risque.\n\nQuel premier paragraphe est le meilleur ?",
+          "qtype": "mcq",
+          "question": "Best opening?",
+          "question_fr": "Meilleure ouverture ?",
+          "options": [
+            "\"There are advantages and disadvantages to every contract.\"",
+            "\"Marcus, I recommend we accept, with a price review clause. Three reasons: price certainty, a second source and a lower unit cost. The main risk is volume commitment.\"",
+            "\"Thank you for your email, which I have read. Supply contracts are a vital part of procurement.\"",
+            "\"I will tell you at the end.\""
+          ],
+          "options_fr": [
+            "« Tout contrat a des avantages et des inconvénients. »",
+            "« Marcus, je recommande d'accepter, avec une clause de révision de prix. Trois raisons : prix garanti, seconde source, coût unitaire plus bas. Le principal risque est l'engagement de volume. »",
+            "« Merci pour votre email, que j'ai lu. Les contrats d'approvisionnement sont essentiels aux achats. »",
+            "« Je vous le dirai à la fin. »"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Recommendation, reasons and risk in a few lines.",
+          "explanation_fr": "Recommandation, raisons et risque en quelques lignes."
+        },
+        {
+          "type": "concept",
+          "title": "Balance, then conclude",
+          "title_fr": "Équilibrer puis conclure",
+          "body_md": "A level-4 or 5 answer gives both sides, then decides.\n\n- For: two or three points with data.\n- Against: the strongest one or two.\n- View: 'On balance, accept because...'.\n- Next step: who does what, by when.\n\nState your assumptions and limitations in a line.",
+          "body_fr_md": "Une réponse de niveau 4 ou 5 donne les deux côtés puis décide. Pour : deux ou trois points chiffrés. Contre : les un ou deux plus forts. Avis : « Tout bien pesé, accepter car... ». Prochaine étape : qui fait quoi, pour quand. Mentionnez hypothèses et limites en une ligne."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the Finance Manager of Kestrel Drives plc (KD), a UK maker of e-bike motors and battery packs. Your draft ends: 'There are pros and cons.' with no decision.\n\nWhich closing line fixes it?",
+          "scenario_fr_md": "Vous êtes Finance Manager de Kestrel Drives plc (KD), fabricant britannique de moteurs et de batteries de vélos électriques. Votre brouillon se termine par : « Il y a des avantages et des inconvénients. » sans décision.\n\nQuelle dernière ligne le corrige ?",
+          "qtype": "mcq",
+          "question": "Best closing?",
+          "question_fr": "Meilleure conclusion ?",
+          "options": [
+            "\"More analysis is needed.\"",
+            "\"The decision is yours.\"",
+            "\"On balance, accept the contract, subject to a volume-flex clause; I will bring the revised draft to the board in March.\"",
+            "\"Hope this helps.\""
+          ],
+          "options_fr": [
+            "« Il faut davantage d'analyse. »",
+            "« La décision vous appartient. »",
+            "« Tout bien pesé, accepter le contrat sous réserve d'une clause de souplesse de volume ; je présenterai le projet révisé au conseil en mars. »",
+            "« En espérant que cela aide. »"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "A conclusion with a condition and an owner.",
+          "explanation_fr": "Une conclusion avec condition et responsable."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Skeleton: recommendation, 3 reasons, risks, next steps.",
+            "Obey the requested format.",
+            "Give both sides, then conclude.",
+            "Skip long introductions."
+          ],
+          "bullets_fr": [
+            "Squelette : recommandation, 3 raisons, risques, suites.",
+            "Respectez le format demandé.",
+            "Deux côtés, puis conclusion.",
+            "Pas de longue introduction."
+          ],
+          "trap_fr": "Piège : enterrer la recommandation à la dernière ligne ou l'omettre."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "True or false: an email needs a greeting and sign-off.",
+              "question_fr": "Vrai ou faux : un email demande une salutation et une formule de fin.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Format conventions show people competency.",
+              "explanation_fr": "Les conventions du format montrent la compétence humaine."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which should NOT start an exam answer?",
+              "question_fr": "Qu'est-ce qui ne doit PAS ouvrir une réponse ?",
+              "options": [
+                "A paragraph restating the question",
+                "The recommendation",
+                "A headline figure",
+                "A summary"
+              ],
+              "options_fr": [
+                "Un paragraphe qui reformule la consigne",
+                "La recommandation",
+                "Un chiffre clé",
+                "Une synthèse"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Restating wastes time and earns nothing.",
+              "explanation_fr": "Reformuler fait perdre du temps et ne rapporte rien."
+            },
+            {
+              "qtype": "multi",
+              "question": "Select TWO parts of a strong closing.",
+              "question_fr": "Choisissez DEUX éléments d'une bonne conclusion.",
+              "options": [
+                "More theory",
+                "A next step with an owner",
+                "A clear decision",
+                "An apology"
+              ],
+              "options_fr": [
+                "Plus de théorie",
+                "Une prochaine étape avec un responsable",
+                "Une décision claire",
+                "Des excuses"
+              ],
+              "answer": [
+                1,
+                2
+              ],
+              "explanation_en": "Decision plus action.",
+              "explanation_fr": "Décision plus action."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

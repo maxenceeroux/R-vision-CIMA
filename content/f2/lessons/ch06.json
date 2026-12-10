@@ -1,0 +1,1052 @@
+{
+  "subject": "F2",
+  "chapter": 6,
+  "section": "B",
+  "title": "Revenue (IFRS 15)",
+  "title_fr": "Le produit des activités ordinaires (IFRS 15)",
+  "lessons": [
+    {
+      "id": "f2-ch06-l1",
+      "title": "The five steps and principal vs agent",
+      "title_fr": "Les cinq étapes et mandant vs agent",
+      "objective_fr": "Citer les cinq étapes d'IFRS 15 et décider du montant brut ou net du produit.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A travel agency sells a $50,000 holiday package on behalf of an airline and keeps a 10% fee. How much revenue does the agency report?",
+          "question_fr": "Une agence vend pour 50 000 $ de billets pour le compte d'une compagnie et garde 10 %. Quel produit l'agence enregistre-t-elle ?",
+          "options": [
+            "$45,000",
+            "$50,000",
+            "$5,000",
+            "$0"
+          ],
+          "options_fr": [
+            "45 000 $",
+            "50 000 $",
+            "5 000 $",
+            "0 $"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "An agent reports only its commission.",
+          "explanation_fr": "Un agent ne comptabilise que sa commission."
+        },
+        {
+          "type": "concept",
+          "title": "The five-step model",
+          "title_fr": "Le modèle en cinq étapes",
+          "body_md": "**C-O-P-A-R**:\n1. **C**ontract with a customer: approved, rights and payment terms clear, commercial substance, collection probable\n2. **O**bligations: identify distinct performance obligations\n3. **P**rice: determine the transaction price\n4. **A**llocate the price to the obligations\n5. **R**ecognise revenue when (or as) control transfers.",
+          "body_fr_md": "Contrat (approuvé, droits et paiements clairs, substance commerciale, encaissement probable) ; Obligations de prestation distinctes ; Prix de transaction ; Affectation du prix ; Comptabilisation lorsque (ou à mesure que) le contrôle est transféré.",
+          "key_terms": [
+            {
+              "en": "Performance obligation",
+              "fr": "obligation de prestation"
+            },
+            {
+              "en": "Control",
+              "fr": "contrôle"
+            }
+          ],
+          "analogy_fr": "COPAR : comme un « copain » qui répète les cinq étapes dans l'ordre."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is step 4 of IFRS 15?",
+          "question_fr": "Quelle est l'étape 4 d'IFRS 15 ?",
+          "options": [
+            "Determine the price",
+            "Recognise revenue",
+            "Identify the contract",
+            "Allocate the transaction price"
+          ],
+          "options_fr": [
+            "Déterminer le prix",
+            "Comptabiliser le produit",
+            "Identifier le contrat",
+            "Affecter le prix de transaction"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "C, O, P, A (allocate), R.",
+          "explanation_fr": "C, O, P, A (affecter), R."
+        },
+        {
+          "type": "concept",
+          "title": "Principal or agent",
+          "title_fr": "Mandant ou agent",
+          "body_md": "A **principal** controls the good or service before it passes to the customer: it recognises **gross** revenue and cost of sales.\n\nAn **agent** only arranges for another party to provide it: it recognises **net** revenue, i.e. its commission or fee.\n\nIndicators: primary responsibility, inventory risk, discretion over price.",
+          "body_fr_md": "Le mandant contrôle le bien ou service avant transfert : produit brut et coût des ventes. L'agent organise seulement la prestation d'un tiers : produit net = commission. Indices : responsabilité première, risque de stock, liberté de fixer le prix.",
+          "key_terms": [
+            {
+              "en": "Principal",
+              "fr": "mandant"
+            },
+            {
+              "en": "Agent",
+              "fr": "agent"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "A company that never holds inventory and sets no prices for goods sold on behalf of others is probably an agent.",
+          "question_fr": "Une société sans stock ni pouvoir sur les prix, vendant pour le compte de tiers, est probablement un agent.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "No control over the goods means agent.",
+          "explanation_fr": "Pas de contrôle des biens : agent."
+        },
+        {
+          "type": "worked",
+          "title": "Agent revenue",
+          "title_fr": "Produit d'un agent",
+          "context_md": "Vela Co sells tickets as agent. It collected $50,000 from customers and paid the airline $45,000.",
+          "context_fr_md": "Vela Co vend des billets comme agent. Elle a encaissé 50 000 $ et versé 45 000 $ à la compagnie.",
+          "rows": [
+            {
+              "label": "Commission = revenue",
+              "label_fr": "Commission = produit",
+              "formula": "50,000 - 45,000",
+              "value": 5000,
+              "unit": "$",
+              "explain_fr": "Seule la commission est un produit.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Gross amount to remove",
+              "label_fr": "Montant brut à retirer",
+              "formula": "50,000 - 5,000",
+              "value": 45000,
+              "unit": "$",
+              "explain_fr": "Si le produit avait été comptabilisé brut.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Correcting journal",
+              "label_fr": "Écriture de correction",
+              "formula": "Dr Revenue 45,000 / Cr Cost of sales 45,000",
+              "value": 45000,
+              "unit": "$",
+              "explain_fr": "Le produit et le coût sont tous deux réduits de 45 000.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "Bede Co runs a website selling third-party goods. It never holds stock, the suppliers set prices and deliver, and Bede takes a 12% fee. Customers paid $200,000 in the year.",
+          "scenario_fr_md": "Bede Co exploite un site vendant des produits de tiers. Elle n'a pas de stock, les fournisseurs fixent les prix et livrent, Bede prend 12 %. Les clients ont payé 200 000 $.",
+          "qtype": "numeric",
+          "question": "What revenue should Bede report, in $?",
+          "question_fr": "Quel produit Bede doit-elle présenter, en $ ?",
+          "answer": [
+            24000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Agent: 12% x 200,000 = 24,000.",
+          "explanation_fr": "Agent : 12 % x 200 000 = 24 000."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "COPAR: Contract, Obligations, Price, Allocate, Recognise.",
+            "Control is the trigger for recognition.",
+            "Principal: gross revenue. Agent: net commission.",
+            "Agents lack inventory risk and price discretion."
+          ],
+          "bullets_fr": [
+            "COPAR : Contrat, Obligations, Prix, Affectation, Comptabilisation.",
+            "Le contrôle déclenche la comptabilisation.",
+            "Mandant : brut. Agent : commission nette.",
+            "L'agent n'a ni risque de stock ni liberté de prix."
+          ],
+          "trap_fr": "Piège : reconnaître le produit brut alors qu'on est agent."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "truefalse",
+              "question": "Step 1 requires that collection of the consideration is probable.",
+              "question_fr": "L'étape 1 exige que l'encaissement soit probable.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "One of the contract criteria.",
+              "explanation_fr": "Un des critères du contrat."
+            },
+            {
+              "qtype": "numeric",
+              "question": "An agent collects $80,000 and keeps 15%. Revenue in $?",
+              "question_fr": "Un agent encaisse 80 000 $ et garde 15 %. Produit ?",
+              "answer": [
+                12000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "15% x 80,000 = 12,000.",
+              "explanation_fr": "15 % x 80 000 = 12 000."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Revenue is recognised when...",
+              "question_fr": "Le produit est comptabilisé quand...",
+              "options": [
+                "cash is received",
+                "the contract is signed",
+                "control transfers",
+                "the invoice is printed"
+              ],
+              "options_fr": [
+                "le cash est reçu",
+                "le contrat est signé",
+                "le contrôle est transféré",
+                "la facture est imprimée"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Control transfer.",
+              "explanation_fr": "Transfert du contrôle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch06-l2",
+      "title": "Transaction price and allocation",
+      "title_fr": "Prix de transaction et affectation",
+      "objective_fr": "Affecter un prix global au prorata des prix de vente spécifiques et traiter financement et retours.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A shop sells a phone (usually $800) and a 2-year service plan (usually $200) together for $900. Should the whole $900 be revenue at the date of sale?",
+          "question_fr": "Une boutique vend un téléphone (800 $) et un forfait de 2 ans (200 $) ensemble pour 900 $. Les 900 $ sont-ils un produit à la vente ?",
+          "options": [
+            "Only 200",
+            "Only 800",
+            "Yes",
+            "No: the plan is delivered over time"
+          ],
+          "options_fr": [
+            "Seulement 200",
+            "Seulement 800",
+            "Oui",
+            "Non : le forfait est rendu dans la durée"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "There are two obligations with different timing.",
+          "explanation_fr": "Deux obligations, calendriers différents."
+        },
+        {
+          "type": "concept",
+          "title": "Allocating by stand-alone selling price",
+          "title_fr": "Affectation au prix de vente spécifique",
+          "body_md": "Allocate the transaction price **pro rata to stand-alone selling prices (SSP)**:\n\n**Allocated price = price x (item SSP / total SSP)**\n\nIf SSP is not observable, estimate it (e.g. cost plus margin). A bundle discount is shared across **all** items, not given to one.",
+          "body_fr_md": "Le prix est affecté au prorata des prix de vente spécifiques (SSP) : prix x (SSP de l'élément / SSP total). Si le SSP n'est pas observable, on l'estime (coût + marge). La remise globale est partagée entre tous les éléments.",
+          "key_terms": [
+            {
+              "en": "Stand-alone selling price",
+              "fr": "prix de vente spécifique"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Allocation",
+          "title_fr": "Affectation",
+          "context_md": "Phone SSP $800, service plan SSP $200 (2 years). Bundle price $900.",
+          "context_fr_md": "Téléphone SSP 800 $, forfait SSP 200 $ (2 ans). Prix global 900 $.",
+          "rows": [
+            {
+              "label": "Total SSP",
+              "label_fr": "SSP total",
+              "formula": "800 + 200",
+              "value": 1000,
+              "unit": "$",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Phone",
+              "label_fr": "Téléphone",
+              "formula": "900 x 800/1,000",
+              "value": 720,
+              "unit": "$",
+              "explain_fr": "Produit à la livraison.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Service plan",
+              "label_fr": "Forfait",
+              "formula": "900 x 200/1,000",
+              "value": 180,
+              "unit": "$",
+              "explain_fr": "Étalé sur 2 ans : 90 $ par an.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: three items",
+          "title_fr": "À vous : trois éléments",
+          "context_md": "Laptop SSP $600, software SSP $200, training SSP $200. Bundle price $900.",
+          "context_fr_md": "Ordinateur SSP 600 $, logiciel 200 $, formation 200 $. Prix global 900 $.",
+          "rows": [
+            {
+              "label": "Total SSP",
+              "label_fr": "SSP total",
+              "formula": "600 + 200 + 200",
+              "value": 1000,
+              "unit": "$",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Laptop",
+              "label_fr": "Ordinateur",
+              "formula": "900 x 600/1,000",
+              "value": 540,
+              "unit": "$",
+              "explain_fr": "Au prorata.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Software",
+              "label_fr": "Logiciel",
+              "formula": "900 x 200/1,000",
+              "value": 180,
+              "unit": "$",
+              "explain_fr": "Au prorata.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Training",
+              "label_fr": "Formation",
+              "formula": "900 x 200/1,000",
+              "value": 180,
+              "unit": "$",
+              "explain_fr": "Au prorata.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Adjusting the price",
+          "title_fr": "Ajuster le prix",
+          "body_md": "- **Variable consideration**: include only if a significant reversal is **highly improbable**.\n- **Significant financing component**: revenue = PV (discount future cash at the customer's rate); unwinding = **finance income**.\n- **Right of return**: revenue only for expected sales; a **refund liability** for expected returns.",
+          "body_fr_md": "Contrepartie variable : incluse seulement si un retournement significatif est hautement improbable. Composante de financement : produit = valeur actuelle ; la désactualisation est un produit financier. Droit de retour : produit pour les ventes attendues, passif de remboursement pour les retours attendus.",
+          "key_terms": [
+            {
+              "en": "Refund liability",
+              "fr": "passif de remboursement"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Financing and returns",
+          "title_fr": "Financement et retours",
+          "context_md": "(a) Goods sold for $968,000 payable in 2 years; customer's rate 10%. (b) 1,000 units sold at $50, 4% expected to be returned.",
+          "context_fr_md": "(a) Biens vendus 968 000 $ payables dans 2 ans ; taux client 10 %. (b) 1 000 unités à 50 $, 4 % de retours attendus.",
+          "rows": [
+            {
+              "label": "(a) Revenue now",
+              "label_fr": "(a) Produit immédiat",
+              "formula": "968,000 / 1.21",
+              "value": 800000,
+              "unit": "$",
+              "explain_fr": "Valeur actuelle.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "(a) Year 1 finance income",
+              "label_fr": "(a) Produit financier année 1",
+              "formula": "800,000 x 10%",
+              "value": 80000,
+              "unit": "$",
+              "explain_fr": "Intérêt sur la créance.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "(b) Revenue",
+              "label_fr": "(b) Produit",
+              "formula": "1,000 x 96% x 50",
+              "value": 48000,
+              "unit": "$",
+              "explain_fr": "Ventes attendues définitives.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "(b) Refund liability",
+              "label_fr": "(b) Passif de remboursement",
+              "formula": "1,000 x 4% x 50",
+              "value": 2000,
+              "unit": "$",
+              "explain_fr": "Retours attendus.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "A customer pays $1m today for a service delivered immediately, but a 10% performance bonus of $100,000 is possible. The entity has no experience of similar bonuses.",
+          "scenario_fr_md": "Un client paie 1 M$ aujourd'hui pour un service livré immédiatement ; un bonus de performance de 100 000 $ est possible. L'entité n'a pas d'expérience de bonus similaires.",
+          "qtype": "mcq",
+          "question": "Should the bonus be included in the transaction price?",
+          "question_fr": "Le bonus doit-il être inclus dans le prix ?",
+          "options": [
+            "Yes, always",
+            "Only half",
+            "Only after year end",
+            "No: a significant reversal is not highly improbable"
+          ],
+          "options_fr": [
+            "Oui",
+            "Moitié",
+            "Après la clôture",
+            "Non : un retournement n'est pas hautement improbable"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Without experience the constraint applies: exclude it.",
+          "explanation_fr": "Sans expérience, la contrainte s'applique : on l'exclut."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Allocate pro rata to stand-alone selling prices.",
+            "Discounts are shared across all obligations.",
+            "Financing component: revenue at PV; interest is finance income.",
+            "Returns: refund liability for expected returns."
+          ],
+          "bullets_fr": [
+            "Affecter au prorata des SSP.",
+            "Les remises sont réparties sur toutes les obligations.",
+            "Financement : produit à la VA ; intérêts en produits financiers.",
+            "Retours : passif de remboursement."
+          ],
+          "trap_fr": "Piège : donner toute la remise à un seul élément."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Price $1,200; SSPs: A $900, B $300. Allocation to B in $?",
+              "question_fr": "Prix 1 200 $ ; SSP : A 900 $, B 300 $. Affectation à B ?",
+              "answer": [
+                300
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "1,200 x 300/1,200 = 300.",
+              "explanation_fr": "1 200 x 300/1 200 = 300."
+            },
+            {
+              "qtype": "numeric",
+              "question": "$1,210,000 due in 2 years, rate 10%. Revenue now in $?",
+              "question_fr": "1 210 000 $ dus dans 2 ans, taux 10 %. Produit immédiat ?",
+              "answer": [
+                1000000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "1,210,000 / 1.21 = 1,000,000.",
+              "explanation_fr": "1 210 000 / 1,21 = 1 000 000."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Interest earned on a financing component is revenue.",
+              "question_fr": "Les intérêts d'une composante de financement sont un produit des activités ordinaires.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It is finance income.",
+              "explanation_fr": "C'est un produit financier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch06-l3",
+      "title": "Revenue over time: contract progress",
+      "title_fr": "Produit dans la durée : l'avancement",
+      "objective_fr": "Calculer produit, coût des ventes et profit annuels d'un contrat à long terme.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "A $1,200,000 contract is 40% complete. What cumulative revenue (in $) is fair to recognise?",
+          "question_fr": "Un contrat de 1 200 000 $ est avancé à 40 %. Quel produit cumulé (en $) est cohérent ?",
+          "answer": [
+            480000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "40% x 1,200,000 = 480,000.",
+          "explanation_fr": "40 % x 1 200 000 = 480 000."
+        },
+        {
+          "type": "concept",
+          "title": "Over time or at a point in time",
+          "title_fr": "Dans la durée ou à un instant donné",
+          "body_md": "Revenue is recognised **over time** if: the customer simultaneously receives and consumes the benefits, **or** the customer controls the asset as it is created, **or** no alternative use plus a right to payment for work done.\n\nOtherwise **at a point in time**: title, possession, payment right, acceptance.",
+          "body_fr_md": "Dans la durée si : le client reçoit et consomme les avantages en même temps, ou contrôle l'actif au fil de sa création, ou l'actif n'a pas d'usage alternatif et un droit à paiement existe. Sinon à un instant donné : titre, possession, droit à paiement, acceptation.",
+          "key_terms": [
+            {
+              "en": "Over time",
+              "fr": "progressivement"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "A bespoke building constructed on the customer's land, with the customer controlling it as built, is recognised...",
+          "question_fr": "Un bâtiment sur mesure construit sur le terrain du client, qui en a le contrôle, est comptabilisé...",
+          "options": [
+            "never",
+            "at completion only",
+            "at order",
+            "over time"
+          ],
+          "options_fr": [
+            "jamais",
+            "à l'achèvement seulement",
+            "à la commande",
+            "dans la durée"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "The customer controls the asset as it is created.",
+          "explanation_fr": "Le client contrôle l'actif pendant sa création."
+        },
+        {
+          "type": "concept",
+          "title": "Measuring progress",
+          "title_fr": "Mesurer l'avancement",
+          "body_md": "**Input method**: % = costs incurred to date / total expected costs.\n**Output method**: % = work certified / contract price.\n\nCumulative revenue = price x %. **Revenue for the year = cumulative - previous revenue.**\nCost of sales = costs to date (cumulative approach) less previous cost.",
+          "body_fr_md": "Méthode des moyens : % = coûts engagés / coûts totaux attendus. Méthode des résultats : % = travaux certifiés / prix. Produit cumulé = prix x % ; produit de l'exercice = cumul - produit antérieur. Coût des ventes = coûts engagés cumulés moins ceux déjà comptabilisés.",
+          "key_terms": [
+            {
+              "en": "Input method",
+              "fr": "méthode des moyens (coûts)"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Year 1",
+          "title_fr": "Année 1",
+          "context_md": "Price $1,200,000. Total expected costs $1,000,000. Year 1: costs to date $400,000.",
+          "context_fr_md": "Prix 1 200 000 $. Coûts totaux attendus 1 000 000 $. Année 1 : coûts engagés 400 000 $.",
+          "rows": [
+            {
+              "label": "Progress",
+              "label_fr": "Avancement",
+              "formula": "400,000 / 1,000,000",
+              "value": 40,
+              "unit": "%",
+              "explain_fr": "Méthode des coûts.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Revenue year 1",
+              "label_fr": "Produit année 1",
+              "formula": "1,200,000 x 40%",
+              "value": 480000,
+              "unit": "$",
+              "explain_fr": "Prix x avancement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of sales",
+              "label_fr": "Coût des ventes",
+              "formula": "400,000",
+              "value": 400000,
+              "unit": "$",
+              "explain_fr": "Coûts de l'année.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Profit year 1",
+              "label_fr": "Profit année 1",
+              "formula": "480,000 - 400,000",
+              "value": 80000,
+              "unit": "$",
+              "explain_fr": "Produit moins coût.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn: year 2",
+          "title_fr": "À vous : année 2",
+          "context_md": "Same contract. At end of year 2 costs to date are $750,000, and total expected costs are unchanged at $1,000,000.",
+          "context_fr_md": "Même contrat. Fin année 2 : coûts engagés 750 000 $ ; coûts totaux attendus inchangés (1 000 000 $).",
+          "rows": [
+            {
+              "label": "Progress",
+              "label_fr": "Avancement",
+              "formula": "750,000 / 1,000,000",
+              "value": 75,
+              "unit": "%",
+              "explain_fr": "Cumulé.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cumulative revenue",
+              "label_fr": "Produit cumulé",
+              "formula": "1,200,000 x 75%",
+              "value": 900000,
+              "unit": "$",
+              "explain_fr": "Prix x avancement.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Revenue year 2",
+              "label_fr": "Produit année 2",
+              "formula": "900,000 - 480,000",
+              "value": 420000,
+              "unit": "$",
+              "explain_fr": "Cumulé moins année 1.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of sales year 2",
+              "label_fr": "Coût des ventes année 2",
+              "formula": "750,000 - 400,000",
+              "value": 350000,
+              "unit": "$",
+              "explain_fr": "Coûts cumulés moins année 1.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Profit year 2",
+              "label_fr": "Profit année 2",
+              "formula": "420,000 - 350,000",
+              "value": 70000,
+              "unit": "$",
+              "explain_fr": "Produit moins coûts.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "The accountant records year 2 revenue as $900,000 (the cumulative figure).",
+          "scenario_fr_md": "Le comptable enregistre un produit de 900 000 $ pour l'année 2 (le cumul).",
+          "qtype": "mcq",
+          "question": "What is wrong?",
+          "question_fr": "Qu'est-ce qui ne va pas ?",
+          "options": [
+            "Nothing",
+            "Revenue is nil",
+            "Previous revenue of $480,000 must be deducted: $420,000",
+            "Revenue should be 1,200,000"
+          ],
+          "options_fr": [
+            "Rien",
+            "Produit nul",
+            "Il faut déduire les 480 000 $ déjà comptabilisés : 420 000 $",
+            "Produit = 1 200 000"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Cumulative minus previous.",
+          "explanation_fr": "Cumulé moins antérieur."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Over time if control passes progressively.",
+            "Progress = costs to date / total costs (input).",
+            "Revenue = price x %, then cumulative less previous.",
+            "Cost of sales = costs incurred."
+          ],
+          "bullets_fr": [
+            "Dans la durée si le contrôle passe progressivement.",
+            "Avancement = coûts engagés / coûts totaux.",
+            "Produit = prix x %, puis cumul moins antérieur.",
+            "Coût des ventes = coûts engagés."
+          ],
+          "trap_fr": "Piège : oublier de déduire le produit des années précédentes."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Price $500,000; costs to date $150,000; total costs $300,000. Cumulative revenue in $?",
+              "question_fr": "Prix 500 000 $ ; coûts engagés 150 000 $ ; coûts totaux 300 000 $. Produit cumulé ?",
+              "answer": [
+                250000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "50% x 500,000 = 250,000.",
+              "explanation_fr": "50 % x 500 000 = 250 000."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Work certified $180,000; price $600,000. Output progress in %?",
+              "question_fr": "Travaux certifiés 180 000 $ ; prix 600 000 $. Avancement (résultats) en % ?",
+              "answer": [
+                30
+              ],
+              "tolerance": 0.1,
+              "unit": "%",
+              "explanation_en": "180,000 / 600,000 = 30%.",
+              "explanation_fr": "180 000 / 600 000 = 30 %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Year revenue equals cumulative revenue.",
+              "question_fr": "Le produit de l'année égale le produit cumulé.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Deduct previous revenue.",
+              "explanation_fr": "Il faut déduire l'antérieur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch06-l4",
+      "title": "Loss-making contracts and uncertain outcomes",
+      "title_fr": "Contrats déficitaires et résultat incertain",
+      "objective_fr": "Provisionner l'intégralité d'une perte et traiter un contrat dont l'issue est incertaine.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A contract will cost more to complete than the customer will pay. When should the loss be recognised?",
+          "question_fr": "Un contrat coûtera plus que le prix. Quand la perte est-elle comptabilisée ?",
+          "options": [
+            "Immediately, in full",
+            "At completion",
+            "Pro rata",
+            "Never"
+          ],
+          "options_fr": [
+            "Immédiatement et en totalité",
+            "À l'achèvement",
+            "Au prorata",
+            "Jamais"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Prudence: expected losses are recognised at once.",
+          "explanation_fr": "Prudence : les pertes attendues sont comptabilisées immédiatement."
+        },
+        {
+          "type": "concept",
+          "title": "Loss-making contracts",
+          "title_fr": "Contrats déficitaires",
+          "body_md": "Recognise revenue by progress as usual, but the **whole expected loss now**:\n\n- Revenue = price x %\n- **Cost of sales = balancing figure** = revenue + total expected loss\n- Total loss = price - (costs to date + costs to complete)\n\nThe P/L then shows the full loss.",
+          "body_fr_md": "Produit selon l'avancement comme d'habitude, mais la perte attendue en totalité maintenant. Produit = prix x % ; coût des ventes = chiffre d'équilibre = produit + perte totale ; perte totale = prix - (coûts engagés + coûts restants). Le résultat montre toute la perte.",
+          "key_terms": [
+            {
+              "en": "Onerous / loss-making contract",
+              "fr": "contrat déficitaire"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Loss-making contract",
+          "title_fr": "Contrat déficitaire",
+          "context_md": "Price $600,000; costs to date $450,000; costs to complete $300,000; progress 60%.",
+          "context_fr_md": "Prix 600 000 $ ; coûts engagés 450 000 $ ; restants 300 000 $ ; avancement 60 %.",
+          "rows": [
+            {
+              "label": "Total expected costs",
+              "label_fr": "Coûts totaux attendus",
+              "formula": "450,000 + 300,000",
+              "value": 750000,
+              "unit": "$",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total loss",
+              "label_fr": "Perte totale",
+              "formula": "600,000 - 750,000",
+              "value": -150000,
+              "unit": "$",
+              "explain_fr": "Prix moins coûts.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Revenue",
+              "label_fr": "Produit",
+              "formula": "600,000 x 60%",
+              "value": 360000,
+              "unit": "$",
+              "explain_fr": "Prix x avancement.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of sales",
+              "label_fr": "Coût des ventes",
+              "formula": "360,000 + 150,000",
+              "value": 510000,
+              "unit": "$",
+              "explain_fr": "Chiffre d'équilibre : toute la perte maintenant.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Price $800,000; costs to date $540,000; costs to complete $360,000; progress 60%.",
+          "context_fr_md": "Prix 800 000 $ ; coûts engagés 540 000 $ ; restants 360 000 $ ; avancement 60 %.",
+          "rows": [
+            {
+              "label": "Total expected costs",
+              "label_fr": "Coûts totaux attendus",
+              "formula": "540,000 + 360,000",
+              "value": 900000,
+              "unit": "$",
+              "explain_fr": "Somme.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Total loss",
+              "label_fr": "Perte totale",
+              "formula": "800,000 - 900,000",
+              "value": -100000,
+              "unit": "$",
+              "explain_fr": "Perte.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Revenue",
+              "label_fr": "Produit",
+              "formula": "800,000 x 60%",
+              "value": 480000,
+              "unit": "$",
+              "explain_fr": "Prix x avancement.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost of sales",
+              "label_fr": "Coût des ventes",
+              "formula": "480,000 + 100,000",
+              "value": 580000,
+              "unit": "$",
+              "explain_fr": "Produit + perte.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Outcome cannot be estimated",
+          "title_fr": "Résultat non estimable",
+          "body_md": "If the outcome of a contract cannot be measured reliably but costs are recoverable:\n\n**Revenue = costs recovered** (no profit, no loss)\n\nIf it is **probable** costs will not be recovered, expense them (loss).",
+          "body_fr_md": "Si le résultat ne peut être estimé de façon fiable mais que les coûts sont recouvrables : produit = coûts recouvrables (ni profit ni perte). Si le non-recouvrement est probable, les coûts sont passés en charges.",
+          "key_terms": [
+            {
+              "en": "Recoverable costs",
+              "fr": "coûts recouvrables"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "numeric",
+          "question": "Costs to date $90,000 are recoverable; the outcome cannot be estimated. Revenue in $?",
+          "question_fr": "Coûts engagés 90 000 $ recouvrables ; résultat non estimable. Produit ?",
+          "answer": [
+            90000
+          ],
+          "tolerance": 0,
+          "unit": "$",
+          "explanation_en": "Revenue = recoverable costs.",
+          "explanation_fr": "Produit = coûts recouvrables."
+        },
+        {
+          "type": "case",
+          "scenario_md": "A contract has a $100,000 expected loss and is 60% complete. The accountant recognises only 60% of the loss in the first year.",
+          "scenario_fr_md": "Un contrat a une perte attendue de 100 000 $ et est avancé à 60 %. Le comptable ne comptabilise que 60 % de la perte la première année.",
+          "qtype": "mcq",
+          "question": "What is correct?",
+          "question_fr": "Qu'est-ce qui est correct ?",
+          "options": [
+            "60% of the loss",
+            "Half the loss",
+            "No loss until completion",
+            "The entire $100,000 loss"
+          ],
+          "options_fr": [
+            "60 % de la perte",
+            "La moitié",
+            "Aucune avant l'achèvement",
+            "Toute la perte de 100 000 $"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "A loss-making contract is provided in full immediately.",
+          "explanation_fr": "La perte est provisionnée en totalité immédiatement."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Loss-making: recognise the whole loss now.",
+            "Cost of sales = revenue + total expected loss.",
+            "Uncertain outcome: revenue = recoverable costs.",
+            "Total loss = price - total costs."
+          ],
+          "bullets_fr": [
+            "Déficitaire : toute la perte maintenant.",
+            "Coût des ventes = produit + perte totale.",
+            "Issue incertaine : produit = coûts recouvrables.",
+            "Perte totale = prix - coûts totaux."
+          ],
+          "trap_fr": "Piège : ne reconnaître qu'une part de la perte."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Price $300,000; total costs $360,000. Expected loss in $?",
+              "question_fr": "Prix 300 000 $ ; coûts totaux 360 000 $. Perte attendue ?",
+              "answer": [
+                60000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "360,000 - 300,000.",
+              "explanation_fr": "360 000 - 300 000."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Same contract 50% complete: cost of sales in $ (revenue $150,000 + loss)?",
+              "question_fr": "Même contrat avancé à 50 % : coût des ventes (produit 150 000 $ + perte) ?",
+              "answer": [
+                210000
+              ],
+              "tolerance": 0,
+              "unit": "$",
+              "explanation_en": "150,000 + 60,000.",
+              "explanation_fr": "150 000 + 60 000."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "When the outcome cannot be estimated, profit is recognised in line with progress.",
+              "question_fr": "Quand l'issue n'est pas estimable, le profit est reconnu selon l'avancement.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Revenue = recoverable costs; zero profit.",
+              "explanation_fr": "Produit = coûts recouvrables ; profit nul."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

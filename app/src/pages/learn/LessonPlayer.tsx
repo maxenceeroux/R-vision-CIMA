@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'motion/react'
 import type { QuestionLang } from '../../content/types'
-import { useSettings } from '../../state/store'
+import { recordLessonAnswer, useSettings } from '../../state/store'
 import { Icon } from '../../components/Icon'
 import { ProgressBar } from '../../components/ui'
 import { QuestionStep } from '../../components/lesson/QuestionStep'
@@ -64,6 +64,11 @@ function LessonPlayer({ lessonId }: { lessonId: string }) {
     quizCorrect: resume.current?.quizCorrect ?? 0,
   }))
   const [finished, setFinished] = useState<{ stars: number; xp: number } | null>(null)
+  // Début d'affichage de l'écran courant (temps de réponse des attempts « lesson »)
+  const shownAt = useRef(Date.now())
+  useEffect(() => {
+    shownAt.current = Date.now()
+  }, [i])
 
   // Échap = quitter (avec sauvegarde)
   const quitRef = useRef<() => void>(() => {})
@@ -119,8 +124,19 @@ function LessonPlayer({ lessonId }: { lessonId: string }) {
     setFinished({ stars, xp })
   }
 
-  const answered = (correct: boolean, quiz = false, scored = true) =>
+  const answered = (correct: boolean, quiz = false, scored = true) => {
+    // Quiz, vérifications et mises en situation : attempt mode 'lesson' (XP, série, classements du compte)
+    if (scored)
+      recordLessonAnswer({
+        card_id: `${lesson.id}-${screens[i].key}`,
+        subject: ref.subject,
+        chapter: ref.chapter,
+        section: ref.chapterData.section,
+        correct,
+        ms: Date.now() - shownAt.current,
+      })
     advance(scored ? { correct: correct ? 1 : 0, wrong: correct ? 0 : 1, quizCorrect: quiz && correct ? 1 : 0 } : {})
+  }
 
   const nextRef = lessonAfter(lesson.id)
   const restart = () => {

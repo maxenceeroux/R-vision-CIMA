@@ -5,8 +5,14 @@ import {
   backoffDelay,
   createSyncEngine,
   mergeLatest,
+  mergeLessonRow,
+  mergeLessons,
+  mergeLww,
   mergeQueue,
+  mergeSettings,
   type CardStateRow,
+  type LessonProgressRow,
+  type McsDraftRow,
   type KV,
   type SyncItem,
   type SyncStore,
@@ -17,12 +23,20 @@ import {
 type Row = Record<string, unknown>
 interface Call {
   table: string
-  op: 'select' | 'insert' | 'upsert'
+  op: 'select' | 'insert' | 'upsert' | 'update'
   rows?: Row[]
 }
 
 function fakeSupabase(init: Record<string, Row[]> = {}) {
-  const db: Record<string, Row[]> = { card_states: [], attempts: [], exam_sessions: [], ...init }
+  const db: Record<string, Row[]> = {
+    card_states: [],
+    attempts: [],
+    exam_sessions: [],
+    lesson_progress: [],
+    mcs_drafts: [],
+    profiles: [],
+    ...init,
+  }
   const calls: Call[] = []
   const failures: Record<string, number> = {} // `${table}:${op}` -> nb d'échecs restants
 
@@ -54,6 +68,13 @@ function fakeSupabase(init: Record<string, Row[]> = {}) {
       order() {
         return q
       },
+      limit() {
+        return q
+      },
+      gte(col: string, v: string) {
+        filters.push((r) => typeof r[col] !== 'string' || Date.parse(r[col] as string) >= Date.parse(v))
+        return q
+      },
       range(a: number, b: number) {
         range = [a, b]
         return q
@@ -63,6 +84,22 @@ function fakeSupabase(init: Record<string, Row[]> = {}) {
         let data = error ? null : db[table].filter((r) => filters.every((f) => f(r)))
         if (data && range) data = data.slice(range[0], range[1] + 1)
         return Promise.resolve({ data, error }).then(res, rej)
+      },
+      update(values: Row) {
+        const where: ((r: Row) => boolean)[] = []
+        const chain = {
+          eq(col: string, v: unknown) {
+            where.push((r) => r[col] === v)
+            return chain
+          },
+          then(res: (v: { error: unknown }) => unknown, rej?: (e: unknown) => unknown) {
+            calls.push({ table, op: 'update', rows: [values] })
+            const error = fail(table, 'update')
+            if (!error) db[table].filter((r) => where.every((f) => f(r))).forEach((r) => Object.assign(r, values))
+            return Promise.resolve({ error }).then(res, rej)
+          },
+        }
+        return chain
       },
       insert(rows: Row[]) {
         calls.push({ table, op: 'insert', rows })
@@ -375,5 +412,229 @@ describe('createSyncEngine', () => {
     engine.enqueue({ table: 'attempts', row: attempt('c1', '2026-12-10T10:00:00Z') })
     await engine.flush()
     expect(seen).toContain('offline')
+  })
+})
+
+/* ─── v3 : leçons, réglages, brouillons MCS, détails d'examen ────────────── */
+
+const lesson = (lesson_id: string, extra: Partial<LessonProgressRow> = {}): LessonProgressRow => ({
+  lesson_id,
+  subject: 'P2',
+  chapter: 1,
+  stars: 1,
+  best_score: 2,
+  quiz_total: 5,
+  xp: 40,
+  attempts_count: 1,
+  completed_at: '2026-12-10T10:00:00.000Z',
+  updated_at: '2026-12-10T10:00:00.000Z',
+  ...extra,
+})
+const draft = (task_id: string, updated_at: string, text = 'draft'): McsDraftRow => ({
+  task_id,
+  text,
+  self_marks: [0],
+  elapsed_s: 60,
+  started_at: '2026-12-10T09:00:00.000Z',
+  submitted_at: null,
+  updated_at,
+})
+
+describe('fusion v3 (pure)', () => {
+  it('mergeLessonRow garde le meilleur score, les étoiles max et les dates les plus récentes', () => {
+    const a = lesson('l1', { stars: 3, best_score: 5, attempts_count: 2, completed_at: '2026-12-01T10:00:00Z', updated_at: '2026-12-01T10:00:00Z' })
+    const b = lesson('l1', { stars: 1, best_score: 2, attempts_count: 3, xp: 90, completed_at: '2026-12-05T10:00:00Z', updated_at: '2026-12-05T10:00:00Z' })
+    const m = mergeLessonRow(a, b)
+    expect(m).toMatchObject({ stars: 3, best_score: 5, attempts_count: 3, xp: 90 })
+    expect(Date.parse(m.completed_at!)).toBe(Date.parse('2026-12-05T10:00:00Z'))
+    expect(Date.parse(m.updated_at)).toBe(Date.parse('2026-12-05T10:00:00Z'))
+    expect(mergeLessonRow(b, a)).toEqual(m) // commutatif
+    expect(mergeLessonRow(undefined, a)).toBe(a)
+  })
+
+  it('mergeLessons : applique le meilleur localement, renvoie le meilleur au serveur, rien si égal', () => {
+    const local = {
+      up: lesson('up', { stars: 3, best_score: 5 }), // local meilleur → à envoyer
+      down: lesson('down', { stars: 1 }), // distant meilleur → à appliquer
+      same: lesson('same'),
+      only_local: lesson('only_local'),
+    }
+    const remote = [
+      lesson('up', { stars: 2, best_score: 4 }),
+      lesson('down', { stars: 3, best_score: 5, updated_at: '2026-12-11T10:00:00+00:00' }),
+      lesson('same', { updated_at: '2026-12-10T10:00:00Z' }), // même instant, autre format
+      lesson('only_remote'),
+    ]
+    const { toApply, toPush } = mergeLessons(local, remote)
+    expect(toApply.map((r) => r.lesson_id).sort()).toEqual(['down', 'only_remote'])
+    expect(toPush.map((r) => r.lesson_id).sort()).toEqual(['only_local', 'up'])
+    expect(toApply.find((r) => r.lesson_id === 'down')!.stars).toBe(3)
+    expect(toPush.find((r) => r.lesson_id === 'up')!.best_score).toBe(5)
+  })
+
+  it('mergeLww : le plus récent gagne (brouillons MCS)', () => {
+    const local = { t1: draft('t1', '2026-12-10T12:00:00Z', 'local'), t2: draft('t2', '2026-12-10T08:00:00Z') }
+    const remote = [draft('t1', '2026-12-10T11:00:00Z', 'remote'), draft('t2', '2026-12-10T09:00:00Z', 'remote'), draft('t3', '2026-12-10T09:00:00Z')]
+    const { toApply, toPush } = mergeLww(local, remote, (r) => r.task_id)
+    expect(toApply.map((r) => r.task_id)).toEqual(['t2', 't3'])
+    expect(toPush.map((r) => r.text)).toEqual(['local'])
+  })
+
+  it('mergeSettings : le plus récent gagne, un objet sans date perd toujours', () => {
+    const l = { updated_at: '2026-12-10T10:00:00.000Z', questionLang: 'fr' }
+    expect(mergeSettings(l, { updated_at: '2026-12-11T10:00:00.000Z', questionLang: 'en' })).toEqual({
+      apply: { updated_at: '2026-12-11T10:00:00.000Z', questionLang: 'en' },
+      push: null,
+    })
+    expect(mergeSettings(l, { updated_at: '2026-12-09T10:00:00.000Z' })).toEqual({ apply: null, push: l })
+    expect(mergeSettings(l, {})).toEqual({ apply: null, push: l })
+    expect(mergeSettings(null, {})).toEqual({ apply: null, push: null })
+    expect(mergeSettings(l, l)).toEqual({ apply: null, push: null })
+  })
+
+  it('mergeQueue : une entrée par leçon (fusionnée), par brouillon (le plus récent), un seul objet réglages', () => {
+    let n = 0
+    const id = () => `q${n++}`
+    const q = mergeQueue(
+      [],
+      [
+        { table: 'lesson_progress', row: lesson('l1', { stars: 3, best_score: 5, attempts_count: 1 }) },
+        { table: 'lesson_progress', row: lesson('l1', { stars: 1, best_score: 1, attempts_count: 2, updated_at: '2026-12-11T10:00:00Z' }) },
+        { table: 'mcs_drafts', row: draft('t1', '2026-12-10T12:00:00Z', 'new') },
+        { table: 'mcs_drafts', row: draft('t1', '2026-12-10T11:00:00Z', 'old') },
+        { table: 'profile_settings', row: { updated_at: '2026-12-10T10:00:00Z', questionLang: 'fr' } },
+        { table: 'profile_settings', row: { updated_at: '2026-12-10T11:00:00Z', questionLang: 'en' } },
+        { table: 'exam_details', row: { id: 'e1', details: { card_ids: ['a'] } } },
+        { table: 'exam_details', row: { id: 'e1', details: { card_ids: ['b'] } } },
+      ],
+      id,
+    )
+    expect(q.map((e) => e.key)).toEqual(['lp:l1', 'mcs:t1', 'settings', 'exd:e1'])
+    expect(q[0].row).toMatchObject({ stars: 3, best_score: 5, attempts_count: 2 })
+    expect((q[1].row as McsDraftRow).text).toBe('new')
+    expect(q[2].row).toMatchObject({ questionLang: 'en' })
+    expect(q[3].row).toMatchObject({ details: { card_ids: ['b'] } })
+  })
+})
+
+describe('moteur v3', () => {
+  it('envoie leçons (upsert), réglages (update du profil), brouillons (upsert) et détails (update)', async () => {
+    const { engine, sb } = setup({ init: { profiles: [{ id: U, settings: {} }], exam_sessions: [{ id: 'e0', user_id: U, details: null }] } })
+    engine.enqueue([
+      { table: 'lesson_progress', row: { ...lesson('l1'), extra_local: 1 } as LessonProgressRow },
+      { table: 'profile_settings', row: { updated_at: '2026-12-10T10:00:00.000Z', questionLang: 'fr' } },
+      { table: 'mcs_drafts', row: draft('t1', '2026-12-10T10:00:00Z') },
+      { table: 'exam_details', row: { id: 'e0', details: { card_ids: ['c1'], responses: [null], flags: [false] } } },
+    ])
+    await engine.flush()
+    expect(sb.db.lesson_progress).toEqual([{ ...lesson('l1'), user_id: U }]) // champs locaux non envoyés
+    expect(sb.db.profiles[0].settings).toEqual({ updated_at: '2026-12-10T10:00:00.000Z', questionLang: 'fr' })
+    expect(sb.db.mcs_drafts).toEqual([{ ...draft('t1', '2026-12-10T10:00:00Z'), user_id: U }])
+    expect(sb.db.exam_sessions[0].details).toEqual({ card_ids: ['c1'], responses: [null], flags: [false] })
+    expect(sb.calls.filter((c) => c.op === 'update').map((c) => c.table).sort()).toEqual(['exam_sessions', 'profiles'])
+    expect(engine.pendingCount()).toBe(0)
+  })
+
+  it('garde les entrées v3 en file après une erreur et les renvoie sans doublon', async () => {
+    const { engine, sb, timers } = setup()
+    sb.failures['lesson_progress:upsert'] = 1
+    engine.enqueue({ table: 'lesson_progress', row: lesson('l1') })
+    engine.enqueue({ table: 'lesson_progress', row: lesson('l1', { stars: 3 }) }) // même leçon : fusionnée
+    await engine.flush()
+    expect(engine.getStatus()).toBe('error')
+    expect(engine.pendingCount()).toBe(1)
+    timers.shift()!.fn()
+    await engine.flush()
+    expect(sb.db.lesson_progress).toHaveLength(1)
+    expect(sb.db.lesson_progress[0].stars).toBe(3)
+    expect(engine.pendingCount()).toBe(0)
+  })
+
+  it('pull complet au login : leçons, réglages, brouillons, examens avec détails, et complète les anciens examens', async () => {
+    const appliedLessons = vi.fn()
+    const appliedSettings = vi.fn()
+    const appliedDrafts = vi.fn()
+    const history = vi.fn()
+    const { engine, sb } = setup({
+      store: {
+        getLessonRows: () => ({ mine: lesson('mine', { stars: 3, best_score: 5 }) }),
+        applyRemoteLessons: appliedLessons,
+        getSettingsRow: () => ({ updated_at: '2026-12-09T10:00:00.000Z', questionLang: 'en' }),
+        applyRemoteSettings: appliedSettings,
+        getMcsDrafts: () => ({ t1: draft('t1', '2026-12-10T12:00:00Z', 'local plus récent') }),
+        applyRemoteMcsDrafts: appliedDrafts,
+        applyRemoteHistory: history,
+        getExamDetails: () => ({ old: { card_ids: ['c9'], responses: [1], flags: [false] } }),
+      },
+      init: {
+        lesson_progress: [
+          { ...lesson('mine', { stars: 2, best_score: 3 }), user_id: U },
+          { ...lesson('other_device'), user_id: U },
+          { ...lesson('foreign'), user_id: 'someone-else' },
+        ],
+        profiles: [{ id: U, settings: { updated_at: '2026-12-10T10:00:00.000Z', questionLang: 'fr' } }],
+        mcs_drafts: [
+          { ...draft('t1', '2026-12-10T11:00:00Z', 'distant ancien'), user_id: U },
+          { ...draft('t2', '2026-12-10T11:00:00Z', 'distant'), user_id: U },
+        ],
+        exam_sessions: [
+          { id: 'new', user_id: U, subject: 'P2', total: 1, correct: 1, created_at: '2026-12-10T10:00:00Z', details: { card_ids: ['c1'] } },
+          { id: 'old', user_id: U, subject: 'P2', total: 1, correct: 0, created_at: '2026-12-01T10:00:00Z', details: null },
+        ],
+      },
+    })
+    await engine.onUser(U)
+    expect(appliedLessons.mock.calls[0][0].map((r: LessonProgressRow) => r.lesson_id).sort()).toEqual(['other_device'])
+    expect(appliedSettings).toHaveBeenCalledWith({ updated_at: '2026-12-10T10:00:00.000Z', questionLang: 'fr' })
+    expect(appliedDrafts.mock.calls[0][0].map((r: McsDraftRow) => r.task_id)).toEqual(['t2'])
+    expect(history.mock.calls[0][1].find((x: Row) => x.id === 'new').details).toEqual({ card_ids: ['c1'] })
+    // envoyés après le pull : meilleur résultat local, brouillon local plus récent, détails manquants
+    expect(sb.db.lesson_progress.find((r) => r.lesson_id === 'mine' && r.user_id === U)).toMatchObject({ stars: 3, best_score: 5 })
+    expect(sb.db.mcs_drafts.find((r) => r.task_id === 't1')!.text).toBe('local plus récent')
+    expect(sb.db.exam_sessions.find((r) => r.id === 'old')!.details).toEqual({ card_ids: ['c9'], responses: [1], flags: [false] })
+    expect(sb.db.lesson_progress.find((r) => r.lesson_id === 'foreign')!.user_id).toBe('someone-else')
+    expect(engine.pendingCount()).toBe(0)
+  })
+
+  it('refait un pull complet après déconnexion puis reconnexion du même compte', async () => {
+    const applied = vi.fn()
+    const { engine } = setup({ store: { applyRemoteLessons: applied }, init: { lesson_progress: [{ ...lesson('l1'), user_id: U }] } })
+    await engine.onUser(U)
+    await engine.onUser(U) // même session : pas de second pull
+    expect(applied).toHaveBeenCalledTimes(1)
+    await engine.onUser(null)
+    await engine.onUser(U)
+    expect(applied).toHaveBeenCalledTimes(2)
+  })
+
+  it("une partie du pull en échec n'empêche pas les autres et le pull est rejoué", async () => {
+    const lessonsApplied = vi.fn()
+    const draftsApplied = vi.fn()
+    const { engine, sb } = setup({
+      store: { applyRemoteLessons: lessonsApplied, applyRemoteMcsDrafts: draftsApplied },
+      init: { lesson_progress: [{ ...lesson('l1'), user_id: U }], mcs_drafts: [{ ...draft('t1', '2026-12-10T10:00:00Z'), user_id: U }] },
+    })
+    sb.failures['lesson_progress:select'] = 1
+    await engine.onUser(U)
+    expect(lessonsApplied).not.toHaveBeenCalled()
+    expect(draftsApplied).toHaveBeenCalledTimes(1)
+    engine.onOnline() // pull rejoué (pulledFor non positionné)
+    await tick()
+    await tick()
+    expect(lessonsApplied).toHaveBeenCalledTimes(1)
+  })
+
+  it('isole les files par compte', async () => {
+    let who = U
+    const { engine, storage } = setup({ online: false, store: { currentUser: () => who } })
+    await engine.onUser(U)
+    engine.enqueue({ table: 'lesson_progress', row: lesson('a') })
+    who = 'user-2'
+    await engine.onUser('user-2')
+    engine.enqueue({ table: 'lesson_progress', row: lesson('b') })
+    const qa = JSON.parse(storage.map.get(`cima:v1:sync:${U}:queue`)!) as { key: string }[]
+    const qb = JSON.parse(storage.map.get('cima:v1:sync:user-2:queue')!) as { key: string }[]
+    expect(qa.map((e) => e.key)).toEqual(['lp:a'])
+    expect(qb.map((e) => e.key)).toEqual(['lp:b'])
   })
 })

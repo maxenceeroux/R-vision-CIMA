@@ -18,19 +18,19 @@
           "question": "A risk is very unlikely but would be catastrophic if it happened (e.g. factory fire). Which response is usually best?",
           "question_fr": "Un risque très improbable mais catastrophique s'il se produit (ex. incendie d'usine). Quelle réponse est généralement la meilleure ?",
           "options": [
-            "Transfer (insure)",
-            "Accept",
             "Reduce",
-            "Avoid"
+            "Avoid",
+            "Transfer (insure)",
+            "Accept"
           ],
           "options_fr": [
-            "Transférer (assurer)",
-            "Accepter",
             "Réduire",
-            "Éviter"
+            "Éviter",
+            "Transférer (assurer)",
+            "Accepter"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Low likelihood, high impact = transfer, typically by insurance.",
           "explanation_fr": "Faible probabilité, fort impact = transférer, typiquement par l'assurance."
@@ -59,19 +59,19 @@
           "question": "A fire destroying a warehouse is an example of:",
           "question_fr": "Un incendie détruisant un entrepôt est un exemple de :",
           "options": [
-            "Downside (pure) risk",
             "Upside risk",
             "Speculative risk",
+            "Downside (pure) risk",
             "No risk"
           ],
           "options_fr": [
-            "Risque à la baisse (pur)",
             "Risque à la hausse",
             "Risque spéculatif",
+            "Risque à la baisse (pur)",
             "Aucun risque"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Only a loss can result.",
           "explanation_fr": "Seule une perte est possible."
@@ -101,15 +101,15 @@
           "question_fr": "Probabilité forte et impact faible. Quelle réponse TARA ?",
           "options": [
             "Reduce",
-            "Avoid",
             "Transfer",
-            "Accept"
+            "Accept",
+            "Avoid"
           ],
           "options_fr": [
             "Réduire",
-            "Éviter",
             "Transférer",
-            "Accepter"
+            "Accepter",
+            "Éviter"
           ],
           "answer": [
             0
@@ -142,19 +142,19 @@
           "question": "Which TARA mapping is correct for (1), (2), (3)?",
           "question_fr": "Quelle correspondance TARA est correcte pour (1), (2), (3) ?",
           "options": [
+            "Avoid, Accept, Transfer",
             "Reduce, Transfer, Avoid",
             "Accept, Avoid, Reduce",
-            "Transfer, Reduce, Accept",
-            "Avoid, Accept, Transfer"
+            "Transfer, Reduce, Accept"
           ],
           "options_fr": [
+            "Éviter, Accepter, Transférer",
             "Réduire, Transférer, Éviter",
             "Accepter, Éviter, Réduire",
-            "Transférer, Réduire, Accepter",
-            "Éviter, Accepter, Transférer"
+            "Transférer, Réduire, Accepter"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "(1) high/low = reduce. (2) low/high = insure. (3) high likelihood and severe consequences = avoid.",
           "explanation_fr": "(1) forte/faible = réduire. (2) faible/forte = assurer. (3) forte probabilité et graves conséquences = éviter."
@@ -185,14 +185,14 @@
               "options": [
                 "Accept",
                 "Avoid",
-                "Transfer",
-                "Reduce"
+                "Reduce",
+                "Transfer"
               ],
               "options_fr": [
                 "Accepter",
                 "Éviter",
-                "Transférer",
-                "Réduire"
+                "Réduire",
+                "Transférer"
               ],
               "answer": [
                 0
@@ -206,15 +206,15 @@
               "question_fr": "Installer des sprinklers, c'est :",
               "options": [
                 "Reducing the risk",
+                "Accepting the risk",
                 "Transferring the risk",
-                "Avoiding the risk",
-                "Accepting the risk"
+                "Avoiding the risk"
               ],
               "options_fr": [
                 "Réduire le risque",
+                "Accepter le risque",
                 "Transférer le risque",
-                "Éviter le risque",
-                "Accepter le risque"
+                "Éviter le risque"
               ],
               "answer": [
                 0
@@ -288,19 +288,19 @@
           "question": "A control costs more than the reduction in expected loss it brings. For a risk-neutral firm it is:",
           "question_fr": "Un contrôle coûte plus que la baisse de perte espérée qu'il apporte. Pour une entreprise neutre au risque, il est :",
           "options": [
-            "Not worth buying on cost grounds",
             "Always worth buying",
             "Free",
+            "Not worth buying on cost grounds",
             "Equivalent to insurance"
           ],
           "options_fr": [
-            "Pas rentable sur le plan des coûts",
             "Toujours rentable",
             "Gratuit",
+            "Pas rentable sur le plan des coûts",
             "Équivalent à une assurance"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Cost exceeds benefit.",
           "explanation_fr": "Le coût dépasse l'avantage."
@@ -505,19 +505,19 @@
           "question": "Which one is NOT one of CIMA's five fundamental principles?",
           "question_fr": "Lequel n'est PAS l'un des cinq principes fondamentaux du CIMA ?",
           "options": [
-            "Independence",
             "Integrity",
             "Objectivity",
+            "Independence",
             "Confidentiality"
           ],
           "options_fr": [
-            "Indépendance",
             "Intégrité",
             "Objectivité",
+            "Indépendance",
             "Confidentialité"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "The five: integrity, objectivity, professional competence and due care, confidentiality, professional behaviour.",
           "explanation_fr": "Les cinq : intégrité, objectivité, compétence professionnelle et diligence, confidentialité, comportement professionnel."
@@ -545,20 +545,20 @@
           "question": "Which TWO are CIMA fundamental principles?",
           "question_fr": "Quels DEUX sont des principes fondamentaux du CIMA ?",
           "options": [
-            "Confidentiality",
             "Profit maximisation",
+            "Independence",
             "Objectivity",
-            "Independence"
+            "Confidentiality"
           ],
           "options_fr": [
-            "Confidentialité",
             "Maximisation du profit",
+            "Indépendance",
             "Objectivité",
-            "Indépendance"
+            "Confidentialité"
           ],
           "answer": [
-            0,
-            2
+            2,
+            3
           ],
           "explanation_en": "Independence is not on the list.",
           "explanation_fr": "L'indépendance n'est pas dans la liste."
@@ -586,19 +586,19 @@
           "question": "Your bonus depends on the profit figure you prepare. Which threat?",
           "question_fr": "Votre prime dépend du profit que vous préparez. Quelle menace ?",
           "options": [
-            "Self-interest",
-            "Intimidation",
             "Familiarity",
-            "Advocacy"
+            "Self-interest",
+            "Advocacy",
+            "Intimidation"
           ],
           "options_fr": [
-            "Intérêt personnel",
-            "Intimidation",
             "Familiarité",
-            "Plaidoyer"
+            "Intérêt personnel",
+            "Plaidoyer",
+            "Intimidation"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Personal gain may bias your judgement.",
           "explanation_fr": "Un gain personnel peut biaiser votre jugement."
@@ -611,19 +611,19 @@
           "question": "Which threat is this, and which principle is at stake?",
           "question_fr": "Quelle menace et quel principe sont en jeu ?",
           "options": [
+            "Advocacy; professional behaviour only",
             "Intimidation; integrity and objectivity",
-            "Familiarity; confidentiality",
             "Self-review; competence",
-            "Advocacy; professional behaviour only"
+            "Familiarity; confidentiality"
           ],
           "options_fr": [
+            "Plaidoyer ; comportement professionnel seulement",
             "Intimidation ; intégrité et objectivité",
-            "Familiarité ; confidentialité",
             "Auto-révision ; compétence",
-            "Plaidoyer ; comportement professionnel seulement"
+            "Familiarité ; confidentialité"
           ],
           "answer": [
-            0
+            1
           ],
           "explanation_en": "Pressure from a superior is intimidation; misstating results breaches integrity and objectivity.",
           "explanation_fr": "La pression d'un supérieur est de l'intimidation ; fausser les comptes viole intégrité et objectivité."
@@ -653,15 +653,15 @@
               "question_fr": "Lequel est un principe fondamental ?",
               "options": [
                 "Professional behaviour",
+                "Loyalty to the boss",
                 "Independence",
-                "Profitability",
-                "Loyalty to the boss"
+                "Profitability"
               ],
               "options_fr": [
                 "Comportement professionnel",
+                "Loyauté envers le chef",
                 "Indépendance",
-                "Rentabilité",
-                "Loyauté envers le chef"
+                "Rentabilité"
               ],
               "answer": [
                 0
@@ -675,14 +675,14 @@
               "question_fr": "Revoir son propre travail est une menace d':",
               "options": [
                 "Self-review threat",
-                "Intimidation threat",
                 "Advocacy threat",
+                "Intimidation threat",
                 "Familiarity threat"
               ],
               "options_fr": [
                 "Auto-révision",
-                "Intimidation",
                 "Plaidoyer",
+                "Intimidation",
                 "Familiarité"
               ],
               "answer": [
@@ -881,19 +881,19 @@
           "question": "A virus that activates on a specific date is a:",
           "question_fr": "Un virus qui s'active à une date précise est une :",
           "options": [
-            "Time bomb",
-            "Logic bomb",
             "Trojan",
+            "Logic bomb",
+            "Time bomb",
             "Worm"
           ],
           "options_fr": [
-            "Bombe à retardement",
-            "Bombe logique",
             "Cheval de Troie",
+            "Bombe logique",
+            "Bombe à retardement",
             "Ver"
           ],
           "answer": [
-            0
+            2
           ],
           "explanation_en": "Date trigger = time bomb. Event trigger = logic bomb.",
           "explanation_fr": "Déclencheur date = bombe à retardement. Événement = bombe logique."
@@ -906,19 +906,19 @@
           "question": "Which V is the main concern about the known errors?",
           "question_fr": "Quel V concerne surtout les erreurs connues ?",
           "options": [
-            "Veracity",
-            "Velocity",
             "Volume",
-            "Variety"
+            "Velocity",
+            "Variety",
+            "Veracity"
           ],
           "options_fr": [
-            "Véracité",
-            "Vélocité",
             "Volume",
-            "Variété"
+            "Vélocité",
+            "Variété",
+            "Véracité"
           ],
           "answer": [
-            0
+            3
           ],
           "explanation_en": "Veracity = trustworthiness of the data.",
           "explanation_fr": "Véracité = fiabilité des données."
@@ -959,19 +959,19 @@
               "question": "Velocity in Big Data refers to:",
               "question_fr": "La vélocité dans le Big Data désigne :",
               "options": [
-                "The speed of data flow",
+                "The accuracy of data",
                 "The quantity of data",
                 "The variety of formats",
-                "The accuracy of data"
+                "The speed of data flow"
               ],
               "options_fr": [
-                "La vitesse du flux de données",
+                "L'exactitude des données",
                 "La quantité de données",
                 "La variété des formats",
-                "L'exactitude des données"
+                "La vitesse du flux de données"
               ],
               "answer": [
-                0
+                3
               ],
               "explanation_en": "Volume is quantity; velocity is speed.",
               "explanation_fr": "Le volume est la quantité ; la vélocité est la vitesse."

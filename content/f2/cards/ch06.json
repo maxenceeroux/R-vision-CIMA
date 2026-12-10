@@ -140,20 +140,20 @@
     "question": "Qell Co provides a service for $300,000 plus a $50,000 bonus if a target is met. Qell has no experience of this type of service and cannot say whether the target will be met. How should the bonus be treated at the year end?",
     "options": [
       "Include it in the transaction price at 50% probability ($25,000)",
-      "Exclude it from the transaction price until it is highly probable that no significant reversal will occur",
       "Include it in full because it is possible",
+      "Exclude it from the transaction price until it is highly probable that no significant reversal will occur",
       "Recognise it as a contingent asset in revenue"
     ],
     "answer": [
-      1
+      2
     ],
     "explanation_en": "Variable consideration is included only to the extent that it is highly probable that a significant reversal of cumulative revenue will not occur. Without experience, the bonus is excluded.",
     "explanation_fr": "La contrepartie variable n'est incluse que s'il est hautement probable qu'aucune annulation significative du revenu cumulé n'interviendra. Sans expérience, la prime est exclue.",
     "question_fr": "Qell Co fournit un service pour 300 000 $ plus une prime de 50 000 $ si un objectif est atteint. Qell n'a aucune expérience de ce type de service et ne peut dire si l'objectif sera atteint. Comment traiter la prime à la clôture ?",
     "options_fr": [
       "L'inclure dans le prix de transaction à 50 % de probabilité (25 000 $)",
-      "L'exclure du prix de transaction tant qu'il n'est pas hautement probable qu'aucune annulation significative n'interviendra",
       "L'inclure en totalité car elle est possible",
+      "L'exclure du prix de transaction tant qu'il n'est pas hautement probable qu'aucune annulation significative n'interviendra",
       "La comptabiliser en revenu comme actif éventuel"
     ],
     "trap": "Appliquer un pourcentage de probabilité à la prime."
@@ -339,22 +339,22 @@
     "difficulty": 2,
     "question": "A construction contract is at an early stage and its outcome cannot be reliably estimated. Costs incurred to date of $150,000 are expected to be recoverable. How much revenue and profit are recognised?",
     "options": [
-      "Revenue $150,000, profit nil",
-      "Revenue nil, profit nil",
       "Revenue $150,000, profit equal to the expected margin",
-      "Revenue equal to the contract price, profit nil"
+      "Revenue nil, profit nil",
+      "Revenue equal to the contract price, profit nil",
+      "Revenue $150,000, profit nil"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "If the outcome cannot be measured, revenue is recognised only to the extent of recoverable costs incurred. No profit is recognised.",
     "explanation_fr": "Si l'issue ne peut être mesurée, le revenu n'est comptabilisé que dans la limite des coûts engagés recouvrables. Aucun profit n'est constaté.",
     "question_fr": "Un contrat de construction en est à un stade précoce et son issue ne peut être estimée de façon fiable. Les coûts engagés de 150 000 $ devraient être recouvrables. Quels revenu et profit sont comptabilisés ?",
     "options_fr": [
-      "Revenu 150 000 $, profit nul",
-      "Revenu nul, profit nul",
       "Revenu 150 000 $, profit égal à la marge attendue",
-      "Revenu égal au prix du contrat, profit nul"
+      "Revenu nul, profit nul",
+      "Revenu égal au prix du contrat, profit nul",
+      "Revenu 150 000 $, profit nul"
     ],
     "trap": "Comptabiliser une marge sans visibilité sur l'issue."
   },
@@ -368,23 +368,23 @@
     "difficulty": 2,
     "question": "Which TWO of the following indicate that a performance obligation is satisfied over time?",
     "options": [
-      "The customer receives and consumes the benefits as the entity performs, such as a cleaning service",
-      "The customer obtains legal title to a standard product on delivery",
       "The entity's performance creates an asset the customer controls as it is created",
-      "The customer accepts a finished off-the-shelf item in a shop"
+      "The customer accepts a finished off-the-shelf item in a shop",
+      "The customer obtains legal title to a standard product on delivery",
+      "The customer receives and consumes the benefits as the entity performs, such as a cleaning service"
     ],
     "answer": [
       0,
-      2
+      3
     ],
     "explanation_en": "Over time criteria: simultaneous receipt and consumption, creation of a customer-controlled asset, or no alternative use plus an enforceable right to payment. Legal title and acceptance of a finished product point to a point in time.",
     "explanation_fr": "Critères du transfert progressif : réception et consommation simultanées, création d'un actif contrôlé par le client, ou absence d'usage alternatif avec droit exécutoire à paiement. Titre de propriété et acceptation d'un produit fini indiquent un transfert à un instant donné.",
     "question_fr": "Lesquels des éléments suivants indiquent qu'une obligation de prestation est satisfaite progressivement (deux réponses) ?",
     "options_fr": [
-      "Le client reçoit et consomme les avantages au fur et à mesure de l'exécution, comme un service de nettoyage",
-      "Le client obtient le titre de propriété d'un produit standard à la livraison",
       "La prestation de l'entité crée un actif que le client contrôle au fur et à mesure",
-      "Le client accepte un article standard fini dans un magasin"
+      "Le client accepte un article standard fini dans un magasin",
+      "Le client obtient le titre de propriété d'un produit standard à la livraison",
+      "Le client reçoit et consomme les avantages au fur et à mesure de l'exécution, comme un service de nettoyage"
     ],
     "trap": "Confondre indicateurs de transfert à un instant donné et critères du transfert progressif."
   },
@@ -398,22 +398,22 @@
     "difficulty": 1,
     "question": "Which of the following is an indicator that control of an asset has passed to the customer at a point in time?",
     "options": [
-      "The entity has a present right to payment and the customer has legal title and possession",
       "The contract has been signed but nothing has been delivered",
+      "The entity has started manufacturing the asset",
       "The entity has issued an invoice",
-      "The entity has started manufacturing the asset"
+      "The entity has a present right to payment and the customer has legal title and possession"
     ],
     "answer": [
-      0
+      3
     ],
     "explanation_en": "Indicators: present right to payment, legal title, physical possession, risks and rewards, and acceptance. A signature, an invoice or the start of production does not transfer control.",
     "explanation_fr": "Indicateurs : droit actuel à paiement, titre juridique, possession physique, risques et avantages, acceptation. Une signature, une facture ou le début de la production ne transfèrent pas le contrôle.",
     "question_fr": "Lequel des éléments suivants est un indicateur du transfert du contrôle d'un actif au client à un instant donné ?",
     "options_fr": [
-      "L'entité a un droit actuel à paiement et le client détient le titre juridique et la possession",
       "Le contrat est signé mais rien n'a été livré",
+      "L'entité a commencé à fabriquer l'actif",
       "L'entité a émis une facture",
-      "L'entité a commencé à fabriquer l'actif"
+      "L'entité a un droit actuel à paiement et le client détient le titre juridique et la possession"
     ],
     "trap": "Considérer la facture comme preuve du transfert."
   },
@@ -427,22 +427,22 @@
     "difficulty": 2,
     "question": "A company sells a product together with a separately priced extended warranty. How is the warranty treated under IFRS 15?",
     "options": [
+      "As a contingent asset",
       "As a separate performance obligation, with part of the transaction price allocated to it and revenue recognised over the warranty period",
       "As a provision under IAS 37 at the date of sale",
-      "As part of the product, with all revenue recognised at delivery",
-      "As a contingent asset"
+      "As part of the product, with all revenue recognised at delivery"
     ],
     "answer": [
-      0
+      1
     ],
     "explanation_en": "A warranty sold as part of a package is another performance obligation in a bundled sale. The expected cost of repairs under a standard warranty is a separate IAS 37 matter.",
     "explanation_fr": "Une garantie vendue dans un lot est une autre obligation de prestation d'une vente groupée. Le coût attendu des réparations d'une garantie standard relève d'IAS 37.",
     "question_fr": "Une société vend un produit avec une garantie étendue facturée séparément. Comment la garantie est-elle traitée selon IFRS 15 ?",
     "options_fr": [
+      "Comme un actif éventuel",
       "Comme une obligation de prestation distincte, avec une part du prix affectée et un revenu constaté sur la période de garantie",
       "Comme une provision selon IAS 37 à la date de vente",
-      "Comme une partie du produit, avec tout le revenu constaté à la livraison",
-      "Comme un actif éventuel"
+      "Comme une partie du produit, avec tout le revenu constaté à la livraison"
     ],
     "trap": "Confondre vente de garantie (IFRS 15) et coût des réparations (IAS 37)."
   }

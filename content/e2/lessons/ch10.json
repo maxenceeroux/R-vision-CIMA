@@ -1,0 +1,995 @@
+{
+  "subject": "E2",
+  "chapter": 10,
+  "section": "C",
+  "title": "Project management: tools and techniques",
+  "title_fr": "Gestion de projet : outils et techniques",
+  "lessons": [
+    {
+      "id": "e2-ch10-l1",
+      "title": "Breakdown structures, Gantt and control tools",
+      "title_fr": "Structures de découpage, Gantt et outils de contrôle",
+      "objective_fr": "Associer chaque outil de planification à son usage.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which structure is normally built last, from the WBS and work packages, to allocate costs?",
+          "question_fr": "Quelle structure est construite en dernier, à partir du WBS et des lots de travaux, pour allouer les coûts ?",
+          "options": [
+            "Resource histogram",
+            "Statement of work",
+            "Product breakdown structure (PBS)",
+            "Cost breakdown structure (CBS)"
+          ],
+          "options_fr": [
+            "Histogramme des ressources",
+            "Énoncé des travaux",
+            "PBS (structure de décomposition des produits)",
+            "CBS (structure de décomposition des coûts)"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "CBS is built after the WBS.",
+          "explanation_fr": "Le CBS vient après le WBS."
+        },
+        {
+          "type": "concept",
+          "title": "Breakdown structures",
+          "title_fr": "Structures de découpage",
+          "body_md": "- **WBS**: splits the project into a hierarchy of manageable pieces; the start of planning.\n- **Work package**: lowest-level piece, with a **statement of work** (who, what, when).\n- **PBS**: the products and equipment.\n- **CBS**: costs, built last.\n\nThe **project quality plan** sets standards, testing, monitoring and configuration management.",
+          "body_fr_md": "- **WBS** : découpe le projet en hiérarchie de morceaux gérables ; début de la planification.\n- **Lot de travaux** : niveau le plus bas, avec un **énoncé des travaux** (qui, quoi, quand).\n- **PBS** : produits et équipements.\n- **CBS** : coûts, construit en dernier.\n\nLe **plan qualité du projet** fixe normes, tests, suivi et gestion de configuration.",
+          "key_terms": [
+            {
+              "en": "Work breakdown structure",
+              "fr": "structure de découpage du projet"
+            },
+            {
+              "en": "Work package",
+              "fr": "lot de travaux"
+            }
+          ],
+          "analogy_fr": "Un plan d'appartement : on découpe d'abord en pièces (WBS), puis on chiffre chaque pièce (CBS)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which document says who is responsible for a work package, what is delivered and when?",
+          "question_fr": "Quel document dit qui est responsable d'un lot, ce qui est livré et quand ?",
+          "options": [
+            "Histogram",
+            "Gantt chart",
+            "Statement of work",
+            "CBS"
+          ],
+          "options_fr": [
+            "L'histogramme",
+            "Le diagramme de Gantt",
+            "L'énoncé des travaux",
+            "Le CBS"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Statement of work = who, what, when.",
+          "explanation_fr": "Énoncé des travaux = qui, quoi, quand."
+        },
+        {
+          "type": "concept",
+          "title": "Gantt, gates and histograms",
+          "title_fr": "Gantt, points de contrôle et histogrammes",
+          "body_md": "**Gantt chart**: bars drawn to scale; shows planned vs actual, good for visualising and resourcing. It does not show weak links or degree of completion.\n\n**Control gate**: a go/no-go review against pre-set standards at a milestone.\n\n**Resource histogram**: shows peaks and troughs so resources can be smoothed.",
+          "body_fr_md": "**Gantt** : barres à l'échelle ; montre prévu vs réel, utile pour visualiser et affecter les ressources. Ne montre ni les liens fragiles ni le degré d'avancement.\n\n**Point de contrôle (gate)** : revue go/no-go selon des normes fixées d'avance, à un jalon.\n\n**Histogramme des ressources** : montre pics et creux pour lisser les ressources.",
+          "key_terms": [
+            {
+              "en": "Control gate",
+              "fr": "point de passage de contrôle"
+            },
+            {
+              "en": "Resource histogram",
+              "fr": "histogramme des ressources"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which tool reveals a week in which resources are heavily overloaded?",
+          "question_fr": "Quel outil révèle une semaine de forte surcharge de ressources ?",
+          "options": [
+            "Statement of work",
+            "PBS",
+            "Control gate",
+            "Resource histogram"
+          ],
+          "options_fr": [
+            "Énoncé des travaux",
+            "PBS",
+            "Point de contrôle",
+            "Histogramme des ressources"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Histograms show peaks and troughs.",
+          "explanation_fr": "Les histogrammes montrent pics et creux."
+        },
+        {
+          "type": "concept",
+          "title": "Software and its limits",
+          "title_fr": "Logiciels et limites",
+          "body_md": "Project software allows what-if analysis, copes with complexity, helps monitoring and reporting.\n\nIt does **not** replace leadership: it cannot motivate a team or solve disputes, and poor inputs give poor outputs.",
+          "body_fr_md": "Les logiciels de projet permettent les simulations (what-if), gèrent la complexité, facilitent suivi et reporting.\n\nIls ne **remplacent pas** le leadership : ils ne motivent pas l'équipe ni ne règlent les conflits, et de mauvaises données donnent de mauvais résultats."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Project management software can replace project leadership.",
+          "question_fr": "Un logiciel de gestion de projet peut remplacer le leadership.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Software supports; leadership remains human.",
+          "explanation_fr": "Le logiciel aide ; le leadership reste humain."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Corvus Homes**. Your project manager shows a Gantt chart with all tasks in green and says \"we are on track\". Several tasks are only 30% finished but their bars run to the planned date.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Corvus Homes**. Le chef de projet montre un Gantt avec toutes les tâches en vert et dit « nous sommes dans les temps ». Plusieurs tâches ne sont achevées qu'à 30 % mais leurs barres vont jusqu'à la date prévue.",
+          "qtype": "mcq",
+          "question": "Which limitation of the Gantt chart is this?",
+          "question_fr": "Quelle limite du Gantt est illustrée ?",
+          "options": [
+            "It forbids resource smoothing",
+            "It cannot show planned dates",
+            "It does not show degree of completion",
+            "It shows costs only"
+          ],
+          "options_fr": [
+            "Il interdit le lissage des ressources",
+            "Il ne peut pas montrer les dates prévues",
+            "Il ne montre pas le degré d'avancement",
+            "Il ne montre que les coûts"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Bars show duration, not percentage done.",
+          "explanation_fr": "Les barres montrent la durée, pas le pourcentage réalisé."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "WBS first; CBS last.",
+            "Work package + statement of work = who, what, when.",
+            "Gantt: planned vs actual, not completion or dependencies.",
+            "Histogram shows peaks; gates are go/no-go."
+          ],
+          "bullets_fr": [
+            "WBS d'abord ; CBS en dernier.",
+            "Lot + énoncé des travaux = qui, quoi, quand.",
+            "Gantt : prévu vs réel, pas l'avancement ni les dépendances.",
+            "L'histogramme montre les pics ; les gates sont go/no-go."
+          ],
+          "trap_fr": "Piège : le CBS ne démarre pas la planification, le WBS si."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which tool starts project planning?",
+              "question_fr": "Quel outil démarre la planification ?",
+              "options": [
+                "CBS",
+                "WBS",
+                "Gate",
+                "Histogram"
+              ],
+              "options_fr": [
+                "CBS",
+                "WBS",
+                "Gate",
+                "Histogramme"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "WBS is the start.",
+              "explanation_fr": "Le WBS est le point de départ."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A control gate is a go/no-go review against pre-set standards.",
+              "question_fr": "Un point de contrôle est une revue go/no-go selon des normes préétablies.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "That is its definition.",
+              "explanation_fr": "C'est sa définition."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A Gantt chart is weak at showing...",
+              "question_fr": "Le Gantt est faible pour montrer...",
+              "options": [
+                "dependencies and weak links",
+                "task durations",
+                "planned dates",
+                "actual vs plan"
+              ],
+              "options_fr": [
+                "les dépendances et liens fragiles",
+                "les durées",
+                "les dates prévues",
+                "le réel vs le plan"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Gantt does not show weak links.",
+              "explanation_fr": "Le Gantt ne montre pas les liens fragiles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch10-l2",
+      "title": "Critical path analysis",
+      "title_fr": "Analyse du chemin critique",
+      "objective_fr": "Calculer la durée du projet, le chemin critique et la marge d'une activité.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "Path 1 takes 3 + 5 + 4 = 12 weeks; path 2 takes 3 + 6 + 4 = 13 weeks. What is the project duration (weeks)?",
+          "question_fr": "Chemin 1 : 3 + 5 + 4 = 12 semaines ; chemin 2 : 3 + 6 + 4 = 13 semaines. Durée du projet (semaines) ?",
+          "answer": [
+            13
+          ],
+          "tolerance": 0,
+          "unit": "weeks",
+          "explanation_en": "Duration = longest path = 13.",
+          "explanation_fr": "Durée = chemin le plus long = 13."
+        },
+        {
+          "type": "concept",
+          "title": "Forward and backward pass",
+          "title_fr": "Passes avant et arrière",
+          "body_md": "**EET** (earliest event time): go forward; at a merge take the **highest** value.\n**LET** (latest event time): go backward from the project end; at a split take the **lowest**.\n\n**Float** = latest finish - earliest start - duration. Critical activities have **zero float**; the critical path is the longest path and equals project duration.",
+          "body_fr_md": "**EET** (date au plus tôt) : on avance ; à une jonction on prend la valeur **la plus haute**.\n**LET** (date au plus tard) : on recule depuis la fin ; à une bifurcation on prend la **plus basse**.\n\n**Marge** = fin au plus tard - début au plus tôt - durée. Les activités critiques ont une **marge nulle** ; le chemin critique est le plus long et égale la durée du projet.",
+          "key_terms": [
+            {
+              "en": "Critical path",
+              "fr": "chemin critique"
+            },
+            {
+              "en": "Float",
+              "fr": "marge"
+            },
+            {
+              "en": "Dummy activity",
+              "fr": "activité fictive"
+            }
+          ],
+          "analogy_fr": "Un convoi : il roule à la vitesse du camion le plus lent (le chemin critique)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "At a merge point in the forward pass you take the...",
+          "question_fr": "À une jonction de la passe avant, on prend...",
+          "options": [
+            "first value",
+            "lowest EET",
+            "average",
+            "highest EET"
+          ],
+          "options_fr": [
+            "la première valeur",
+            "le plus bas EET",
+            "la moyenne",
+            "le plus haut EET"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Forward pass: highest at a merge.",
+          "explanation_fr": "Passe avant : la plus haute à la jonction."
+        },
+        {
+          "type": "worked",
+          "title": "Finding the critical path",
+          "title_fr": "Trouver le chemin critique",
+          "context_md": "Activities (weeks): A 4 (no predecessor), B 5 (A), C 7 (A), D 3 (B), E 6 (C, D), F 2 (E).",
+          "context_fr_md": "Activités (semaines) : A 4 (sans antécédent), B 5 (A), C 7 (A), D 3 (B), E 6 (C, D), F 2 (E).",
+          "rows": [
+            {
+              "label": "Path A-B-D-E-F",
+              "label_fr": "Chemin A-B-D-E-F",
+              "formula": "4 + 5 + 3 + 6 + 2",
+              "value": 20,
+              "unit": "weeks",
+              "explain_fr": "Somme des durées.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Path A-C-E-F",
+              "label_fr": "Chemin A-C-E-F",
+              "formula": "4 + 7 + 6 + 2",
+              "value": 19,
+              "unit": "weeks",
+              "explain_fr": "Somme des durées.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Project duration",
+              "label_fr": "Durée du projet",
+              "formula": "max(20, 19)",
+              "value": 20,
+              "unit": "weeks",
+              "explain_fr": "Le chemin le plus long est critique : A-B-D-E-F.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Float of C",
+              "label_fr": "Marge de C",
+              "formula": "20 - 19",
+              "value": 1,
+              "unit": "weeks",
+              "explain_fr": "Marge = durée projet - chemin passant par C.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Activities (weeks): A 2 (-), B 6 (A), C 3 (A), D 4 (B), E 5 (C), F 2 (D, E).",
+          "context_fr_md": "Activités (semaines) : A 2 (-), B 6 (A), C 3 (A), D 4 (B), E 5 (C), F 2 (D, E).",
+          "rows": [
+            {
+              "label": "Path A-B-D-F",
+              "label_fr": "Chemin A-B-D-F",
+              "formula": "2 + 6 + 4 + 2",
+              "value": 14,
+              "unit": "weeks",
+              "explain_fr": "Somme des durées.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Path A-C-E-F",
+              "label_fr": "Chemin A-C-E-F",
+              "formula": "2 + 3 + 5 + 2",
+              "value": 12,
+              "unit": "weeks",
+              "explain_fr": "Somme des durées.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Project duration",
+              "label_fr": "Durée du projet",
+              "formula": "max(14, 12)",
+              "value": 14,
+              "unit": "weeks",
+              "explain_fr": "Chemin critique A-B-D-F.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Float of E",
+              "label_fr": "Marge de E",
+              "formula": "14 - 12",
+              "value": 2,
+              "unit": "weeks",
+              "explain_fr": "Marge du chemin A-C-E-F.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Using the result",
+          "title_fr": "Utiliser le résultat",
+          "body_md": "Shortening a critical activity saves time only until another path becomes critical.\n\nFloat of an activity is not the project's float: use the longest path **through that activity**.\n\nCPA limits: heavy for big projects and weak when estimates are very uncertain.",
+          "body_fr_md": "Raccourcir une activité critique ne fait gagner du temps que jusqu'à ce qu'un autre chemin devienne critique.\n\nLa marge d'une activité n'est pas celle du projet : utilisez le plus long chemin **passant par cette activité**.\n\nLimites : lourd pour de gros projets, faible si les estimations sont très incertaines."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Zenith Events**. Using the network above (first worked example: A 4, B 5, C 7, D 3, E 6, F 2), the manager can shorten activity B by 3 weeks at an extra cost.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Zenith Events**. Avec le réseau du premier exemple (A 4, B 5, C 7, D 3, E 6, F 2), le chef peut raccourcir l'activité B de 3 semaines moyennant un surcoût.",
+          "qtype": "numeric",
+          "question": "What is the new project duration (weeks)?",
+          "question_fr": "Quelle est la nouvelle durée du projet (semaines) ?",
+          "answer": [
+            19
+          ],
+          "tolerance": 0,
+          "unit": "weeks",
+          "explanation_en": "A-B-D-E-F falls to 17; A-C-E-F stays 19, so it becomes critical: duration 19, saving only 1 week.",
+          "explanation_fr": "A-B-D-E-F tombe à 17 ; A-C-E-F reste à 19 et devient critique : durée 19, gain d'une semaine seulement."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "EET forward: highest at a merge.",
+            "LET backward: lowest at a split.",
+            "Critical path = longest = project duration; zero float.",
+            "Float = project duration - length of the longest path through the activity."
+          ],
+          "bullets_fr": [
+            "EET en avant : le plus haut à la jonction.",
+            "LET en arrière : le plus bas à la bifurcation.",
+            "Chemin critique = le plus long = durée du projet ; marge nulle.",
+            "Marge = durée du projet - plus long chemin passant par l'activité."
+          ],
+          "trap_fr": "Piège : ne mélangez pas EET (plus haut) et LET (plus bas)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Path X: 4 + 8 + 3 = 15 weeks; path Y: 4 + 5 + 3 = 12 weeks. Float of the activity only on path Y (weeks)?",
+              "question_fr": "Chemin X : 15 semaines ; chemin Y : 12 semaines. Marge de l'activité propre au chemin Y (semaines) ?",
+              "answer": [
+                3
+              ],
+              "tolerance": 0,
+              "unit": "weeks",
+              "explanation_en": "15 - 12 = 3.",
+              "explanation_fr": "15 - 12 = 3."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Critical activities have...",
+              "question_fr": "Les activités critiques ont...",
+              "options": [
+                "no predecessors",
+                "the largest float",
+                "no duration",
+                "zero float"
+              ],
+              "options_fr": [
+                "aucun antécédent",
+                "la plus grande marge",
+                "aucune durée",
+                "une marge nulle"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Zero float.",
+              "explanation_fr": "Marge nulle."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A dummy activity uses time.",
+              "question_fr": "Une activité fictive consomme du temps.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Dummies take zero time; they show logic only.",
+              "explanation_fr": "Les fictives ne durent pas ; elles montrent la logique."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch10-l3",
+      "title": "PERT and time risk",
+      "title_fr": "PERT et risque de délai",
+      "objective_fr": "Calculer un temps espéré et une variance PERT et situer la bufferisation.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "In PERT expected time, which estimate carries a weight of 4?",
+          "question_fr": "Dans le temps espéré PERT, quelle estimation a un poids de 4 ?",
+          "options": [
+            "Most likely",
+            "Pessimistic",
+            "Average",
+            "Optimistic"
+          ],
+          "options_fr": [
+            "La plus probable",
+            "La pessimiste",
+            "La moyenne",
+            "L'optimiste"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "(O + 4M + P) / 6.",
+          "explanation_fr": "(O + 4M + P) / 6."
+        },
+        {
+          "type": "concept",
+          "title": "Three estimates",
+          "title_fr": "Trois estimations",
+          "body_md": "PERT uses optimistic (O), most likely (M) and pessimistic (P) times.\n\n**Expected time** = (O + 4M + P) / 6\n**Variance** = ((P - O) / 6) squared\n\nThe weighted mean is not a simple average: the most likely time counts four times. A wide spread between O and P means high uncertainty.",
+          "body_fr_md": "PERT utilise les durées optimiste (O), la plus probable (M) et pessimiste (P).\n\n**Temps espéré** = (O + 4M + P) / 6\n**Variance** = ((P - O) / 6) au carré\n\nC'est une moyenne pondérée : la durée la plus probable compte quatre fois. Un grand écart O-P signifie forte incertitude.",
+          "key_terms": [
+            {
+              "en": "Expected time",
+              "fr": "temps espéré"
+            },
+            {
+              "en": "Variance",
+              "fr": "variance"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "What does a large gap between O and P signal?",
+          "question_fr": "Que signale un grand écart entre O et P ?",
+          "options": [
+            "Zero float",
+            "High uncertainty",
+            "A dummy activity",
+            "No risk"
+          ],
+          "options_fr": [
+            "Une marge nulle",
+            "Une forte incertitude",
+            "Une activité fictive",
+            "Aucun risque"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Wide range = greater variance.",
+          "explanation_fr": "Large écart = variance plus forte."
+        },
+        {
+          "type": "worked",
+          "title": "A PERT estimate",
+          "title_fr": "Une estimation PERT",
+          "context_md": "An activity has O = 4, M = 7 and P = 16 weeks.",
+          "context_fr_md": "Une activité a O = 4, M = 7 et P = 16 semaines.",
+          "rows": [
+            {
+              "label": "Weighted sum",
+              "label_fr": "Somme pondérée",
+              "formula": "4 + 4 x 7 + 16",
+              "value": 48,
+              "unit": "",
+              "explain_fr": "O + 4M + P.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Expected time",
+              "label_fr": "Temps espéré",
+              "formula": "48 / 6",
+              "value": 8,
+              "unit": "weeks",
+              "explain_fr": "On divise par 6.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Variance",
+              "label_fr": "Variance",
+              "formula": "((16 - 4) / 6)^2",
+              "value": 4,
+              "unit": "",
+              "explain_fr": "(12/6)^2 = 2^2.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Another activity has O = 3, M = 6 and P = 9 weeks.",
+          "context_fr_md": "Une autre activité a O = 3, M = 6 et P = 9 semaines.",
+          "rows": [
+            {
+              "label": "Weighted sum",
+              "label_fr": "Somme pondérée",
+              "formula": "3 + 4 x 6 + 9",
+              "value": 36,
+              "unit": "",
+              "explain_fr": "O + 4M + P.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Expected time",
+              "label_fr": "Temps espéré",
+              "formula": "36 / 6",
+              "value": 6,
+              "unit": "weeks",
+              "explain_fr": "On divise par 6.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Variance",
+              "label_fr": "Variance",
+              "formula": "((9 - 3) / 6)^2",
+              "value": 1,
+              "unit": "",
+              "explain_fr": "(6/6)^2 = 1.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Other time-risk tools",
+          "title_fr": "Autres outils de risque de délai",
+          "body_md": "**Scenario planning** prepares for several futures. **Buffering** adds extra time to tasks; it is discouraged because it hides slack and breeds complacency.\n\nRisk means probabilities are known; **uncertainty** means they are not, so use contingency plans.",
+          "body_fr_md": "La **planification par scénarios** prépare plusieurs futurs. La **bufferisation** ajoute du temps aux tâches ; elle est déconseillée car elle cache la marge et encourage la complaisance.\n\nRisque : probabilités connues ; **incertitude** : inconnues, d'où les plans de contingence."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Sable Software**. A developer gives estimates for a module: optimistic 2 weeks, most likely 5 weeks, pessimistic 14 weeks. His manager wants to quote the simple average to the client.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Sable Software**. Un développeur estime un module : optimiste 2 semaines, probable 5, pessimiste 14. Son manager veut donner la moyenne simple au client.",
+          "qtype": "numeric",
+          "question": "What is the PERT expected time (weeks)?",
+          "question_fr": "Quel est le temps espéré PERT (semaines) ?",
+          "answer": [
+            6
+          ],
+          "tolerance": 0,
+          "unit": "weeks",
+          "explanation_en": "(2 + 20 + 14) / 6 = 6; the simple average would be 7.",
+          "explanation_fr": "(2 + 20 + 14) / 6 = 6 ; la moyenne simple serait 7."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Expected time = (O + 4M + P) / 6.",
+            "Variance = ((P - O) / 6) squared.",
+            "Risk: probabilities known; uncertainty: unknown.",
+            "Buffering hides slack; avoid it."
+          ],
+          "bullets_fr": [
+            "Temps espéré = (O + 4M + P) / 6.",
+            "Variance = ((P - O) / 6) au carré.",
+            "Risque : probabilités connues ; incertitude : inconnues.",
+            "La bufferisation cache la marge ; à éviter."
+          ],
+          "trap_fr": "Piège : x4 sur la durée probable, pas une moyenne simple."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "O = 6, M = 9, P = 18 weeks. Expected time?",
+              "question_fr": "O = 6, M = 9, P = 18 semaines. Temps espéré ?",
+              "answer": [
+                10
+              ],
+              "tolerance": 0,
+              "unit": "weeks",
+              "explanation_en": "(6 + 36 + 18) / 6 = 10.",
+              "explanation_fr": "(6 + 36 + 18) / 6 = 10."
+            },
+            {
+              "qtype": "numeric",
+              "question": "O = 1, P = 13. Variance?",
+              "question_fr": "O = 1, P = 13. Variance ?",
+              "answer": [
+                4
+              ],
+              "tolerance": 0,
+              "unit": "",
+              "explanation_en": "((13 - 1) / 6)^2 = 4.",
+              "explanation_fr": "((13 - 1) / 6)^2 = 4."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Buffering is encouraged because it makes slack visible.",
+              "question_fr": "La bufferisation est encouragée car elle rend la marge visible.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "It hides slack and breeds complacency.",
+              "explanation_fr": "Elle cache la marge et favorise la complaisance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch10-l4",
+      "title": "Risk, TARA and methodologies",
+      "title_fr": "Risque, TARA et méthodologies",
+      "objective_fr": "Classer un risque avec TARA et distinguer PRINCE2 de PMBOK.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "A risk has low likelihood but very high impact (e.g. factory fire). Which TARA response fits best?",
+          "question_fr": "Un risque est peu probable mais d'impact très élevé (ex. incendie d'usine). Quelle réponse TARA convient ?",
+          "options": [
+            "Transfer",
+            "Accept",
+            "Avoid",
+            "Reduce"
+          ],
+          "options_fr": [
+            "Transférer",
+            "Accepter",
+            "Éviter",
+            "Réduire"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Low likelihood, high impact: transfer (insure).",
+          "explanation_fr": "Peu probable, fort impact : transférer (assurer)."
+        },
+        {
+          "type": "concept",
+          "title": "TARA matrix",
+          "title_fr": "La matrice TARA",
+          "body_md": "- **Transfer**: low likelihood, high impact (insurance).\n- **Avoid**: high likelihood, high impact (do not do it).\n- **Reduce**: high likelihood, low impact (controls).\n- **Accept**: low, low (monitor).\n\nRisk has known probabilities; uncertainty does not, so keep a contingency plan.",
+          "body_fr_md": "- **Transférer** : probabilité faible, impact fort (assurance).\n- **Éviter** : probabilité forte, impact fort (ne pas le faire).\n- **Réduire** : probabilité forte, impact faible (contrôles).\n- **Accepter** : faible, faible (surveiller).\n\nLe risque a des probabilités connues ; l'incertitude non, d'où un plan de contingence.",
+          "key_terms": [
+            {
+              "en": "Transfer",
+              "fr": "transférer"
+            },
+            {
+              "en": "Contingency plan",
+              "fr": "plan de contingence"
+            }
+          ],
+          "analogy_fr": "Parapluie (réduire), assurance voyage (transférer), ne pas partir en pleine tempête (éviter)."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "High likelihood and low impact calls for which response?",
+          "question_fr": "Forte probabilité et faible impact appellent quelle réponse ?",
+          "options": [
+            "Accept",
+            "Reduce",
+            "Avoid",
+            "Transfer"
+          ],
+          "options_fr": [
+            "Accepter",
+            "Réduire",
+            "Éviter",
+            "Transférer"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Reduce with controls.",
+          "explanation_fr": "Réduire par des contrôles."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "High likelihood and high impact calls for which response?",
+          "question_fr": "Forte probabilité et fort impact appellent quelle réponse ?",
+          "options": [
+            "Reduce",
+            "Accept",
+            "Avoid",
+            "Transfer"
+          ],
+          "options_fr": [
+            "Réduire",
+            "Accepter",
+            "Éviter",
+            "Transférer"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Avoid the activity if possible.",
+          "explanation_fr": "Éviter l'activité si possible."
+        },
+        {
+          "type": "concept",
+          "title": "PRINCE2 vs PMBOK",
+          "title_fr": "PRINCE2 contre PMBOK",
+          "body_md": "**PRINCE2**: process-based, defines roles, plans and controls.\n**PMBOK**: nine knowledge areas, a toolbox of techniques rather than a method.\n\nCommon causes of failure: poor leadership, planning rather than doing, late staffing, poor estimates, inadequate skills.",
+          "body_fr_md": "**PRINCE2** : méthode par processus ; rôles, plans et contrôles définis.\n**PMBOK** : neuf domaines de connaissances, une boîte à outils plutôt qu'une méthode.\n\nCauses d'échec : mauvais leadership, plan préféré au projet, personnel tardif, mauvaises estimations, compétences insuffisantes.",
+          "key_terms": [
+            {
+              "en": "PRINCE2",
+              "fr": "PRINCE2"
+            },
+            {
+              "en": "PMBOK",
+              "fr": "PMBOK"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which methodology is best described as a toolbox of nine knowledge areas?",
+          "question_fr": "Quelle méthodologie est une boîte à outils de neuf domaines ?",
+          "options": [
+            "PRINCE2",
+            "PERT",
+            "TARA",
+            "PMBOK"
+          ],
+          "options_fr": [
+            "PRINCE2",
+            "PERT",
+            "TARA",
+            "PMBOK"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "PMBOK = nine knowledge areas.",
+          "explanation_fr": "PMBOK = neuf domaines."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Rowan Shipping**. A project faces three risks: (1) a supplier strike, unlikely but ruinous; (2) minor daily software glitches; (3) a tiny rise in stationery costs, very unlikely.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Rowan Shipping**. Un projet affronte trois risques : (1) une grève chez le fournisseur, improbable mais ruineuse ; (2) de petits bogues logiciels quotidiens ; (3) une minuscule hausse du papier, très improbable.",
+          "qtype": "mcq",
+          "question": "Which TARA responses fit risks 1, 2 and 3?",
+          "question_fr": "Quelles réponses TARA conviennent aux risques 1, 2, 3 ?",
+          "options": [
+            "Avoid, accept, transfer",
+            "Transfer, reduce, accept",
+            "Accept, avoid, reduce",
+            "Reduce, transfer, avoid"
+          ],
+          "options_fr": [
+            "Éviter, accepter, transférer",
+            "Transférer, réduire, accepter",
+            "Accepter, éviter, réduire",
+            "Réduire, transférer, éviter"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Low/high = transfer; high/low = reduce; low/low = accept.",
+          "explanation_fr": "Faible/fort = transférer ; fort/faible = réduire ; faible/faible = accepter."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Transfer: low likelihood, high impact.",
+            "Avoid: high, high. Reduce: high likelihood, low impact. Accept: low, low.",
+            "PRINCE2 = process; PMBOK = toolbox.",
+            "Uncertainty needs a contingency plan."
+          ],
+          "bullets_fr": [
+            "Transférer : faible proba, fort impact.",
+            "Éviter : fort, fort. Réduire : forte proba, faible impact. Accepter : faible, faible.",
+            "PRINCE2 = processus ; PMBOK = boîte à outils.",
+            "L'incertitude exige un plan de contingence."
+          ],
+          "trap_fr": "Piège : réduire = forte probabilité et faible impact ; transférer = l'inverse."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which risk response suits low likelihood and low impact?",
+              "question_fr": "Quelle réponse convient à une faible probabilité et un faible impact ?",
+              "options": [
+                "Transfer",
+                "Avoid",
+                "Reduce",
+                "Accept"
+              ],
+              "options_fr": [
+                "Transférer",
+                "Éviter",
+                "Réduire",
+                "Accepter"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Accept and monitor.",
+              "explanation_fr": "Accepter et surveiller."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Risk means probabilities are unknown.",
+              "question_fr": "Le risque signifie que les probabilités sont inconnues.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "That is uncertainty; risk has known probabilities.",
+              "explanation_fr": "C'est l'incertitude ; le risque a des probabilités connues."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is a common cause of project failure?",
+              "question_fr": "Quelle est une cause courante d'échec ?",
+              "options": [
+                "Early staffing",
+                "Strong leadership",
+                "Clear scope",
+                "Inadequate skills"
+              ],
+              "options_fr": [
+                "Personnel dès le début",
+                "Leadership fort",
+                "Périmètre clair",
+                "Compétences insuffisantes"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Skills gap is a failure cause.",
+              "explanation_fr": "Le manque de compétences cause l'échec."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

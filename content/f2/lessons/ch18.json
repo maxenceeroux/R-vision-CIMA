@@ -1,0 +1,663 @@
+{
+  "subject": "F2",
+  "chapter": 18,
+  "section": "D",
+  "title": "Integrated reporting and sustainability reporting",
+  "title_fr": "Reporting intégré et reporting de durabilité",
+  "lessons": [
+    {
+      "id": "f2-ch18-l1",
+      "title": "Integrated reporting and the six capitals",
+      "title_fr": "Le reporting intégré et les six capitaux",
+      "objective_fr": "Expliquer l'objet du rapport intégré et nommer les six capitaux.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Who are the primary users of an integrated report?",
+          "question_fr": "Qui sont les utilisateurs principaux d'un rapport intégré ?",
+          "options": [
+            "Providers of financial capital",
+            "Regulators only",
+            "Customers",
+            "Employees"
+          ],
+          "options_fr": [
+            "Les apporteurs de capitaux financiers",
+            "Les régulateurs seuls",
+            "Les clients",
+            "Les salariés"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The <IR> Framework targets providers of financial capital, though others benefit.",
+          "explanation_fr": "Le cadre <IR> vise les apporteurs de capitaux financiers."
+        },
+        {
+          "type": "concept",
+          "title": "What <IR> is",
+          "title_fr": "Ce qu'est l'<IR>",
+          "body_md": "An **integrated report** is a concise communication of how an organisation's strategy, governance, performance and prospects lead to **value creation** over time.\n\nIt **complements**, not replaces, the financial statements. **Integrated thinking** means actively considering the links between units and the capitals used or affected.",
+          "body_fr_md": "Un rapport intégré est une communication concise montrant comment stratégie, gouvernance, performance et perspectives créent de la valeur. Il complète les états financiers sans les remplacer. La réflexion intégrée considère les liens entre unités et capitaux.",
+          "key_terms": [
+            {
+              "en": "Integrated thinking",
+              "fr": "réflexion intégrée"
+            },
+            {
+              "en": "Value creation",
+              "fr": "création de valeur"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "An integrated report replaces the financial statements.",
+          "question_fr": "Un rapport intégré remplace les états financiers.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It complements them.",
+          "explanation_fr": "Il les complète."
+        },
+        {
+          "type": "concept",
+          "title": "The six capitals",
+          "title_fr": "Les six capitaux",
+          "body_md": "1. **Financial** (funds)\n2. **Manufactured** (buildings, equipment)\n3. **Intellectual** (patents, software, systems)\n4. **Human** (competencies, motivation)\n5. **Social and relationship** (stakeholders, brand, licence to operate)\n6. **Natural** (air, water, land, biodiversity)\n\nCapitals are **stocks** that increase, decrease or are transformed.",
+          "body_fr_md": "Six capitaux : financier, manufacturé, intellectuel, humain, social et relationnel, naturel. Ce sont des stocks qui augmentent, diminuent ou se transforment.",
+          "key_terms": [
+            {
+              "en": "Capitals",
+              "fr": "capitaux"
+            }
+          ],
+          "analogy_fr": "Comme six comptes bancaires : on dépose, on retire, on convertit de l'un à l'autre."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is NOT one of the six capitals of the <IR> Framework?",
+          "question_fr": "Lequel n'est PAS un des six capitaux ?",
+          "options": [
+            "Political capital",
+            "Intellectual capital",
+            "Human capital",
+            "Natural capital"
+          ],
+          "options_fr": [
+            "Capital politique",
+            "Capital intellectuel",
+            "Capital humain",
+            "Capital naturel"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Political capital is not on the list.",
+          "explanation_fr": "Le capital politique n'est pas dans la liste."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the finance manager of Lantern Bank. The CEO says: 'We spent $2m on adviser training; financial capital fell, so the year destroyed value.'",
+          "scenario_fr_md": "Vous êtes responsable financier de Lantern Bank. Le directeur dit : « Nous avons dépensé 2 M$ en formation ; le capital financier a baissé, donc l'année a détruit de la valeur. »",
+          "qtype": "mcq",
+          "question": "What is the better analysis?",
+          "question_fr": "Quelle analyse est meilleure ?",
+          "options": [
+            "Manufactured capital rose",
+            "Financial capital lost with no effect elsewhere",
+            "Financial capital transformed into human capital: the effect on value depends on the net outcome across capitals",
+            "Natural capital rose"
+          ],
+          "options_fr": [
+            "Le capital manufacturé a augmenté",
+            "Le capital financier est perdu sans effet ailleurs",
+            "Le capital financier s'est transformé en capital humain : la valeur dépend du résultat net sur l'ensemble des capitaux",
+            "Le capital naturel a augmenté"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Capitals interact and transform.",
+          "explanation_fr": "Les capitaux interagissent et se transforment."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "<IR> shows strategy, governance, performance and prospects leading to value creation.",
+            "It complements financial statements.",
+            "Six capitals: financial, manufactured, intellectual, human, social and relationship, natural.",
+            "Capitals are stocks that transform."
+          ],
+          "bullets_fr": [
+            "L'<IR> relie stratégie, gouvernance, performance, perspectives et création de valeur.",
+            "Il complète les états financiers.",
+            "Six capitaux.",
+            "Les capitaux sont des stocks qui se transforment."
+          ],
+          "trap_fr": "Capital intellectuel (savoirs de l'organisation) ≠ capital humain (compétences des personnes)."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Patents, software and organisational knowledge are:",
+              "question_fr": "Brevets, logiciels, savoir organisationnel :",
+              "options": [
+                "Human capital",
+                "Natural capital",
+                "Manufactured capital",
+                "Intellectual capital"
+              ],
+              "options_fr": [
+                "Capital humain",
+                "Capital naturel",
+                "Capital manufacturé",
+                "Capital intellectuel"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Knowledge-based intangibles.",
+              "explanation_fr": "Actifs immatériels de connaissance."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Training that improves staff competencies increases:",
+              "question_fr": "Une formation qui améliore les compétences augmente :",
+              "options": [
+                "Human capital",
+                "Manufactured capital",
+                "Financial capital",
+                "Social capital"
+              ],
+              "options_fr": [
+                "Le capital humain",
+                "Le capital manufacturé",
+                "Le capital financier",
+                "Le capital social"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Human = skills and motivation.",
+              "explanation_fr": "Humain = compétences et motivation."
+            },
+            {
+              "qtype": "mcq",
+              "question": "A factory and delivery vehicles are:",
+              "question_fr": "Une usine et des véhicules sont :",
+              "options": [
+                "Manufactured capital",
+                "Natural capital",
+                "Intellectual capital",
+                "Financial capital"
+              ],
+              "options_fr": [
+                "Capital manufacturé",
+                "Capital naturel",
+                "Capital intellectuel",
+                "Capital financier"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Physical objects used in production.",
+              "explanation_fr": "Objets physiques de production."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch18-l2",
+      "title": "Benefits, limits and classification cases",
+      "title_fr": "Avantages, limites et cas de classification",
+      "objective_fr": "Évaluer l'intérêt et les limites de l'<IR> et classer des situations.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Is integrated reporting mandatory and audited everywhere?",
+          "question_fr": "Le reporting intégré est-il obligatoire et audité partout ?",
+          "options": [
+            "Mandatory but unaudited",
+            "Audited but optional",
+            "Yes",
+            "No"
+          ],
+          "options_fr": [
+            "Obligatoire non audité",
+            "Audité facultatif",
+            "Oui",
+            "Non"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "It is generally voluntary and not necessarily audited.",
+          "explanation_fr": "Généralement volontaire, pas forcément audité."
+        },
+        {
+          "type": "concept",
+          "title": "Benefits and limitations",
+          "title_fr": "Avantages et limites",
+          "body_md": "**Benefits**: forward-looking information, more transparency, better reputation, efficiency from integrated thinking.\n\n**Limitations**: bias (not necessarily audited), reluctance to disclose, information overload, weak comparability, subjective principles-based framework.",
+          "body_fr_md": "Avantages : information prospective, transparence, réputation, efficacité. Limites : biais (pas forcément audité), réticence à publier, surcharge, faible comparabilité, cadre fondé sur des principes donc subjectif."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is a LIMITATION of integrated reporting?",
+          "question_fr": "Laquelle est une LIMITE du reporting intégré ?",
+          "options": [
+            "More transparency",
+            "Forward-looking information",
+            "Principles-based framework reduces comparability",
+            "Better reputation"
+          ],
+          "options_fr": [
+            "Plus de transparence",
+            "Information prospective",
+            "Un cadre de principes réduit la comparabilité",
+            "Meilleure réputation"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Others are benefits.",
+          "explanation_fr": "Les autres sont des avantages."
+        },
+        {
+          "type": "case",
+          "scenario_md": "Mill Co's report states: 'Our relationships with local communities and the trust in our brand allowed us to renew our operating permits.'",
+          "scenario_fr_md": "Le rapport de Mill indique : « Nos relations avec les communautés locales et la confiance dans notre marque nous ont permis de renouveler nos autorisations d'exploitation. »",
+          "qtype": "mcq",
+          "question": "Which capital is described?",
+          "question_fr": "Quel capital est décrit ?",
+          "options": [
+            "Human capital",
+            "Social and relationship capital",
+            "Natural capital",
+            "Intellectual capital"
+          ],
+          "options_fr": [
+            "Capital humain",
+            "Capital social et relationnel",
+            "Capital naturel",
+            "Capital intellectuel"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Brand, stakeholder relationships and social licence.",
+          "explanation_fr": "Marque, parties prenantes, licence sociale."
+        },
+        {
+          "type": "case",
+          "scenario_md": "Ridge Co's newly installed solar panels cut its use of grid electricity. The CFO asks which capitals are affected.",
+          "scenario_fr_md": "Ridge a installé des panneaux solaires qui réduisent sa consommation d'électricité. Le directeur financier demande quels capitaux sont touchés.",
+          "qtype": "mcq",
+          "question": "Best answer:",
+          "question_fr": "Meilleure réponse :",
+          "options": [
+            "None",
+            "Only financial capital",
+            "Only human capital",
+            "Manufactured capital rises, financial capital falls (cost), natural capital impact lessens"
+          ],
+          "options_fr": [
+            "Aucun",
+            "Seulement financier",
+            "Seulement humain",
+            "Manufacturé augmente, financier baisse (coût), impact naturel réduit"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Several capitals interact.",
+          "explanation_fr": "Plusieurs capitaux interagissent."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which TWO are benefits of <IR>?",
+          "question_fr": "Lesquels sont des avantages de l'<IR> ?",
+          "options": [
+            "Elimination of the annual audit",
+            "Guaranteed higher profits",
+            "Identical formats for all firms",
+            "Greater transparency and a better reputation"
+          ],
+          "options_fr": [
+            "Suppression de l'audit",
+            "Profits garantis",
+            "Formats identiques",
+            "Transparence et réputation"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "IR improves information and reputation.",
+          "explanation_fr": "L'IR améliore l'information et la réputation."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Benefits: forward-looking, transparent, reputation, efficiency.",
+            "Limits: bias, reluctance, overload, comparability, subjectivity.",
+            "Use the capitals to classify cases.",
+            "<IR> is not necessarily audited or mandatory."
+          ],
+          "bullets_fr": [
+            "Avantages : prospectif, transparence, réputation, efficacité.",
+            "Limites : biais, réticence, surcharge, comparabilité, subjectivité.",
+            "Utiliser les capitaux pour classer.",
+            "L'<IR> n'est pas forcément audité ni obligatoire."
+          ],
+          "trap_fr": "Ne pas dire que l'<IR> est audité."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Brand reputation and community trust are:",
+              "question_fr": "Réputation de marque et confiance :",
+              "options": [
+                "Financial capital",
+                "Natural capital",
+                "Social and relationship capital",
+                "Manufactured capital"
+              ],
+              "options_fr": [
+                "Financier",
+                "Naturel",
+                "Capital social et relationnel",
+                "Manufacturé"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Relationships and brand.",
+              "explanation_fr": "Relations et marque."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Information overload is a limitation of integrated reporting.",
+              "question_fr": "La surcharge d'information est une limite.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Concise reports are hard to achieve.",
+              "explanation_fr": "Concision difficile."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Integrated thinking is best described as:",
+              "question_fr": "La réflexion intégrée est :",
+              "options": [
+                "Active consideration of relationships between units and capitals",
+                "Reducing audit",
+                "Merging subsidiaries",
+                "Producing one annual report"
+              ],
+              "options_fr": [
+                "La prise en compte active des liens entre unités et capitaux",
+                "Réduire l'audit",
+                "Fusionner des filiales",
+                "Produire un rapport annuel"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It drives decisions, not just reports.",
+              "explanation_fr": "Elle guide les décisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f2-ch18-l3",
+      "title": "Standard-setters, IFRS S1 and S2",
+      "title_fr": "Normalisateurs, IFRS S1 et S2",
+      "objective_fr": "Distinguer IIRC, ISSB, GRI, Global Compact et le contenu d'IFRS S1/S2.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "truefalse",
+          "question": "The ISSB can force every company to apply IFRS S1.",
+          "question_fr": "L'ISSB peut imposer IFRS S1 à toutes les entreprises.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Adoption is decided by jurisdictions.",
+          "explanation_fr": "L'adoption relève des juridictions."
+        },
+        {
+          "type": "concept",
+          "title": "Who is who",
+          "title_fr": "Qui est qui",
+          "body_md": "- **IIRC**: <IR> Framework (2013, revised 2021); merged with SASB into VRF (2021), consolidated into the IFRS Foundation (2022).\n- **ISSB** (2021): IFRS S1 and S2 (2023).\n- **GRI**: impacts on people and environment.\n- **UN Global Compact**: annual Communication on Progress.\n- **SDGs**: 17 goals.",
+          "body_fr_md": "IIRC : cadre <IR>, fusion avec SASB (VRF, 2021), intégré à la Fondation IFRS (2022). ISSB (2021) : IFRS S1 et S2 (2023). GRI : impacts sur les personnes et l'environnement. Global Compact : communication annuelle sur le progrès. ODD : 17 objectifs."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The ISSB was established by:",
+          "question_fr": "L'ISSB a été créé par :",
+          "options": [
+            "The IFRS Foundation",
+            "The UN",
+            "GRI",
+            "The IIRC alone"
+          ],
+          "options_fr": [
+            "La Fondation IFRS",
+            "L'ONU",
+            "GRI",
+            "L'IIRC seul"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "IFRS Foundation, 2021.",
+          "explanation_fr": "Fondation IFRS, 2021."
+        },
+        {
+          "type": "concept",
+          "title": "IFRS S1 and S2",
+          "title_fr": "IFRS S1 et S2",
+          "body_md": "**IFRS S1**: sustainability-related risks and opportunities that could reasonably affect cash flows, access to finance or cost of capital. Four areas: **governance, strategy, risk management, metrics and targets**.\n\n**IFRS S2**: climate-related disclosures.",
+          "body_fr_md": "IFRS S1 : risques et opportunités de durabilité pouvant raisonnablement affecter flux, accès au financement ou coût du capital. Quatre domaines : gouvernance, stratégie, gestion des risques, indicateurs et cibles. IFRS S2 : informations climatiques."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which is NOT one of the four S1 areas?",
+          "question_fr": "Lequel n'est PAS un des quatre domaines S1 ?",
+          "options": [
+            "Dividend policy",
+            "Strategy",
+            "Metrics and targets",
+            "Governance"
+          ],
+          "options_fr": [
+            "Politique de dividendes",
+            "Stratégie",
+            "Indicateurs et cibles",
+            "Gouvernance"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Dividend policy is not one of them.",
+          "explanation_fr": "La politique de dividendes n'en fait pas partie."
+        },
+        {
+          "type": "case",
+          "scenario_md": "The board of Cobalt Co wants to publish a sustainability report. Investors want information on climate risks affecting enterprise value. NGOs want information on the company's impacts on communities.",
+          "scenario_fr_md": "Cobalt veut publier un rapport de durabilité. Les investisseurs veulent les risques climatiques sur la valeur de l'entreprise. Les ONG veulent les impacts sur les communautés.",
+          "qtype": "mcq",
+          "question": "Which pairing is best?",
+          "question_fr": "Quel appariement est le meilleur ?",
+          "options": [
+            "Both: UN Global Compact",
+            "Investors: ISSB (S1/S2); NGOs: GRI",
+            "Investors: GRI; NGOs: ISSB",
+            "Both: IIRC"
+          ],
+          "options_fr": [
+            "Les deux : Global Compact",
+            "Investisseurs : ISSB ; ONG : GRI",
+            "Investisseurs : GRI ; ONG : ISSB",
+            "Les deux : IIRC"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "ISSB targets capital markets; GRI targets wider impacts.",
+          "explanation_fr": "L'ISSB vise les marchés ; GRI les impacts élargis."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "IFRS S2 deals with:",
+          "question_fr": "IFRS S2 porte sur :",
+          "options": [
+            "Related parties",
+            "Leases",
+            "Climate-related disclosures",
+            "Cash flows"
+          ],
+          "options_fr": [
+            "Les parties liées",
+            "Les locations",
+            "Les informations climatiques",
+            "Les flux"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "S2 = climate.",
+          "explanation_fr": "S2 = climat."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "ISSB (IFRS Foundation) issued IFRS S1 and S2 in 2023.",
+            "S1 four areas: governance, strategy, risk management, metrics and targets.",
+            "S2 = climate.",
+            "GRI = impacts; ISSB = enterprise value; adoption is by jurisdictions."
+          ],
+          "bullets_fr": [
+            "L'ISSB a publié S1 et S2 en 2023.",
+            "S1 : gouvernance, stratégie, gestion des risques, indicateurs et cibles.",
+            "S2 = climat.",
+            "GRI = impacts ; ISSB = valeur de l'entreprise ; adoption par les juridictions."
+          ],
+          "trap_fr": "Ne pas confondre GRI et ISSB."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Under the UN Global Compact a participant produces each year:",
+              "question_fr": "Sous le Global Compact, un participant produit chaque année :",
+              "options": [
+                "An audit report",
+                "A tax return",
+                "A Communication on Progress",
+                "A prospectus"
+              ],
+              "options_fr": [
+                "Un rapport d'audit",
+                "Une déclaration fiscale",
+                "Une communication sur le progrès",
+                "Un prospectus"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "COP.",
+              "explanation_fr": "COP."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "IFRS S1 relates to risks and opportunities that could reasonably affect cash flows or cost of capital.",
+              "question_fr": "IFRS S1 vise les risques et opportunités affectant les flux ou le coût du capital.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Enterprise-value focus.",
+              "explanation_fr": "Focus valeur de l'entreprise."
+            },
+            {
+              "qtype": "mcq",
+              "question": "The GRI standards primarily aim to:",
+              "question_fr": "Les normes GRI visent principalement à :",
+              "options": [
+                "Set accounting recognition rules",
+                "Report impacts on the economy, environment and people",
+                "Audit financial statements",
+                "Measure ROCE"
+              ],
+              "options_fr": [
+                "Fixer des règles de comptabilisation",
+                "Rendre compte des impacts économiques, environnementaux et sociaux",
+                "Auditer les comptes",
+                "Mesurer le ROCE"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Impact-oriented.",
+              "explanation_fr": "Orientée impacts."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

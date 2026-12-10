@@ -1,0 +1,1002 @@
+{
+  "subject": "E2",
+  "chapter": 9,
+  "section": "C",
+  "title": "The concept of project management",
+  "title_fr": "Le concept de gestion de projet",
+  "lessons": [
+    {
+      "id": "e2-ch09-l1",
+      "title": "What is a project? Life cycle and objectives",
+      "title_fr": "Qu'est-ce qu'un projet ? Cycle de vie et objectifs",
+      "objective_fr": "Définir un projet, ses contraintes et ordonner les étapes du cycle de vie.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which feature best distinguishes a project from routine operations?",
+          "question_fr": "Quelle caractéristique distingue le mieux un projet des opérations courantes ?",
+          "options": [
+            "A defined start and end",
+            "Unlimited resources",
+            "Repetitive tasks",
+            "No stakeholders"
+          ],
+          "options_fr": [
+            "Un début et une fin définis",
+            "Des ressources illimitées",
+            "Des tâches répétitives",
+            "Aucune partie prenante"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Projects are unique with a defined start and end.",
+          "explanation_fr": "Un projet est unique, avec début et fin définis."
+        },
+        {
+          "type": "concept",
+          "title": "Features and constraints",
+          "title_fr": "Caractéristiques et contraintes",
+          "body_md": "A **project** is unique, has a defined start and end, dedicated resources, stakeholders and some uncertainty.\n\nThree constraints form the **project triangle**: **time, cost, quality**. Change one and at least one other moves.\n\nObjectives should be **SMART**, with KPIs on time, cost and quality.",
+          "body_fr_md": "Un **projet** est unique, avec début et fin définis, ressources dédiées, parties prenantes et une part d'incertitude.\n\nTrois contraintes forment le **triangle du projet** : **délai, coût, qualité**. Modifier l'une en déplace au moins une autre.\n\nLes objectifs doivent être **SMART**, avec des KPI de délai, coût et qualité.",
+          "key_terms": [
+            {
+              "en": "Project triangle",
+              "fr": "triangle du projet"
+            },
+            {
+              "en": "Stakeholder",
+              "fr": "partie prenante"
+            }
+          ],
+          "analogy_fr": "Comme une couverture trop courte : tirez-la en haut (délai), les pieds (coût) dépassent."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which are the three corners of the project triangle?",
+          "question_fr": "Quels sont les trois sommets du triangle du projet ?",
+          "options": [
+            "Time, cost, quality",
+            "Scope, risk, people",
+            "Plan, do, check",
+            "Profit, loss, tax"
+          ],
+          "options_fr": [
+            "Délai, coût, qualité",
+            "Périmètre, risque, personnes",
+            "Planifier, faire, vérifier",
+            "Profit, perte, impôt"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The classic triangle is time, cost and quality.",
+          "explanation_fr": "Le triangle classique est délai, coût, qualité."
+        },
+        {
+          "type": "concept",
+          "title": "Life cycles",
+          "title_fr": "Cycles de vie",
+          "body_md": "**Gido and Clements**: 1 identify a need (feasibility, PID), 2 develop a solution, 3 implement, 4 complete.\n\n**PMI**: initiating, planning, executing, controlling, closing.\n\nBoth start with a need or idea and finish with delivery and review.",
+          "body_fr_md": "**Gido et Clements** : 1 identifier un besoin (faisabilité, PID), 2 développer une solution, 3 mettre en oeuvre, 4 achever.\n\n**PMI** : initialisation, planification, exécution, contrôle, clôture.\n\nLes deux commencent par un besoin et finissent par la livraison et le bilan.",
+          "key_terms": [
+            {
+              "en": "Initiating",
+              "fr": "initialisation"
+            },
+            {
+              "en": "Closing",
+              "fr": "clôture"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which PMI stage comes immediately after planning?",
+          "question_fr": "Quelle étape PMI suit immédiatement la planification ?",
+          "options": [
+            "Closing",
+            "Executing",
+            "Initiating",
+            "Initiating again"
+          ],
+          "options_fr": [
+            "Clôture",
+            "Exécution",
+            "Initialisation",
+            "Une nouvelle initialisation"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Order: initiating, planning, executing, controlling, closing.",
+          "explanation_fr": "Ordre : initialisation, planification, exécution, contrôle, clôture."
+        },
+        {
+          "type": "concept",
+          "title": "Adding resources",
+          "title_fr": "Ajouter des ressources",
+          "body_md": "Adding people or money can shorten the time, but cost rises. Reducing cost often lengthens time or lowers quality.\n\nThat trade-off is why project managers rank the three constraints at the start and agree which one may flex.",
+          "body_fr_md": "Ajouter des personnes ou de l'argent peut raccourcir le délai, mais le coût monte. Réduire le coût allonge souvent le délai ou baisse la qualité.\n\nC'est pourquoi le chef de projet classe les trois contraintes au départ et décide laquelle peut varier."
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Adding extra resources can shorten a project but usually raises its cost.",
+          "question_fr": "Ajouter des ressources peut raccourcir un projet mais augmente généralement son coût.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "The triangle trade-off in action.",
+          "explanation_fr": "Le compromis du triangle en action."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Quayside Hotels**. The refurbishment project is three weeks late. The sponsor says: \"Hire more contractors, I do not mind about the extra spend, but the opening date is fixed.\"",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Quayside Hotels**. Le chantier de rénovation a trois semaines de retard. Le sponsor dit : « Embauchez plus de sous-traitants, le surcoût m'importe peu, mais la date d'ouverture est fixe. »",
+          "qtype": "mcq",
+          "question": "Which constraint is the sponsor willing to flex?",
+          "question_fr": "Quelle contrainte le sponsor accepte-t-il de faire varier ?",
+          "options": [
+            "Time",
+            "None",
+            "Cost",
+            "Quality"
+          ],
+          "options_fr": [
+            "Le délai",
+            "Aucune",
+            "Le coût",
+            "La qualité"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Time is fixed; cost can increase.",
+          "explanation_fr": "Le délai est fixé ; le coût peut augmenter."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Project = unique, start and end, resources, stakeholders, uncertainty.",
+            "Triangle: time, cost, quality.",
+            "SMART objectives with KPIs.",
+            "PMI: initiating, planning, executing, controlling, closing."
+          ],
+          "bullets_fr": [
+            "Projet = unique, début et fin, ressources, parties prenantes, incertitude.",
+            "Triangle : délai, coût, qualité.",
+            "Objectifs SMART avec KPI.",
+            "PMI : initialisation, planification, exécution, contrôle, clôture."
+          ],
+          "trap_fr": "Piège : ajouter des ressources raccourcit le délai mais augmente le coût."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is NOT normally a feature of a project?",
+              "question_fr": "Laquelle n'est normalement PAS une caractéristique d'un projet ?",
+              "options": [
+                "Dedicated resources",
+                "Indefinite, ongoing routine",
+                "Defined end",
+                "Some uncertainty"
+              ],
+              "options_fr": [
+                "Ressources dédiées",
+                "Routine continue indéfinie",
+                "Fin définie",
+                "Une part d'incertitude"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Ongoing routine is operations, not a project.",
+              "explanation_fr": "La routine continue relève des opérations, pas d'un projet."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Gido and Clements' first phase is...",
+              "question_fr": "La première phase de Gido et Clements est...",
+              "options": [
+                "control",
+                "implement",
+                "identify a need",
+                "complete"
+              ],
+              "options_fr": [
+                "contrôler",
+                "mettre en oeuvre",
+                "identifier un besoin",
+                "achever"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Phase 1: identify a need.",
+              "explanation_fr": "Phase 1 : identifier un besoin."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A SMART objective includes measurable time, cost and quality KPIs.",
+              "question_fr": "Un objectif SMART inclut des KPI mesurables de délai, coût et qualité.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "Measurable targets are the core of SMART.",
+              "explanation_fr": "Des cibles mesurables sont au coeur de SMART."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch09-l2",
+      "title": "Feasibility and the PID",
+      "title_fr": "Faisabilité et PID",
+      "objective_fr": "Distinguer les quatre faisabilités et dire ce que contient le PID.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which feasibility asks whether the project fits the people and operations of the organisation?",
+          "question_fr": "Quelle faisabilité demande si le projet s'accorde aux personnes et aux opérations de l'organisation ?",
+          "options": [
+            "Social/operational",
+            "Economic",
+            "Ecological",
+            "Technical"
+          ],
+          "options_fr": [
+            "Sociale/opérationnelle",
+            "Économique",
+            "Écologique",
+            "Technique"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Social/operational = fit with people and operations.",
+          "explanation_fr": "Sociale/opérationnelle = adéquation aux personnes et opérations."
+        },
+        {
+          "type": "concept",
+          "title": "Four feasibility tests",
+          "title_fr": "Quatre tests de faisabilité",
+          "body_md": "- **Technical**: can it be done?\n- **Social/operational**: does it fit people and operations?\n- **Ecological**: effect on the environment.\n- **Economic**: is it worth it? Cost-benefit, payback, NPV, IRR.\n\nBenefits are tangible or intangible. Costs: capital, revenue and finance.",
+          "body_fr_md": "- **Technique** : est-ce réalisable ?\n- **Sociale/opérationnelle** : cela convient-il aux personnes et opérations ?\n- **Écologique** : effet sur l'environnement.\n- **Économique** : cela vaut-il le coup ? Coûts-bénéfices, délai de récupération, VAN, TRI.\n\nBénéfices tangibles ou intangibles. Coûts : capital, exploitation, financement.",
+          "key_terms": [
+            {
+              "en": "Feasibility study",
+              "fr": "étude de faisabilité"
+            },
+            {
+              "en": "Tangible benefit",
+              "fr": "bénéfice tangible"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Staff training needs and union agreement fall under which feasibility?",
+          "question_fr": "Les besoins de formation et l'accord syndical relèvent de quelle faisabilité ?",
+          "options": [
+            "Ecological",
+            "Social/operational",
+            "Economic",
+            "Technical"
+          ],
+          "options_fr": [
+            "Écologique",
+            "Sociale/opérationnelle",
+            "Économique",
+            "Technique"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "People and operations = social/operational.",
+          "explanation_fr": "Personnes et opérations = sociale/opérationnelle."
+        },
+        {
+          "type": "concept",
+          "title": "The PID",
+          "title_fr": "Le PID",
+          "body_md": "The **project initiation document** sets out: purpose, scope, deliverables, cost and time estimates, objectives, stakeholders and chain of command.\n\nIt secures authorisation and acts as the **baseline** for control. A clear scope stops **scope creep**: slow, uncontrolled growth of what the project includes.",
+          "body_fr_md": "Le **document d'initialisation du projet** précise : but, périmètre, livrables, estimations coût et délai, objectifs, parties prenantes, chaîne de commandement.\n\nIl obtient l'autorisation et sert de **référence** (baseline) pour le contrôle. Un périmètre clair évite la **dérive du périmètre** : l'extension lente et non contrôlée du contenu.",
+          "key_terms": [
+            {
+              "en": "PID",
+              "fr": "document d'initialisation du projet"
+            },
+            {
+              "en": "Scope creep",
+              "fr": "dérive du périmètre"
+            },
+            {
+              "en": "Baseline",
+              "fr": "référence"
+            }
+          ],
+          "analogy_fr": "Le PID est le contrat de voyage : destination, budget, durée, accompagnateurs."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "What does a clearly defined scope in the PID help prevent?",
+          "question_fr": "Que prévient un périmètre bien défini dans le PID ?",
+          "options": [
+            "Scope creep",
+            "Closing",
+            "Sign-off",
+            "Feasibility testing"
+          ],
+          "options_fr": [
+            "La dérive du périmètre",
+            "La clôture",
+            "La validation",
+            "Les tests de faisabilité"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Scope defines what is in and out.",
+          "explanation_fr": "Le périmètre fixe ce qui est inclus ou exclu."
+        },
+        {
+          "type": "concept",
+          "title": "Planning",
+          "title_fr": "Planification",
+          "body_md": "A project needs several plans: time, quality, resources, contingency, cost, communication and deliverables.\n\nEach plan answers a question. Time: when? Quality: to what standard? Resources: who and what? Contingency: what if it goes wrong?",
+          "body_fr_md": "Un projet exige plusieurs plans : délai, qualité, ressources, contingence, coûts, communication et livrables.\n\nChaque plan répond à une question. Délai : quand ? Qualité : à quel niveau ? Ressources : qui et quoi ? Contingence : et si cela tourne mal ?"
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "A contingency plan answers the question 'what if it goes wrong?'",
+          "question_fr": "Un plan de contingence répond à la question « et si cela tourne mal ? »",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            0
+          ],
+          "explanation_en": "Contingency = preparing for adverse events.",
+          "explanation_fr": "Contingence = se préparer aux événements défavorables."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Atlas Pharma**. A proposed lab extension can be built and fits the site layout. However, it would double water discharge into a protected river, and the staff are opposed to new shift patterns.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion d'**Atlas Pharma**. L'extension du laboratoire est réalisable et s'insère dans le site. Mais elle doublerait les rejets d'eau dans une rivière protégée et le personnel s'oppose aux nouveaux horaires.",
+          "qtype": "mcq",
+          "question": "Which two feasibility tests raise concerns?",
+          "question_fr": "Quelles deux faisabilités posent problème ?",
+          "options": [
+            "Technical and economic",
+            "Technical and ecological",
+            "Ecological and social/operational",
+            "Economic and social only"
+          ],
+          "options_fr": [
+            "Technique et économique",
+            "Technique et écologique",
+            "Écologique et sociale/opérationnelle",
+            "Économique et sociale seulement"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "River = ecological; shift patterns and opposition = social/operational.",
+          "explanation_fr": "Rivière = écologique ; horaires et opposition = sociale/opérationnelle."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Four feasibility tests: technical, social/operational, ecological, economic.",
+            "PID = purpose, scope, deliverables, estimates, stakeholders, chain of command.",
+            "PID is the baseline and authorises the project.",
+            "Scope stops scope creep."
+          ],
+          "bullets_fr": [
+            "Quatre faisabilités : technique, sociale/opérationnelle, écologique, économique.",
+            "PID = but, périmètre, livrables, estimations, parties prenantes, chaîne de commandement.",
+            "Le PID est la baseline et autorise le projet.",
+            "Le périmètre empêche la dérive."
+          ],
+          "trap_fr": "Piège : social = personnes et opérations, pas l'environnement."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which feasibility uses NPV and payback?",
+              "question_fr": "Quelle faisabilité utilise VAN et délai de récupération ?",
+              "options": [
+                "Technical",
+                "Social",
+                "Ecological",
+                "Economic"
+              ],
+              "options_fr": [
+                "Technique",
+                "Sociale",
+                "Écologique",
+                "Économique"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "Economic feasibility: cost-benefit.",
+              "explanation_fr": "Faisabilité économique : coûts-bénéfices."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "The PID acts as the baseline against which progress is later compared.",
+              "question_fr": "Le PID sert de référence à laquelle on compare ensuite l'avancement.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                0
+              ],
+              "explanation_en": "It is the baseline.",
+              "explanation_fr": "C'est la baseline."
+            },
+            {
+              "qtype": "mcq",
+              "question": "Which is NOT normally in the PID?",
+              "question_fr": "Qu'est-ce qui n'est normalement PAS dans le PID ?",
+              "options": [
+                "Deliverables",
+                "Stakeholders",
+                "Scope",
+                "Post-completion audit results"
+              ],
+              "options_fr": [
+                "Les livrables",
+                "Les parties prenantes",
+                "Le périmètre",
+                "Les résultats de l'audit post-achèvement"
+              ],
+              "answer": [
+                3
+              ],
+              "explanation_en": "The audit happens months after closure.",
+              "explanation_fr": "L'audit a lieu des mois après la clôture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch09-l3",
+      "title": "Control, change and closing",
+      "title_fr": "Contrôle, changements et clôture",
+      "objective_fr": "Décrire le contrôle d'un projet, la gestion des changements et l'audit post-achèvement.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "mcq",
+          "question": "Which report shows only the deviations from plan?",
+          "question_fr": "Quel rapport ne montre que les écarts par rapport au plan ?",
+          "options": [
+            "Final report",
+            "Exception report",
+            "Progress report",
+            "Minutes"
+          ],
+          "options_fr": [
+            "Rapport final",
+            "Rapport d'exception",
+            "Rapport d'avancement",
+            "Compte rendu"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Exception report = deviations only.",
+          "explanation_fr": "Rapport d'exception = écarts seulement."
+        },
+        {
+          "type": "concept",
+          "title": "Controlling progress",
+          "title_fr": "Contrôler l'avancement",
+          "body_md": "Control = **report regularly, compare actual to plan, correct**.\n\n- Time: milestones.\n- Quality: the quality plan.\n- Cost: budget variances.\n\nA **progress report** is regular and formal; an **exception report** flags only deviations.",
+          "body_fr_md": "Contrôle = **rendre compte régulièrement, comparer réel et plan, corriger**.\n\n- Délai : jalons.\n- Qualité : plan qualité.\n- Coût : écarts budgétaires.\n\nLe **rapport d'avancement** est régulier et formel ; le **rapport d'exception** ne signale que les écarts.",
+          "key_terms": [
+            {
+              "en": "Milestone",
+              "fr": "jalon"
+            },
+            {
+              "en": "Exception report",
+              "fr": "rapport d'exception"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "Which tool is mainly used to monitor project time?",
+          "question_fr": "Quel outil sert surtout à suivre le délai d'un projet ?",
+          "options": [
+            "Budget variances",
+            "Sponsor's diary",
+            "Milestones",
+            "Quality plan"
+          ],
+          "options_fr": [
+            "Les écarts budgétaires",
+            "L'agenda du sponsor",
+            "Les jalons",
+            "Le plan qualité"
+          ],
+          "answer": [
+            2
+          ],
+          "explanation_en": "Milestones track time; variances track cost.",
+          "explanation_fr": "Les jalons suivent le délai ; les écarts suivent le coût."
+        },
+        {
+          "type": "concept",
+          "title": "Change control",
+          "title_fr": "Contrôle des changements",
+          "body_md": "Change is controlled, not prevented. Steps: prioritise the request, authorise it (sliding scale: bigger change, higher authority), change the budget, record it, communicate it.\n\n**Configuration management** controls versions and access to documents. The PID and plan stay as baselines.",
+          "body_fr_md": "Le changement est contrôlé, pas interdit. Étapes : prioriser la demande, l'autoriser (échelle glissante : plus gros changement, autorité plus haute), modifier le budget, l'enregistrer, le communiquer.\n\nLa **gestion de configuration** contrôle versions et accès aux documents. Le PID et le plan restent des références.",
+          "key_terms": [
+            {
+              "en": "Change control",
+              "fr": "contrôle des changements"
+            },
+            {
+              "en": "Configuration management",
+              "fr": "gestion de configuration"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "truefalse",
+          "question": "Change control exists to stop all changes to the project.",
+          "question_fr": "Le contrôle des changements sert à empêcher tout changement du projet.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "options_fr": [
+            "Vrai",
+            "Faux"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It controls change; it does not forbid it.",
+          "explanation_fr": "Il contrôle le changement ; il ne l'interdit pas."
+        },
+        {
+          "type": "concept",
+          "title": "Closing and the audit",
+          "title_fr": "Clôture et audit",
+          "body_md": "Closing: customer **sign-off**, final report, review meetings (internal and with the customer), team disbanded.\n\nThe **post completion audit** takes place some months later. It compares benefits delivered with the business case, captures lessons and feeds continuous improvement. It is not part of the closure meeting.",
+          "body_fr_md": "Clôture : **validation** par le client, rapport final, réunions de bilan (interne et client), équipe dissoute.\n\nL'**audit post-achèvement** a lieu quelques mois plus tard : compare bénéfices obtenus et business case, retient les leçons, nourrit l'amélioration continue. Il ne fait pas partie de la réunion de clôture.",
+          "key_terms": [
+            {
+              "en": "Sign-off",
+              "fr": "validation formelle"
+            },
+            {
+              "en": "Post completion audit",
+              "fr": "audit post-achèvement"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "When is the post completion audit held?",
+          "question_fr": "Quand l'audit post-achèvement a-t-il lieu ?",
+          "options": [
+            "Before planning",
+            "Some months after closure",
+            "At the closure meeting",
+            "During feasibility"
+          ],
+          "options_fr": [
+            "Avant la planification",
+            "Quelques mois après la clôture",
+            "À la réunion de clôture",
+            "Pendant la faisabilité"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "It needs time for benefits to appear.",
+          "explanation_fr": "Il faut du temps pour que les bénéfices apparaissent."
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Meridian Bank**. Midway through a system upgrade, the marketing head asks for an extra reporting module. It would add $60,000 and three weeks. The project manager says yes immediately and tells nobody.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Meridian Bank**. En plein projet de mise à niveau, la direction marketing demande un module de reporting supplémentaire : 60 000 $ et trois semaines de plus. Le chef de projet accepte aussitôt sans prévenir personne.",
+          "qtype": "mcq",
+          "question": "What is the main control failure?",
+          "question_fr": "Quelle est la principale faille de contrôle ?",
+          "options": [
+            "The PID was used as a baseline",
+            "The change was not prioritised, authorised, budgeted and recorded",
+            "A progress report was sent",
+            "A milestone was set"
+          ],
+          "options_fr": [
+            "Le PID a servi de référence",
+            "Le changement n'a été ni priorisé, ni autorisé, ni budgété, ni enregistré",
+            "Un rapport d'avancement a été envoyé",
+            "Un jalon a été fixé"
+          ],
+          "answer": [
+            1
+          ],
+          "explanation_en": "Change control requires prioritisation, authorisation, budget update, recording and communication.",
+          "explanation_fr": "Le contrôle exige priorisation, autorisation, budget, enregistrement et communication."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Control: report, compare, correct.",
+            "Milestones = time; quality plan = quality; variances = cost.",
+            "Change control: prioritise, authorise, budget, record, communicate.",
+            "PCA: months after closure; benefits vs business case."
+          ],
+          "bullets_fr": [
+            "Contrôle : rendre compte, comparer, corriger.",
+            "Jalons = délai ; plan qualité = qualité ; écarts = coût.",
+            "Contrôle des changements : prioriser, autoriser, budgéter, enregistrer, communiquer.",
+            "PCA : des mois après la clôture ; bénéfices vs business case."
+          ],
+          "trap_fr": "Piège : le contrôle des changements n'empêche pas le changement, il l'encadre."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "mcq",
+              "question": "Which is a feature of configuration management?",
+              "question_fr": "Qu'est-ce qui caractérise la gestion de configuration ?",
+              "options": [
+                "Stakeholder mapping",
+                "Cost-benefit analysis",
+                "Version and access control",
+                "Team building"
+              ],
+              "options_fr": [
+                "Cartographie des parties prenantes",
+                "Analyse coûts-bénéfices",
+                "Contrôle des versions et des accès",
+                "Team building"
+              ],
+              "answer": [
+                2
+              ],
+              "explanation_en": "Configuration management tracks versions and access.",
+              "explanation_fr": "Elle suit versions et accès."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "A progress report is the same as an exception report.",
+              "question_fr": "Un rapport d'avancement est identique à un rapport d'exception.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Exception reports show deviations only.",
+              "explanation_fr": "Le rapport d'exception ne montre que les écarts."
+            },
+            {
+              "qtype": "mcq",
+              "question": "The PCA compares benefits delivered with...",
+              "question_fr": "L'audit post-achèvement compare les bénéfices obtenus avec...",
+              "options": [
+                "the team size",
+                "the business case",
+                "the Gantt chart",
+                "the final invoice"
+              ],
+              "options_fr": [
+                "la taille de l'équipe",
+                "le business case",
+                "le diagramme de Gantt",
+                "la facture finale"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Benefits vs business case.",
+              "explanation_fr": "Bénéfices vs business case."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2-ch09-l4",
+      "title": "Payback, cost variance and audit value",
+      "title_fr": "Délai de récupération, écart de coût et valeur de l'audit",
+      "objective_fr": "Calculer un délai de récupération, un écart de coût en % et le bénéfice net d'un audit.",
+      "minutes": 5,
+      "steps": [
+        {
+          "type": "pretest",
+          "qtype": "numeric",
+          "question": "Outlay $100k; inflows $60k in year 1 and $60k in year 2. Payback in years?",
+          "question_fr": "Dépense 100 k$ ; flux 60 k$ en année 1 et 60 k$ en année 2. Délai de récupération en années ?",
+          "answer": [
+            1.67
+          ],
+          "tolerance": 0.01,
+          "unit": "years",
+          "explanation_en": "1 + 40/60 = 1.67 years.",
+          "explanation_fr": "1 + 40/60 = 1,67 an."
+        },
+        {
+          "type": "concept",
+          "title": "Payback and variance formulas",
+          "title_fr": "Formules : récupération et écart",
+          "body_md": "**Payback** = full years + (unrecovered cost at start of the year / cash flow of that year).\n**Cost variance %** = (actual - budget) / budget x 100. Positive = overrun.\n**PCA net benefit** = expected savings to future projects - cost of the audit.\n\nVariance is always calculated on the **budget**, not on the actual.",
+          "body_fr_md": "**Délai** = années entières + (coût non récupéré en début d'année / flux de cette année).\n**Écart de coût %** = (réel - budget) / budget x 100. Positif = dépassement.\n**Bénéfice net du PCA** = économies attendues sur projets futurs - coût de l'audit.\n\nL'écart se calcule toujours sur le **budget**, pas sur le réel.",
+          "key_terms": [
+            {
+              "en": "Payback",
+              "fr": "délai de récupération"
+            },
+            {
+              "en": "Variance",
+              "fr": "écart"
+            }
+          ],
+          "analogy_fr": "Rembourser un prêt : on compte les années pleines, puis la fraction de la dernière."
+        },
+        {
+          "type": "check",
+          "qtype": "mcq",
+          "question": "The percentage cost variance uses which base?",
+          "question_fr": "Le pourcentage d'écart de coût utilise quelle base ?",
+          "options": [
+            "Actual",
+            "Average of both",
+            "Next year's budget",
+            "Budget"
+          ],
+          "options_fr": [
+            "Le réel",
+            "La moyenne des deux",
+            "Le budget de l'an prochain",
+            "Le budget"
+          ],
+          "answer": [
+            3
+          ],
+          "explanation_en": "Variance % = difference / budget.",
+          "explanation_fr": "Écart % = différence / budget."
+        },
+        {
+          "type": "worked",
+          "title": "Payback and overrun",
+          "title_fr": "Récupération et dépassement",
+          "context_md": "Outlay $240k; inflows year 1 $80k, year 2 $90k, year 3 $100k, year 4 $70k. Separately: budget to date $320k, actual $336k.",
+          "context_fr_md": "Dépense 240 k$ ; flux : année 1 80 k$, année 2 90 k$, année 3 100 k$, année 4 70 k$. À part : budget à date 320 k$, réel 336 k$.",
+          "rows": [
+            {
+              "label": "Cumulative after 2 years",
+              "label_fr": "Cumul après 2 ans",
+              "formula": "80 + 90",
+              "value": 170,
+              "unit": "$k",
+              "explain_fr": "Total encaissé après deux années.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Unrecovered after 2 years",
+              "label_fr": "Reste à récupérer",
+              "formula": "240 - 170",
+              "value": 70,
+              "unit": "$k",
+              "explain_fr": "Dépense moins cumul.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Payback (years)",
+              "label_fr": "Délai (années)",
+              "formula": "2 + 70/100",
+              "value": 2.7,
+              "unit": "years",
+              "explain_fr": "2 années pleines + 70/100.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost variance",
+              "label_fr": "Écart de coût",
+              "formula": "(336 - 320) / 320 x 100",
+              "value": 5,
+              "unit": "%",
+              "explain_fr": "Dépassement de 5 % du budget.",
+              "blank": false,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": "Your turn",
+          "title_fr": "À vous",
+          "context_md": "Outlay $90k; inflows year 1 $30k, year 2 $35k, year 3 $40k, year 4 $25k. Budget to date $150k, actual $141k. An audit costing $12k should save $45k on future projects.",
+          "context_fr_md": "Dépense 90 k$ ; flux : 30, 35, 40, 25 k$. Budget à date 150 k$, réel 141 k$. Un audit à 12 k$ doit faire économiser 45 k$ sur de futurs projets.",
+          "rows": [
+            {
+              "label": "Unrecovered after 2 years",
+              "label_fr": "Reste à récupérer",
+              "formula": "90 - (30 + 35)",
+              "value": 25,
+              "unit": "$k",
+              "explain_fr": "Dépense moins cumul de 65.",
+              "blank": false,
+              "tolerance": 0
+            },
+            {
+              "label": "Payback (years)",
+              "label_fr": "Délai (années)",
+              "formula": "2 + 25/40",
+              "value": 2.625,
+              "unit": "years",
+              "explain_fr": "2 + 25/40.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "Cost variance",
+              "label_fr": "Écart de coût",
+              "formula": "(141 - 150) / 150 x 100",
+              "value": -6,
+              "unit": "%",
+              "explain_fr": "Négatif : sous-dépense de 6 %.",
+              "blank": true,
+              "tolerance": 0
+            },
+            {
+              "label": "PCA net benefit",
+              "label_fr": "Bénéfice net du PCA",
+              "formula": "45 - 12",
+              "value": 33,
+              "unit": "$k",
+              "explain_fr": "Économies moins coût de l'audit.",
+              "blank": true,
+              "tolerance": 0
+            }
+          ]
+        },
+        {
+          "type": "case",
+          "scenario_md": "You are the management accountant at **Lumen Telecom**. Payback target is 3 years. A project costs $500k and returns $150k, $200k, $250k, $100k in years 1 to 4.",
+          "scenario_fr_md": "Vous êtes le comptable de gestion de **Lumen Telecom**. Objectif de délai : 3 ans. Un projet coûte 500 k$ et rapporte 150, 200, 250, 100 k$ aux années 1 à 4.",
+          "qtype": "numeric",
+          "question": "What is the payback period in years?",
+          "question_fr": "Quel est le délai de récupération en années ?",
+          "answer": [
+            2.6
+          ],
+          "tolerance": 0.01,
+          "unit": "years",
+          "explanation_en": "After 2 years 350 recovered; 150 remain; 150/250 = 0.6; payback 2.6 years.",
+          "explanation_fr": "Après 2 ans 350 récupérés ; reste 150 ; 150/250 = 0,6 ; délai 2,6 ans."
+        },
+        {
+          "type": "recap",
+          "bullets_en": [
+            "Payback = full years + unrecovered / next cash flow.",
+            "Cost variance % = (actual - budget) / budget x 100.",
+            "PCA net benefit = savings - audit cost.",
+            "Negative variance = underspend."
+          ],
+          "bullets_fr": [
+            "Délai = années pleines + reste / flux suivant.",
+            "Écart % = (réel - budget) / budget x 100.",
+            "Bénéfice net PCA = économies - coût de l'audit.",
+            "Écart négatif = sous-dépense."
+          ],
+          "trap_fr": "Piège : le pourcentage se calcule sur le budget."
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "qtype": "numeric",
+              "question": "Outlay $200k; inflows $100k, $60k, $80k. Payback (years)?",
+              "question_fr": "Dépense 200 k$ ; flux 100, 60, 80 k$. Délai (années) ?",
+              "answer": [
+                2.5
+              ],
+              "tolerance": 0.01,
+              "unit": "years",
+              "explanation_en": "After 2 years 160; 40 remain; 40/80 = 0.5.",
+              "explanation_fr": "Après 2 ans 160 ; reste 40 ; 40/80 = 0,5."
+            },
+            {
+              "qtype": "numeric",
+              "question": "Budget $250k, actual $275k. Cost variance (%)?",
+              "question_fr": "Budget 250 k$, réel 275 k$. Écart (%) ?",
+              "answer": [
+                10
+              ],
+              "tolerance": 0,
+              "unit": "%",
+              "explanation_en": "25 / 250 x 100 = 10%.",
+              "explanation_fr": "25 / 250 x 100 = 10 %."
+            },
+            {
+              "qtype": "truefalse",
+              "question": "Actual $110k against budget $100k gives a cost variance of about 9.1% when divided by the actual.",
+              "question_fr": "Réel 110 k$ contre budget 100 k$ : un écart d'environ 9,1 % (division par le réel) est la bonne méthode.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "options_fr": [
+                "Vrai",
+                "Faux"
+              ],
+              "answer": [
+                1
+              ],
+              "explanation_en": "Divide by the budget: 10 / 100 = 10%.",
+              "explanation_fr": "Il faut diviser par le budget : 10 / 100 = 10 %."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
