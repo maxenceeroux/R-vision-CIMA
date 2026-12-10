@@ -19,7 +19,14 @@
     ],
     "explanation_en": "The transfer is an internal sale for P and an internal cost for Q. Raising the price moves $6 of profit per unit from Q to P, but the two entries cancel out on consolidation, so group profit is unchanged (as long as decisions and tax are unaffected).",
     "explanation_fr": "Le prix de cession est un produit pour P et une charge pour Q : les deux s'annulent en consolidation. Le profit du groupe ne change pas (tant que les décisions et l'impôt ne changent pas).",
-    "trap": "Choisir 'rises by $6' en regardant seulement la division vendeuse."
+    "trap": "Choisir 'rises by $6' en regardant seulement la division vendeuse.",
+    "question_fr": "Le groupe Larkspur compte deux centres de profit (profit centres). La division P fournit un composant à la division Q. Le siège relève le prix de cession interne (transfer price) de 40 $ à 46 $ l'unité. Les deux divisions sont dans le même pays et aucune vente ni aucun achat externe n'est affecté.\n\nQuel est l'effet sur le profit total du groupe Larkspur ?",
+    "options_fr": [
+      "Il augmente de 6 $ par unité cédée",
+      "Il diminue de 6 $ par unité cédée",
+      "Il est inchangé",
+      "Il augmente de 12 $ par unité cédée"
+    ]
   },
   {
     "id": "p2-ch10-002",
@@ -37,7 +44,8 @@
     "unit": "$",
     "explanation_en": "With a perfect external market, the opportunity cost of an internal sale is the external contribution forgone. Minimum TP = market price less savings on internal sale = $52 - $3 = $49 (equivalently $30 VC + $19 lost contribution).",
     "explanation_fr": "Marché parfait : prix minimum = prix du marché moins les coûts évités en interne = 52 - 3 = 49 $ (ou 30 $ de coût variable + 19 $ de marge perdue).",
-    "trap": "Répondre 52 $ en oubliant les frais d'emballage économisés, ou 30 $ (coût variable) alors qu'il n'y a pas de capacité libre."
+    "trap": "Répondre 52 $ en oubliant les frais d'emballage économisés, ou 30 $ (coût variable) alors qu'il n'y a pas de capacité libre.",
+    "question_fr": "La division Ash vend une pièce sur un marché externe parfaitement concurrentiel à 52 $ l'unité. Les ventes externes entraînent un coût d'emballage et de transport de 3 $ l'unité, qui n'est pas engagé sur les cessions internes. Le coût variable de production d'Ash est de 30 $ l'unité.\n\nQuel est le prix de cession interne (transfer price) minimum par unité qu'Ash devrait accepter pour les cessions internes à la division Birch ?"
   },
   {
     "id": "p2-ch10-003",
@@ -55,7 +63,8 @@
     "unit": "$",
     "explanation_en": "With spare capacity there is no lost contribution, so opportunity cost is zero. Minimum TP = marginal (variable) cost + 0 = $17. Fixed overhead is not incremental.",
     "explanation_fr": "Avec capacité disponible, aucune marge n'est sacrifiée : prix minimum = coût marginal = 17 $. Les frais fixes absorbés ne sont pas des coûts différentiels.",
-    "trap": "Répondre 25 $ (coût complet) en ajoutant les frais fixes absorbés."
+    "trap": "Répondre 25 $ (coût complet) en ajoutant les frais fixes absorbés.",
+    "question_fr": "La division Cedar dispose de beaucoup de capacité disponible (spare capacity). Son composant a un coût variable de 17 $ l'unité et absorbe 8 $ de frais fixes par unité. Les frais fixes ne changeront pas si des unités supplémentaires sont produites.\n\nQuel est le prix de cession interne (transfer price) minimum par unité que Cedar devrait accepter pour une commande interne supplémentaire ?"
   },
   {
     "id": "p2-ch10-004",
@@ -73,7 +82,8 @@
     "unit": "$",
     "explanation_en": "Minimum TP = marginal cost + lost contribution. Lost contribution on an external sale = $44 - $24 - $2 = $18. Minimum TP = $24 + $18 = $42 (i.e. market price less the $2 saved).",
     "explanation_fr": "Pas de capacité libre : prix minimum = coût marginal + marge perdue = 24 + (44 - 24 - 2) = 42 $.",
-    "trap": "Répondre 44 $ (oubli de la livraison économisée) ou 24 $ (oubli de la marge perdue)."
+    "trap": "Répondre 44 $ (oubli de la livraison économisée) ou 24 $ (oubli de la marge perdue).",
+    "question_fr": "La division Elm travaille à pleine capacité et vend une vanne à l'extérieur à 44 $ l'unité. Chaque vente externe entraîne un coût variable de livraison de 2 $. Le coût variable de production de la vanne est de 24 $. La division Fir a demandé à acheter des vannes en interne, ce qui remplacerait les ventes externes une pour une ; aucun coût de livraison n'est engagé sur les cessions internes.\n\nQuel est le prix de cession interne (transfer price) minimum par vanne qu'Elm devrait accepter ?"
   },
   {
     "id": "p2-ch10-005",
@@ -91,7 +101,8 @@
     "unit": "$",
     "explanation_en": "Maximum TP = lower of (i) external purchase price $55 and (ii) net marginal revenue = $130 - $68 = $62. Maximum = $55: above this Hazel would rather buy outside.",
     "explanation_fr": "Prix maximum = le plus bas entre le prix d'achat externe (55 $) et le revenu marginal net (130 - 68 = 62 $) = 55 $.",
-    "trap": "Répondre 62 $ en oubliant qu'un fournisseur externe vend moins cher."
+    "trap": "Répondre 62 $ en oubliant qu'un fournisseur externe vend moins cher.",
+    "question_fr": "La division Hazel fabrique un produit fini vendu 130 $. Pour le fabriquer, Hazel a besoin d'un sous-ensemble, qu'elle peut acheter à un fournisseur externe pour 55 $ ou à la division Ivy. Après avoir obtenu le sous-ensemble, Hazel engage des coûts variables supplémentaires de 68 $ l'unité.\n\nQuel est le prix de cession interne (transfer price) maximum par sous-ensemble que Hazel devrait être prête à payer à Ivy ?"
   },
   {
     "id": "p2-ch10-006",
@@ -113,7 +124,14 @@
     ],
     "explanation_en": "Maximum TP = lower of external price ($48) and net marginal revenue ($90 - $50 = $40). Above $40 Juniper loses money on every unit, whatever the source, so the ceiling is $40.",
     "explanation_fr": "Prix maximum = min(48 $ ; 90 - 50 = 40 $) = 40 $. Au-delà, chaque unité vendue fait perdre de l'argent à Juniper.",
-    "trap": "Prendre automatiquement le prix externe (48 $) sans vérifier le revenu marginal net."
+    "trap": "Prendre automatiquement le prix externe (48 $) sans vérifier le revenu marginal net.",
+    "question_fr": "La division Juniper peut acheter un boîtier à un fournisseur externe à 48 $ ou à la division Kale. Juniper transforme chaque boîtier en unité finie pour un coût variable supplémentaire de 50 $ et la vend 90 $.\n\nQuel est le prix de cession interne (transfer price) maximum que Juniper devrait accepter pour un boîtier provenant de Kale ?",
+    "options_fr": [
+      "48 $",
+      "40 $",
+      "90 $",
+      "42 $"
+    ]
   },
   {
     "id": "p2-ch10-007",
@@ -131,7 +149,8 @@
     "unit": "$",
     "explanation_en": "With a scarce resource, minimum TP = marginal cost + shadow price of the resource used. Opportunity cost = 2 hours x $12 = $24. Minimum TP = $18 + $24 = $42.",
     "explanation_fr": "Ressource rare : prix minimum = coût marginal + prix fictif (shadow price) de la ressource = 18 + 2 x 12 = 42 $.",
-    "trap": "Ajouter seulement 12 $ (une heure) au lieu de 2 heures x 12 $."
+    "trap": "Ajouter seulement 12 $ (une heure) au lieu de 2 heures x 12 $.",
+    "question_fr": "La division Laurel manque d'heures-machine. Chaque heure est actuellement utilisée pour un produit externe dégageant une marge sur coûts variables (contribution) de 12 $ par heure-machine. La division Maple souhaite un composant qui nécessite 2 heures-machine et a un coût variable de 18 $.\n\nQuel est le prix de cession interne (transfer price) minimum par composant que Laurel devrait accepter ?"
   },
   {
     "id": "p2-ch10-008",
@@ -153,7 +172,14 @@
     ],
     "explanation_en": "Dual pricing records two different prices: typically market price (or cost plus) for the seller and marginal cost for the buyer. Both divisions are motivated, but the divisional profits add up to more than group profit, which needs a consolidation adjustment.",
     "explanation_fr": "Le prix double (dual pricing) enregistre deux prix : un prix élevé pour le vendeur et un prix bas (coût marginal) pour l'acheteur. L'écart est éliminé au niveau du groupe.",
-    "trap": "Confondre avec le tarif en deux parties, qui utilise un seul prix unitaire plus un forfait."
+    "trap": "Confondre avec le tarif en deux parties, qui utilise un seul prix unitaire plus un forfait.",
+    "question_fr": "Selon quelle méthode de prix de cession interne (transfer pricing) la division fournisseuse est-elle créditée d'un prix tandis que la division acheteuse se voit facturer un prix différent, plus bas, l'écart étant enregistré dans un compte d'ajustement du groupe ?",
+    "options_fr": [
+      "Tarif en deux parties (two-part tariff)",
+      "Prix de cession négocié (negotiated transfer price)",
+      "Coût complet majoré (full cost plus)",
+      "Double prix (dual pricing)"
+    ]
   },
   {
     "id": "p2-ch10-009",
@@ -175,7 +201,14 @@
     ],
     "explanation_en": "A two-part tariff charges transfers at marginal cost per unit, plus a fixed periodic fee to the buying division. The fee lets the seller cover fixed costs and earn a profit, while the buyer faces marginal cost when deciding volume.",
     "explanation_fr": "Tarif en deux parties : coût marginal par unité + forfait périodique fixe. Le vendeur couvre ses frais fixes et l'acheteur décide sur la base du coût marginal.",
-    "trap": "Choisir 'two different prices' : c'est le dual pricing."
+    "trap": "Choisir 'two different prices' : c'est le dual pricing.",
+    "question_fr": "Laquelle des propositions suivantes décrit le mieux un prix de cession interne en tarif en deux parties (two-part tariff) ?",
+    "options_fr": [
+      "Coût marginal par unité plus une redevance fixe par période",
+      "Prix de marché par unité moins une remise sur volume",
+      "Coût complet par unité plus une marge en pourcentage",
+      "Deux prix différents enregistrés par le vendeur et l'acheteur"
+    ]
   },
   {
     "id": "p2-ch10-010",
@@ -200,7 +233,15 @@
       4
     ],
     "explanation_en": "A good transfer price should promote goal congruence, allow fair performance evaluation, preserve divisional autonomy and, for groups trading internationally, help keep the group tax charge low within the law. Maximising the selling division's own profit is not an objective in itself.",
-    "explanation_fr": "Objectifs : convergence des buts, mesure équitable de la performance, autonomie des divisions, réduction légale de l'impôt du groupe. Maximiser le profit d'une seule division n'est pas un objectif."
+    "explanation_fr": "Objectifs : convergence des buts, mesure équitable de la performance, autonomie des divisions, réduction légale de l'impôt du groupe. Maximiser le profit d'une seule division n'est pas un objectif.",
+    "question_fr": "Lesquels des éléments suivants sont des objectifs reconnus d'un système de prix de cession interne (transfer pricing) ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Congruence des objectifs (goal congruence)",
+      "Mesure équitable de la performance des divisions",
+      "Préservation de l'autonomie des divisions",
+      "Maximisation du profit de la division fournisseuse",
+      "Minimisation de la charge fiscale globale du groupe"
+    ]
   },
   {
     "id": "p2-ch10-011",
@@ -221,7 +262,14 @@
       1
     ],
     "explanation_en": "With actual cost plus, inefficiencies are passed on to the buyer, and the mark-up even rewards higher costs. Standard cost plus is better: the seller keeps any savings below standard and the buyer can challenge the standard when it is set.",
-    "explanation_fr": "Coût réel majoré : les inefficacités du vendeur sont transférées à l'acheteur, et la marge récompense même la hausse des coûts. Mieux vaut un coût standard."
+    "explanation_fr": "Coût réel majoré : les inefficacités du vendeur sont transférées à l'acheteur, et la marge récompense même la hausse des coûts. Mieux vaut un coût standard.",
+    "question_fr": "Une division fournisseuse cède des biens au coût réel majoré de 20 %. Quel problème cette méthode est-elle le plus susceptible de causer ?",
+    "options_fr": [
+      "La division acheteuse ne sera pas incitée à maîtriser ses propres coûts",
+      "La division fournisseuse est peu incitée à maîtriser ses coûts",
+      "Elle produit toujours un prix inférieur au coût marginal",
+      "Elle ne peut pas être utilisée lorsqu'il existe un marché externe"
+    ]
   },
   {
     "id": "p2-ch10-012",
@@ -240,7 +288,12 @@
       0
     ],
     "explanation_en": "With spare capacity the group's relevant cost is only marginal cost. A full-cost-plus price may exceed what the buyer can afford, so the buyer refuses work that would have added contribution to the group: a dysfunctional decision.",
-    "explanation_fr": "Vrai. Avec capacité libre, le coût pertinent pour le groupe est le coût marginal. Un prix coût complet majoré peut pousser l'acheteur à refuser une commande rentable pour le groupe."
+    "explanation_fr": "Vrai. Avec capacité libre, le coût pertinent pour le groupe est le coût marginal. Un prix coût complet majoré peut pousser l'acheteur à refuser une commande rentable pour le groupe.",
+    "question_fr": "Lorsque la division fournisseuse dispose de capacité disponible (spare capacity), un prix de cession interne (transfer price) fondé sur le coût complet majoré d'une marge peut conduire la division acheteuse à refuser une commande qui augmenterait le profit du groupe.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch10-013",
@@ -261,7 +314,14 @@
       2
     ],
     "explanation_en": "For the group, contribution = $42 - $11 - $20 = $11 per unit, so the sale is worthwhile. Division O sees a cost of $26 + $20 = $46 > $42 and will refuse. The transfer price is not goal congruent.",
-    "explanation_fr": "Pour le groupe : 42 - 11 - 20 = 11 $ de marge, donc à faire. Pour O : 26 + 20 = 46 $ > 42 $, donc refus. Le prix de cession n'est pas congruent."
+    "explanation_fr": "Pour le groupe : 42 - 11 - 20 = 11 $ de marge, donc à faire. Pour O : 26 + 20 = 46 $ > 42 $, donc refus. Le prix de cession n'est pas congruent.",
+    "question_fr": "La division N fabrique une pièce pour un coût variable de 11 $ et la cède à la division O à 26 $. La division O engage un coût variable supplémentaire de 20 $ et vend le produit final 42 $. La division N dispose de capacité disponible et les coûts fixes ne sont pas affectés.\n\nQuelle affirmation est correcte ?",
+    "options_fr": [
+      "Les deux divisions et le groupe y gagnent, donc le prix assure la congruence des objectifs (goal congruence)",
+      "Le groupe ne devrait pas fabriquer le produit car il est déficitaire",
+      "La division O refusera la commande alors que le groupe gagnerait 11 $ par unité",
+      "La division N refusera de fournir car 26 $ est inférieur à son coût complet"
+    ]
   },
   {
     "id": "p2-ch10-014",
@@ -279,7 +339,8 @@
     "unit": "$",
     "explanation_en": "Profit moved from Highland to Lowland = 10,000 x $10 = $100,000. Tax saved in Highland = $35,000; extra tax in Lowland = $15,000. Net saving = $100,000 x (35% - 15%) = $20,000.",
     "explanation_fr": "Profit transféré = 10 000 x 10 = 100 000 $. Économie = 100 000 x (35 % - 15 %) = 20 000 $.",
-    "trap": "Répondre 35 000 $ en oubliant l'impôt supplémentaire payé dans le pays à faible taux."
+    "trap": "Répondre 35 000 $ en oubliant l'impôt supplémentaire payé dans le pays à faible taux.",
+    "question_fr": "Le groupe Fernway possède une filiale au Lowland (taux d'imposition 15 %) qui vend 10 000 unités par an à une filiale au Highland (taux d'imposition 35 %). Le groupe relève le prix de cession interne (transfer price) de 50 $ à 60 $ l'unité. On suppose que les autorités fiscales acceptent le nouveau prix et que rien d'autre ne change.\n\nDe combien la charge fiscale annuelle totale du groupe diminue-t-elle ?"
   },
   {
     "id": "p2-ch10-015",
@@ -300,7 +361,14 @@
       0
     ],
     "explanation_en": "Import duty is charged on the transfer value, so a lower transfer price reduces the duty. Because the tax rates are equal, moving profit between countries has no tax effect.",
-    "explanation_fr": "Les droits de douane sont calculés sur la valeur déclarée : un prix de cession bas les réduit. Les taux d'impôt étant égaux, le déplacement de profit n'a pas d'effet fiscal."
+    "explanation_fr": "Les droits de douane sont calculés sur la valeur déclarée : un prix de cession bas les réduit. Les taux d'impôt étant égaux, le déplacement de profit n'a pas d'effet fiscal.",
+    "question_fr": "Une multinationale expédie des biens de son usine nationale vers une filiale située dans un pays qui prélève des droits de douane sur la valeur déclarée des biens. Les taux d'impôt sur les sociétés sont identiques dans les deux pays.\n\nComment le groupe devrait-il fixer le prix de cession interne (transfer price) pour réduire ses coûts totaux, en ignorant toute contestation des autorités fiscales ?",
+    "options_fr": [
+      "Fixer un prix de cession bas",
+      "Fixer un prix de cession élevé",
+      "Fixer le prix au coût complet majoré de 50 %",
+      "Le prix de cession ne fait aucune différence"
+    ]
   },
   {
     "id": "p2-ch10-016",
@@ -321,7 +389,14 @@
       3
     ],
     "explanation_en": "Arm's length means the price that unrelated parties would agree in a similar transaction, i.e. a market-based price. It limits profit shifting to low-tax countries.",
-    "explanation_fr": "Prix de pleine concurrence (arm's length) : le prix que deux parties indépendantes fixeraient pour une transaction comparable, c'est-à-dire un prix de marché."
+    "explanation_fr": "Prix de pleine concurrence (arm's length) : le prix que deux parties indépendantes fixeraient pour une transaction comparable, c'est-à-dire un prix de marché.",
+    "question_fr": "Les autorités fiscales exigent souvent que les multinationales fixent leurs prix de cession internes transfrontaliers selon le principe de pleine concurrence (arm's length). Qu'est-ce que cela signifie ?",
+    "options_fr": [
+      "Le prix est fixé par le seul responsable de la division acheteuse",
+      "Le prix est égal au coût marginal de la division fournisseuse",
+      "Le prix est convenu chaque année entre le siège et l'administration fiscale",
+      "Le prix que des parties indépendantes conviendraient pour une transaction similaire"
+    ]
   },
   {
     "id": "p2-ch10-017",
@@ -342,7 +417,14 @@
       1
     ],
     "explanation_en": "By charging the Rovanian subsidiary high prices for goods or services supplied by other group companies, cash flows out of Rovania as payments for purchases rather than as dividends.",
-    "explanation_fr": "Facturer des prix de cession élevés à la filiale de Rovania pour les biens qu'elle achète au groupe : l'argent sort sous forme de paiements, pas de dividendes."
+    "explanation_fr": "Facturer des prix de cession élevés à la filiale de Rovania pour les biens qu'elle achète au groupe : l'argent sort sous forme de paiements, pas de dividendes.",
+    "question_fr": "Le gouvernement de Rovanie a imposé des limites strictes aux dividendes que les sociétés locales peuvent verser à leurs sociétés mères étrangères. Une multinationale disposant d'une filiale rovanienne rentable souhaite faire sortir de la trésorerie du pays.\n\nQuelle action sur les prix de cession internes (transfer pricing) permettrait d'y parvenir, si les règles de pleine concurrence (arm's length) ne l'empêchent pas ?",
+    "options_fr": [
+      "Facturer des prix bas pour les biens vendus à la filiale rovanienne",
+      "Facturer des prix élevés pour les biens vendus à la filiale rovanienne",
+      "Payer des prix élevés pour les biens achetés à la filiale rovanienne",
+      "Cesser toute transaction avec la filiale rovanienne"
+    ]
   },
   {
     "id": "p2-ch10-018",
@@ -365,7 +447,14 @@
       3
     ],
     "explanation_en": "Tax havens typically offer a low tax rate on profits, no exchange controls, a stable economy, tax treaties, good communications and a sound legal framework. A high withholding tax on dividends would deter, not attract, foreign holding companies.",
-    "explanation_fr": "Paradis fiscal : impôt faible, pas de contrôle des changes, économie stable, traités fiscaux, cadre juridique solide. Une retenue à la source élevée sur les dividendes serait dissuasive."
+    "explanation_fr": "Paradis fiscal : impôt faible, pas de contrôle des changes, économie stable, traités fiscaux, cadre juridique solide. Une retenue à la source élevée sur les dividendes serait dissuasive.",
+    "question_fr": "Lesquelles des caractéristiques suivantes rendraient un pays attractif comme « paradis fiscal » (tax haven) pour un groupe multinational ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Un faible taux d'imposition sur les bénéfices des sociétés",
+      "Une retenue à la source élevée sur les dividendes versés à l'étranger",
+      "Aucun contrôle des changes",
+      "Une économie stable et un système juridique bien développé"
+    ]
   },
   {
     "id": "p2-ch10-019",
@@ -384,7 +473,12 @@
       1
     ],
     "explanation_en": "False. Tax avoidance works within the letter of the law and is legal, although it may be seen as unethical or aggressive. Tax evasion is illegal. Arm's length rules aim to limit avoidance.",
-    "explanation_fr": "Faux. C'est de l'optimisation (tax avoidance), légale mais parfois jugée contraire à l'éthique. La fraude (tax evasion) est illégale."
+    "explanation_fr": "Faux. C'est de l'optimisation (tax avoidance), légale mais parfois jugée contraire à l'éthique. La fraude (tax evasion) est illégale.",
+    "question_fr": "Utiliser les prix de cession internes (transfer prices) pour transférer des bénéfices vers un pays à faible fiscalité constitue de la fraude fiscale (tax evasion) et est donc illégal.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch10-020",
@@ -405,7 +499,14 @@
       0
     ],
     "explanation_en": "In the introduction stage there is usually no comparable market product, so a cost-based price (cost plus a fixed fee or a profit share) is used. In growth, a price linked to the closest substitute is used; in maturity, the price of identical products.",
-    "explanation_fr": "Phase de lancement : pas de produit comparable, donc coût + forfait ou partage du profit. Croissance : prix du substitut le plus proche. Maturité : prix des produits identiques."
+    "explanation_fr": "Phase de lancement : pas de produit comparable, donc coût + forfait ou partage du profit. Croissance : prix du substitut le plus proche. Maturité : prix des produits identiques.",
+    "question_fr": "Selon l'approche du cycle de vie du produit (product life cycle) appliquée aux prix de cession internes, quelle base est la plus adaptée lorsqu'un produit est en phase de lancement ?",
+    "options_fr": [
+      "Coût majoré d'une redevance fixe ou d'une part du profit",
+      "Le prix de marché de produits identiques",
+      "Le prix du produit de substitution le plus proche",
+      "Le coût marginal uniquement"
+    ]
   },
   {
     "id": "p2-ch10-021",
@@ -422,7 +523,8 @@
     "tolerance": 0,
     "unit": "$",
     "explanation_en": "Contribution = 5,000 x ($30 - $18) = $60,000. Profit = $60,000 - $40,000 = $20,000.",
-    "explanation_fr": "Marge = 5 000 x (30 - 18) = 60 000 $. Profit = 60 000 - 40 000 = 20 000 $."
+    "explanation_fr": "Marge = 5 000 x (30 - 18) = 60 000 $. Profit = 60 000 - 40 000 = 20 000 $.",
+    "question_fr": "La division Quince vend toute sa production de 5 000 unités à la division Rowan à un prix de cession interne (transfer price) de 30 $ l'unité. Le coût variable de Quince est de 18 $ l'unité et ses coûts fixes sont de 40 000 $ par période.\n\nQuel est le profit de Quince pour la période ?"
   },
   {
     "id": "p2-ch10-022",
@@ -443,7 +545,14 @@
       2
     ],
     "explanation_en": "In a perfect market, market price (less any savings on internal sales) equals marginal cost plus opportunity cost. Neither division gains by trading outside rather than inside, so decisions are goal congruent and performance is fairly measured.",
-    "explanation_fr": "Marché parfait : prix du marché = coût marginal + coût d'opportunité. Aucune division n'a intérêt à traiter à l'extérieur : les décisions sont congruentes et la mesure de performance juste."
+    "explanation_fr": "Marché parfait : prix du marché = coût marginal + coût d'opportunité. Aucune division n'a intérêt à traiter à l'extérieur : les décisions sont congruentes et la mesure de performance juste.",
+    "question_fr": "La division Sorrel peut vendre toute sa production à l'extérieur au prix de marché. Le siège fixe le prix de cession interne (transfer price) au prix de marché intégral. Le marché du produit de Sorrel est parfaitement concurrentiel.\n\nQuelle affirmation est correcte ?",
+    "options_fr": [
+      "La division acheteuse préférera toujours acheter à l'extérieur",
+      "Le prix sous-estimera la performance de la division vendeuse",
+      "Le prix encourage des décisions conformes à la congruence des objectifs (goal congruence) dans les deux divisions",
+      "Le prix devrait être ramené au coût variable pour être équitable"
+    ]
   },
   {
     "id": "p2-ch10-023",
@@ -461,7 +570,8 @@
     "unit": "$",
     "explanation_en": "3,000 units use spare capacity (cost $30 each). The other 2,000 units displace external sales, losing $20 contribution each. Total minimum = 5,000 x $30 + 2,000 x $20 = $190,000. Average = $190,000 / 5,000 = $38.",
     "explanation_fr": "3 000 unités sur capacité libre (30 $), 2 000 unités prises sur les ventes externes (30 + 20 $). Total = 150 000 + 40 000 = 190 000 $, soit 38 $ par unité.",
-    "trap": "Répondre 30 $ (tout en capacité libre) ou 50 $ (tout au prix du marché)."
+    "trap": "Répondre 30 $ (tout en capacité libre) ou 50 $ (tout au prix du marché).",
+    "question_fr": "La division Tansy peut produire 10 000 unités par période. La demande externe est de 7 000 unités à 50 $ chacune ; le coût variable est de 30 $ l'unité. La division Umber souhaite 5 000 unités en une seule commande (tout ou rien).\n\nQuel est le prix de cession interne (transfer price) moyen minimum par unité que Tansy devrait accepter pour l'ensemble de la commande ?"
   },
   {
     "id": "p2-ch10-024",
@@ -480,7 +590,12 @@
       0
     ],
     "explanation_en": "True. With standard cost, any saving below standard stays in the supplying division's profit, and overspends are not passed on to the buyer.",
-    "explanation_fr": "Vrai. Avec un coût standard, les économies restent au vendeur et les dépassements ne sont pas refacturés à l'acheteur."
+    "explanation_fr": "Vrai. Avec un coût standard, les économies restent au vendeur et les dépassements ne sont pas refacturés à l'acheteur.",
+    "question_fr": "Fonder les prix de cession internes (transfer prices) sur le coût standard plutôt que sur le coût réel incite la division fournisseuse à maîtriser ses coûts.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch10-025",
@@ -501,7 +616,14 @@
       3
     ],
     "explanation_en": "Imposed prices may secure goal congruence but reduce the freedom of divisional managers to make their own decisions, which can lower motivation. This is the classic conflict between goal congruence and autonomy.",
-    "explanation_fr": "Des prix imposés par le siège peuvent assurer la congruence mais réduisent l'autonomie des managers de division, et donc leur motivation."
+    "explanation_fr": "Des prix imposés par le siège peuvent assurer la congruence mais réduisent l'autonomie des managers de division, et donc leur motivation.",
+    "question_fr": "Le siège d'une société divisionnalisée impose des prix de cession internes (transfer prices) aux divisions pour s'assurer que les échanges internes sont toujours dans l'intérêt du groupe. Quel objectif des prix de cession internes est le plus susceptible d'être compromis ?",
+    "options_fr": [
+      "Congruence des objectifs (goal congruence)",
+      "Minimisation de l'impôt du groupe",
+      "Enregistrement des mouvements de biens",
+      "Autonomie des divisions"
+    ]
   },
   {
     "id": "p2-ch10-026",
@@ -523,6 +645,13 @@
       2
     ],
     "explanation_en": "The optimal transfer price is market price less the $2 saving, which equals marginal cost plus lost contribution. At that price, the buyer should buy internally only if its net marginal revenue covers it. Variable cost alone ignores lost external contribution.",
-    "explanation_fr": "Prix optimal = prix du marché - 2 $ = coût marginal + marge perdue. L'acheteur achète en interne si son revenu marginal net couvre ce prix. Le coût variable seul ignore la marge perdue."
+    "explanation_fr": "Prix optimal = prix du marché - 2 $ = coût marginal + marge perdue. L'acheteur achète en interne si son revenu marginal net couvre ce prix. Le coût variable seul ignore la marge perdue.",
+    "question_fr": "La division fournisseuse d'un groupe vend un produit intermédiaire sur un marché parfaitement concurrentiel et n'a pas de capacité disponible. Les cessions internes économisent 2 $ par unité de frais de vente. Lesquelles des affirmations suivantes sont correctes ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Le prix de cession interne optimal est le prix de marché moins 2 $",
+      "Le prix de cession interne optimal est le coût variable de production",
+      "L'acheteur ne devrait acheter en interne que si sa recette marginale nette est au moins égale au prix de cession",
+      "La division vendeuse devrait être obligée de fournir en interne à n'importe quel prix"
+    ]
   }
 ]

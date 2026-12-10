@@ -15,7 +15,8 @@
     "unit": "$",
     "explanation_en": "Materials 4 × 9,000 = 36,000; labour 6 × 9,000 = 54,000. Overheads: variable rate = 6,000 / 2,000 = $3 per unit, fixed = 50,000 – 30,000 = 20,000, so 20,000 + 27,000 = 47,000. Admin 20,000. Total = $157,000.",
     "explanation_fr": "Matières 36 000 ; main-d'œuvre 54 000 ; frais : 3 $/u variable + 20 000 fixes = 47 000 ; administration 20 000. Total = 157 000 $.",
-    "trap": "Flexer tous les coûts à 90 % (153 000 $) : les frais fixes ne varient pas."
+    "trap": "Flexer tous les coûts à 90 % (153 000 $) : les frais fixes ne varient pas.",
+    "question_fr": "Budget de la division F pour 10,000 unités :\n\n| Coût | $ |\n|---|---|\n| Matières directes (variables) | 40,000 |\n| Main-d'œuvre directe (variable) | 60,000 |\n| Frais généraux de production (semi-variables) | 50,000 |\n| Administration (fixe) | 20,000 |\n| Total | 170,000 |\n\nÀ 8,000 unités, les frais généraux de production étaient prévus à $44,000. La production réelle a été de 9,000 unités.\nQuel est le coût total du budget flexible (flexed budget) pour 9,000 unités ($) ?"
   },
   {
     "id": "p2-ch09-002",
@@ -37,7 +38,14 @@
     ],
     "explanation_en": "Flexed budget = $157,000 (see variable/fixed split). Actual $161,500 exceeds it by $4,500, an adverse variance. Comparing with the fixed budget ($170,000) gives a misleading $8,500 favourable variance.",
     "explanation_fr": "Budget flexé = 157 000 $ ; réel 161 500 $ → écart défavorable de 4 500 $. Le budget fixe (170 000 $) donnerait un faux écart favorable de 8 500 $.",
-    "trap": "8 500 $ favorable = comparaison avec le budget fixe : on oublie que l'activité a baissé."
+    "trap": "8 500 $ favorable = comparaison avec le budget fixe : on oublie que l'activité a baissé.",
+    "question_fr": "Budget de la division F pour 10,000 unités :\n\n| Coût | $ |\n|---|---|\n| Matières directes (variables) | 40,000 |\n| Main-d'œuvre directe (variable) | 60,000 |\n| Frais généraux de production (semi-variables) | 50,000 |\n| Administration (fixe) | 20,000 |\n| Total | 170,000 |\n\nÀ 8,000 unités, les frais généraux de production étaient prévus à $44,000. La production réelle a été de 9,000 unités.\nLe coût total réel a été de $161,500. Quel est l'écart sur coût total lorsque la performance est correctement mesurée par rapport au budget flexible (flexed budget) ?",
+    "options_fr": [
+      "$4,500 défavorable",
+      "$8,500 favorable",
+      "$4,500 favorable",
+      "$13,000 défavorable"
+    ]
   },
   {
     "id": "p2-ch09-003",
@@ -55,7 +63,8 @@
     "unit": "$",
     "explanation_en": "High-low: variable cost = (46,000 – 33,600) / (10,000 – 6,000) = $3.10 per unit. Fixed = 46,000 – 31,000 = $15,000. At 8,500: 15,000 + 3.10 × 8,500 = $41,350.",
     "explanation_fr": "Méthode des extrêmes : variable = 12 400 / 4 000 = 3,10 $/u ; fixe = 15 000 $. À 8 500 u : 15 000 + 26 350 = 41 350 $.",
-    "trap": "Proportionnaliser tout le coût : 46 000 × 0,85 = 39 100 $."
+    "trap": "Proportionnaliser tout le coût : 46 000 × 0,85 = 39 100 $.",
+    "question_fr": "Les frais généraux d'un service étaient de $33,600 pour 6,000 unités et de $46,000 pour 10,000 unités. Le comportement des coûts est linéaire sur cette plage.\nQuelle est l'enveloppe de frais généraux du budget flexible (flexed overhead allowance) pour 8,500 unités ($) ?"
   },
   {
     "id": "p2-ch09-004",
@@ -74,7 +83,12 @@
       1
     ],
     "explanation_en": "False. A fixed budget is mainly a planning tool. For control, actual results should be compared with a budget flexed to the actual activity level, so that like is compared with like.",
-    "explanation_fr": "Faux. Le budget fixe sert surtout à planifier. Pour contrôler, on compare le réel au budget flexé au niveau d'activité réel."
+    "explanation_fr": "Faux. Le budget fixe sert surtout à planifier. Pour contrôler, on compare le réel au budget flexé au niveau d'activité réel.",
+    "question_fr": "Un budget fixe (initial) (fixed budget) est plus utile qu'un budget flexible (flexible budget) pour le contrôle, car il ne change pas lorsque l'activité varie.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch09-005",
@@ -95,7 +109,14 @@
       0
     ],
     "explanation_en": "Material usage results from production decisions within the manager's authority. Apportioned head-office costs and centrally negotiated contracts are outside his or her control.",
-    "explanation_fr": "La consommation de matières dépend des décisions de production du manager. Les frais de siège répartis et contrats centraux lui échappent."
+    "explanation_fr": "La consommation de matières dépend des décisions de production du manager. Les frais de siège répartis et contrats centraux lui échappent.",
+    "question_fr": "Quel coût est le plus susceptible d'être contrôlable par un responsable de production en usine ?",
+    "options_fr": [
+      "La consommation de matières premières en production",
+      "La quote-part du loyer du siège du groupe",
+      "La prime d'assurance de l'entreprise fixée par le siège",
+      "Les honoraires d'audit du groupe"
+    ]
   },
   {
     "id": "p2-ch09-006",
@@ -121,7 +142,15 @@
     ],
     "explanation_en": "Financial indicators are historical, say little about the future, are open to manipulation and can drive short-termism. Being monetary is their nature, not a weakness.",
     "explanation_fr": "Les indicateurs financiers sont rétrospectifs, peu prédictifs, manipulables et poussent au court-termisme. Être monétaires est leur nature, pas un défaut.",
-    "trap": "Cocher 'non exprimables en monnaie' : cela décrit les indicateurs non financiers."
+    "trap": "Cocher 'non exprimables en monnaie' : cela décrit les indicateurs non financiers.",
+    "question_fr": "Lesquelles des affirmations suivantes sont des faiblesses d'une approche reposant uniquement sur des indicateurs de performance financiers ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Ils rendent compte de ce qui s'est déjà produit (tournés vers le passé)",
+      "Ils donnent peu d'indications sur la performance future",
+      "Ils peuvent être manipulés par le choix des méthodes comptables",
+      "Ils peuvent encourager des décisions de court terme",
+      "Ils ne peuvent pas être exprimés en termes monétaires"
+    ]
   },
   {
     "id": "p2-ch09-007",
@@ -143,7 +172,14 @@
     ],
     "explanation_en": "NFPIs such as customer satisfaction or staff turnover can be reported quickly and are forward-looking: they point to future results before profit is affected. Some are qualitative and need surveys.",
     "explanation_fr": "Les indicateurs non financiers sont plus rapides et prospectifs : ils annoncent les résultats futurs avant l'impact sur le profit. Certains sont qualitatifs.",
-    "trap": "'Toujours objectifs' : beaucoup reposent sur des enquêtes, donc sur un jugement."
+    "trap": "'Toujours objectifs' : beaucoup reposent sur des enquêtes, donc sur un jugement.",
+    "question_fr": "Quel est le principal avantage des indicateurs de performance non financiers (non-financial performance indicators, NFPIs) par rapport aux mesures financières ?",
+    "options_fr": [
+      "Ils sont souvent plus rapides à obtenir et donnent un signal précoce de la performance future",
+      "Ils sont toujours objectifs et quantitatifs",
+      "Ils ne nécessitent aucune collecte de données",
+      "Ils rendent les budgets inutiles"
+    ]
   },
   {
     "id": "p2-ch09-008",
@@ -164,7 +200,14 @@
       0
     ],
     "explanation_en": "Higher staff turnover and falling satisfaction show a decline in service quality that current ROCE does not capture; the financial impact comes later.",
-    "explanation_fr": "Rotation du personnel et satisfaction client révèlent la baisse de qualité de service que le ROCE actuel ne montre pas ; l'impact financier viendra plus tard."
+    "explanation_fr": "Rotation du personnel et satisfaction client révèlent la baisse de qualité de service que le ROCE actuel ne montre pas ; l'impact financier viendra plus tard.",
+    "question_fr": "Une chaîne hôtelière a réduit ses coûts en remplaçant son personnel d'accueil expérimenté par des intérimaires de courte durée. Le ROCE a augmenté cette année.\nQuel NFPI (indicateur non financier) alerterait le mieux sur une dégradation future de la performance ?",
+    "options_fr": [
+      "La rotation du personnel et les scores de satisfaction client",
+      "Le taux de marge brute",
+      "La rotation des actifs",
+      "Le ratio de liquidité générale"
+    ]
   },
   {
     "id": "p2-ch09-009",
@@ -186,7 +229,14 @@
     ],
     "explanation_en": "Economy concerns inputs: obtaining resources of the required quality at the lowest cost.",
     "explanation_fr": "L'économie porte sur les intrants : acheter les ressources de qualité requise au moindre coût.",
-    "trap": "Efficience = rapport sorties / entrées, pas le prix des intrants."
+    "trap": "Efficience = rapport sorties / entrées, pas le prix des intrants.",
+    "question_fr": "Une municipalité compare le prix payé par tonne de sel de déneigement au prix budgété pour la même qualité.\nLequel des 3E (3Es) cet indicateur mesure-t-il ?",
+    "options_fr": [
+      "Économie (economy)",
+      "Efficience (efficiency)",
+      "Efficacité (effectiveness)",
+      "Équité (equity)"
+    ]
   },
   {
     "id": "p2-ch09-010",
@@ -208,7 +258,14 @@
     ],
     "explanation_en": "Efficiency links outputs (patients seen) to inputs (nurse time): maximum output from the resources used.",
     "explanation_fr": "L'efficience relie les sorties (patients vus) aux entrées (temps infirmier).",
-    "trap": "Effectiveness : il faudrait mesurer l'atteinte d'un objectif (ex. taux de guérison, délai d'attente cible)."
+    "trap": "Effectiveness : il faudrait mesurer l'atteinte d'un objectif (ex. taux de guérison, délai d'attente cible).",
+    "question_fr": "Un centre de santé public mesure le nombre de patients reçus par infirmier et par jour.\nLequel des 3E (3Es) cet indicateur mesure-t-il ?",
+    "options_fr": [
+      "Efficience (efficiency)",
+      "Économie (economy)",
+      "Efficacité (effectiveness)",
+      "Externalité (externality)"
+    ]
   },
   {
     "id": "p2-ch09-011",
@@ -229,7 +286,14 @@
       0
     ],
     "explanation_en": "Effectiveness links outputs with objectives: it shows to what extent the college achieves its aim of getting students into work.",
-    "explanation_fr": "L'efficacité relie les résultats aux objectifs : dans quelle mesure l'école atteint son but d'insertion professionnelle."
+    "explanation_fr": "L'efficacité relie les résultats aux objectifs : dans quelle mesure l'école atteint son but d'insertion professionnelle.",
+    "question_fr": "Un établissement de formation financé par l'État publie le pourcentage de diplômés en emploi six mois après la fin de leur formation, comparé à son objectif de 80%.\nLequel des 3E (3Es) cet indicateur mesure-t-il ?",
+    "options_fr": [
+      "Efficacité (effectiveness)",
+      "Efficience (efficiency)",
+      "Économie (economy)",
+      "Équité (equity)"
+    ]
   },
   {
     "id": "p2-ch09-012",
@@ -254,7 +318,15 @@
     ],
     "explanation_en": "The first three improve economy, efficiency and effectiveness respectively. Cutting quality below objectives harms effectiveness, and spending to protect a budget wastes resources.",
     "explanation_fr": "Les trois premiers améliorent économie, efficience et efficacité. Baisser la qualité sous les objectifs nuit à l'efficacité ; dépenser pour protéger le budget est du gaspillage.",
-    "trap": "Réduire les coûts au détriment des objectifs : économie apparente, mais efficacité dégradée."
+    "trap": "Réduire les coûts au détriment des objectifs : économie apparente, mais efficacité dégradée.",
+    "question_fr": "Lesquelles des actions suivantes d'une association caritative vont dans le sens d'une meilleure optimisation des ressources (value for money) ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Acheter des couvertures de même qualité auprès d'un fournisseur moins cher",
+      "Servir plus de repas avec les mêmes bénévoles et le même budget",
+      "Mieux atteindre ses objectifs de logement au même coût",
+      "Réduire les coûts en abaissant le service en dessous du niveau exigé par ses objectifs",
+      "Dépenser toute la subvention de cette année pour que celle de l'an prochain ne soit pas réduite"
+    ]
   },
   {
     "id": "p2-ch09-013",
@@ -273,7 +345,12 @@
       0
     ],
     "explanation_en": "True. Objectives are varied and outputs (e.g. education, health) are rarely valued in money, so measures such as ROCE are often inappropriate.",
-    "explanation_fr": "Vrai. Les objectifs sont variés et les résultats (éducation, santé) rarement valorisables en argent : le ROCE est souvent inadapté."
+    "explanation_fr": "Vrai. Les objectifs sont variés et les résultats (éducation, santé) rarement valorisables en argent : le ROCE est souvent inadapté.",
+    "question_fr": "Une difficulté majeure dans l'évaluation des organisations à but non lucratif (not-for-profit organisations) est que leurs réalisations sont souvent difficiles à mesurer en termes monétaires.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch09-014",
@@ -295,7 +372,14 @@
     ],
     "explanation_en": "Functional benchmarking compares a similar function (here, order handling) with an organisation outside the industry that is not a direct competitor.",
     "explanation_fr": "Benchmarking fonctionnel : comparaison d'une même fonction (traitement des commandes) avec une entreprise non concurrente.",
-    "trap": "Competitive : exigerait un concurrent direct."
+    "trap": "Competitive : exigerait un concurrent direct.",
+    "question_fr": "Une chaîne de livraison de pizzas compare son processus de traitement des commandes à celui d'un libraire en ligne, qui n'est pas un concurrent.\nDe quel type de parangonnage (benchmarking) s'agit-il ?",
+    "options_fr": [
+      "Parangonnage fonctionnel (functional benchmarking)",
+      "Parangonnage concurrentiel (competitive benchmarking)",
+      "Parangonnage interne (internal benchmarking)",
+      "Parangonnage client (customer benchmarking)"
+    ]
   },
   {
     "id": "p2-ch09-015",
@@ -316,7 +400,14 @@
       0
     ],
     "explanation_en": "Dismantling a competitor's product to learn from it is reverse engineering, a form of competitive benchmarking.",
-    "explanation_fr": "Démonter le produit d'un concurrent (rétro-ingénierie) relève du benchmarking concurrentiel."
+    "explanation_fr": "Démonter le produit d'un concurrent (rétro-ingénierie) relève du benchmarking concurrentiel.",
+    "question_fr": "Un fabricant d'électronique achète la nouvelle tablette d'un concurrent et la démonte pour étudier sa conception et ses coûts.\nQuel type de parangonnage (benchmarking) cela illustre-t-il ?",
+    "options_fr": [
+      "Parangonnage concurrentiel (rétro-ingénierie / reverse engineering)",
+      "Parangonnage interne (internal benchmarking)",
+      "Parangonnage fonctionnel (functional benchmarking)",
+      "Parangonnage stratégique (strategic benchmarking)"
+    ]
   },
   {
     "id": "p2-ch09-016",
@@ -338,7 +429,14 @@
     ],
     "explanation_en": "Strategic benchmarking is a collaborative form of competitive benchmarking, often run by an independent third party, aimed at strategic action and organisational change.",
     "explanation_fr": "Benchmarking stratégique : forme collaborative du benchmarking concurrentiel, souvent pilotée par un tiers (association), visant des décisions stratégiques.",
-    "trap": "Internal : les données viennent d'autres entreprises, pas d'autres unités du même groupe."
+    "trap": "Internal : les données viennent d'autres entreprises, pas d'autres unités du même groupe.",
+    "question_fr": "Plusieurs exploitants régionaux de bus conviennent que leur association professionnelle collectera leurs données de performance et renverra les moyennes du secteur à chaque membre, afin d'éclairer les décisions de changement stratégique.\nDe quel type de parangonnage (benchmarking) s'agit-il, tel que décrit dans le programme P2 ?",
+    "options_fr": [
+      "Parangonnage stratégique (strategic benchmarking)",
+      "Parangonnage fonctionnel (functional benchmarking)",
+      "Parangonnage interne (internal benchmarking)",
+      "Parangonnage client (customer benchmarking)"
+    ]
   },
   {
     "id": "p2-ch09-017",
@@ -359,7 +457,14 @@
       0
     ],
     "explanation_en": "Customer benchmarking compares the organisation's performance with the performance its customers expect.",
-    "explanation_fr": "Benchmarking client : on compare la performance réelle à celle attendue par les clients."
+    "explanation_fr": "Benchmarking client : on compare la performance réelle à celle attendue par les clients.",
+    "question_fr": "Un opérateur de téléphonie mobile compare son délai moyen de résolution des réclamations au délai attendu par ses clients.\nDe quel type de parangonnage (benchmarking) s'agit-il ?",
+    "options_fr": [
+      "Parangonnage client (customer benchmarking)",
+      "Parangonnage interne (internal benchmarking)",
+      "Parangonnage concurrentiel (competitive benchmarking)",
+      "Parangonnage fonctionnel (functional benchmarking)"
+    ]
   },
   {
     "id": "p2-ch09-018",
@@ -385,7 +490,15 @@
     ],
     "explanation_en": "Benchmarking signals the need for change, spreads best practice and supports competitive advantage or better public services. Competitor data is often hard to obtain and rarely complete.",
     "explanation_fr": "Le benchmarking alerte sur le besoin de changer, diffuse les bonnes pratiques, donne un avantage concurrentiel ou améliore le service public. Les données concurrentes sont rarement complètes.",
-    "trap": "Les concurrents fournissent rarement leurs données de coûts : c'est une limite du benchmarking."
+    "trap": "Les concurrents fournissent rarement leurs données de coûts : c'est une limite du benchmarking.",
+    "question_fr": "Lesquelles des raisons suivantes sont reconnues pour qu'une organisation entreprenne un parangonnage (benchmarking) ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Recevoir un « signal d'alarme » sur la nécessité de changer",
+      "Apprendre des autres et améliorer la performance",
+      "Obtenir un avantage concurrentiel",
+      "Améliorer les services dans le secteur public",
+      "Obtenir des données garanties et complètes sur les coûts des concurrents"
+    ]
   },
   {
     "id": "p2-ch09-019",
@@ -407,7 +520,14 @@
     ],
     "explanation_en": "The balanced scorecard combines financial measures of past performance with three non-financial perspectives that drive future performance: customer, internal business process, and learning and growth.",
     "explanation_fr": "Quatre axes : financier, client, processus internes, apprentissage et croissance.",
-    "trap": "Les 3E relèvent de la valeur pour l'argent (secteur non marchand), pas du tableau de bord prospectif."
+    "trap": "Les 3E relèvent de la valeur pour l'argent (secteur non marchand), pas du tableau de bord prospectif.",
+    "question_fr": "Quelle liste donne les quatre perspectives du tableau de bord prospectif (balanced scorecard) de Kaplan et Norton ?",
+    "options_fr": [
+      "Financière ; clients ; processus internes ; apprentissage et croissance",
+      "Financière ; clients ; concurrents ; environnementale",
+      "Économie ; efficience ; efficacité ; équité",
+      "Rentabilité ; liquidité ; endettement ; investisseurs"
+    ]
   },
   {
     "id": "p2-ch09-020",
@@ -429,7 +549,14 @@
     ],
     "explanation_en": "On-time delivery is a measure of how customers see the company, so it belongs to the customer perspective.",
     "explanation_fr": "La livraison à temps mesure la façon dont le client perçoit l'entreprise : axe client.",
-    "trap": "Processus internes : plausible, mais le Study Text classe la ponctualité des livraisons dans l'axe client."
+    "trap": "Processus internes : plausible, mais le Study Text classe la ponctualité des livraisons dans l'axe client.",
+    "question_fr": "Un distributeur de meubles mesure le pourcentage de commandes livrées à la date promise.\nDans quelle perspective du tableau de bord prospectif (balanced scorecard) cet indicateur s'inscrit-il le plus naturellement ?",
+    "options_fr": [
+      "Clients",
+      "Financière",
+      "Apprentissage et croissance",
+      "Processus internes"
+    ]
   },
   {
     "id": "p2-ch09-021",
@@ -450,7 +577,14 @@
       0
     ],
     "explanation_en": "Cycle time and unit cost measure how well internal operations work, so they belong to the internal business process perspective.",
-    "explanation_fr": "Temps de cycle et coût unitaire mesurent l'efficacité des opérations : axe processus internes."
+    "explanation_fr": "Temps de cycle et coût unitaire mesurent l'efficacité des opérations : axe processus internes.",
+    "question_fr": "Une boulangerie suit le temps de cycle, du pétrissage de la pâte aux pains emballés, ainsi que le coût unitaire par pain.\nÀ quelle perspective du tableau de bord prospectif (balanced scorecard) ces indicateurs appartiennent-ils ?",
+    "options_fr": [
+      "Processus internes",
+      "Clients",
+      "Financière",
+      "Apprentissage et croissance"
+    ]
   },
   {
     "id": "p2-ch09-022",
@@ -472,7 +606,14 @@
     ],
     "explanation_en": "Survival is measured by cash flow and gearing; success by sales growth and operating income; prosperity by growth in market share and ROI.",
     "explanation_fr": "Survie : trésorerie et endettement ; succès : croissance des ventes et résultat d'exploitation ; prospérité : part de marché et ROI.",
-    "trap": "Market share et ROI relèvent de la prospérité."
+    "trap": "Market share et ROI relèvent de la prospérité.",
+    "question_fr": "Dans la perspective financière du tableau de bord prospectif (balanced scorecard), des objectifs sont fixés en matière de survie, de succès et de prospérité.\nQuels indicateurs relèvent de la SURVIE ?",
+    "options_fr": [
+      "Flux de trésorerie et endettement (gearing)",
+      "Croissance des ventes et résultat d'exploitation",
+      "Part de marché et ROI",
+      "Satisfaction et fidélisation des salariés"
+    ]
   },
   {
     "id": "p2-ch09-023",
@@ -491,7 +632,12 @@
       1
     ],
     "explanation_en": "False. They keep financial measures, because operational improvements must in the end be converted into financial results. The scorecard balances financial and non-financial measures.",
-    "explanation_fr": "Faux. Kaplan et Norton conservent les mesures financières : les progrès opérationnels doivent in fine se traduire financièrement."
+    "explanation_fr": "Faux. Kaplan et Norton conservent les mesures financières : les progrès opérationnels doivent in fine se traduire financièrement.",
+    "question_fr": "Kaplan et Norton soutiennent que les indicateurs financiers devraient être retirés du tableau de bord prospectif (scorecard), puisque l'amélioration de la qualité et de la satisfaction client suffira à assurer les résultats financiers.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch09-024",
@@ -509,7 +655,8 @@
     "unit": "%",
     "explanation_en": "Retention = members kept from the opening base / opening members = (1,200 – 150) / 1,200 = 87.5%. New joiners measure acquisition, not retention.",
     "explanation_fr": "Fidélisation = (1 200 – 150) / 1 200 = 87,5 %. Les nouveaux membres mesurent l'acquisition, pas la fidélisation.",
-    "trap": "Inclure les nouveaux membres : 1 350 / 1 200 = 112,5 %."
+    "trap": "Inclure les nouveaux membres : 1 350 / 1 200 = 112,5 %.",
+    "question_fr": "Une salle de sport a commencé l'année avec 1,200 adhérents. Au cours de l'année, 150 de ces adhérents sont partis et 300 nouveaux adhérents se sont inscrits.\nQuel est le taux de fidélisation des clients (customer retention rate) (%, à 1 décimale) ?"
   },
   {
     "id": "p2-ch09-025",
@@ -527,6 +674,7 @@
     "unit": "%",
     "explanation_en": "Available bed-days = 30 × 31 = 930. Occupancy = 837 / 930 = 90%.",
     "explanation_fr": "Lits-jours disponibles = 30 × 31 = 930. Taux d'occupation = 837 / 930 = 90 %.",
-    "trap": "Diviser par 30 seulement : 27,9 lits occupés en moyenne, sans le convertir en %."
+    "trap": "Diviser par 30 seulement : 27,9 lits occupés en moyenne, sans le convertir en %.",
+    "question_fr": "Un service hospitalier compte 30 lits. Sur un mois de 31 jours, 837 journées-lits ont été occupées.\nQuel est le taux d'occupation des lits (%), un indicateur d'efficience ?"
   }
 ]

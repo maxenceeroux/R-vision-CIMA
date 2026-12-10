@@ -13,6 +13,8 @@ import {
   readiness,
   sectionInsights,
   timeSpentSince,
+  topicGaps,
+  unseenByChapter,
   weakSpots,
 } from './insights'
 
@@ -262,5 +264,53 @@ describe('examPlan', () => {
     expect(examPlan('2026-12-01', 5, now)?.days).toBe(-9)
     expect(examPlan(null, 10, now)).toBeNull()
     expect(examPlan('10/12/2026', 10, now)).toBeNull()
+  })
+})
+
+describe('topicGaps', () => {
+  const cards = [
+    card('t1', 2, 'A', 'ABC'),
+    card('t2', 2, 'A', 'ABC'),
+    card('t3', 7, 'B', 'NPV'),
+    card('t4', 9, 'C', 'Transfer pricing'),
+    card('t5', 3, 'A', 'ABC'),
+  ]
+  const byId = new Map(cards.map((c) => [c.id, c]))
+
+  it('trie par taux d’erreur et exige au moins 2 tentatives', () => {
+    const atts = [
+      attempt('t1', true),
+      attempt('t2', false),
+      attempt('t1', true), // ABC : 1/3 erreurs
+      attempt('t3', false),
+      attempt('t3', false), // NPV : 2/2 erreurs
+      attempt('t4', false), // 1 seule tentative : exclu
+      attempt('zz', false), // carte inconnue : ignorée
+    ]
+    const g = topicGaps(byId, atts)
+    expect(g.map((x) => x.topic)).toEqual(['NPV', 'ABC'])
+    expect(g[0]).toMatchObject({ chapter: 7, section: 'B', attempts: 2, errors: 2, accuracy: 0, errorRate: 1 })
+    expect(g[1].attempts).toBe(3)
+    expect(g[1].accuracy).toBeCloseTo(2 / 3)
+  })
+
+  it('garde les thèmes sans erreur en fin de liste et prend le chapitre majoritaire', () => {
+    const atts = [attempt('t1', true), attempt('t5', true), attempt('t5', true), attempt('t3', true), attempt('t3', false)]
+    const g = topicGaps(byId, atts)
+    expect(g.map((x) => x.topic)).toEqual(['NPV', 'ABC'])
+    expect(g[1]).toMatchObject({ chapter: 3, errorRate: 0 })
+    expect(topicGaps(byId, atts, { min: 4 })).toEqual([])
+  })
+})
+
+describe('unseenByChapter', () => {
+  it('compte les cartes sans état par chapitre et ignore les chapitres complets', () => {
+    const states = { a1: state('a1'), b1: state('b1') }
+    const u = unseenByChapter(CARDS, states)
+    expect(u.every((x) => x.unseen > 0)).toBe(true)
+    const ch1 = u.find((x) => x.chapter === 1)
+    expect(ch1).toMatchObject({ unseen: 1, total: 2, section: 'A' })
+    expect(u.map((x) => x.chapter)).toEqual([...u.map((x) => x.chapter)].sort((a, b) => a - b))
+    expect(unseenByChapter([card('x', 4, 'D')], { x: state('x') })).toEqual([])
   })
 })

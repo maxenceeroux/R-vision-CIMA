@@ -11,6 +11,10 @@ export interface RunningExam {
   startedAt: number
   durationMs: number
   current: number
+  /** Langue choisie par question (absente = réglage par défaut). */
+  langs?: ('en' | 'fr' | null)[]
+  /** Questions affichées en français au moins une fois. */
+  translated?: boolean[]
 }
 
 const key = () => `cima:v1:${currentUser()}:exam-running`

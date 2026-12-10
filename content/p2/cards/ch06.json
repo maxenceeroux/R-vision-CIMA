@@ -14,7 +14,8 @@
     "tolerance": 0.05,
     "unit": "years",
     "explanation_en": "Cumulative inflows: 22,000; 50,000; 82,000 after year 3. Still needed: 8,000 out of year 4's 40,000 = 0.2 year. Payback = 3.2 years.",
-    "explanation_fr": "Cumul après 3 ans : 82 000 $. Reste 8 000 $ sur les 40 000 $ de l'année 4, soit 0,2 an. Délai = 3.2 ans."
+    "explanation_fr": "Cumul après 3 ans : 82 000 $. Reste 8 000 $ sur les 40 000 $ de l'année 4, soit 0,2 an. Délai = 3.2 ans.",
+    "question_fr": "Un projet coûte 90 000 $ en T0. Les encaissements sont répartis uniformément sur chaque année :\n\n| Année | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $ | 22,000 | 28,000 | 32,000 | 40,000 | 30,000 |\n\nQuel est le délai de récupération (payback period) (en années, à une décimale) ?"
   },
   {
     "id": "p2-ch06-002",
@@ -32,7 +33,8 @@
     "unit": "years",
     "explanation_en": "PVs: 25,000 x 0.909 = 22,725; x 0.826 = 20,650; x 0.751 = 18,775. Cumulative after year 2 = 43,375. Remaining 16,625 / 18,775 = 0.89. Discounted payback = 2.89 years.",
     "explanation_fr": "Cumul actualisé après 2 ans : 43,375 $. Reste 16,625 $ / 18,775 $ = 0.89. Délai actualisé = 2.89 ans.",
-    "trap": "2,4 ans : délai non actualisé (60 000 / 25 000)."
+    "trap": "2,4 ans : délai non actualisé (60 000 / 25 000).",
+    "question_fr": "Un projet coûte 60 000 $ en T0 et génère 25 000 $ par an pendant 4 ans, répartis uniformément sur chaque année. Le coût du capital est de 10 %.\n\nQuel est le délai de récupération actualisé (discounted payback period) (en années, à deux décimales) ?"
   },
   {
     "id": "p2-ch06-003",
@@ -54,7 +56,14 @@
     ],
     "explanation_en": "Constant inflows: payback = 130,000 / 40,000 = 3.25 years, i.e. 3 years and 3 months.",
     "explanation_fr": "Flux constants : délai = 130 000 / 40 000 = 3,25 ans (3 ans et 3 mois).",
-    "trap": "3,03 ans : confondre 3 mois avec 0,03 an (3 mois = 0,25 an)."
+    "trap": "3,03 ans : confondre 3 mois avec 0,03 an (3 mois = 0,25 an).",
+    "question_fr": "Une machine coûte 130 000 $ et générera des flux nets entrants de 40 000 $ par an, répartis uniformément. Quel est son délai de récupération (payback period) ?",
+    "options_fr": [
+      "3,03 ans",
+      "3,5 ans",
+      "3,25 ans",
+      "3,75 ans"
+    ]
   },
   {
     "id": "p2-ch06-004",
@@ -76,7 +85,14 @@
     ],
     "explanation_en": "Total depreciation = 160,000 - 20,000 = 140,000. Average profit = (230,000 - 140,000) / 5 = 18,000. Average investment = (160,000 + 20,000) / 2 = 90,000. ARR = 18,000 / 90,000 = 20%.",
     "explanation_fr": "Bénéfice moyen = (230 000 - 140 000) / 5 = 18 000 $. Investissement moyen = (160 000 + 20 000) / 2 = 90 000 $. TRC = 20 %.",
-    "trap": "22,5 % : oublier la valeur résiduelle dans l'investissement moyen ; 51,1 % : oublier l'amortissement."
+    "trap": "22,5 % : oublier la valeur résiduelle dans l'investissement moyen ; 51,1 % : oublier l'amortissement.",
+    "question_fr": "Un projet coûte 160 000 $ et a une valeur résiduelle de 20 000 $ au bout de 5 ans. Le total des flux nets entrants sur les 5 ans s'élève à 230 000 $. L'amortissement est linéaire.\n\nQuel est le taux de rendement comptable (accounting rate of return – ARR) calculé sur l'investissement MOYEN ?",
+    "options_fr": [
+      "11,3 %",
+      "20,0 %",
+      "22,5 %",
+      "51,1 %"
+    ]
   },
   {
     "id": "p2-ch06-005",
@@ -94,7 +110,8 @@
     "unit": "%",
     "explanation_en": "Depreciation = (80,000 - 8,000) / 4 = 18,000 a year. Average profit = 30,000 - 18,000 = 12,000. ARR = 12,000 / 80,000 = 15%.",
     "explanation_fr": "Amortissement = 18 000 $/an. Bénéfice moyen = 12 000 $. TRC sur investissement initial = 12 000 / 80 000 = 15 %.",
-    "trap": "37,5 % : utiliser les flux de trésorerie (30 000 $) au lieu du bénéfice après amortissement."
+    "trap": "37,5 % : utiliser les flux de trésorerie (30 000 $) au lieu du bénéfice après amortissement.",
+    "question_fr": "Un équipement coûte 80 000 $, a une durée de vie de 4 ans et une valeur résiduelle de 8 000 $. Il génère des flux nets entrants de 30 000 $ par an. L'amortissement est linéaire.\n\nQuel est le taux de rendement comptable (ARR) calculé sur l'investissement INITIAL (en %) ?"
   },
   {
     "id": "p2-ch06-006",
@@ -116,7 +133,14 @@
       2
     ],
     "explanation_en": "Simple payback ignores the time value of money and ignores cash flows after the payback date. It is simple, focuses on liquidity and favours quick returns, which reduces risk; these are advantages.",
-    "explanation_fr": "Inconvénients : ignore la valeur temps et les flux après le délai de récupération. Simplicité et focus sur la liquidité sont des avantages."
+    "explanation_fr": "Inconvénients : ignore la valeur temps et les flux après le délai de récupération. Simplicité et focus sur la liquidité sont des avantages.",
+    "question_fr": "Parmi les éléments suivants, lesquels sont des INCONVÉNIENTS de la méthode du délai de récupération (payback) (non actualisé) ? Sélectionnez TOUTES les réponses applicables.",
+    "options_fr": [
+      "Elle est facile à comprendre",
+      "Elle ignore les flux de trésorerie postérieurs au délai de récupération",
+      "Elle ignore la valeur temps de l'argent",
+      "Elle se concentre sur la liquidité"
+    ]
   },
   {
     "id": "p2-ch06-007",
@@ -137,7 +161,14 @@
       3
     ],
     "explanation_en": "ARR uses accounting profits (affected by depreciation policy) rather than cash flows and ignores the timing of returns. It is a percentage, widely understood and consistent with ROCE, which are strengths.",
-    "explanation_fr": "Le TRC utilise des bénéfices comptables (dépendants de l'amortissement) et ignore le calendrier des flux."
+    "explanation_fr": "Le TRC utilise des bénéfices comptables (dépendants de l'amortissement) et ignore le calendrier des flux.",
+    "question_fr": "Lequel des éléments suivants est une faiblesse du taux de rendement comptable (accounting rate of return – ARR) ?",
+    "options_fr": [
+      "Il est exprimé en pourcentage",
+      "Il est cohérent avec le ROCE utilisé pour évaluer les managers",
+      "Il prend en compte toute la durée de vie du projet",
+      "Il repose sur les bénéfices plutôt que sur les flux de trésorerie et ignore leur calendrier"
+    ]
   },
   {
     "id": "p2-ch06-008",
@@ -155,7 +186,8 @@
     "unit": "$",
     "explanation_en": "Year 1: 25% x 240,000 = 60,000 (WDV 180,000). Year 2: 25% x 180,000 = 45,000 (WDV 135,000). Year 3: 25% x 135,000 = 33,750.",
     "explanation_fr": "Année 1 : 60 000 $ ; année 2 : 45 000 $ ; année 3 : 25 % x 135 000 = 33,750 $.",
-    "trap": "60 000 $ : appliquer 25 % au coût initial chaque année (amortissement linéaire)."
+    "trap": "60 000 $ : appliquer 25 % au coût initial chaque année (amortissement linéaire).",
+    "question_fr": "Un actif est acheté 240 000 $ en T0. L'amortissement fiscal (tax depreciation / tax-allowable depreciation) est de 25 % par an selon la méthode dégressive (reducing balance), la première déduction intervenant en année 1.\n\nQuel est l'amortissement fiscal déduit en année 3 (en $) ?"
   },
   {
     "id": "p2-ch06-009",
@@ -177,7 +209,14 @@
     ],
     "explanation_en": "WDV after years 1 and 2 = 100,000 x 0.75^2 = 56,250. Proceeds 30,000 < WDV, so there is a balancing allowance of 26,250. Check: total relief = 25,000 + 18,750 + 26,250 = 70,000 = cost - proceeds.",
     "explanation_fr": "VNC fiscale après 2 ans = 56,250 $. Prix de cession 30 000 $ < VNC : déduction complémentaire de 26,250 $. Total des déductions = coût - prix de cession = 70 000 $.",
-    "trap": "12 187,50 $ : prendre aussi la déduction de 25 % de l'année de cession."
+    "trap": "12 187,50 $ : prendre aussi la déduction de 25 % de l'année de cession.",
+    "question_fr": "Un actif acheté 100 000 $ en T0 est vendu 30 000 $ à la fin de l'année 3. L'amortissement fiscal (tax depreciation) est de 25 % dégressif à partir de l'année 1. Aucune déduction de 25 % n'est faite l'année de la cession ; un ajustement de solde (balancing adjustment) est effectué à la place.\n\nQuel est l'ajustement de solde en année 3 ?",
+    "options_fr": [
+      "Déduction complémentaire (balancing allowance) de 26 250 $",
+      "Déduction complémentaire (balancing allowance) de 12 187,50 $",
+      "Réintégration (balancing charge) de 26 250 $",
+      "Déduction complémentaire (balancing allowance) de 70 000 $"
+    ]
   },
   {
     "id": "p2-ch06-010",
@@ -195,7 +234,8 @@
     "unit": "$",
     "explanation_en": "Tax saved: year 1 = 30% x 40,000 = 12,000; year 2 = 30% x 30,000 = 9,000. Cash in year 2 = second half of year 1 saving (6,000) + first half of year 2 saving (4,500) = 10,500.",
     "explanation_fr": "Économies : 12 000 $ (an 1) et 9 000 $ (an 2). Encaissé en année 2 = 6 000 (2e moitié de l'an 1) + 4 500 (1re moitié de l'an 2) = 10 500 $.",
-    "trap": "9 000 $ : oublier le décalage de moitié et affecter toute l'économie à l'année où naît la déduction."
+    "trap": "9 000 $ : oublier le décalage de moitié et affecter toute l'économie à l'année où naît la déduction.",
+    "question_fr": "L'amortissement fiscal (tax depreciation) d'un nouvel actif est de 40 000 $ en année 1 et de 30 000 $ en année 2. L'impôt sur les sociétés est de 30 %, payable pour moitié l'année où les bénéfices sont réalisés et pour moitié l'année suivante.\n\nQuel est l'avantage de trésorerie total (en $) lié à l'amortissement fiscal reçu en année 2 ?"
   },
   {
     "id": "p2-ch06-011",
@@ -217,7 +257,14 @@
     ],
     "explanation_en": "Tax on year 3 profit = 25% x 100,000 = 25,000; half is paid in year 3 and half (12,500) in year 4, after the project has ended.",
     "explanation_fr": "Impôt de l'année 3 = 25 000 $ ; la moitié (12 500 $) est payée en année 4, après la fin du projet.",
-    "trap": "« Nil » : oublier que l'impôt décalé déborde d'une année après la fin du projet."
+    "trap": "« Nil » : oublier que l'impôt décalé déborde d'une année après la fin du projet.",
+    "question_fr": "Un projet de 3 ans génère des flux nets entrants imposables de 100 000 $ pour chacune des années 1 à 3. L'impôt est de 25 %, payé pour moitié l'année où les bénéfices sont réalisés et pour moitié l'année suivante.\n\nQuel flux de trésorerie fiscal survient en année 4 ?",
+    "options_fr": [
+      "Aucun, car le projet s'est terminé en année 3",
+      "Décaissement de 25 000 $",
+      "Décaissement de 12 500 $",
+      "Encaissement de 12 500 $"
+    ]
   },
   {
     "id": "p2-ch06-012",
@@ -235,7 +282,8 @@
     "unit": "$",
     "explanation_en": "Tax depreciation: 20,000; 15,000; balancing allowance 45,000 - 20,000 = 25,000. Tax savings 6,000; 4,500; 7,500 (split 50/50). Tax on inflows 13,500 a year (split 50/50). Net flows T0-T4: -80,000; 41,250; 36,750; 57,500; -3,000. NPV at 10% = 28,985.",
     "explanation_fr": "Déductions : 20 000 ; 15 000 ; complémentaire 25 000. Économies d'impôt 6 000 ; 4 500 ; 7 500, impôt 13 500/an, chacun réparti 50/50 sur deux années. Flux T0-T4 : -80,000 ; 41,250 ; 36,750 ; 57,500 ; -3,000. VAN = 28,985 $.",
-    "trap": "Oublier le flux de l'année 4 (solde d'impôt et d'économie fiscale décalés)."
+    "trap": "Oublier le flux de l'année 4 (solde d'impôt et d'économie fiscale décalés).",
+    "question_fr": "Fenwick Co peut acheter une machine 80 000 $ en T0. Elle générera des flux nets entrants avant impôt de 45 000 $ par an pendant 3 ans et sera vendue 20 000 $ à la fin de l'année 3.\n- Amortissement fiscal (tax depreciation) : 25 % dégressif à partir de l'année 1, déduction complémentaire (balancing allowance) en année 3 (pas de déduction de 25 % en année 3).\n- Taux d'impôt 30 %, payé pour moitié l'année où les bénéfices sont réalisés et pour moitié l'année suivante.\n- Coût du capital 10 %.\n\nQuelle est la VAN (NPV) (en $) ?"
   },
   {
     "id": "p2-ch06-013",
@@ -254,7 +302,12 @@
       0
     ],
     "explanation_en": "The standard assumption is that the group has enough taxable profits elsewhere to absorb the loss and to use tax depreciation in full.",
-    "explanation_fr": "Hypothèse standard : l'entreprise a assez de bénéfices imposables ailleurs pour absorber la perte, qui devient une économie d'impôt."
+    "explanation_fr": "Hypothèse standard : l'entreprise a assez de bénéfices imposables ailleurs pour absorber la perte, qui devient une économie d'impôt.",
+    "question_fr": "Dans les questions CIMA d'évaluation des investissements, une perte fiscale réalisée par un projet une année donnée est généralement supposée réduire l'impôt payé sur les bénéfices réalisés ailleurs dans l'entreprise ; elle est donc traitée comme un encaissement.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch06-014",
@@ -276,7 +329,14 @@
     ],
     "explanation_en": "Requirement at T0 = 10% x 300,000 = 30,000. At T1 = 10% x 360,000 = 36,000. Only the increase is a cash flow: 6,000 outflow at T1. The 36,000 is released at T3.",
     "explanation_fr": "BFR en T0 = 30 000 $ ; en T1 = 36 000 $. Seule la variation est un flux : sortie de 6 000 $ en T1. Les 36 000 $ sont récupérés en T3.",
-    "trap": "36 000 $ : prendre le niveau de BFR au lieu de sa variation."
+    "trap": "36 000 $ : prendre le niveau de BFR au lieu de sa variation.",
+    "question_fr": "Un projet de 3 ans nécessite un besoin en fonds de roulement (working capital) égal à 10 % des ventes de l'année suivante, investi au début de chaque année. Les ventes seront de 300 000 $ en année 1 et de 360 000 $ en années 2 et 3.\n\nQuel flux de trésorerie lié au fonds de roulement survient à la fin de l'année 1 (T1) ?",
+    "options_fr": [
+      "Décaissement de 6 000 $",
+      "Décaissement de 36 000 $",
+      "Encaissement de 30 000 $",
+      "Aucun"
+    ]
   },
   {
     "id": "p2-ch06-015",
@@ -295,7 +355,12 @@
       1
     ],
     "explanation_en": "Working capital is not a tax-deductible expense: it is included as a cash outflow when invested and an inflow when released, but ignored for tax.",
-    "explanation_fr": "Le BFR ne donne droit à aucune déduction fiscale : il est pris en flux (investi puis récupéré) mais ignoré dans le calcul de l'impôt."
+    "explanation_fr": "Le BFR ne donne droit à aucune déduction fiscale : il est pris en flux (investi puis récupéré) mais ignoré dans le calcul de l'impôt.",
+    "question_fr": "L'investissement en fonds de roulement (working capital) donne droit à un amortissement fiscal et doit être inclus dans le calcul de l'impôt.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch06-016",
@@ -317,7 +382,14 @@
     ],
     "explanation_en": "1 + r = (1 + m) / (1 + i) = 1.155 / 1.05 = 1.10, so the real rate is 10%.",
     "explanation_fr": "1 + r = 1,155 / 1,05 = 1,10 : taux réel = 10 %.",
-    "trap": "10,5 % : soustraire simplement l'inflation au taux nominal."
+    "trap": "10,5 % : soustraire simplement l'inflation au taux nominal.",
+    "question_fr": "Le coût du capital nominal (money cost of capital) d'une entreprise est de 15,5 % et l'inflation générale attendue est de 5 % par an. Quel est le coût du capital réel (real cost of capital) ?",
+    "options_fr": [
+      "10,5 %",
+      "10,0 %",
+      "21,3 %",
+      "9,5 %"
+    ]
   },
   {
     "id": "p2-ch06-017",
@@ -335,7 +407,8 @@
     "unit": "%",
     "explanation_en": "1 + m = (1 + r)(1 + i) = 1.06 x 1.03 = 1.0918. m = 9.18%.",
     "explanation_fr": "1 + m = 1,06 x 1,03 = 1.0918 : taux nominal = 9.18 %.",
-    "trap": "9 % : additionner les taux au lieu de les multiplier (relation de Fisher)."
+    "trap": "9 % : additionner les taux au lieu de les multiplier (relation de Fisher).",
+    "question_fr": "Le coût du capital réel (real cost of capital) est de 6 % et l'inflation générale de 3 % par an. Quel est le coût du capital nominal (money / nominal cost of capital) (en %, à deux décimales) ?"
   },
   {
     "id": "p2-ch06-018",
@@ -357,7 +430,14 @@
     ],
     "explanation_en": "Year 3 money cash flow = 200,000 x 1.04^3 = 224,973.",
     "explanation_fr": "Flux nominal de l'année 3 = 200 000 x 1,04^3 = 224,973 $.",
-    "trap": "224 000 $ : inflation simple (3 x 4 %) au lieu de composée."
+    "trap": "224 000 $ : inflation simple (3 x 4 %) au lieu de composée.",
+    "question_fr": "Les ventes d'un nouveau produit sont estimées à 200 000 $ par an en prix courants (T0) (current prices). Les prix de vente devraient augmenter de 4 % par an. Quelles sont les ventes de l'année 3 en termes nominaux (money terms) ?",
+    "options_fr": [
+      "224 000 $",
+      "216 320 $",
+      "224 973 $",
+      "233 972 $"
+    ]
   },
   {
     "id": "p2-ch06-019",
@@ -375,7 +455,8 @@
     "unit": "$",
     "explanation_en": "Inflate each item at its specific rate: revenue 50,000 x 1.05^2 = 55,125; costs 20,000 x 1.08^2 = 23,328. Net = 31,797. General inflation only matters for the discount rate.",
     "explanation_fr": "Inflater chaque poste à son taux spécifique : 55 125 - 23 328 = 31,797 $. L'inflation générale ne sert qu'au taux d'actualisation.",
-    "trap": "31 827 $ : inflater le flux net (30 000 $) au taux général de 3 %."
+    "trap": "31 827 $ : inflater le flux net (30 000 $) au taux général de 3 %.",
+    "question_fr": "En prix courants (current prices), un projet génère un chiffre d'affaires de 50 000 $ et supporte des coûts de 20 000 $ par an. Le chiffre d'affaires augmentera de 5 % par an avec l'inflation et les coûts de 8 % par an. L'inflation générale est de 3 %.\n\nQuel est le flux de trésorerie net de l'année 2 en termes nominaux (money terms) (en $) ?"
   },
   {
     "id": "p2-ch06-020",
@@ -397,7 +478,14 @@
     ],
     "explanation_en": "Money rate = 1.05 x 1.04 - 1 = 9.2%. PV = 120,000 / 1.092^2 = 100,632. A money cash flow must be discounted at the money rate.",
     "explanation_fr": "Taux nominal = 9,2 %. VA = 120 000 / 1,092^2 = 100,632 $. Un flux nominal s'actualise au taux nominal.",
-    "trap": "108,844 $ : actualiser un flux nominal au taux réel."
+    "trap": "108,844 $ : actualiser un flux nominal au taux réel.",
+    "question_fr": "Un flux de trésorerie nominal (money cash flow) de 120 000 $ survient à la fin de l'année 2. Le coût du capital réel est de 5 % et l'inflation générale de 4 %. Quelle est sa valeur actuelle (present value) ?",
+    "options_fr": [
+      "108 844 $",
+      "101 002 $",
+      "117 636 $",
+      "100 632 $"
+    ]
   },
   {
     "id": "p2-ch06-021",
@@ -416,7 +504,12 @@
       0
     ],
     "explanation_en": "With one general inflation rate, the real method gives the same NPV as the money method, and for a perpetuity it is the only practical method: PV = current cash flow / real rate.",
-    "explanation_fr": "Avec une seule inflation, la méthode réelle donne la même VAN ; pour une perpétuité c'est la seule méthode pratique : VA = flux courant / taux réel."
+    "explanation_fr": "Avec une seule inflation, la méthode réelle donne la même VAN ; pour une perpétuité c'est la seule méthode pratique : VA = flux courant / taux réel.",
+    "question_fr": "Lorsqu'une rente perpétuelle (perpetuity) est exprimée en prix courants et croît au rythme de l'inflation générale, le plus simple pour l'évaluer est d'actualiser le montant en prix courants au coût du capital réel.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch06-022",
@@ -438,7 +531,14 @@
       2
     ],
     "explanation_en": "Tax depreciation is based on the historical cost of the asset, so it is not inflated. Revenues and costs are inflated at their specific rates before tax is computed. Money cash flows go with the money rate; the real rate is used only when all flows are in current terms and inflate at the general rate.",
-    "explanation_fr": "Les déductions fiscales reposent sur le coût historique : on ne les inflate pas. On inflate chaque flux à son taux spécifique avant de calculer l'impôt, puis on actualise au taux nominal."
+    "explanation_fr": "Les déductions fiscales reposent sur le coût historique : on ne les inflate pas. On inflate chaque flux à son taux spécifique avant de calculer l'impôt, puis on actualise au taux nominal.",
+    "question_fr": "L'évaluation d'un projet intègre à la fois l'impôt et l'inflation, et est actualisée au coût du capital nominal (money cost of capital). Parmi les affirmations suivantes, lesquelles sont correctes ? Sélectionnez TOUTES les réponses applicables.",
+    "options_fr": [
+      "L'amortissement fiscal ne doit pas être ajusté de l'inflation",
+      "L'amortissement fiscal doit être ajusté du taux d'inflation générale",
+      "Les produits et les coûts doivent être ajustés de l'inflation avant de calculer l'impôt correspondant",
+      "Les flux de trésorerie nominaux doivent être actualisés au coût du capital réel"
+    ]
   },
   {
     "id": "p2-ch06-023",
@@ -456,7 +556,8 @@
     "unit": "$",
     "explanation_en": "PV of costs = 60,000 + 8,000 x 0.909 + 10,000 x 0.826 + (12,000 - 15,000) x 0.751 = 73,279. EAC = 73,279 / 2.486 (3-year annuity factor) = 29,477.",
     "explanation_fr": "VA des coûts = 73,279 $. Coût annuel équivalent = 73,279 / 2,486 = 29,477 $.",
-    "trap": "Diviser la VA par 3 (nombre d'années) au lieu du facteur d'annuité."
+    "trap": "Diviser la VA par 3 (nombre d'années) au lieu du facteur d'annuité.",
+    "question_fr": "Une machine coûte 60 000 $. Si elle est remplacée tous les 3 ans, ses coûts de fonctionnement sont de 8 000 $, 10 000 $ et 12 000 $ pour les années 1 à 3 et elle est revendue 15 000 $ à la fin de l'année 3. Le coût du capital est de 10 %.\n\nQuel est le coût annuel équivalent (equivalent annual cost – EAC) d'un cycle de remplacement de 3 ans (en $) ?"
   },
   {
     "id": "p2-ch06-024",
@@ -478,7 +579,14 @@
     ],
     "explanation_en": "PV of 2-year cycle = 60,000 + 8,000 x 0.909 + (10,000 - 28,000) x 0.826 = 52,404. EAC = 52,404 / 1.735 = 30,204. Choose the cycle with the LOWEST EAC: 3 years.",
     "explanation_fr": "EAC sur 2 ans = 30,204 $ contre 29,477 $ sur 3 ans. On retient le cycle au coût annuel équivalent le plus faible.",
-    "trap": "Comparer les VA totales de cycles de durées différentes : il faut les ramener en coût annuel équivalent."
+    "trap": "Comparer les VA totales de cycles de durées différentes : il faut les ramener en coût annuel équivalent.",
+    "question_fr": "Avec la machine ci-dessus (coût 60 000 $, coût du capital 10 %), un cycle de 2 ans donne des coûts de fonctionnement de 8 000 $ et 10 000 $ et un produit de revente de 28 000 $ à la fin de l'année 2. Le coût annuel équivalent (EAC) d'un cycle de 3 ans est de 29 477 $.\n\nQuel cycle faut-il choisir ?",
+    "options_fr": [
+      "Cycle de 2 ans, EAC 30 204 $",
+      "Cycle de 3 ans, EAC 29 477 $",
+      "Cycle de 2 ans, car sa VA totale des coûts (52 404 $) est plus faible",
+      "Cycle de 3 ans, car la machine est conservée plus longtemps"
+    ]
   },
   {
     "id": "p2-ch06-025",
@@ -499,7 +607,14 @@
       0
     ],
     "explanation_en": "Inflated cash flows are money (nominal) cash flows and are discounted at the money cost of capital. Cash flows in today's prices are real (current) cash flows.",
-    "explanation_fr": "Les flux incluant l'inflation sont des flux nominaux (money), actualisés au taux nominal ; les flux en prix d'aujourd'hui sont réels."
+    "explanation_fr": "Les flux incluant l'inflation sont des flux nominaux (money), actualisés au taux nominal ; les flux en prix d'aujourd'hui sont réels.",
+    "question_fr": "Les flux de trésorerie majorés pour inclure l'inflation attendue sont qualifiés de :",
+    "options_fr": [
+      "Flux de trésorerie nominaux (money / nominal cash flows)",
+      "Flux de trésorerie réels (real cash flows)",
+      "Flux de trésorerie courants (current cash flows)",
+      "Flux de trésorerie actualisés (discounted cash flows)"
+    ]
   },
   {
     "id": "p2-ch06-026",
@@ -517,6 +632,7 @@
     "unit": "$",
     "explanation_en": "Total tax depreciation over the life always equals cost minus disposal proceeds: 150,000 - 30,000 = 120,000. Tax saved = 28% x 120,000 = 33,600.",
     "explanation_fr": "Total des déductions = coût - prix de cession = 120 000 $. Économie d'impôt totale = 28 % x 120 000 = 33 600 $.",
-    "trap": "42 000 $ : appliquer 28 % au coût total sans déduire le prix de cession."
+    "trap": "42 000 $ : appliquer 28 % au coût total sans déduire le prix de cession.",
+    "question_fr": "Un actif est acheté 150 000 $ et revendu 30 000 $ en fin de vie. L'impôt sur les sociétés est de 28 %, et la totalité de l'amortissement fiscal (tax depreciation) est finalement déduite, y compris tout ajustement de solde (balancing adjustment).\n\nQuelle est l'économie d'impôt totale sur la durée de vie de l'actif (en $), sans tenir compte du calendrier ?"
   }
 ]

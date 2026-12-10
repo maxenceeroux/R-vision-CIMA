@@ -18,6 +18,8 @@ JSON array. Each card:
   "unit": "$",                  // numeric only, optional
   "explanation_en": "Why the answer is right, short (2-4 sentences). For numeric: the working step by step.",
   "explanation_fr": "Explication courte en français, mêmes idées.",
+  "question_fr": "Traduction française fidèle de question (mêmes chiffres, mêmes tableaux Markdown). Termes techniques : terme FR puis terme EN entre parenthèses la première fois, ex. « coût d'opportunité (opportunity cost) ».",
+  "options_fr": ["Traduction de chaque option, même ordre"],   // absent for numeric; truefalse: ["Vrai","Faux"]
   "trap": "Optional: the classic wrong answer and why students pick it (FR)."
 }
 ```

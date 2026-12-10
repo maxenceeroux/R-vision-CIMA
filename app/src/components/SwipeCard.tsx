@@ -1,8 +1,9 @@
 import { forwardRef, useImperativeHandle, useState } from 'react'
 import { animate, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import type { Card } from '../content/types'
+import type { Card, QuestionLang } from '../content/types'
 import type { Response } from '../lib/scoring'
-import { AnswerInput, Explanation, QuestionText } from './Answer'
+import { AnswerInput, Explanation, LangToggle, QuestionText } from './Answer'
+import { useSettings } from '../state/store'
 import { Icon } from './Icon'
 import type { Swipe } from '../lib/srs'
 
@@ -35,6 +36,8 @@ export const SwipeCard = forwardRef<
   const rightOpacity = useTransform(x, [20, THRESHOLD], [0, 1])
   const leftOpacity = useTransform(x, [-THRESHOLD, -20], [1, 0])
   const [leaving, setLeaving] = useState(false)
+  const { questionLang } = useSettings()
+  const [lang, setLang] = useState<QuestionLang>(questionLang)
 
   function fling(dir: Swipe) {
     if (leaving) return
@@ -78,10 +81,10 @@ export const SwipeCard = forwardRef<
             inert={flipped}
             className="backface-hidden absolute inset-0 flex flex-col overflow-hidden rounded-[28px] border border-line bg-surface shadow-card"
           >
-            <CardMeta card={card} />
+            <CardMeta card={card} lang={lang} onLang={setLang} />
             <div className="flex-1 space-y-5 overflow-y-auto overscroll-contain px-5 pb-5">
-              <QuestionText card={card} />
-              <AnswerInput card={card} response={response} onChange={onResponse} onSubmit={onSubmit} idPrefix={card.id} />
+              <QuestionText card={card} lang={lang} />
+              <AnswerInput card={card} response={response} onChange={onResponse} onSubmit={onSubmit} idPrefix={card.id} lang={lang} />
             </div>
             <div className="border-t border-line bg-surface px-4 py-3">{!flipped && footer}</div>
           </section>
@@ -101,9 +104,9 @@ export const SwipeCard = forwardRef<
             <div className="flex-1 space-y-4 overflow-y-auto overscroll-contain px-5 py-4">
               <details className="rounded-2xl bg-surface-2 px-4 py-2">
                 <summary className="min-h-9 cursor-pointer py-1.5 text-sm font-semibold text-muted">Revoir l'énoncé</summary>
-                <QuestionText card={card} small />
+                <QuestionText card={card} small lang={lang} />
               </details>
-              <AnswerInput card={card} response={response} reveal idPrefix={`${card.id}-r`} />
+              <AnswerInput card={card} response={response} reveal idPrefix={`${card.id}-r`} lang={lang} />
               <Explanation card={card} />
             </div>
             <div className="border-t border-line bg-surface px-4 py-3">{flipped && footer}</div>
@@ -130,14 +133,17 @@ export const SwipeCard = forwardRef<
   )
 })
 
-function CardMeta({ card }: { card: Card }) {
+function CardMeta({ card, lang, onLang }: { card: Card; lang: QuestionLang; onLang: (l: QuestionLang) => void }) {
   return (
     <div className="flex items-center gap-2 px-5 pb-3 pt-4 text-xs font-medium text-muted">
       <span className="rounded-full bg-accent-soft px-2.5 py-1 font-semibold text-accent">
         {card.subject} · Ch. {card.chapter} · {card.section}
       </span>
       <span className="truncate">{card.topic}</span>
-      <span className="ml-auto shrink-0" aria-label={`Difficulté ${card.difficulty} sur 3`}>
+      <span className="ml-auto flex shrink-0 items-center gap-2">
+        <LangToggle card={card} lang={lang} onChange={onLang} />
+      </span>
+      <span className="shrink-0" aria-label={`Difficulté ${card.difficulty} sur 3`}>
         {'●'.repeat(card.difficulty)}
         <span className="opacity-30">{'●'.repeat(3 - card.difficulty)}</span>
       </span>

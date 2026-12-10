@@ -19,7 +19,14 @@
     ],
     "explanation_en": "The manager controls revenues, costs AND investment in assets, which defines an investment centre. A profit centre manager controls revenues and costs but not capital investment.",
     "explanation_fr": "Le responsable maîtrise recettes, coûts ET investissements : centre d'investissement. Un centre de profit ne décide pas des investissements.",
-    "trap": "Profit centre : oublier que l'autorité sur les investissements change la catégorie."
+    "trap": "Profit centre : oublier que l'autorité sur les investissements change la catégorie.",
+    "question_fr": "Le directeur de la division Nord d'Orca plc fixe les prix de vente, maîtrise les coûts d'exploitation et peut approuver des dépenses d'investissement jusqu'à $2m.\nDe quel type de centre de responsabilité (responsibility centre) s'agit-il ?",
+    "options_fr": [
+      "Centre d'investissement (investment centre)",
+      "Centre de profit (profit centre)",
+      "Centre de revenus (revenue centre)",
+      "Centre de coûts (cost centre)"
+    ]
   },
   {
     "id": "p2-ch08-002",
@@ -40,7 +47,14 @@
       0
     ],
     "explanation_en": "This is a revenue centre, so it should be judged on revenue achieved against target. ROI and RI need control of assets; cost per unit is a cost-centre measure.",
-    "explanation_fr": "Centre de recettes : on mesure le chiffre d'affaires réel vs budget. ROI et RI supposent un contrôle des actifs."
+    "explanation_fr": "Centre de recettes : on mesure le chiffre d'affaires réel vs budget. ROI et RI supposent un contrôle des actifs.",
+    "question_fr": "Une équipe commerciale régionale n'est responsable que des ventes qu'elle génère. Elle n'a aucune prise sur les coûts de production ni sur les investissements.\nQuel indicateur clé de performance (KPI) est le plus approprié pour cette équipe ?",
+    "options_fr": [
+      "Le chiffre d'affaires réel comparé au chiffre d'affaires budgété",
+      "Le retour sur investissement (ROI)",
+      "Le coût par unité produite",
+      "Le revenu résiduel (RI)"
+    ]
   },
   {
     "id": "p2-ch08-003",
@@ -61,7 +75,14 @@
       0
     ],
     "explanation_en": "A cost centre manager controls costs only, so performance is assessed through cost variances against a budget flexed to actual activity.",
-    "explanation_fr": "Un centre de coûts ne maîtrise que les coûts : on compare le coût réel au budget flexé à l'activité réelle."
+    "explanation_fr": "Un centre de coûts ne maîtrise que les coûts : on compare le coût réel au budget flexé à l'activité réelle.",
+    "question_fr": "Quelle mesure de performance convient le mieux au responsable d'un centre de coûts (cost centre) tel qu'un service de maintenance ?",
+    "options_fr": [
+      "Le coût réel comparé au coût du budget flexible (flexed budget)",
+      "Le retour sur investissement (ROI)",
+      "Le taux de marge brute",
+      "La part de marché"
+    ]
   },
   {
     "id": "p2-ch08-004",
@@ -80,7 +101,12 @@
       0
     ],
     "explanation_en": "True. Charging managers with uncontrollable items (e.g. apportioned head-office costs) is demotivating and gives a poor picture of their performance.",
-    "explanation_fr": "Vrai. Imputer aux managers des éléments non maîtrisables (frais de siège répartis) les démotive et fausse l'évaluation."
+    "explanation_fr": "Vrai. Imputer aux managers des éléments non maîtrisables (frais de siège répartis) les démotive et fausse l'évaluation.",
+    "question_fr": "Selon le principe de contrôlabilité (controllability principle), les managers ne doivent être tenus responsables que des coûts et produits qu'ils peuvent maîtriser ou influencer de manière significative.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch08-005",
@@ -105,7 +131,15 @@
     ],
     "explanation_en": "Decentralisation motivates managers, speeds up decisions and develops future senior managers. Its main drawback is dysfunctional decisions (divisions acting in their own interest), and it often duplicates functions.",
     "explanation_fr": "La décentralisation motive, accélère les décisions et forme les managers. Inconvénients : décisions dysfonctionnelles et doublons de fonctions.",
-    "trap": "Croire que les divisions agissent toujours dans l'intérêt du groupe : c'est le risque majeur, pas un avantage."
+    "trap": "Croire que les divisions agissent toujours dans l'intérêt du groupe : c'est le risque majeur, pas un avantage.",
+    "question_fr": "Lesquels des éléments suivants sont des AVANTAGES reconnus de la décentralisation d'un groupe en divisions autonomes ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Une plus grande motivation des directeurs de division",
+      "Moins de bureaucratie du siège et des décisions locales plus rapides",
+      "Un terrain de formation pour les cadres juniors et intermédiaires",
+      "Les divisions prennent toujours des décisions profitables au groupe dans son ensemble",
+      "La suppression des coûts administratifs en double"
+    ]
   },
   {
     "id": "p2-ch08-006",
@@ -123,7 +157,8 @@
     "unit": "%",
     "explanation_en": "Capital employed = 340,000 + 45,000 + 38,000 – 23,000 = $400,000. ROI = 63,000 / 400,000 = 15.75%.",
     "explanation_fr": "Capitaux employés = 340 000 + 45 000 + 38 000 – 23 000 = 400 000 $. ROI = 63 000 / 400 000 = 15,75 %.",
-    "trap": "Oublier de déduire les dettes fournisseurs (423 000 $ → 14,89 %)."
+    "trap": "Oublier de déduire les dettes fournisseurs (423 000 $ → 14,89 %).",
+    "question_fr": "La division T affiche un profit contrôlable (controllable profit) de $63,000. Ses actifs nets sont :\n\n| Élément | $ |\n|---|---|\n| Actifs non courants (VNC) | 340,000 |\n| Stocks | 45,000 |\n| Créances clients | 38,000 |\n| Dettes fournisseurs | (23,000) |\n\nQuel est le ROI (retour sur investissement) de la division (%, à 2 décimales) ?"
   },
   {
     "id": "p2-ch08-007",
@@ -141,7 +176,8 @@
     "unit": "%",
     "explanation_en": "ROCE = operating profit margin × asset turnover = 12% × 1.5 = 18%.",
     "explanation_fr": "ROCE = marge opérationnelle × rotation des actifs = 12 % × 1,5 = 18 %.",
-    "trap": "Additionner (13,5 %) ou diviser (8 %) au lieu de multiplier."
+    "trap": "Additionner (13,5 %) ou diviser (8 %) au lieu de multiplier.",
+    "question_fr": "Une division a un taux de marge opérationnelle de 12% et une rotation des actifs (asset turnover) de 1.5 fois.\nQuelle est sa rentabilité des capitaux employés (ROCE) (%) ?"
   },
   {
     "id": "p2-ch08-008",
@@ -163,7 +199,14 @@
     ],
     "explanation_en": "The manager should be judged on items he or she controls. Traceable but uncontrollable costs and apportioned head-office costs are relevant to the division's performance, not the manager's.",
     "explanation_fr": "Le manager est jugé sur le profit contrôlable. Les coûts traçables non contrôlables et les frais de siège concernent la division, pas le manager.",
-    "trap": "Prendre le profit après frais de siège : utile pour juger la division, pas son responsable."
+    "trap": "Prendre le profit après frais de siège : utile pour juger la division, pas son responsable.",
+    "question_fr": "Quel chiffre de profit est le plus approprié pour évaluer la performance d'un DIRECTEUR de division (par opposition à la division en tant qu'entité économique) ?",
+    "options_fr": [
+      "Le profit contrôlable (controllable profit)",
+      "Le profit après répartition des frais du siège",
+      "Le profit après impôt",
+      "La marge brute"
+    ]
   },
   {
     "id": "p2-ch08-009",
@@ -180,7 +223,8 @@
     "tolerance": 0,
     "unit": "$",
     "explanation_en": "Imputed interest = 11% × 1,200,000 = $132,000. RI = 180,000 – 132,000 = $48,000.",
-    "explanation_fr": "Charge de capital = 11 % × 1 200 000 = 132 000 $. RI = 180 000 – 132 000 = 48 000 $."
+    "explanation_fr": "Charge de capital = 11 % × 1 200 000 = 132 000 $. RI = 180 000 – 132 000 = 48 000 $.",
+    "question_fr": "La division K a réalisé un profit contrôlable de $180,000 pour des capitaux employés de $1,200,000. Le coût du capital du groupe est de 11%.\nQuel est le revenu résiduel (residual income, RI) de la division ($) ?"
   },
   {
     "id": "p2-ch08-010",
@@ -202,7 +246,14 @@
     ],
     "explanation_en": "ROI: before 250/1,600 = 15.63%; after 290/1,900 = 15.26%, so it falls. RI: project RI = 40,000 – 12% × 300,000 = +$4,000, so RI rises. A manager judged on ROI may reject a project that adds value.",
     "explanation_fr": "ROI : 15,63 % → 15,26 % (baisse). RI du projet = 40 000 – 36 000 = +4 000 $ (hausse). Un manager jugé au ROI rejetterait un projet créateur de valeur.",
-    "trap": "Comparer le rendement du projet (13,3 %) au ROI actuel et conclure que tout baisse, en oubliant le coût du capital (12 %)."
+    "trap": "Comparer le rendement du projet (13,3 %) au ROI actuel et conclure que tout baisse, en oubliant le coût du capital (12 %).",
+    "question_fr": "La division M réalise un profit de $250,000 pour des capitaux employés de $1,600,000. Le taux d'intérêt imputé (imputed interest rate) est de 12%. Un nouveau projet nécessite $300,000 de capitaux et rapportera $40,000 par an.\nSi le projet est accepté, qu'advient-il du ROI et du RI (revenu résiduel) de la division ?",
+    "options_fr": [
+      "Le ROI baisse ; le RI augmente",
+      "Le ROI augmente ; le RI baisse",
+      "Le ROI et le RI augmentent tous les deux",
+      "Le ROI et le RI baissent tous les deux"
+    ]
   },
   {
     "id": "p2-ch08-011",
@@ -227,7 +278,15 @@
     ],
     "explanation_en": "RI is an absolute measure that rewards any project beating the cost of capital, allows risk-adjusted rates and shows the cost of capital explicitly. Being absolute, it favours large divisions, and it still uses accounting figures.",
     "explanation_fr": "Le RI pousse à accepter tout projet rentable au-delà du coût du capital, permet des taux ajustés au risque et rend visible le coût du financement. Mesure absolue : comparaison difficile entre divisions de tailles différentes.",
-    "trap": "Comparabilité entre divisions de tailles différentes : c'est un avantage du ROI (ratio), pas du RI."
+    "trap": "Comparabilité entre divisions de tailles différentes : c'est un avantage du ROI (ratio), pas du RI.",
+    "question_fr": "Lesquels des éléments suivants sont des avantages du revenu résiduel (residual income, RI) par rapport au ROI comme mesure de performance d'une division ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Les managers sont incités à accepter les projets dont la rentabilité dépasse le coût du capital",
+      "Des taux d'intérêt imputés différents peuvent refléter des niveaux de risque différents",
+      "Le coût de financement de la division est rendu visible aux managers",
+      "Il permet de comparer facilement des divisions de tailles très différentes",
+      "Il ne repose ni sur le profit comptable ni sur la valeur des actifs"
+    ]
   },
   {
     "id": "p2-ch08-012",
@@ -246,7 +305,12 @@
       1
     ],
     "explanation_en": "False. RI is an absolute figure, so a larger division will naturally tend to show a larger RI. ROI, a percentage, is better for comparing divisions of different sizes.",
-    "explanation_fr": "Faux. Le RI est absolu : une grande division affiche naturellement un RI plus élevé. Le ROI (en %) compare mieux des tailles différentes."
+    "explanation_fr": "Faux. Le RI est absolu : une grande division affiche naturellement un RI plus élevé. Le ROI (en %) compare mieux des tailles différentes.",
+    "question_fr": "Comme il est exprimé en $, le revenu résiduel (residual income) permet de comparer facilement la performance d'une petite division avec celle d'une division beaucoup plus grande.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch08-013",
@@ -268,7 +332,14 @@
     ],
     "explanation_en": "Depreciation lowers NBV each year, so capital employed falls and ROI rises with no real improvement. Replacing assets would raise the asset base and cut ROI, which discourages investment.",
     "explanation_fr": "La VNC baisse chaque année : le ROI monte sans amélioration réelle. Remplacer les actifs ferait chuter le ROI, ce qui décourage l'investissement.",
-    "trap": "Penser que le ROI baisse avec l'âge des actifs : c'est l'inverse avec la VNC."
+    "trap": "Penser que le ROI baisse avec l'âge des actifs : c'est l'inverse avec la VNC.",
+    "question_fr": "Une division évalue ses actifs non courants à la valeur nette comptable (net book value). Les profits et l'activité restent inchangés d'une année sur l'autre.\nQu'advient-il de son ROI à mesure que les actifs vieillissent, et quel est le risque ?",
+    "options_fr": [
+      "Le ROI augmente, donc le manager risque de retarder le remplacement des actifs anciens",
+      "Le ROI baisse, donc le manager remplacera les actifs trop tôt",
+      "Le ROI reste constant, donc l'âge des actifs n'a aucun effet",
+      "Le ROI augmente, donc le manager investira davantage dans de nouveaux actifs"
+    ]
   },
   {
     "id": "p2-ch08-014",
@@ -290,7 +361,14 @@
     ],
     "explanation_en": "NOPAT = 398 + 140 (accounting depn) + 18 (provision) + 24 (interest) – 175 (economic depn) = 405. Capital charge = 9% × 3,100 = 279. EVA = 405 – 279 = $126,000.",
     "explanation_fr": "NOPAT = 398 + 140 + 18 + 24 – 175 = 405. Charge du capital = 9 % × 3 100 = 279 (valeur de remplacement). EVA = 126 k$.",
-    "trap": "161 = amortissement comptable conservé ; 102 = intérêts non réintégrés ; 198 = capital à la valeur comptable."
+    "trap": "161 = amortissement comptable conservé ; 102 = intérêts non réintégrés ; 198 = capital à la valeur comptable.",
+    "question_fr": "Extrait des comptes de la division R (ignorer l'impôt) :\n\n| Élément | $000 |\n|---|---|\n| Chiffre d'affaires | 2,400 |\n| Coût des ventes | (1,300) |\n| Frais administratifs | (520) |\n| Amortissement comptable | (140) |\n| Augmentation de la provision pour créances douteuses | (18) |\n| Intérêts d'emprunt | (24) |\n| Résultat net | 398 |\n\nL'amortissement économique (economic depreciation) est de $175,000. Les capitaux employés d'ouverture sont de $2,300,000 en valeur comptable et de $3,100,000 en coût de remplacement. Le coût du capital est de 9%.\nQuelle est l'EVA (valeur économique ajoutée, economic value added) (en $000) ?",
+    "options_fr": [
+      "126",
+      "161",
+      "102",
+      "198"
+    ]
   },
   {
     "id": "p2-ch08-015",
@@ -308,7 +386,8 @@
     "unit": "$",
     "explanation_en": "Interest is added back net of tax because the cost of debt is included in the WACC: 80,000 × (1 – 0.25) = 60,000. NOPAT = 520,000 + 60,000 = $580,000.",
     "explanation_fr": "On réintègre les intérêts nets d'impôt (le coût de la dette est déjà dans le CMPC) : 80 000 × 0,75 = 60 000. NOPAT = 580 000 $.",
-    "trap": "Réintégrer les intérêts bruts (600 000 $) : l'économie d'impôt est alors comptée deux fois."
+    "trap": "Réintégrer les intérêts bruts (600 000 $) : l'économie d'impôt est alors comptée deux fois.",
+    "question_fr": "Une société publie un résultat après impôt de $520,000 après déduction de $80,000 d'intérêts. Le taux d'impôt est de 25%. Il n'y a pas d'autres retraitements EVA.\nQuel est le NOPAT (résultat opérationnel net après impôt) ($) ?"
   },
   {
     "id": "p2-ch08-016",
@@ -333,7 +412,15 @@
     ],
     "explanation_en": "Accounting depreciation is replaced by economic depreciation, interest is added back net of tax, and an increase in the doubtful debt provision is ADDED back. The capital charge normally uses opening capital at replacement (economic) value.",
     "explanation_fr": "On remplace l'amortissement comptable par l'économique, on réintègre les intérêts nets d'impôt et la dotation aux provisions. La charge du capital porte sur le capital d'ouverture en valeur économique.",
-    "trap": "Utiliser le capital de clôture à la valeur comptable : l'EVA retient le capital d'ouverture, en valeur de remplacement."
+    "trap": "Utiliser le capital de clôture à la valeur comptable : l'EVA retient le capital d'ouverture, en valeur de remplacement.",
+    "question_fr": "Pour le calcul de l'EVA (valeur économique ajoutée), lesquels des retraitements suivants sont corrects ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "Réintégrer l'amortissement comptable au profit",
+      "Réintégrer les intérêts payés, nets d'impôt",
+      "Déduire l'amortissement économique",
+      "Déduire du profit l'augmentation de la provision pour créances douteuses",
+      "Utiliser les capitaux employés de clôture en valeur comptable pour la charge du capital"
+    ]
   },
   {
     "id": "p2-ch08-017",
@@ -354,7 +441,14 @@
       0
     ],
     "explanation_en": "The assumption is that the capital invested at the start of the year was used to earn that year's profit, so it is the right base for the capital charge, unless the question states otherwise.",
-    "explanation_fr": "On suppose que le capital présent en début d'année a généré le profit de l'année : c'est donc la base de la charge du capital (sauf indication contraire)."
+    "explanation_fr": "On suppose que le capital présent en début d'année a généré le profit de l'année : c'est donc la base de la charge du capital (sauf indication contraire).",
+    "question_fr": "Pourquoi utilise-t-on normalement les capitaux employés d'OUVERTURE pour calculer la charge du capital (capital charge) de l'EVA ?",
+    "options_fr": [
+      "Ce sont les capitaux en place au début de l'exercice qui ont généré le profit de l'année",
+      "Les chiffres d'ouverture sont toujours audités",
+      "Les capitaux employés de clôture incluent déjà l'EVA de l'année",
+      "Les capitaux d'ouverture sont toujours plus élevés, ce qui est plus prudent"
+    ]
   },
   {
     "id": "p2-ch08-018",
@@ -376,7 +470,14 @@
     ],
     "explanation_en": "The lease rental is added back and the amortisation is deducted. The difference is the implied interest cost, so NOPAT rises by that amount, and capital employed rises by the value of the lease.",
     "explanation_fr": "On réintègre le loyer et on déduit l'amortissement : l'écart (intérêt implicite) augmente le NOPAT ; le capital employé augmente de la valeur du bail.",
-    "trap": "Ajouter tout le loyer sans déduire l'amortissement."
+    "trap": "Ajouter tout le loyer sans déduire l'amortissement.",
+    "question_fr": "Pour le calcul de l'EVA, un contrat de location simple (operating lease) est capitalisé et amorti. Quel est l'effet NET de ce retraitement sur le NOPAT ?",
+    "options_fr": [
+      "Le NOPAT augmente du coût d'intérêt implicite de la location",
+      "Le NOPAT diminue du loyer total",
+      "Le NOPAT est inchangé",
+      "Le NOPAT augmente du loyer total"
+    ]
   },
   {
     "id": "p2-ch08-019",
@@ -395,7 +496,12 @@
       0
     ],
     "explanation_en": "True. EVA = NOPAT – (economic capital × WACC). A positive figure means returns beat the cost of all capital.",
-    "explanation_fr": "Vrai. EVA = NOPAT – (capital économique × CMPC) : positive, elle signifie création de valeur pour l'actionnaire."
+    "explanation_fr": "Vrai. EVA = NOPAT – (capital économique × CMPC) : positive, elle signifie création de valeur pour l'actionnaire.",
+    "question_fr": "Une EVA (valeur économique ajoutée) positive signifie que le profit économique de la division dépasse le coût du capital investi : de la richesse a donc été créée pour les actionnaires.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch08-020",
@@ -417,7 +523,14 @@
     ],
     "explanation_en": "Waterfall charts show each variance as a step drawn to scale from budget to actual, so the eye goes to the biggest movements first.",
     "explanation_fr": "Le graphique en cascade (bridge) montre chaque écart à l'échelle, du budget au réel : les écarts majeurs sautent aux yeux.",
-    "trap": "Courbe : adaptée aux tendances dans le temps, pas à la décomposition d'un écart."
+    "trap": "Courbe : adaptée aux tendances dans le temps, pas à la décomposition d'un écart.",
+    "question_fr": "Un contrôleur de gestion doit montrer comment on passe du profit budgété au profit réel à travers chaque écart, en faisant ressortir les variations les plus importantes.\nQuel visuel est le plus approprié ?",
+    "options_fr": [
+      "Graphique en cascade (waterfall / bridge chart)",
+      "Graphique en secteurs (camembert)",
+      "Carte géographique",
+      "Graphique en courbes"
+    ]
   },
   {
     "id": "p2-ch08-021",
@@ -443,7 +556,15 @@
     ],
     "explanation_en": "The five principles are: optimise data, choose the right visual tool, use an appropriate layout, optimise the reader experience and optimise for the delivery channel. A clean, simple layout beats a crowded one.",
     "explanation_fr": "Les cinq principes : données optimisées, bon outil visuel, mise en page adaptée, expérience lecteur, canal de diffusion. Une page sobre vaut mieux qu'une page surchargée.",
-    "trap": "Maximiser la densité d'information : contraire au principe de mise en page simple."
+    "trap": "Maximiser la densité d'information : contraire au principe de mise en page simple.",
+    "question_fr": "Lesquels des éléments suivants font partie des cinq principes d'une visualisation efficace des rapports (report visualisation) ?\nSélectionnez TOUTES les bonnes réponses.",
+    "options_fr": [
+      "S'assurer que les données sont optimisées pour la visualisation",
+      "Appliquer l'outil de visualisation pertinent",
+      "Choisir une mise en page adaptée du rapport",
+      "Optimiser pour le canal de diffusion (ex. tablette, téléphone)",
+      "Mettre le plus de données possible sur chaque page"
+    ]
   },
   {
     "id": "p2-ch08-022",
@@ -464,7 +585,14 @@
       0
     ],
     "explanation_en": "A dashboard summarises a business area on one page or screen using a few key drivers, and usually lets users drill down to a more detailed report.",
-    "explanation_fr": "Un tableau de bord résume l'activité sur un écran avec 4 ou 5 indicateurs clés et permet d'explorer le détail (drill-down)."
+    "explanation_fr": "Un tableau de bord résume l'activité sur un écran avec 4 ou 5 indicateurs clés et permet d'explorer le détail (drill-down).",
+    "question_fr": "Quelle est la clé pour concevoir un tableau de bord de gestion (management dashboard) utile ?",
+    "options_fr": [
+      "Identifier les quatre ou cinq facteurs clés qui tiennent sur un seul écran, avec possibilité d'accéder au détail (drill-down)",
+      "Inclure tous les KPI disponibles pour ne rien manquer",
+      "N'afficher que des données financières",
+      "Éviter la couleur pour que le rapport s'imprime bien en noir et blanc"
+    ]
   },
   {
     "id": "p2-ch08-023",
@@ -482,7 +610,8 @@
     "unit": "$000",
     "explanation_en": "Controllable profit = 900 – 400 – 150 = 350. Traceable costs outside the manager's control and apportioned head-office costs are excluded.",
     "explanation_fr": "Profit contrôlable = 900 – 400 – 150 = 350 k$. Les coûts traçables gérés par le siège et les frais de siège répartis sont exclus.",
-    "trap": "230 = coûts traçables déduits (profit de la division) ; 170 = frais de siège aussi déduits."
+    "trap": "230 = coûts traçables déduits (profit de la division) ; 170 = frais de siège aussi déduits.",
+    "question_fr": "Données annuelles de la division Q :\n\n| Élément | $000 |\n|---|---|\n| Chiffre d'affaires | 900 |\n| Coûts variables | 400 |\n| Coûts fixes contrôlables | 150 |\n| Coûts fixes directement imputables contrôlés par le siège | 120 |\n| Frais du siège répartis | 60 |\n\nQuel est le profit contrôlable (controllable profit) (en $000) ?"
   },
   {
     "id": "p2-ch08-024",
@@ -500,7 +629,8 @@
     "unit": "%",
     "explanation_en": "Average capital employed = (800,000 + 1,000,000) / 2 = $900,000. ROI = 117,000 / 900,000 = 13%.",
     "explanation_fr": "Capital moyen = (800 000 + 1 000 000) / 2 = 900 000 $. ROI = 117 000 / 900 000 = 13 %.",
-    "trap": "Utiliser le capital d'ouverture (14,63 %) ou de clôture (11,7 %)."
+    "trap": "Utiliser le capital d'ouverture (14,63 %) ou de clôture (11,7 %).",
+    "question_fr": "Une division a réalisé un profit de $117,000. Ses capitaux employés étaient de $800,000 en début d'exercice et de $1,000,000 en fin d'exercice. La direction mesure le ROI (retour sur investissement) sur les capitaux employés MOYENS.\nQuel est le ROI (%) ?"
   },
   {
     "id": "p2-ch08-025",
@@ -522,6 +652,13 @@
     ],
     "explanation_en": "Quick ratio = (current assets – inventory) / current liabilities = (360,000 – 150,000) / 240,000 = 0.875, about 0.88.",
     "explanation_fr": "Ratio de liquidité immédiate = (actif courant – stocks) / passif courant = 210 000 / 240 000 = 0,875 ≈ 0,88.",
-    "trap": "1,50 = ratio de liquidité générale (stocks non retirés)."
+    "trap": "1,50 = ratio de liquidité générale (stocks non retirés).",
+    "question_fr": "Une division a des actifs courants de $360,000, dont $150,000 de stocks. Les passifs courants s'élèvent à $240,000.\nQuel est son ratio de liquidité réduite (quick / acid test ratio) ?",
+    "options_fr": [
+      "0.88",
+      "1.50",
+      "0.63",
+      "2.40"
+    ]
   }
 ]

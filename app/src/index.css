@@ -94,6 +94,10 @@ body {
   outline-offset: 2px;
   border-radius: 8px;
 }
+/* Champ dont le conteneur porte déjà l'indicateur de focus (focus-within) : évite le double anneau. */
+.no-focus-ring:focus-visible {
+  outline: none;
+}
 
 button {
   cursor: pointer;

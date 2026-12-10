@@ -14,7 +14,8 @@
     "tolerance": 10,
     "unit": "$",
     "explanation_en": "PV of inflows: 45,000 x 0.893 + 55,000 x 0.797 + 60,000 x 0.712 + 40,000 x 0.636 = 152,180. NPV = 152,180 - 150,000 = 2,180. Positive, so accept.",
-    "explanation_fr": "VA des flux = 152,180 $ ; VAN = 152,180 - 150 000 = 2,180 $. VAN positive : projet acceptable."
+    "explanation_fr": "VA des flux = 152,180 $ ; VAN = 152,180 - 150 000 = 2,180 $. VAN positive : projet acceptable.",
+    "question_fr": "Corvo Co envisage un projet coûtant 150 000 $ en date 0. Les flux de trésorerie nets entrants sont attendus en fin de chaque année comme suit :\n\n| Année | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| $ | 45,000 | 55,000 | 60,000 | 40,000 |\n\nLe coût du capital (cost of capital) est de 12 %. À l'aide des tables d'actualisation, quelle est la VAN (valeur actuelle nette, net present value – NPV) du projet (en $) ?"
   },
   {
     "id": "p2-ch05-002",
@@ -32,7 +33,8 @@
     "unit": "$",
     "explanation_en": "Annuity factor years 1-6 at 9% = sum of the discount factors = 4.485. PV = 28,000 x 4.485 = 125,580.",
     "explanation_fr": "Facteur d'annuité 1-6 ans à 9 % = 4.485. VA = 28 000 x 4.485 = 125,580 $.",
-    "trap": "Utiliser le seul facteur de l'année 6 (0,596) au lieu de la somme des facteurs."
+    "trap": "Utiliser le seul facteur de l'année 6 (0,596) au lieu de la somme des facteurs.",
+    "question_fr": "Un projet générera 28 000 $ à la fin de chacune des années 1 à 6. Le coût du capital (cost of capital) est de 9 %.\n\nQuelle est la valeur actuelle (present value) (en $) de ces encaissements ?"
   },
   {
     "id": "p2-ch05-003",
@@ -54,7 +56,14 @@
     ],
     "explanation_en": "Perpetuity formula gives value one year before the first receipt: 24,000 / 0.08 = 300,000 at time 2. Discount 2 years: 300,000 x 0.857 = 257,100.",
     "explanation_fr": "La formule de perpétuité donne la valeur un an avant le premier flux, soit en t=2 : 300,000 $. Actualiser sur 2 ans : x 0.857 = 257,100 $.",
-    "trap": "Actualiser sur 3 ans (année du premier flux) : la perpétuité est déjà valorisée en t=2."
+    "trap": "Actualiser sur 3 ans (année du premier flux) : la perpétuité est déjà valorisée en t=2.",
+    "question_fr": "Une licence rapportera 24 000 $ par an à perpétuité (perpetuity), le premier encaissement intervenant à la fin de l'année 3. Le coût du capital est de 8 %.\n\nQuelle est la valeur actuelle (present value) de la licence aujourd'hui ?",
+    "options_fr": [
+      "300 000 $",
+      "238 200 $",
+      "257 100 $",
+      "277 800 $"
+    ]
   },
   {
     "id": "p2-ch05-004",
@@ -72,7 +81,8 @@
     "unit": "%",
     "explanation_en": "IRR = L + [NL / (NL - NH)] x (H - L) = 10 + [18,400 / (18,400 + 6,200)] x 8 = 16.0%.",
     "explanation_fr": "TRI = 10 + 18 400 / (18 400 + 6 200) x 8 = 16.0 %. Attention : on additionne les valeurs absolues des deux VAN.",
-    "trap": "Diviser par (18 400 - 6 200) au lieu de 24 600, ce qui donne un TRI supérieur à 18 %, impossible."
+    "trap": "Diviser par (18 400 - 6 200) au lieu de 24 600, ce qui donne un TRI supérieur à 18 %, impossible.",
+    "question_fr": "Un projet a une VAN (NPV) de +18 400 $ à un taux d'actualisation de 10 % et une VAN de -6 200 $ à 18 %.\n\nPar interpolation linéaire, quel est le TRI (taux de rendement interne, internal rate of return – IRR) du projet (en %, à une décimale) ?"
   },
   {
     "id": "p2-ch05-005",
@@ -94,7 +104,14 @@
     ],
     "explanation_en": "At the IRR, NPV = 0, so the 5-year annuity factor = 72,100 / 20,000 = 3.605. In the tables, the 5-year annuity factor at 12% is 3.605. IRR = 12%.",
     "explanation_fr": "Au TRI, facteur d'annuité 5 ans = 72 100 / 20 000 = 3,605, ce qui correspond à 12 % dans les tables.",
-    "trap": "28 % : prendre 20 000 / 72 100 comme taux, ce qui ignore la valeur temps."
+    "trap": "28 % : prendre 20 000 / 72 100 comme taux, ce qui ignore la valeur temps.",
+    "question_fr": "Un projet coûte 72 100 $ aujourd'hui et génère 20 000 $ à la fin de chacune des 5 prochaines années.\n\nQuel est le TRI (IRR) du projet ?",
+    "options_fr": [
+      "10 %",
+      "12 %",
+      "14 %",
+      "28 %"
+    ]
   },
   {
     "id": "p2-ch05-006",
@@ -112,7 +129,8 @@
     "unit": "%",
     "explanation_en": "Compound inflows to T4 at 9%: 15,000 x 1.09^3 + 20,000 x 1.09^2 + 25,000 x 1.09 + 10,000 = 80,437. MIRR = (80,437 / 50,000)^(1/4) - 1 = 12.6%. (Same result with (PV inflows / PV outflows)^(1/n) x 1.09 - 1.)",
     "explanation_fr": "Capitaliser les entrées en T4 à 9 % : 80,437 $. MIRR = (80,437 / 50 000)^(1/4) - 1 = 12.6 %. Hypothèse : réinvestissement au coût du capital.",
-    "trap": "Utiliser la somme non capitalisée des entrées (70 000 $), ce qui sous-estime le MIRR."
+    "trap": "Utiliser la somme non capitalisée des entrées (70 000 $), ce qui sous-estime le MIRR.",
+    "question_fr": "Un projet présente les flux de trésorerie suivants ($) :\n\n| T0 | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| (50,000) | 15,000 | 20,000 | 25,000 | 10,000 |\n\nLe coût du capital est de 9 %. Quel est le TRIM (taux de rendement interne modifié, modified internal rate of return – MIRR) (en %, à une décimale) ?"
   },
   {
     "id": "p2-ch05-007",
@@ -134,7 +152,14 @@
     ],
     "explanation_en": "MIRR assumes surpluses are reinvested at the cost of capital, which is more realistic than the IRR assumption. A project has only one MIRR. It does not replace NPV and still needs the cost of capital.",
     "explanation_fr": "Le MIRR suppose un réinvestissement au coût du capital (plus réaliste que le TRI). Il est unique, ne remplace pas la VAN et nécessite le coût du capital.",
-    "trap": "Croire que le MIRR remplace la VAN : il mesure un rendement, pas la création de valeur absolue."
+    "trap": "Croire que le MIRR remplace la VAN : il mesure un rendement, pas la création de valeur absolue.",
+    "question_fr": "Laquelle des affirmations suivantes concernant le TRIM (MIRR) est correcte ?",
+    "options_fr": [
+      "Il suppose que les excédents de trésorerie sont réinvestis au coût du capital de l'entreprise",
+      "Un projet aux flux de trésorerie non conventionnels peut avoir plusieurs TRIM",
+      "Il devrait remplacer la VAN comme principale technique d'évaluation",
+      "Il peut être calculé sans connaître le coût du capital"
+    ]
   },
   {
     "id": "p2-ch05-008",
@@ -157,7 +182,14 @@
       3
     ],
     "explanation_en": "A project with sign changes can have several IRRs; IRR assumes reinvestment at the IRR itself; and as a percentage it ignores project size, so it can rank mutually exclusive projects wrongly. IRR does consider the time value of money.",
-    "explanation_fr": "Limites du TRI : plusieurs TRI possibles si les flux changent de signe, réinvestissement supposé au TRI, ignore la taille du projet. Il tient bien compte de la valeur temps."
+    "explanation_fr": "Limites du TRI : plusieurs TRI possibles si les flux changent de signe, réinvestissement supposé au TRI, ignore la taille du projet. Il tient bien compte de la valeur temps.",
+    "question_fr": "Parmi les éléments suivants, lesquels sont des limites de la méthode du TRI (IRR) ? Sélectionnez TOUTES les réponses applicables.",
+    "options_fr": [
+      "Des flux de trésorerie non conventionnels peuvent produire plus d'un TRI",
+      "Elle suppose que les encaissements sont réinvestis au TRI",
+      "Elle ignore la valeur temps de l'argent",
+      "Elle ignore la taille absolue de l'investissement"
+    ]
   },
   {
     "id": "p2-ch05-009",
@@ -175,7 +207,8 @@
     "unit": "$",
     "explanation_en": "The tables cannot be used. Discount factor year 3 = 1 / (1.06 x 1.10 x 1.14) = 0.7523. PV = 80,000 x 0.7523 = 60,185.",
     "explanation_fr": "Taux variables : pas de tables. FA année 3 = 1 / (1,06 x 1,10 x 1,14) = 0.7523. VA = 60,185 $.",
-    "trap": "Actualiser au seul taux de l'année 3 (14 %, FA 0.675) : 54,000 $."
+    "trap": "Actualiser au seul taux de l'année 3 (14 %, FA 0.675) : 54,000 $.",
+    "question_fr": "Lomax Co prévoit un coût du capital de 6 % en année 1, 10 % en année 2 et 14 % en année 3.\n\nQuelle est la valeur actuelle (present value) (en $) d'un encaissement de 80 000 $ reçu à la fin de l'année 3 ?"
   },
   {
     "id": "p2-ch05-010",
@@ -197,7 +230,14 @@
     ],
     "explanation_en": "Monthly rate = (1.12)^(1/12) - 1 = 0.95%. Dividing 12% by 12 ignores compounding within the year.",
     "explanation_fr": "Taux mensuel = 1,12^(1/12) - 1 = 0.95 %. Diviser 12 % par 12 oublie la capitalisation.",
-    "trap": "1,00 % : diviser simplement le taux annuel par 12."
+    "trap": "1,00 % : diviser simplement le taux annuel par 12.",
+    "question_fr": "Le coût du capital annuel d'une entreprise est de 12 %. Un contrat de location exige des paiements mensuels. Quel taux d'actualisation mensuel faut-il utiliser ?",
+    "options_fr": [
+      "1,00 %",
+      "1,12 %",
+      "0,95 %",
+      "0,83 %"
+    ]
   },
   {
     "id": "p2-ch05-011",
@@ -215,7 +255,8 @@
     "unit": "%",
     "explanation_en": "Annual rate = 1.025^4 - 1 = 10.38%.",
     "explanation_fr": "Taux annuel équivalent = 1,025^4 - 1 = 10.38 % (et non 10 %).",
-    "trap": "10 % : multiplier par 4 sans capitaliser."
+    "trap": "10 % : multiplier par 4 sans capitaliser.",
+    "question_fr": "Une banque facture des intérêts de 2,5 % par trimestre, capitalisés trimestriellement. Quel est le taux annuel équivalent (equivalent annual rate) (en %, à deux décimales) ?"
   },
   {
     "id": "p2-ch05-012",
@@ -233,7 +274,8 @@
     "unit": "$000",
     "explanation_en": "Rank by profitability index (NPV / investment): Q 0.40, S 0.36, P 0.30, R 0.25. Invest in Q (250) and S (150), then 300/400 of P. NPV = 100 + 54 + 0.75 x 120 = 244.",
     "explanation_fr": "Classer par indice de profitabilité : Q 0,40 ; S 0,36 ; P 0,30 ; R 0,25. Q + S + 75 % de P = 244 k$.",
-    "trap": "Classer par VAN absolue (P, Q puis 1/6 de R) : 232.5 k$."
+    "trap": "Classer par VAN absolue (P, Q puis 1/6 de R) : 232.5 k$.",
+    "question_fr": "Seuls 700 000 $ sont disponibles pour investir en T0 (rationnement du capital, capital rationing). Les projets suivants sont divisibles et indépendants :\n\n| Projet | Investissement en T0 (000 $) | VAN (000 $) |\n|---|---|---|\n| P | 400 | 120 |\n| Q | 250 | 100 |\n| R | 300 | 75 |\n| S | 150 | 54 |\n\nQuelle est la VAN totale maximale (en milliers de $) pouvant être obtenue ?"
   },
   {
     "id": "p2-ch05-013",
@@ -255,7 +297,14 @@
     ],
     "explanation_en": "Try feasible combinations: P+Q (650) NPV 220; P+R (700) 195; P+S (550) 174; Q+S+R (700) 229. Q+S+R gives the highest NPV, even though P has a higher PI than R.",
     "explanation_fr": "Projets indivisibles : tester les combinaisons. Q+S+R (700) donne 229 k$, plus que P+Q (220 k$). Le classement par IP ne suffit plus.",
-    "trap": "P et Q : suivre le classement par IP puis s'arrêter quand P ne rentre plus en entier."
+    "trap": "P et Q : suivre le classement par IP puis s'arrêter quand P ne rentre plus en entier.",
+    "question_fr": "Avec les mêmes données, supposez que les projets sont désormais INDIVISIBLES (tout ou rien) et que 700 000 $ sont disponibles.\n\n| Projet | Investissement en T0 (000 $) | VAN (000 $) |\n|---|---|---|\n| P | 400 | 120 |\n| Q | 250 | 100 |\n| R | 300 | 75 |\n| S | 150 | 54 |\n\nQuelle combinaison maximise la VAN totale ?",
+    "options_fr": [
+      "P et Q",
+      "P et R",
+      "P et S",
+      "Q, R et S"
+    ]
   },
   {
     "id": "p2-ch05-014",
@@ -272,7 +321,8 @@
     "tolerance": 0.005,
     "explanation_en": "PI = 42,000 / 175,000 = 0.24. It measures NPV earned per $1 of scarce capital.",
     "explanation_fr": "IP = VAN / investissement initial = 42 000 / 175 000 = 0,24 : VAN par dollar de capital rare.",
-    "trap": "1,24 : c'est le DPBI (VA des entrées / investissement), autre indice."
+    "trap": "1,24 : c'est le DPBI (VA des entrées / investissement), autre indice.",
+    "question_fr": "Un projet nécessite un investissement de 175 000 $ en T0 et a une VAN de 42 000 $. En utilisant l'indice de rentabilité (profitability index – PI) défini comme VAN / investissement initial, quel est le PI (à deux décimales) ?"
   },
   {
     "id": "p2-ch05-015",
@@ -294,7 +344,14 @@
     ],
     "explanation_en": "DPBI = PV of net cash inflows / initial outlay = 217,000 / 175,000 = 1.24. The project recovers its outlay 1.24 times in PV terms.",
     "explanation_fr": "DPBI = VA des entrées nettes / mise initiale = 217 000 / 175 000 = 1,24.",
-    "trap": "0,24 : confondre avec l'indice de profitabilité VAN / investissement."
+    "trap": "0,24 : confondre avec l'indice de profitabilité VAN / investissement.",
+    "question_fr": "Un projet coûte 175 000 $ en T0 et la valeur actuelle de ses flux nets entrants est de 217 000 $. Quel est son indice de rentabilité du délai de récupération actualisé (discounted payback profitability index – DPBI) ?",
+    "options_fr": [
+      "0,24",
+      "1,24",
+      "0,81",
+      "4,17"
+    ]
   },
   {
     "id": "p2-ch05-016",
@@ -313,7 +370,12 @@
       0
     ],
     "explanation_en": "DPBI < 1 means the PV of inflows is less than the initial outlay, so the NPV is negative.",
-    "explanation_fr": "DPBI < 1 : la VA des entrées est inférieure à la mise initiale, donc VAN négative."
+    "explanation_fr": "DPBI < 1 : la VA des entrées est inférieure à la mise initiale, donc VAN négative.",
+    "question_fr": "Un projet dont le DPBI est inférieur à 1 a une VAN négative.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch05-017",
@@ -334,7 +396,14 @@
       0
     ],
     "explanation_en": "An internally imposed limit is soft capital rationing. Hard capital rationing comes from external constraints, such as lenders refusing finance.",
-    "explanation_fr": "Limite imposée en interne : rationnement « soft ». Le rationnement « hard » vient de contraintes externes (marchés, banques)."
+    "explanation_fr": "Limite imposée en interne : rationnement « soft ». Le rationnement « hard » vient de contraintes externes (marchés, banques).",
+    "question_fr": "Le conseil d'administration de Tavi Co fixe une limite de 2 M$ aux dépenses d'investissement cette année pour que la direction reste concentrée, bien que les banques soient prêtes à prêter davantage. Il s'agit d'un exemple de :",
+    "options_fr": [
+      "Rationnement du capital souple (soft capital rationing)",
+      "Rationnement du capital strict (hard capital rationing)",
+      "Option de différer (option to delay)",
+      "Audit post-réalisation (post-completion audit)"
+    ]
   },
   {
     "id": "p2-ch05-018",
@@ -357,7 +426,14 @@
       3
     ],
     "explanation_en": "A patent that allows production to be postponed (option to delay), a modular plant that can be extended (option to expand) and equipment that can be sold if demand fails (option to abandon) are real options. A guaranteed fixed-price sale contract removes risk but gives no choice to the company.",
-    "explanation_fr": "Options réelles : brevet permettant d'attendre (différer), usine modulaire (étendre), matériel revendable (abandonner). Un contrat à prix fixe n'offre pas de choix futur."
+    "explanation_fr": "Options réelles : brevet permettant d'attendre (différer), usine modulaire (étendre), matériel revendable (abandonner). Un contrat à prix fixe n'offre pas de choix futur.",
+    "question_fr": "Parmi les éléments suivants, lesquels sont des exemples d'options réelles (real options) intégrées à un projet ? Sélectionnez TOUTES les réponses applicables.",
+    "options_fr": [
+      "Un brevet qui permet à l'entreprise d'attendre avant de lancer la production",
+      "Un contrat à prix fixe avec un client pour l'ensemble de la production",
+      "Une usine conçue de manière à pouvoir ajouter ultérieurement une seconde ligne de production",
+      "Des équipements polyvalents pouvant être vendus si la demande est faible"
+    ]
   },
   {
     "id": "p2-ch05-019",
@@ -378,7 +454,14 @@
       3
     ],
     "explanation_en": "Being able to stop part-way and recover value if conditions turn bad is an option to abandon. It limits downside risk and keeps the upside.",
-    "explanation_fr": "Pouvoir arrêter en cours de route et récupérer une valeur si la conjoncture se dégrade : option d'abandon."
+    "explanation_fr": "Pouvoir arrêter en cours de route et récupérer une valeur si la conjoncture se dégrade : option d'abandon.",
+    "question_fr": "Une société minière structure un projet en trois phases. À la fin de chaque phase, elle peut arrêter et vendre le site si les prix du minerai ont baissé. Cette flexibilité est le mieux décrite comme une option :",
+    "options_fr": [
+      "De différer (delay)",
+      "D'expansion (expand)",
+      "De substitution (switch)",
+      "D'abandon (abandon)"
+    ]
   },
   {
     "id": "p2-ch05-020",
@@ -397,7 +480,12 @@
       0
     ],
     "explanation_en": "Higher uncertainty raises the discount rate and lowers the conventional NPV, but it increases the value of flexibility, since options protect against the downside and keep the upside.",
-    "explanation_fr": "Plus l'incertitude est forte, plus la flexibilité (option) a de la valeur, alors que la VAN classique baisse."
+    "explanation_fr": "Plus l'incertitude est forte, plus la flexibilité (option) a de la valeur, alors que la VAN classique baisse.",
+    "question_fr": "Plus l'incertitude d'un projet est élevée, plus les options réelles qui y sont intégrées prennent de la valeur, même si la VAN conventionnelle tendrait à baisser.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch05-021",
@@ -418,7 +506,14 @@
       2
     ],
     "explanation_en": "If audits are applied punitively, managers may become over-cautious and avoid risky but worthwhile projects. The other options are benefits.",
-    "explanation_fr": "Appliqué de façon punitive, l'audit peut rendre les managers trop prudents. Les autres options sont des avantages."
+    "explanation_fr": "Appliqué de façon punitive, l'audit peut rendre les managers trop prudents. Les autres options sont des avantages.",
+    "question_fr": "Lequel des éléments suivants est un PROBLÈME associé aux audits post-réalisation (post-completion audits) ?",
+    "options_fr": [
+      "Les managers établissent des prévisions plus réalistes lorsqu'ils savent qu'un audit suivra",
+      "Les faiblesses des techniques de prévision peuvent être identifiées",
+      "Les managers peuvent devenir averses au risque si les audits servent à attribuer des responsabilités",
+      "La fiabilité des sous-traitants peut être évaluée"
+    ]
   },
   {
     "id": "p2-ch05-022",
@@ -437,7 +532,12 @@
       1
     ],
     "explanation_en": "It is forward-looking: it feeds lessons from past projects into future decisions (organisational learning) and can lead to corrective action on ongoing projects.",
-    "explanation_fr": "L'audit post-réalisation est tourné vers l'avenir : il alimente l'apprentissage pour les décisions futures."
+    "explanation_fr": "L'audit post-réalisation est tourné vers l'avenir : il alimente l'apprentissage pour les décisions futures.",
+    "question_fr": "Un audit post-réalisation (post-completion audit) est un exercice purement rétrospectif dont le seul but est d'identifier les managers ayant pris de mauvaises décisions.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch05-023",
@@ -458,7 +558,14 @@
       1
     ],
     "explanation_en": "The process starts from the organisation's objectives, then searches for opportunities, gathers data on possible future environments, evaluates the alternatives, obtains approval (e.g. capital expenditure committee), implements, and finally reviews through a post-completion audit.",
-    "explanation_fr": "Objectifs, recherche d'opportunités, collecte de données sur l'environnement futur, évaluation des alternatives, approbation (comité d'investissement), mise en œuvre puis revue (audit post-réalisation)."
+    "explanation_fr": "Objectifs, recherche d'opportunités, collecte de données sur l'environnement futur, évaluation des alternatives, approbation (comité d'investissement), mise en œuvre puis revue (audit post-réalisation).",
+    "question_fr": "Quelle séquence décrit le mieux le processus de décision d'investissement (capital investment decision-making process) ?",
+    "options_fr": [
+      "Recherche d'opportunités - approbation - fixation des objectifs - évaluation des alternatives - mise en œuvre - revue",
+      "Fixation des objectifs - recherche d'opportunités - collecte de données sur les environnements futurs - évaluation des alternatives - approbation - mise en œuvre et revue",
+      "Évaluation des alternatives - fixation des objectifs - approbation - recherche d'opportunités - revue - mise en œuvre",
+      "Fixation des objectifs - approbation - recherche d'opportunités - évaluation des alternatives - revue - mise en œuvre"
+    ]
   },
   {
     "id": "p2-ch05-024",
@@ -479,7 +586,14 @@
       0
     ],
     "explanation_en": "NPV measures the absolute increase in shareholder wealth and assumes reinvestment at the cost of capital, so it gives the correct ranking when NPV and IRR conflict.",
-    "explanation_fr": "En cas de conflit VAN/TRI pour des projets exclusifs, retenir la VAN : elle mesure la création de richesse absolue."
+    "explanation_fr": "En cas de conflit VAN/TRI pour des projets exclusifs, retenir la VAN : elle mesure la création de richesse absolue.",
+    "question_fr": "Deux projets mutuellement exclusifs sont évalués. Le projet A a la VAN la plus élevée mais le projet B a le TRI le plus élevé. Les deux VAN sont positives. Quel projet faut-il choisir et pourquoi ?",
+    "options_fr": [
+      "A, car la VAN mesure l'augmentation absolue de la richesse des actionnaires",
+      "B, car le TRI est un pourcentage et plus facile à comparer",
+      "B, car le TRI suppose un réinvestissement au coût du capital",
+      "Aucun, car les méthodes divergent"
+    ]
   },
   {
     "id": "p2-ch05-025",
@@ -497,7 +611,8 @@
     "unit": "$",
     "explanation_en": "Annuity factor years 3-7 = AF(1-7) - AF(1-2) = 4.867 - 1.735 = 3.132. PV = 30,000 x 3.132 = 93,960.",
     "explanation_fr": "Facteur années 3 à 7 = AF(1-7) - AF(1-2) = 3.132. VA = 93,960 $.",
-    "trap": "Soustraire AF(1-3) au lieu de AF(1-2) : 71,430 $ (une année de trop retirée)."
+    "trap": "Soustraire AF(1-3) au lieu de AF(1-2) : 71,430 $ (une année de trop retirée).",
+    "question_fr": "Un contrat versera 30 000 $ à la fin de chacune des années 3 à 7 incluses. Le coût du capital est de 10 %.\n\nQuelle est la valeur actuelle (present value) (en $) des encaissements ?"
   },
   {
     "id": "p2-ch05-026",
@@ -519,6 +634,13 @@
     ],
     "explanation_en": "FV = 10,000 x 1.06^5 = 13,382.",
     "explanation_fr": "Valeur acquise = 10 000 x 1,06^5 = 13,382 $.",
-    "trap": "13 000 $ : intérêts simples (10 000 x 1,30)."
+    "trap": "13 000 $ : intérêts simples (10 000 x 1,30).",
+    "question_fr": "10 000 $ sont investis aujourd'hui à 6 % par an à intérêts composés. Quelle sera leur valeur après 5 ans ?",
+    "options_fr": [
+      "13 000 $",
+      "7 473 $",
+      "13 382 $",
+      "14 185 $"
+    ]
   }
 ]

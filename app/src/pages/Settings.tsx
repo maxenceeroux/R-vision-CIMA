@@ -4,11 +4,14 @@ import { setExamDate, updateSettings, useSettings } from '../state/store'
 import { useAuth } from '../state/auth'
 import { Button, Chip, PageHeader, Panel } from '../components/ui'
 import { Icon } from '../components/Icon'
+import { DEFAULT_EXAM_DATE } from '../config'
 
 export default function Settings() {
   const settings = useSettings()
   const { session, guest, enabled, displayName, classCode, signOut } = useAuth()
   const dateId = useId()
+  const examDate = settings.examDate ?? DEFAULT_EXAM_DATE
+  const fmtDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })
 
   return (
     <div className="space-y-5">
@@ -27,16 +30,19 @@ export default function Settings() {
           <input
             id={dateId}
             type="date"
-            value={settings.examDate ?? ''}
+            value={examDate}
             onChange={(e) => setExamDate(e.target.value || null)}
             className="min-h-12 rounded-2xl border border-line bg-surface px-4 text-fg"
           />
-          {settings.examDate && (
+          {settings.examDate && settings.examDate !== DEFAULT_EXAM_DATE && (
             <Button variant="ghost" onClick={() => setExamDate(null)}>
-              Effacer
+              Date par défaut
             </Button>
           )}
         </div>
+        {!settings.examDate && (
+          <p className="mt-2 text-xs text-muted">Date par défaut : {fmtDate(DEFAULT_EXAM_DATE)}. Modifie-la si ta session est différente.</p>
+        )}
       </Panel>
 
       <Panel>
@@ -49,6 +55,24 @@ export default function Settings() {
             Confiance 1-5 {settings.confidence ? 'activée' : 'désactivée'}
           </Chip>
         </div>
+      </Panel>
+
+      <Panel>
+        <h2 className="font-semibold">Langue des questions</h2>
+        <p className="mt-1 text-sm text-muted">
+          Langue affichée par défaut quand une carte est traduite. Le bouton 🇬🇧 EN / 🇫🇷 FR de chaque question permet de basculer.
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label="Langue des questions">
+          <Chip active={settings.questionLang === 'en'} onClick={() => updateSettings({ questionLang: 'en' })}>
+            🇬🇧 Anglais
+          </Chip>
+          <Chip active={settings.questionLang === 'fr'} onClick={() => updateSettings({ questionLang: 'fr' })}>
+            🇫🇷 Français
+          </Chip>
+        </div>
+        <p className="mt-3 rounded-2xl bg-warn-soft px-4 py-3 text-sm text-warn" role="note">
+          À l’examen tout est en anglais : entraîne-toi surtout en anglais.
+        </p>
       </Panel>
 
       <Panel>

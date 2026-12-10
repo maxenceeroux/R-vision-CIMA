@@ -1,14 +1,43 @@
-import type { Card } from '../content/types'
+import { hasFrench, type Card, type QuestionLang } from '../content/types'
 import { formatNumber, parseNumeric, type Response } from '../lib/scoring'
 import { Icon } from './Icon'
 import { Markdown } from './Markdown'
 
 const LETTERS = 'ABCDEFGH'
 
-export function QuestionText({ card, small = false }: { card: Card; small?: boolean }) {
+/** Vrai si la carte doit s'afficher en français (langue demandée et traduction disponible). */
+export function showFrench(card: Card, lang: QuestionLang | undefined): boolean {
+  return lang === 'fr' && hasFrench(card)
+}
+
+/**
+ * Bascule EN / FR de l'énoncé. Masquée si la carte n'a pas de traduction.
+ * L'ordre et les index des options ne changent pas.
+ */
+export function LangToggle({ card, lang, onChange }: { card: Card; lang: QuestionLang; onChange: (l: QuestionLang) => void }) {
+  if (!hasFrench(card)) return null
+  const fr = lang === 'fr'
   return (
-    <div className={small ? 'text-sm text-muted' : 'text-[17px] leading-relaxed md:text-lg'}>
-      <Markdown>{card.question}</Markdown>
+    <button
+      type="button"
+      aria-pressed={fr}
+      aria-label="Afficher la question en français"
+      title={fr ? 'Revenir à l’anglais' : 'Afficher en français'}
+      onClick={() => onChange(fr ? 'en' : 'fr')}
+      className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-full border border-line bg-surface px-2.5 text-xs font-semibold text-muted transition hover:border-accent"
+    >
+      <span className={fr ? 'opacity-50' : 'text-fg'}>🇬🇧 EN</span>
+      <span aria-hidden="true" className="opacity-40">/</span>
+      <span className={fr ? 'text-accent' : 'opacity-50'}>🇫🇷 FR</span>
+    </button>
+  )
+}
+
+export function QuestionText({ card, small = false, lang }: { card: Card; small?: boolean; lang?: QuestionLang }) {
+  const fr = showFrench(card, lang)
+  return (
+    <div className={small ? 'text-sm text-muted' : 'text-[17px] leading-relaxed md:text-lg'} lang={fr ? 'fr' : 'en'}>
+      <Markdown>{fr ? card.question_fr! : card.question}</Markdown>
       {card.type === 'multi' && !small && (
         <p className="mt-2 text-sm font-medium text-accent">Plusieurs réponses possibles ({card.answer.length})</p>
       )}
@@ -28,6 +57,7 @@ export function AnswerInput({
   reveal = false,
   disabled = false,
   idPrefix = 'ans',
+  lang,
 }: {
   card: Card
   response: Response | null
@@ -36,6 +66,7 @@ export function AnswerInput({
   reveal?: boolean
   disabled?: boolean
   idPrefix?: string
+  lang?: QuestionLang
 }) {
   if (card.type === 'numeric') {
     const raw = response?.kind === 'numeric' ? response.raw : ''
@@ -82,7 +113,7 @@ export function AnswerInput({
             disabled={disabled}
             value={raw}
             onChange={(e) => onChange?.({ kind: 'numeric', raw: e.target.value })}
-            className="min-h-14 w-full bg-transparent text-xl font-semibold tabular-nums outline-none"
+            className="no-focus-ring min-h-14 w-full bg-transparent text-xl font-semibold tabular-nums outline-none"
             placeholder="0"
           />
           {card.unit && card.unit !== '$' && <span className="text-lg text-muted">{card.unit}</span>}
@@ -92,7 +123,8 @@ export function AnswerInput({
     )
   }
 
-  const options = card.options ?? []
+  const fr = showFrench(card, lang)
+  const options = (fr ? card.options_fr : card.options) ?? []
   const selected = response?.kind === 'choice' ? response.indexes : []
   const multi = card.type === 'multi'
 
@@ -105,7 +137,7 @@ export function AnswerInput({
   }
 
   return (
-    <div role={multi ? 'group' : 'radiogroup'} aria-label="Options de réponse" className={card.type === 'truefalse' ? 'grid grid-cols-2 gap-2' : 'space-y-2'}>
+    <div role={multi ? 'group' : 'radiogroup'} aria-label="Options de réponse" lang={fr ? 'fr' : 'en'} className={card.type === 'truefalse' ? 'grid grid-cols-2 gap-2' : 'space-y-2'}>
       {options.map((opt, i) => {
         const isSel = selected.includes(i)
         const isRight = card.answer.includes(i)

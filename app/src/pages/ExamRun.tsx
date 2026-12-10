@@ -2,13 +2,13 @@ import { useCallback, useEffect, useState } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'motion/react'
 import { CARD_BY_ID } from '../content/load'
-import type { Card } from '../content/types'
+import { hasFrench, type Card, type QuestionLang } from '../content/types'
 import { checkAnswer, isAnswered, type Response } from '../lib/scoring'
 import { scoreBySection } from '../lib/exam'
 import type { Attempt, ExamRecord } from '../lib/stats'
 import { loadRunning, saveRunning, type RunningExam } from '../state/exam'
-import { recordExam, saveExamDetail } from '../state/store'
-import { AnswerInput, QuestionText } from '../components/Answer'
+import { recordExam, saveExamDetail, useSettings } from '../state/store'
+import { AnswerInput, LangToggle, QuestionText } from '../components/Answer'
 import { Calculator } from '../components/Calculator'
 import { ExamTables } from '../components/Tables'
 import { Dialog } from '../components/Dialog'
@@ -36,10 +36,12 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
   const [tables, setTables] = useState(false)
   const [confirm, setConfirm] = useState(false)
   const [dir, setDir] = useState(1)
+  const { questionLang } = useSettings()
 
   const remaining = exam.startedAt + exam.durationMs - now
   const i = Math.min(exam.current, cards.length - 1)
   const card = cards[i]
+  const lang: QuestionLang = exam.langs?.[i] ?? questionLang
 
   const update = useCallback(
     (patch: Partial<RunningExam>) => {
@@ -81,7 +83,7 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
       ms: per,
       created_at,
     }] : []))
-    saveExamDetail(exam.id, { card_ids: exam.card_ids, responses: exam.responses, flags: exam.flags })
+    saveExamDetail(exam.id, { card_ids: exam.card_ids, responses: exam.responses, flags: exam.flags, translated: exam.translated ?? [] })
     recordExam(record, attempts)
     saveRunning(null)
     nav(`/examen/resultat/${exam.id}`, { replace: true })
@@ -94,6 +96,14 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
   useEffect(() => {
     if (remaining <= 0) finish()
   }, [remaining, finish])
+  // compte chaque question affichée en français (bascule ou réglage par défaut)
+  useEffect(() => {
+    if (card && lang === 'fr' && hasFrench(card) && !exam.translated?.[i]) {
+      const translated = (exam.translated ?? []).slice()
+      translated[i] = true
+      update({ translated })
+    }
+  }, [card, lang, i, exam.translated, update])
 
   const go = (k: number) => {
     setDir(k > i ? 1 : -1)
@@ -105,6 +115,11 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
     const responses = exam.responses.slice()
     responses[i] = r
     update({ responses })
+  }
+  const setLang = (l: QuestionLang) => {
+    const langs = (exam.langs ?? []).slice()
+    langs[i] = l
+    update({ langs })
   }
   const toggleFlag = (k = i) => {
     const flags = exam.flags.slice()
@@ -140,10 +155,13 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
 
       {view === 'question' ? (
         <main className="flex-1 px-4 py-4">
-          <div className="mb-3 flex items-center justify-between gap-3">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <p className="text-sm font-semibold text-muted">
               Question {i + 1} / {cards.length}
             </p>
+            <span className="ml-auto">
+              <LangToggle card={card} lang={lang} onChange={setLang} />
+            </span>
             <button
               type="button"
               onClick={() => toggleFlag()}
@@ -163,8 +181,8 @@ function Run({ exam, setExam }: { exam: RunningExam; setExam: (e: RunningExam) =
               transition={{ duration: 0.18 }}
               className="space-y-5 rounded-3xl border border-line bg-surface p-5 shadow-card"
             >
-              <QuestionText card={card} />
-              <AnswerInput card={card} response={exam.responses[i]} onChange={setResponse} idPrefix={`exam-${i}`} />
+              <QuestionText card={card} lang={lang} />
+              <AnswerInput card={card} response={exam.responses[i]} onChange={setResponse} idPrefix={`exam-${i}`} lang={lang} />
             </motion.div>
           </AnimatePresence>
         </main>

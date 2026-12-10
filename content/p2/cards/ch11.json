@@ -15,7 +15,8 @@
     "unit": "$",
     "explanation_en": "EV = sum of (outcome x probability) = 0.25 x 120,000 + 0.5 x 80,000 + 0.25 x (-30,000) = 30,000 + 40,000 - 7,500 = $62,500.",
     "explanation_fr": "VE = somme (résultat x probabilité) = 30 000 + 40 000 - 7 500 = 62 500 $.",
-    "trap": "Ignorer le signe négatif de la perte (donne 77 500 $)."
+    "trap": "Ignorer le signe négatif de la perte (donne 77 500 $).",
+    "question_fr": "Brightwell Ltd estime la marge sur coûts variables (contribution) d'un nouveau lancement de produit comme suit :\n\n| Résultat | Marge sur coûts variables | Probabilité |\n|---|---|---|\n| Fort | 120 000 $ | 0,25 |\n| Moyen | 80 000 $ | 0,50 |\n| Faible | (30 000 $) | 0,25 |\n\nQuelle est la marge sur coûts variables espérée (expected contribution) ?"
   },
   {
     "id": "p2-ch11-002",
@@ -36,7 +37,14 @@
       2
     ],
     "explanation_en": "EV is a long-run average. It suits decisions repeated many times and risk-neutral decision makers. For a one-off decision with a possible ruinous loss, the EV may never occur and ignores the spread of outcomes.",
-    "explanation_fr": "La VE est une moyenne de long terme. Elle convient aux décisions répétées. Pour une décision unique avec un risque de perte grave, elle est peu adaptée."
+    "explanation_fr": "La VE est une moyenne de long terme. Elle convient aux décisions répétées. Pour une décision unique avec un risque de perte grave, elle est peu adaptée.",
+    "question_fr": "Pour laquelle des décisions suivantes une approche par la valeur espérée (expected value) est-elle la MOINS appropriée ?",
+    "options_fr": [
+      "Une boulangerie qui décide combien de pains cuire chaque jour",
+      "Un assureur qui tarifie des milliers de polices automobiles similaires",
+      "Une petite entreprise qui décide, une seule fois, de miser tout son capital sur un unique contrat à l'étranger",
+      "Un détaillant qui fixe un niveau de stock hebdomadaire pour un produit stable"
+    ]
   },
   {
     "id": "p2-ch11-003",
@@ -57,7 +65,14 @@
       2
     ],
     "explanation_en": "Maximin picks the best of the worst outcomes. Worst outcomes: P = 10, Q = (5), R = 30. The highest is R.",
-    "explanation_fr": "Maximin : choisir le meilleur des pires résultats. Pires : P = 10, Q = -5, R = 30. On choisit R."
+    "explanation_fr": "Maximin : choisir le meilleur des pires résultats. Pires : P = 10, Q = -5, R = 30. On choisit R.",
+    "question_fr": "Corran Ltd doit choisir une option de stock.\n\nProfit (en milliers de $) pour chaque option de stock et chaque niveau de demande :\n\n| Option | Forte (p = 0,3) | Moyenne (p = 0,5) | Faible (p = 0,2) |\n|---|---|---|---|\n| P | 50 | 40 | 10 |\n| Q | 70 | 35 | (5) |\n| R | 30 | 30 | 30 |\n\nQuelle option choisirait un décideur appliquant le critère du maximin (maximin) ?",
+    "options_fr": [
+      "P",
+      "Q",
+      "R",
+      "P et R à égalité"
+    ]
   },
   {
     "id": "p2-ch11-004",
@@ -78,7 +93,14 @@
       1
     ],
     "explanation_en": "Maximax picks the best of the best outcomes. Best outcomes: P = 50, Q = 70, R = 30. Q is chosen. This suits an optimistic, risk-seeking decision maker.",
-    "explanation_fr": "Maximax : choisir le meilleur des meilleurs résultats. P = 50, Q = 70, R = 30. On choisit Q (décideur optimiste, goût du risque)."
+    "explanation_fr": "Maximax : choisir le meilleur des meilleurs résultats. P = 50, Q = 70, R = 30. On choisit Q (décideur optimiste, goût du risque).",
+    "question_fr": "Corran Ltd doit choisir une option de stock.\n\nProfit (en milliers de $) pour chaque option de stock et chaque niveau de demande :\n\n| Option | Forte (p = 0,3) | Moyenne (p = 0,5) | Faible (p = 0,2) |\n|---|---|---|---|\n| P | 50 | 40 | 10 |\n| Q | 70 | 35 | (5) |\n| R | 30 | 30 | 30 |\n\nQuelle option choisirait un décideur appliquant le critère du maximax (maximax) ?",
+    "options_fr": [
+      "P",
+      "Q",
+      "R",
+      "Aucune, car Q peut générer une perte"
+    ]
   },
   {
     "id": "p2-ch11-005",
@@ -100,7 +122,14 @@
     ],
     "explanation_en": "Best payoff per state: High 70, Medium 40, Low 30. Regrets: P = 20, 0, 20 (max 20); Q = 0, 5, 35 (max 35); R = 40, 10, 0 (max 40). The lowest maximum regret is P.",
     "explanation_fr": "Meilleurs résultats : 70, 40, 30. Regrets max : P = 20, Q = 35, R = 40. Minimax regret : P.",
-    "trap": "Calculer le regret par rapport au meilleur résultat de chaque option (ligne) au lieu de chaque état (colonne)."
+    "trap": "Calculer le regret par rapport au meilleur résultat de chaque option (ligne) au lieu de chaque état (colonne).",
+    "question_fr": "Corran Ltd doit choisir une option de stock.\n\nProfit (en milliers de $) pour chaque option de stock et chaque niveau de demande :\n\n| Option | Forte (p = 0,3) | Moyenne (p = 0,5) | Faible (p = 0,2) |\n|---|---|---|---|\n| P | 50 | 40 | 10 |\n| Q | 70 | 35 | (5) |\n| R | 30 | 30 | 30 |\n\nQuelle option serait choisie selon le critère du regret minimax (minimax regret) ?",
+    "options_fr": [
+      "P",
+      "Q",
+      "R",
+      "Q et R à égalité"
+    ]
   },
   {
     "id": "p2-ch11-006",
@@ -118,7 +147,8 @@
     "unit": "$000",
     "explanation_en": "Regret = best payoff in that state less Q's payoff. High: 70 - 70 = 0; Medium: 40 - 35 = 5; Low: 30 - (-5) = 35. Maximum regret = 35 ($000).",
     "explanation_fr": "Regret = meilleur résultat de l'état - résultat de Q : 0 ; 5 ; 30 - (-5) = 35. Regret maximal = 35 (k$).",
-    "trap": "Répondre 25 en oubliant que -5 est une perte (30 - 5)."
+    "trap": "Répondre 25 en oubliant que -5 est une perte (30 - 5).",
+    "question_fr": "Corran Ltd doit choisir une option de stock.\n\nProfit (en milliers de $) pour chaque option de stock et chaque niveau de demande :\n\n| Option | Forte (p = 0,3) | Moyenne (p = 0,5) | Faible (p = 0,2) |\n|---|---|---|---|\n| P | 50 | 40 | 10 |\n| Q | 70 | 35 | (5) |\n| R | 30 | 30 | 30 |\n\nQuel est le regret maximum (maximum regret) de l'option Q, en milliers de $ ?"
   },
   {
     "id": "p2-ch11-007",
@@ -136,7 +166,8 @@
     "unit": "$000",
     "explanation_en": "Without information, EVs are P 37, Q 37.5, R 30: choose Q (37.5). With perfect information, pick the best option in each state: 0.3 x 70 + 0.5 x 40 + 0.2 x 30 = 47. EVPI = 47 - 37.5 = 9.5 ($000).",
     "explanation_fr": "Sans information : meilleure VE = Q, 37,5. Avec information parfaite : 0,3 x 70 + 0,5 x 40 + 0,2 x 30 = 47. VEIP = 47 - 37,5 = 9,5 k$.",
-    "trap": "Soustraire la VE de P (37) ou d'une autre option au lieu de la meilleure VE sans information."
+    "trap": "Soustraire la VE de P (37) ou d'une autre option au lieu de la meilleure VE sans information.",
+    "question_fr": "Corran Ltd doit choisir une option de stock.\n\nProfit (en milliers de $) pour chaque option de stock et chaque niveau de demande :\n\n| Option | Forte (p = 0,3) | Moyenne (p = 0,5) | Faible (p = 0,2) |\n|---|---|---|---|\n| P | 50 | 40 | 10 |\n| Q | 70 | 35 | (5) |\n| R | 30 | 30 | 30 |\n\nQuelle est la valeur de l'information parfaite (expected value of perfect information) sur le niveau de demande, en milliers de $ ?"
   },
   {
     "id": "p2-ch11-008",
@@ -157,7 +188,14 @@
       1
     ],
     "explanation_en": "A risk-averse, pessimistic decision maker uses maximin: it secures the best of the worst outcomes. Maximax suits risk seekers; expected value suits risk-neutral decision makers.",
-    "explanation_fr": "Un décideur prudent (averse au risque) utilise le maximin. Maximax : goût du risque. VE : neutre au risque."
+    "explanation_fr": "Un décideur prudent (averse au risque) utilise le maximin. Maximax : goût du risque. VE : neutre au risque.",
+    "question_fr": "Un conseil d'administration prudent veut éviter le pire résultat possible quoi qu'il arrive. Quel critère de décision correspond à son attitude face au risque ?",
+    "options_fr": [
+      "Maximax",
+      "Maximin",
+      "Valeur espérée",
+      "Probabilité maximale du meilleur résultat"
+    ]
   },
   {
     "id": "p2-ch11-009",
@@ -176,7 +214,12 @@
       0
     ],
     "explanation_en": "True. With perfect information the decision maker can always still choose the option chosen without it, so the EV with information is at least as high. EVPI is zero or positive.",
-    "explanation_fr": "Vrai. Avec une information parfaite, on peut toujours garder le choix initial : la VEIP est nulle ou positive."
+    "explanation_fr": "Vrai. Avec une information parfaite, on peut toujours garder le choix initial : la VEIP est nulle ou positive.",
+    "question_fr": "La valeur de l'information parfaite (expected value of perfect information) ne peut jamais être négative.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch11-010",
@@ -194,7 +237,8 @@
     "unit": "%",
     "explanation_en": "Sensitivity = NPV / PV of the flow affected. Selling price affects revenue only: 48,000 / 600,000 = 8.0%.",
     "explanation_fr": "Sensibilité = VAN / VA du flux concerné. Le prix de vente n'affecte que le chiffre d'affaires : 48 000 / 600 000 = 8,0 %.",
-    "trap": "Diviser par la VA de la marge (240 000 $), ce qui donne 20 % : c'est la sensibilité au volume, pas au prix."
+    "trap": "Diviser par la VA de la marge (240 000 $), ce qui donne 20 % : c'est la sensibilité au volume, pas au prix.",
+    "question_fr": "Un projet a une VAN (NPV) de 48 000 $. Les valeurs actuelles de ses flux de trésorerie sont :\n\n| Élément | VA |\n|---|---|\n| Chiffre d'affaires | 600 000 $ |\n| Coûts variables | (360 000 $) |\n| Coûts fixes | (90 000 $) |\n| Investissement initial | (102 000 $) |\n\nDe quel pourcentage le prix de vente pourrait-il baisser avant que la VAN ne devienne nulle (à une décimale près) ?"
   },
   {
     "id": "p2-ch11-011",
@@ -216,7 +260,14 @@
     ],
     "explanation_en": "A fall in volume reduces both revenue and variable costs, i.e. the contribution. PV of contribution = 600,000 - 360,000 = 240,000. Sensitivity = 48,000 / 240,000 = 20%.",
     "explanation_fr": "Le volume agit sur la marge (CA - coûts variables) : 48 000 / 240 000 = 20 %.",
-    "trap": "Prendre 8 % (sensibilité au prix) en divisant par le chiffre d'affaires."
+    "trap": "Prendre 8 % (sensibilité au prix) en divisant par le chiffre d'affaires.",
+    "question_fr": "Un projet a une VAN (NPV) de 48 000 $. Les valeurs actuelles de ses flux de trésorerie sont : chiffre d'affaires 600 000 $, coûts variables 360 000 $, coûts fixes 90 000 $, investissement initial 102 000 $.\n\nQuelle est la sensibilité (sensitivity) de la VAN au VOLUME des ventes ?",
+    "options_fr": [
+      "8,0 %",
+      "13,3 %",
+      "20,0 %",
+      "53,3 %"
+    ]
   },
   {
     "id": "p2-ch11-012",
@@ -238,7 +289,14 @@
     ],
     "explanation_en": "Sensitivities: selling price 48/600 = 8%; variable cost 48/360 = 13.3%; investment 48/102 = 47.1%; fixed costs 48/90 = 53.3%. The smallest percentage (selling price) is the most sensitive.",
     "explanation_fr": "Sensibilités : prix 8 % ; coûts variables 13,3 % ; investissement 47,1 % ; frais fixes 53,3 %. La plus petite = la plus critique : le prix.",
-    "trap": "Choisir le plus grand pourcentage : plus il est grand, moins la variable est sensible."
+    "trap": "Choisir le plus grand pourcentage : plus il est grand, moins la variable est sensible.",
+    "question_fr": "Un projet a une VAN (NPV) de 48 000 $. VA : chiffre d'affaires 600 000 $, coûts variables 360 000 $, coûts fixes 90 000 $, investissement initial 102 000 $.\n\nÀ quelle estimation la décision est-elle la PLUS sensible ?",
+    "options_fr": [
+      "Prix de vente",
+      "Coût variable",
+      "Investissement initial",
+      "Coûts fixes"
+    ]
   },
   {
     "id": "p2-ch11-013",
@@ -261,7 +319,14 @@
       3
     ],
     "explanation_en": "Sensitivity analysis changes one variable at a time (assumes independence), ignores the probability of each change, and does not give a decision rule. It does help identify critical variables, so that is a strength.",
-    "explanation_fr": "Limites : une variable à la fois, pas de probabilités, pas de règle de décision. Identifier les variables critiques est un avantage."
+    "explanation_fr": "Limites : une variable à la fois, pas de probabilités, pas de règle de décision. Identifier les variables critiques est un avantage.",
+    "question_fr": "Lesquelles des propositions suivantes sont des limites de l'analyse de sensibilité (sensitivity analysis) ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Elle suppose que les variables évoluent indépendamment les unes des autres",
+      "Elle ignore la probabilité de chaque variation",
+      "Elle identifie les variables critiques à surveiller",
+      "Elle n'indique pas quelle décision prendre"
+    ]
   },
   {
     "id": "p2-ch11-014",
@@ -279,7 +344,8 @@
     "unit": "$000",
     "explanation_en": "Mean = 0.2 x 10 + 0.5 x 20 + 0.3 x 40 = 24. Variance = 0.2 x (10-24)^2 + 0.5 x (20-24)^2 + 0.3 x (40-24)^2 = 39.2 + 8 + 76.8 = 124. SD = square root of 124 = 11.14.",
     "explanation_fr": "Moyenne = 24. Variance = 0,2 x 196 + 0,5 x 16 + 0,3 x 256 = 124. Écart-type = racine de 124 = 11,14 k$.",
-    "trap": "Oublier de prendre la racine carrée (124) ou oublier de pondérer par les probabilités."
+    "trap": "Oublier de prendre la racine carrée (124) ou oublier de pondérer par les probabilités.",
+    "question_fr": "Le profit annuel d'un projet suit la distribution suivante :\n\n| Profit (milliers de $) | Probabilité |\n|---|---|\n| 10 | 0,2 |\n| 20 | 0,5 |\n| 40 | 0,3 |\n\nQuel est l'écart-type (standard deviation) du profit, en milliers de $ (à deux décimales) ?"
   },
   {
     "id": "p2-ch11-015",
@@ -301,7 +367,14 @@
     ],
     "explanation_en": "Because the means differ, compare risk with the coefficient of variation (SD / mean): Alder 12/50 = 0.24; Birch 16/80 = 0.20. Birch has the lower risk per $ of expected profit and the higher EV.",
     "explanation_fr": "Moyennes différentes : utiliser le coefficient de variation (écart-type / moyenne). Alder 0,24 ; Birch 0,20. Birch est moins risqué relativement et a la VE la plus élevée.",
-    "trap": "Comparer les écarts-types bruts alors que les moyennes diffèrent."
+    "trap": "Comparer les écarts-types bruts alors que les moyennes diffèrent.",
+    "question_fr": "Deux projets mutuellement exclusifs ont les distributions de profit suivantes :\n\n| Projet | Profit espéré | Écart-type |\n|---|---|---|\n| Alder | 50 000 $ | 12 000 $ |\n| Birch | 80 000 $ | 16 000 $ |\n\nQuelle affirmation est correcte ?",
+    "options_fr": [
+      "Alder est moins risqué car son écart-type est plus faible",
+      "Les deux projets présentent le même risque relatif",
+      "Alder a le coefficient de variation (coefficient of variation) le plus faible",
+      "Birch a le coefficient de variation (coefficient of variation) le plus faible"
+    ]
   },
   {
     "id": "p2-ch11-016",
@@ -319,7 +392,8 @@
     "unit": "$m",
     "explanation_en": "x = mean - z x SD = 80 - 2.33 x 6 = 80 - 13.98 = $66.02 million. There is a 1% chance the portfolio will be worth $66.02m or less, i.e. a value at risk of $13.98m.",
     "explanation_fr": "x = moyenne - z x écart-type = 80 - 2,33 x 6 = 66,02 M$. Il y a 1 % de chance de tomber à 66,02 M$ ou moins (VaR = 13,98 M$).",
-    "trap": "Utiliser z = 1,65 (niveau 95 %) ou ajouter au lieu de soustraire."
+    "trap": "Utiliser z = 1,65 (niveau 95 %) ou ajouter au lieu de soustraire.",
+    "question_fr": "Un fonds d'investissement prévoit que son portefeuille vaudra 80 millions $ dans dix jours, avec un écart-type (standard deviation) de 6 millions $. Les valeurs suivent une loi normale. La valeur z pour une probabilité unilatérale de 1 % est 2,33.\n\nAu niveau de confiance de 99 %, quelle est la valeur du portefeuille (en millions $, à deux décimales) en dessous de laquelle il n'y a que 1 % de chances de tomber ?"
   },
   {
     "id": "p2-ch11-017",
@@ -341,7 +415,14 @@
     ],
     "explanation_en": "VaR (the loss) = z x SD = 1.65 x 2.4 = $3.96 million. There is a 5% chance the portfolio falls by $3.96m or more, to $41.04m or below.",
     "explanation_fr": "VaR (la perte) = z x écart-type = 1,65 x 2,4 = 3,96 M$. 5 % de chance que le portefeuille baisse d'au moins 3,96 M$.",
-    "trap": "Confondre la perte (3,96 M$) et la valeur plancher (41,04 M$), ou utiliser z = 2,33 (5,59 M$)."
+    "trap": "Confondre la perte (3,96 M$) et la valeur plancher (41,04 M$), ou utiliser z = 2,33 (5,59 M$).",
+    "question_fr": "Le portefeuille de négociation d'une banque a une valeur espérée de 45 millions $ dans cinq jours et un écart-type de 2,4 millions $ (loi normale). La valeur z pour une probabilité unilatérale de 5 % est 1,65.\n\nQuelle est la valeur en risque (VaR, value at risk) au niveau de confiance de 95 % ?",
+    "options_fr": [
+      "2,40 millions $",
+      "3,96 millions $",
+      "41,04 millions $",
+      "5,59 millions $"
+    ]
   },
   {
     "id": "p2-ch11-018",
@@ -363,7 +444,14 @@
     ],
     "explanation_en": "Roll back. Launch EV = 0.7 x 5 + 0.3 x (-1) = $3.2m, better than $2.5m for the patent, so launch. EV of developing = 0.6 x 3.2 - 1.5 = $0.42m.",
     "explanation_fr": "On remonte l'arbre. Lancement : 0,7 x 5 - 0,3 x 1 = 3,2 M$ > brevet 2,5 M$. VE du développement = 0,6 x 3,2 - 1,5 = 0,42 M$.",
-    "trap": "Oublier le coût de développement (1,92 M$) ou oublier la probabilité d'échec (1,70 M$)."
+    "trap": "Oublier le coût de développement (1,92 M$) ou oublier la probabilité d'échec (1,70 M$).",
+    "question_fr": "Glenmore plc peut dépenser 1,5 M$ pour développer un appareil. Le développement a 0,6 chance de réussir ; un échec n'entraîne aucun autre flux de trésorerie. En cas de réussite, Glenmore peut soit vendre le brevet pour 2,5 M$, soit lancer l'appareil elle-même : une forte demande (p = 0,7) rapporte 5 M$ nets ; une faible demande (p = 0,3) entraîne une perte nette de 1 M$.\n\nQuelle est la valeur espérée (expected value) de la décision de développer l'appareil ?",
+    "options_fr": [
+      "0,42 M$",
+      "1,92 M$",
+      "1,70 M$",
+      "0,00 M$"
+    ]
   },
   {
     "id": "p2-ch11-019",
@@ -381,7 +469,8 @@
     "unit": "$m",
     "explanation_en": "Launch EV = 0.5 x 5 + 0.5 x (-1) = $2.0m, less than the $2.8m patent sale, so at the decision node choose the patent. EV of developing = 0.6 x 2.8 - 1.5 = $0.18m.",
     "explanation_fr": "Lancement : 0,5 x 5 - 0,5 x 1 = 2,0 M$ < brevet 2,8 M$ : on vend le brevet. VE = 0,6 x 2,8 - 1,5 = 0,18 M$.",
-    "trap": "Garder automatiquement le lancement : à chaque nœud de décision, on retient la meilleure branche."
+    "trap": "Garder automatiquement le lancement : à chaque nœud de décision, on retient la meilleure branche.",
+    "question_fr": "Même structure que précédemment, avec de nouvelles estimations. Le développement coûte 1,5 M$ et réussit avec une probabilité de 0,6 (échec = aucun autre flux de trésorerie). En cas de réussite, Glenmore peut vendre le brevet pour 2,8 M$ ou lancer le produit : une forte demande (p = 0,5) rapporte 5 M$ nets, une faible demande (p = 0,5) entraîne une perte nette de 1 M$.\n\nQuelle est la valeur espérée (expected value) du développement, en millions $ (deux décimales) ?"
   },
   {
     "id": "p2-ch11-020",
@@ -402,7 +491,14 @@
       2
     ],
     "explanation_en": "Decision points are squares and chance (outcome) points are circles. The tree is drawn left to right and evaluated right to left ('rolling back'): EVs at circles, best choice at squares.",
-    "explanation_fr": "Décision = carré, événement aléatoire = cercle. On dessine de gauche à droite et on évalue de droite à gauche (roll back)."
+    "explanation_fr": "Décision = carré, événement aléatoire = cercle. On dessine de gauche à droite et on évalue de droite à gauche (roll back).",
+    "question_fr": "Dans un arbre de décision (decision tree), comment représente-t-on normalement les points de décision et les points d'issue (aléatoires), et comment l'arbre est-il évalué ?",
+    "options_fr": [
+      "Décisions en cercles, issues en carrés ; évalué de gauche à droite",
+      "Décisions en carrés, issues en cercles ; évalué de gauche à droite",
+      "Décisions en carrés, issues en cercles ; évalué de droite à gauche",
+      "Décisions en triangles, issues en cercles ; évalué de droite à gauche"
+    ]
   },
   {
     "id": "p2-ch11-021",
@@ -420,7 +516,8 @@
     "unit": "$000",
     "explanation_en": "Without survey: EV of launch = 0.6 x 100 - 0.4 x 80 = 28 > 0, so launch. Joint probabilities: good & says good 0.54; poor & says good 0.04; good & says poor 0.06; poor & says poor 0.36. If 'good': launch, value 0.54 x 100 - 0.04 x 80 = 50.8. If 'poor': 0.06 x 100 - 0.36 x 80 = -22.8, so do not launch (0). EV with survey = 50.8. Value of imperfect information = 50.8 - 28 = 22.8 ($000).",
     "explanation_fr": "Sans étude : VE = 28 k$. Probabilités jointes : 0,54 ; 0,04 ; 0,06 ; 0,36. Si 'bon' : 54 - 3,2 = 50,8 ; si 'mauvais' : -22,8, donc ne pas lancer (0). VE avec étude = 50,8. Valeur de l'information imparfaite = 50,8 - 28 = 22,8 k$.",
-    "trap": "Calculer la VEIP (32 k$) au lieu de la valeur de l'information imparfaite, ou garder la VE négative de la branche 'mauvais'."
+    "trap": "Calculer la VEIP (32 k$) au lieu de la valeur de l'information imparfaite, ou garder la VE négative de la branche 'mauvais'.",
+    "question_fr": "Halden Ltd peut lancer un produit. Si le marché est bon (p = 0,6), le profit est de 100 000 $ ; s'il est mauvais (p = 0,4), la perte est de 80 000 $. Ne pas lancer donne zéro. Un cabinet d'études propose une enquête fiable à 90 % : elle prévoit « bon » pour 90 % des marchés réellement bons et « mauvais » pour 90 % des marchés réellement mauvais. Halden agira selon le résultat de l'enquête.\n\nQuel est le montant maximum que Halden devrait payer pour l'enquête (valeur de l'information imparfaite, value of imperfect information), en milliers de $ (une décimale) ?"
   },
   {
     "id": "p2-ch11-022",
@@ -442,7 +539,14 @@
     ],
     "explanation_en": "Use a contingency table for 1,000 lamps: Northfield 700, of which 14 faulty; Southgate 300, of which 15 faulty. Total faulty = 29. P(Southgate | faulty) = 15 / 29 = 51.7%.",
     "explanation_fr": "Tableau de contingence sur 1 000 lampes : Northfield 14 défectueuses, Southgate 15. P(Southgate | défectueuse) = 15 / 29 = 51,7 %.",
-    "trap": "Répondre 30 % (probabilité a priori) ou 1,5 % (probabilité jointe)."
+    "trap": "Répondre 30 % (probabilité a priori) ou 1,5 % (probabilité jointe).",
+    "question_fr": "Un détaillant achète 70 % de ses lampes à Northfield et 30 % à Southgate. 2 % des lampes Northfield et 5 % des lampes Southgate sont défectueuses. Une lampe choisie au hasard est défectueuse.\n\nQuelle est la probabilité qu'elle provienne de Southgate ?",
+    "options_fr": [
+      "30,0 %",
+      "51,7 %",
+      "5,0 %",
+      "1,5 %"
+    ]
   },
   {
     "id": "p2-ch11-023",
@@ -459,7 +563,8 @@
     "tolerance": 0,
     "unit": "$",
     "explanation_en": "Because price and volume are independent, E(revenue) = E(price) x E(volume) = (0.6 x 20 + 0.4 x 25) x (0.5 x 1,000 + 0.5 x 1,400) = 22 x 1,200 = $26,400. A joint-probability table of the four combinations gives the same answer.",
-    "explanation_fr": "Prix et volume indépendants : VE(CA) = VE(prix) x VE(volume) = 22 x 1 200 = 26 400 $ (même résultat avec le tableau des 4 combinaisons)."
+    "explanation_fr": "Prix et volume indépendants : VE(CA) = VE(prix) x VE(volume) = 22 x 1 200 = 26 400 $ (même résultat avec le tableau des 4 combinaisons).",
+    "question_fr": "Le prix de vente d'un produit sera de 20 $ (p = 0,6) ou de 25 $ (p = 0,4). Indépendamment, le volume des ventes sera de 1 000 unités (p = 0,5) ou de 1 400 unités (p = 0,5).\n\nQuel est le chiffre d'affaires espéré ?"
   },
   {
     "id": "p2-ch11-024",
@@ -481,7 +586,14 @@
     ],
     "explanation_en": "Joint outcomes: $20,000 (0.3), $28,000 (0.3), $25,000 (0.2), $35,000 (0.2). Only $28,000 and $35,000 exceed $25,000: 0.3 + 0.2 = 0.5.",
     "explanation_fr": "Combinaisons : 20 000 (0,3) ; 28 000 (0,3) ; 25 000 (0,2) ; 35 000 (0,2). Plus de 25 000 : 0,3 + 0,2 = 0,5.",
-    "trap": "Inclure 25 000 $ (exactement égal) et répondre 0,7."
+    "trap": "Inclure 25 000 $ (exactement égal) et répondre 0,7.",
+    "question_fr": "Avec les mêmes données (prix 20 $ p = 0,6 ou 25 $ p = 0,4 ; volume 1 000 ou 1 400 unités, chacun p = 0,5, indépendants), quelle est la probabilité que le chiffre d'affaires soit SUPÉRIEUR à 25 000 $ ?",
+    "options_fr": [
+      "0,2",
+      "0,3",
+      "0,5",
+      "0,7"
+    ]
   },
   {
     "id": "p2-ch11-025",
@@ -502,7 +614,14 @@
       3
     ],
     "explanation_en": "Simulation assigns probability distributions to many input variables, uses random numbers to pick values for each run, and repeats the calculation many times. The result is a probability distribution of outcomes (e.g. NPV), not a single answer.",
-    "explanation_fr": "La simulation attribue des lois de probabilité à de nombreuses variables, tire des nombres aléatoires et répète le calcul : on obtient une distribution des VAN."
+    "explanation_fr": "La simulation attribue des lois de probabilité à de nombreuses variables, tire des nombres aléatoires et répète le calcul : on obtient une distribution des VAN.",
+    "question_fr": "Quelle affirmation décrit le mieux la simulation de Monte Carlo (Monte Carlo simulation) utilisée en évaluation d'investissements ?",
+    "options_fr": [
+      "Elle trouve la décision optimale unique par programmation linéaire",
+      "Elle fait varier une variable à la fois pour trouver la valeur de point mort",
+      "Elle remplace les probabilités par des scénarios optimiste, pessimiste et le plus probable",
+      "Elle utilise des nombres aléatoires pour générer de nombreux résultats et construire une distribution des résultats"
+    ]
   },
   {
     "id": "p2-ch11-026",
@@ -525,7 +644,14 @@
       3
     ],
     "explanation_en": "Simulation models can be time-consuming and costly to build, results depend on the quality of the probability estimates, and the output is a distribution that still needs judgement. It can handle many interdependent variables, which is an advantage, not a drawback.",
-    "explanation_fr": "Inconvénients : modèle long et coûteux, dépend de la qualité des probabilités, ne donne pas de décision. Gérer beaucoup de variables liées est un avantage."
+    "explanation_fr": "Inconvénients : modèle long et coûteux, dépend de la qualité des probabilités, ne donne pas de décision. Gérer beaucoup de variables liées est un avantage.",
+    "question_fr": "Lesquels des éléments suivants sont des inconvénients de la simulation pour évaluer le risque d'un projet ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Les modèles peuvent être complexes et coûteux à construire",
+      "Les résultats ne valent que ce que valent les distributions de probabilité utilisées",
+      "Elle ne peut pas traiter plus de deux variables incertaines",
+      "Elle n'indique pas à elle seule à la direction quelle décision prendre"
+    ]
   },
   {
     "id": "p2-ch11-027",
@@ -546,7 +672,14 @@
       0
     ],
     "explanation_en": "Stress testing assesses how vulnerable the business is to severe but plausible adverse events (loss of a major customer, a cyberattack, a sharp recession), to see whether it could survive them.",
-    "explanation_fr": "Le stress test mesure la vulnérabilité de l'entreprise face à des événements défavorables sévères mais plausibles."
+    "explanation_fr": "Le stress test mesure la vulnérabilité de l'entreprise face à des événements défavorables sévères mais plausibles.",
+    "question_fr": "Quel est l'objectif principal d'un test de résistance (stress testing) d'un budget ou d'un business plan ?",
+    "options_fr": [
+      "Voir dans quelle mesure l'entreprise résisterait à des conditions défavorables hypothétiques sévères",
+      "Calculer le profit le plus probable de l'exercice",
+      "Trouver la valeur de l'information parfaite",
+      "Répartir les frais fixes entre les produits"
+    ]
   },
   {
     "id": "p2-ch11-028",
@@ -568,7 +701,14 @@
     ],
     "explanation_en": "Budgeted profit = 900 - 540 - 200 = $160,000. Lost sales = 20% x 900,000 = $180,000, losing a margin of 30% x 180,000 = $54,000. Revised profit = 160,000 - 54,000 = $106,000.",
     "explanation_fr": "Profit budgété = 160 000 $. Marge perdue = 30 % x 180 000 = 54 000 $. Profit révisé = 106 000 $.",
-    "trap": "Retirer tout le CA du client (-20 000 $) au lieu de sa seule marge."
+    "trap": "Retirer tout le CA du client (-20 000 $) au lieu de sa seule marge.",
+    "question_fr": "Le budget de Kestrel Ltd prévoit un chiffre d'affaires de 900 000 $, un coût des ventes de 540 000 $ et d'autres charges d'exploitation de 200 000 $. Elle teste la perte de son principal client (stress test), qui représente 20 % du chiffre d'affaires et dégage une marge de 30 % sur ses ventes (les autres charges d'exploitation ne changeraient pas).\n\nQuel est le profit budgété révisé ?",
+    "options_fr": [
+      "106 000 $",
+      "124 000 $",
+      "(20 000 $)",
+      "128 000 $"
+    ]
   },
   {
     "id": "p2-ch11-029",
@@ -590,7 +730,14 @@
     ],
     "explanation_en": "Scenario planning identifies key environmental factors and builds a few consistent pictures of the future (often most likely, best case, worst case), with plans for each.",
     "explanation_fr": "La planification par scénarios construit quelques futurs cohérents (le plus probable, le meilleur, le pire) et un plan pour chacun.",
-    "trap": "Choisir la sensibilité, qui ne change qu'une variable à la fois."
+    "trap": "Choisir la sensibilité, qui ne change qu'une variable à la fois.",
+    "question_fr": "Une entreprise prépare un plan pour un avenir « le plus probable », un « cas le plus favorable » et un « cas le plus défavorable », chacun fondé sur des hypothèses différentes concernant des facteurs clés de l'environnement tels que l'économie et la réglementation. Comment s'appelle cette technique ?",
+    "options_fr": [
+      "Analyse de sensibilité",
+      "Planification par scénarios (scenario planning)",
+      "Simulation",
+      "Analyse par la valeur espérée"
+    ]
   },
   {
     "id": "p2-ch11-030",
@@ -609,7 +756,12 @@
       0
     ],
     "explanation_en": "True. Under risk, outcomes and their probabilities can be estimated (e.g. from past data). Under uncertainty, probabilities cannot be assigned, so criteria such as maximin or minimax regret are used.",
-    "explanation_fr": "Vrai. Risque : probabilités estimables. Incertitude : pas de probabilités, on utilise maximin, maximax ou minimax regret."
+    "explanation_fr": "Vrai. Risque : probabilités estimables. Incertitude : pas de probabilités, on utilise maximin, maximax ou minimax regret.",
+    "question_fr": "En prise de décision, le « risque » (risk) décrit les situations où des probabilités peuvent être attribuées aux résultats possibles, tandis que l'« incertitude » (uncertainty) décrit les situations où ce n'est pas possible.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch11-031",
@@ -633,7 +785,15 @@
       3
     ],
     "explanation_en": "Expected values, simulation and value at risk all rely on probabilities or probability distributions. Maximin and minimax regret are used when probabilities are not known; sensitivity analysis does not use probabilities either.",
-    "explanation_fr": "Utilisent des probabilités : VE, simulation, VaR. Maximin, minimax regret et sensibilité n'en utilisent pas."
+    "explanation_fr": "Utilisent des probabilités : VE, simulation, VaR. Maximin, minimax regret et sensibilité n'en utilisent pas.",
+    "question_fr": "Lesquelles des techniques suivantes utilisent des probabilités de résultats ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Valeurs espérées",
+      "Maximin",
+      "Simulation",
+      "Valeur en risque (VaR)",
+      "Regret minimax"
+    ]
   },
   {
     "id": "p2-ch11-032",
@@ -654,6 +814,13 @@
       2
     ],
     "explanation_en": "A risk premium is a simple adjustment, but the size of the premium is subjective and it does not show the range or probability of outcomes. It also penalises distant cash flows more heavily.",
-    "explanation_fr": "Une prime de risque est simple mais subjective : elle ne montre ni l'éventail ni la probabilité des résultats."
+    "explanation_fr": "Une prime de risque est simple mais subjective : elle ne montre ni l'éventail ni la probabilité des résultats.",
+    "question_fr": "Une entreprise traite le risque dans ses investissements en utilisant un taux d'actualisation plus élevé pour les projets plus risqués. Quelle est la principale faiblesse de cette approche ?",
+    "options_fr": [
+      "Elle ne peut pas être utilisée avec la VAN",
+      "Elle rejette toujours tous les projets risqués",
+      "La prime retenue est subjective et ne donne aucune information sur la dispersion des résultats",
+      "Elle ignore la valeur temps de l'argent"
+    ]
   }
 ]

@@ -8,6 +8,7 @@ import { didStudyToday, streak, weeklyXp } from '../lib/stats'
 import { examPlan } from '../lib/insights'
 import { Icon, type IconName } from '../components/Icon'
 import { ProgressBar } from '../components/ui'
+import { DEFAULT_EXAM_DATE } from '../config'
 
 const SUBJECTS = [
   { code: 'P2', name: 'Advanced Management Accounting', active: true },
@@ -30,7 +31,7 @@ export default function Home() {
   const xp = weeklyXp(data.attempts, now)
   // objectif du jour = cartes révisées ; les questions d'examen blanc (même laissées vides) n'y comptent pas
   const todayCount = data.attempts.filter((a) => a.mode === 'swipe' && new Date(a.created_at).toDateString() === now.toDateString()).length
-  const plan = examPlan(examDate, p2.length - mastered, now)
+  const plan = examPlan(examDate ?? DEFAULT_EXAM_DATE, p2.length - mastered, now)
 
   return (
     <div className="space-y-6">

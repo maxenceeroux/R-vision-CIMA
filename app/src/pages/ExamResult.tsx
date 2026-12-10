@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { CARD_BY_ID } from '../content/load'
-import { P2_SECTION_LABELS, SECTIONS, type Card } from '../content/types'
-import { checkAnswer } from '../lib/scoring'
+import { P2_SECTION_LABELS, SECTIONS, type Card, type QuestionLang } from '../content/types'
+import { checkAnswer, type Response } from '../lib/scoring'
 import { PASS_SCALED, TARGET_RATIO, estimateScaled } from '../lib/exam'
-import { loadExamDetail, useData } from '../state/store'
-import { AnswerInput, Explanation, QuestionText } from '../components/Answer'
+import { loadExamDetail, useData, useSettings } from '../state/store'
+import { AnswerInput, Explanation, LangToggle, QuestionText } from '../components/Answer'
 import { Chip, PageHeader, Panel, ProgressBar, toneFor } from '../components/ui'
 import { Icon } from '../components/Icon'
 
@@ -26,6 +26,7 @@ export default function ExamResult() {
       .map((cid, k) => ({ card: CARD_BY_ID.get(cid), k }))
       .filter((x): x is { card: Card; k: number } => !!x.card)
       .map(({ card, k }) => ({ card, k, response: detail.responses[k], flag: detail.flags[k], ok: checkAnswer(card, detail.responses[k]) })) ?? []
+  const translated = detail?.translated?.filter(Boolean).length ?? 0
   const shown = items.filter((x) => (filter === 'all' ? true : filter === 'wrong' ? !x.ok : x.flag))
 
   return (
@@ -39,6 +40,11 @@ export default function ExamResult() {
         <p className="mt-3 inline-block rounded-2xl bg-surface-2 px-4 py-1.5 text-sm text-balance">
           Estimation ≈ <strong className="tabular-nums">{scaled}/150</strong> (seuil {PASS_SCALED}) · {pass ? 'réussite probable' : 'en dessous du seuil'}
         </p>
+        {translated > 0 && (
+          <p className="mt-3 inline-flex items-center gap-1.5 rounded-2xl bg-warn-soft px-3 py-1.5 text-sm text-warn">
+            🇫🇷 {translated} question{translated > 1 ? 's' : ''} lue{translated > 1 ? 's' : ''} en français · le jour J, tout sera en anglais
+          </p>
+        )}
         <p className="mt-2 text-xs text-muted">
           Estimation non officielle : CIMA met le score à l'échelle sans publier la conversion. Vise au moins {Math.round(TARGET_RATIO * 100)} % en examen blanc.
         </p>
@@ -85,17 +91,15 @@ export default function ExamResult() {
           </div>
           <ul className="space-y-3">
             {shown.map(({ card, k, response, ok, flag }) => (
-              <li key={card.id} className="rounded-3xl border border-line bg-surface p-5 shadow-card">
-                <p className={`mb-3 flex items-center gap-2 text-sm font-semibold ${ok ? 'text-ok' : 'text-bad'}`}>
-                  <Icon name={ok ? 'check' : 'close'} size={18} /> Question {k + 1} · Section {card.section} · {card.topic}
-                  {flag && <Icon name="flag" size={16} className="ml-auto text-warn" />}
-                </p>
-                <div className="space-y-4">
-                  <QuestionText card={card} />
-                  <AnswerInput card={card} response={response} reveal idPrefix={`res-${k}`} />
-                  <Explanation card={card} />
-                </div>
-              </li>
+              <CorrectionItem
+                key={card.id}
+                card={card}
+                k={k}
+                response={response}
+                ok={ok}
+                flag={flag}
+                wasTranslated={!!detail.translated?.[k]}
+              />
             ))}
             {shown.length === 0 && <p className="text-muted">Rien à afficher pour ce filtre.</p>}
           </ul>
@@ -107,5 +111,41 @@ export default function ExamResult() {
         Retour aux examens
       </Link>
     </div>
+  )
+}
+
+function CorrectionItem({
+  card,
+  k,
+  response,
+  ok,
+  flag,
+  wasTranslated,
+}: {
+  card: Card
+  k: number
+  response: Response | null
+  ok: boolean
+  flag: boolean
+  wasTranslated: boolean
+}) {
+  const { questionLang } = useSettings()
+  const [lang, setLang] = useState<QuestionLang>(questionLang)
+  return (
+    <li className="rounded-3xl border border-line bg-surface p-5 shadow-card">
+      <div className="mb-3 flex flex-wrap items-center gap-2">
+        <p className={`flex min-w-0 flex-1 items-center gap-2 text-sm font-semibold ${ok ? 'text-ok' : 'text-bad'}`}>
+          <Icon name={ok ? 'check' : 'close'} size={18} className="shrink-0" /> Question {k + 1} · Section {card.section} · {card.topic}
+          {flag && <Icon name="flag" size={16} className="shrink-0 text-warn" />}
+          {wasTranslated && <span className="font-medium text-muted">· lue en FR</span>}
+        </p>
+        <LangToggle card={card} lang={lang} onChange={setLang} />
+      </div>
+      <div className="space-y-4">
+        <QuestionText card={card} lang={lang} />
+        <AnswerInput card={card} response={response} reveal idPrefix={`res-${k}`} lang={lang} />
+        <Explanation card={card} />
+      </div>
+    </li>
   )
 }

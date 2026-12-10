@@ -12,6 +12,10 @@ export interface Card {
   difficulty: 1 | 2 | 3
   question: string
   options?: string[]
+  /** Traduction française facultative de `question` (aide, l'examen réel est en anglais). */
+  question_fr?: string
+  /** Traduction des options, même ordre et mêmes index que `options`. */
+  options_fr?: string[]
   answer: number[]
   tolerance?: number
   unit?: string
@@ -34,4 +38,13 @@ export const P2_SECTION_LABELS: Record<Section, string> = {
   B: 'Capital investment decision-making',
   C: 'Managing and controlling the performance of organisational units',
   D: 'Risk and control',
+}
+
+export type QuestionLang = 'en' | 'fr'
+
+/** Vrai si la carte a une traduction utilisable (options traduites au complet le cas échéant). */
+export function hasFrench(c: Card): boolean {
+  if (!c.question_fr?.trim()) return false
+  if (c.type === 'numeric' || !c.options) return true
+  return Array.isArray(c.options_fr) && c.options_fr.length === c.options.length
 }

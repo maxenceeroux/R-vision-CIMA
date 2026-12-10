@@ -1,4 +1,4 @@
-import { useMemo, type ReactNode } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'motion/react'
 import { CARDS, CARD_BY_ID, chapterTopic } from '../content/load'
@@ -15,7 +15,11 @@ import {
   readiness,
   sectionInsights,
   timeSpentSince,
+  topicGaps,
+  unseenByChapter,
   weakSpots,
+  type TopicGap,
+  type UnseenChapter,
 } from '../lib/insights'
 import { Icon, type IconName } from '../components/Icon'
 import { PageHeader, Panel } from '../components/ui'
@@ -47,6 +51,8 @@ export default function Dashboard() {
       chapters: chapterInsights(p2, data.states, now),
       ready: readiness(sections, exams),
       weak: weakSpots(CARD_BY_ID, attempts),
+      gaps: topicGaps(CARD_BY_ID, attempts),
+      unseen: unseenByChapter(p2, data.states),
       sure: confidentSummary(CARD_BY_ID, attempts),
       trend: examTrend(exams),
       days: activity(attempts, 30, now),
@@ -160,7 +166,7 @@ export default function Dashboard() {
                     <span className="w-7 shrink-0 text-sm font-semibold tabular-nums text-muted">{String(c.chapter).padStart(2, '0')}</span>
                     <div className="min-w-0 flex-1">
                       <div className="flex items-baseline justify-between gap-2">
-                        <p className="truncate text-sm font-medium">{chapterTopic(c.chapter)}</p>
+                        <p className="min-w-0 break-words text-sm font-medium leading-snug [overflow-wrap:anywhere]">{chapterTopic(c.chapter)}</p>
                         <span className="shrink-0 text-xs tabular-nums text-muted">
                           {c.mastered}/{c.total}
                         </span>
@@ -199,7 +205,7 @@ export default function Dashboard() {
                 <li key={`${w.chapter}-${w.topic}`} className="flex items-center gap-3 rounded-2xl bg-surface-2 p-3">
                   <span className="grid size-8 shrink-0 place-items-center rounded-full bg-bad-soft text-sm font-bold text-bad">{i + 1}</span>
                   <div className="min-w-0 flex-1">
-                    <p className="truncate text-sm font-medium">{w.topic}</p>
+                    <p className="break-words text-sm font-medium leading-snug [overflow-wrap:anywhere]">{w.topic}</p>
                     <p className="text-xs text-muted">
                       Ch. {w.chapter} · {w.errors} erreur{w.errors > 1 ? 's' : ''} sur {w.attempts} · {pct(w.accuracy)} de réussite
                     </p>
@@ -265,7 +271,12 @@ export default function Dashboard() {
         </Panel>
       </Reveal>
 
-      <Reveal i={4} className="grid gap-4 lg:grid-cols-2">
+      <Reveal i={4} className="grid gap-4 lg:grid-cols-5">
+        <TopicGaps gaps={v.gaps} className="lg:col-span-3" />
+        <UnseenChapters unseen={v.unseen} className="lg:col-span-2" />
+      </Reveal>
+
+      <Reveal i={5} className="grid gap-4 lg:grid-cols-2">
         <Panel>
           <SectionTitle title="Examens blancs" subtitle="Score estimé sur 150" />
           {v.trend.length === 0 ? (
@@ -311,6 +322,87 @@ export default function Dashboard() {
         </Panel>
       </Reveal>
     </div>
+  )
+}
+
+const GAPS_SHOWN = 8
+
+function TopicGaps({ gaps, className }: { gaps: TopicGap[]; className?: string }) {
+  const [all, setAll] = useState(false)
+  const list = all ? gaps : gaps.slice(0, GAPS_SHOWN)
+  return (
+    <Panel className={className}>
+      <SectionTitle title="Mes lacunes par thème" subtitle="Thèmes travaillés au moins 2 fois, du plus raté au mieux réussi" />
+      {gaps.length === 0 ? (
+        <Empty text="Réponds au moins 2 fois sur un même thème pour le voir apparaître ici." />
+      ) : (
+        <>
+          <ul className="mt-3 divide-y divide-line">
+            {list.map((g) => (
+              <li key={g.topic} className="flex items-center gap-3 py-2.5">
+                <span
+                  className={`grid min-w-12 shrink-0 place-items-center rounded-xl px-1.5 py-1 text-sm font-bold tabular-nums ${
+                    g.accuracy < 0.5 ? 'bg-bad-soft text-bad' : g.accuracy < 0.8 ? 'bg-warn-soft text-warn' : 'bg-ok-soft text-ok'
+                  }`}
+                >
+                  {pct(g.accuracy)}
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="break-words text-sm font-medium leading-snug [overflow-wrap:anywhere]">{g.topic}</p>
+                  <p className="text-xs text-muted">
+                    Ch. {g.chapter} · {g.attempts} tentative{g.attempts > 1 ? 's' : ''} · {pct(g.accuracy)} de réussite
+                  </p>
+                </div>
+                <Link
+                  to={`/deck?${new URLSearchParams({ topic: g.topic })}`}
+                  aria-label={`Réviser ce thème : ${g.topic}`}
+                  className="inline-flex min-h-10 shrink-0 items-center rounded-xl border border-line px-3 text-sm font-semibold text-accent transition hover:border-accent"
+                >
+                  Réviser ce thème
+                </Link>
+              </li>
+            ))}
+          </ul>
+          {gaps.length > GAPS_SHOWN && (
+            <button
+              type="button"
+              aria-expanded={all}
+              onClick={() => setAll(!all)}
+              className="mt-2 inline-flex min-h-10 items-center text-sm font-semibold text-accent hover:underline"
+            >
+              {all ? 'Afficher moins' : `Afficher les ${gaps.length} thèmes`}
+            </button>
+          )}
+        </>
+      )}
+    </Panel>
+  )
+}
+
+function UnseenChapters({ unseen, className }: { unseen: UnseenChapter[]; className?: string }) {
+  const total = unseen.reduce((n, u) => n + u.unseen, 0)
+  return (
+    <Panel className={className}>
+      <SectionTitle title="Cartes jamais vues" subtitle={total ? `${total} carte${total > 1 ? 's' : ''} à découvrir` : undefined} />
+      {unseen.length === 0 ? (
+        <Empty text="Tu as vu toutes les cartes au moins une fois." />
+      ) : (
+        <ul className="mt-3 divide-y divide-line">
+          {unseen.map((u) => (
+            <li key={u.chapter}>
+              <Link to={`/deck?ch=${u.chapter}`} className="-mx-2 flex items-center gap-3 rounded-xl px-2 py-2.5 transition hover:bg-surface-2">
+                <span className="w-7 shrink-0 text-sm font-semibold tabular-nums text-muted">{String(u.chapter).padStart(2, '0')}</span>
+                <p className="min-w-0 flex-1 break-words text-sm leading-snug [overflow-wrap:anywhere]">{chapterTopic(u.chapter)}</p>
+                <span className="shrink-0 text-xs tabular-nums text-muted">
+                  <b className="text-fg">{u.unseen}</b>/{u.total}
+                </span>
+                <Icon name="right" size={18} className="shrink-0 text-muted" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </Panel>
   )
 }
 

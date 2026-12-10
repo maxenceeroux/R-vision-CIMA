@@ -18,7 +18,14 @@
       1
     ],
     "explanation_en": "Risk exists when the possible outcomes and their probabilities can be estimated. Uncertainty arises from lack of information: probabilities cannot be assigned. More information reduces uncertainty.",
-    "explanation_fr": "Risque : on peut attribuer des probabilités aux résultats. Incertitude : manque d'information, pas de probabilités possibles."
+    "explanation_fr": "Risque : on peut attribuer des probabilités aux résultats. Incertitude : manque d'information, pas de probabilités possibles.",
+    "question_fr": "Quelle affirmation distingue le mieux le risque (risk) de l'incertitude (uncertainty) ?",
+    "options_fr": [
+      "Le risque ne peut jamais être mesuré ; l'incertitude, si",
+      "Des probabilités peuvent être attribuées en situation de risque mais pas en situation d'incertitude",
+      "Le risque ne couvre que les pertes ; l'incertitude ne couvre que les gains",
+      "Le risque s'applique aux événements externes, l'incertitude aux événements internes"
+    ]
   },
   {
     "id": "p2-ch12-002",
@@ -40,7 +47,14 @@
     ],
     "explanation_en": "Low likelihood / high impact risks are usually transferred, typically by insurance. High/high: avoid. High likelihood / low impact: reduce. Low/low: accept.",
     "explanation_fr": "Faible probabilité / fort impact : transférer (assurance). Fort/fort : éviter. Forte probabilité / faible impact : réduire. Faible/faible : accepter.",
-    "trap": "Choisir 'avoid' parce que l'impact est fort : l'évitement est réservé aux risques à la fois probables et graves."
+    "trap": "Choisir 'avoid' parce que l'impact est fort : l'évitement est réservé aux risques à la fois probables et graves.",
+    "question_fr": "Selon le cadre TARA (TARA framework) et une cartographie des risques (risk map), quelle réponse est normalement appropriée pour un risque de FAIBLE probabilité mais à FORT impact (par exemple, un incendie détruisant l'entrepôt principal) ?",
+    "options_fr": [
+      "Transférer",
+      "Éviter",
+      "Réduire",
+      "Accepter"
+    ]
   },
   {
     "id": "p2-ch12-003",
@@ -61,7 +75,14 @@
       1
     ],
     "explanation_en": "A risk that is both likely and severe should usually be avoided, for example by withdrawing from the activity, market or country concerned.",
-    "explanation_fr": "Risque probable et grave : l'éviter, par exemple en se retirant de l'activité ou du pays."
+    "explanation_fr": "Risque probable et grave : l'éviter, par exemple en se retirant de l'activité ou du pays.",
+    "question_fr": "Selon le cadre TARA (TARA framework), quelle réponse est normalement appropriée pour un risque à la fois très probable et à impact grave ?",
+    "options_fr": [
+      "Accepter",
+      "Éviter",
+      "Transférer",
+      "Réduire"
+    ]
   },
   {
     "id": "p2-ch12-004",
@@ -82,7 +103,14 @@
       3
     ],
     "explanation_en": "High likelihood, low impact risks are best reduced (mitigated) with internal controls, training and better procedures, to lower their frequency.",
-    "explanation_fr": "Forte probabilité, faible impact : réduire le risque (contrôles internes, formation, procédures)."
+    "explanation_fr": "Forte probabilité, faible impact : réduire le risque (contrôles internes, formation, procédures).",
+    "question_fr": "Une chaîne hôtelière subit souvent de petites casses et des réclamations mineures de clients. Chaque incident coûte peu, mais ils surviennent chaque semaine. Quelle réponse TARA est la plus adaptée ?",
+    "options_fr": [
+      "Éviter",
+      "Transférer",
+      "Accepter",
+      "Réduire"
+    ]
   },
   {
     "id": "p2-ch12-005",
@@ -105,7 +133,14 @@
       3
     ],
     "explanation_en": "Buying insurance transfers (shares) risk. Selling a subsidiary in an unstable country avoids the risk. Taking no action on a minor risk of rain is acceptance. Installing a sprinkler system reduces the impact of fire; it is reduction, not avoidance.",
-    "explanation_fr": "Assurance = transfert. Vendre une filiale dans un pays instable = évitement. Ne rien faire face à un faible risque de pluie = acceptation. Installer des sprinklers = réduction, pas évitement."
+    "explanation_fr": "Assurance = transfert. Vendre une filiale dans un pays instable = évitement. Ne rien faire face à un faible risque de pluie = acceptation. Installer des sprinklers = réduction, pas évitement.",
+    "question_fr": "Associez chaque action à la réponse TARA. Lesquelles des associations suivantes sont correctes ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Souscrire une assurance = Transférer",
+      "Installer un système de sprinklers = Éviter",
+      "Céder une filiale située dans un pays politiquement instable = Éviter",
+      "Ne rien faire face à un faible risque de pluie lors d'un événement en plein air = Accepter"
+    ]
   },
   {
     "id": "p2-ch12-006",
@@ -127,7 +162,14 @@
     ],
     "explanation_en": "Risk appetite (the amount of risk the organisation is willing to accept in pursuit of value) depends on risk capacity (how much risk it can bear) and risk attitude (how risk averse or risk seeking the board is).",
     "explanation_fr": "Appétit pour le risque = capacité à supporter le risque + attitude face au risque (aversion ou goût du risque).",
-    "trap": "Choisir 'likelihood and impact' : ce sont les axes de la carte des risques, pas l'appétit."
+    "trap": "Choisir 'likelihood and impact' : ce sont les axes de la carte des risques, pas l'appétit.",
+    "question_fr": "Un conseil d'administration définit son appétence au risque (risk appetite). Selon les recommandations du CIMA, l'appétence au risque est déterminée par quels deux facteurs ?",
+    "options_fr": [
+      "Risque inhérent et risque résiduel",
+      "Probabilité et impact",
+      "Capacité de risque (risk capacity) et attitude face au risque (risk attitude)",
+      "Risque à la hausse et risque à la baisse"
+    ]
   },
   {
     "id": "p2-ch12-007",
@@ -148,7 +190,14 @@
       0
     ],
     "explanation_en": "Residual risk is the risk that remains after the organisation's controls and risk responses have been taken into account.",
-    "explanation_fr": "Le risque résiduel est le risque qui subsiste après la mise en place des contrôles."
+    "explanation_fr": "Le risque résiduel est le risque qui subsiste après la mise en place des contrôles.",
+    "question_fr": "Qu'est-ce que le risque résiduel (residual risk) ?",
+    "options_fr": [
+      "Le risque qui subsiste après l'application des contrôles",
+      "Le risque avant prise en compte de tout contrôle",
+      "Un risque intégralement transféré à un assureur",
+      "Le risque que le marché rémunère par un rendement plus élevé"
+    ]
   },
   {
     "id": "p2-ch12-008",
@@ -167,7 +216,12 @@
       1
     ],
     "explanation_en": "False. The traditional view focused on conformance and avoiding the downside. The modern view also seeks to exploit opportunities (upside risk) to increase returns, balancing conformance and performance.",
-    "explanation_fr": "Faux. La vision moderne cherche aussi à saisir les opportunités (risque à la hausse), pas seulement à éviter les pertes."
+    "explanation_fr": "Faux. La vision moderne cherche aussi à saisir les opportunités (risque à la hausse), pas seulement à éviter les pertes.",
+    "question_fr": "La gestion des risques moderne ne vise qu'à protéger l'organisation contre les pertes (risque à la baisse, downside risk).",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch12-009",
@@ -188,7 +242,14 @@
       1
     ],
     "explanation_en": "Shareholder value = static NPV of the existing business model + value of future growth options. Good risk management protects the first and helps exploit the second.",
-    "explanation_fr": "Valeur actionnariale = VAN statique du modèle actuel + valeur des options de croissance futures."
+    "explanation_fr": "Valeur actionnariale = VAN statique du modèle actuel + valeur des options de croissance futures.",
+    "question_fr": "Dans le modèle d'Ernst & Young reliant gestion des risques et valeur actionnariale (shareholder value), la valeur actionnariale est décrite comme :",
+    "options_fr": [
+      "La capitalisation boursière moins la valeur comptable de l'actif net",
+      "La VAN statique du modèle économique existant plus la valeur des options de croissance futures",
+      "Le résultat après impôt moins une charge au titre du coût du capital",
+      "La valeur actuelle de l'ensemble des dividendes attendus uniquement"
+    ]
   },
   {
     "id": "p2-ch12-010",
@@ -209,7 +270,14 @@
       2
     ],
     "explanation_en": "Commodity price risk is the exposure to unexpected changes in the price of a key commodity. It is classed as an operational risk in this framework.",
-    "explanation_fr": "Risque de prix des matières premières (commodity price risk), classé ici parmi les risques opérationnels."
+    "explanation_fr": "Risque de prix des matières premières (commodity price risk), classé ici parmi les risques opérationnels.",
+    "question_fr": "Les bénéfices d'une compagnie aérienne chutent fortement car le prix du kérosène augmente et elle ne peut pas relever le prix de ses billets. Quel type de risque s'est matérialisé ?",
+    "options_fr": [
+      "Risque de réputation produit",
+      "Risque d'insuffisance contractuelle",
+      "Risque de prix des matières premières (commodity price risk)",
+      "Risque stratégique"
+    ]
   },
   {
     "id": "p2-ch12-011",
@@ -230,7 +298,14 @@
       0
     ],
     "explanation_en": "Contractual inadequacy risk is the risk that a contract's terms do not protect the business against all possible outcomes.",
-    "explanation_fr": "Risque d'inadéquation contractuelle : le contrat ne couvre pas tous les scénarios possibles."
+    "explanation_fr": "Risque d'inadéquation contractuelle : le contrat ne couvre pas tous les scénarios possibles.",
+    "question_fr": "Un constructeur signe un contrat à prix ferme avec une date d'achèvement fixe, mais n'inclut aucune clause couvrant les retards causés par les paiements tardifs du client. Quel risque cela illustre-t-il ?",
+    "options_fr": [
+      "Risque d'insuffisance contractuelle (contractual inadequacy risk)",
+      "Risque de fraude et de malversation des salariés",
+      "Risque produit",
+      "Risque de prix des matières premières"
+    ]
   },
   {
     "id": "p2-ch12-012",
@@ -251,7 +326,14 @@
       3
     ],
     "explanation_en": "This is the standard definition of operational risk. It is managed mainly through internal control systems.",
-    "explanation_fr": "C'est la définition du risque opérationnel, géré surtout par le contrôle interne."
+    "explanation_fr": "C'est la définition du risque opérationnel, géré surtout par le contrôle interne.",
+    "question_fr": "Le Comité de Bâle définit un type de risque comme « le risque de pertes résultant de processus internes, de personnes et de systèmes inadéquats ou défaillants, ou d'événements externes ». De quel risque s'agit-il ?",
+    "options_fr": [
+      "Risque stratégique",
+      "Risque de marché",
+      "Risque produit",
+      "Risque opérationnel (operational risk)"
+    ]
   },
   {
     "id": "p2-ch12-013",
@@ -272,7 +354,14 @@
       1
     ],
     "explanation_en": "Strategic risk arises from the consequences of strategic decisions such as acquisitions or major product launches. It should be assessed at board level. Growth by acquisition is usually riskier than organic growth.",
-    "explanation_fr": "Risque stratégique : conséquences des grandes décisions (acquisitions, lancements). À évaluer au niveau du conseil."
+    "explanation_fr": "Risque stratégique : conséquences des grandes décisions (acquisitions, lancements). À évaluer au niveau du conseil.",
+    "question_fr": "Un détaillant décide de croître rapidement en rachetant trois concurrents en un an plutôt qu'en ouvrant lui-même de nouveaux magasins. Le risque d'échec de cette stratégie de croissance est le mieux décrit comme :",
+    "options_fr": [
+      "Risque opérationnel",
+      "Risque stratégique (strategic risk)",
+      "Risque d'insuffisance contractuelle",
+      "Risque de prix des matières premières"
+    ]
   },
   {
     "id": "p2-ch12-014",
@@ -293,7 +382,14 @@
       0
     ],
     "explanation_en": "A financial interest in the outcome of one's own work is a self-interest threat. Safeguards include having remuneration set by others and disclosing the interest to those charged with governance.",
-    "explanation_fr": "Un intérêt financier dans son propre travail = menace d'intérêt personnel (self-interest). Garde-fous : rémunération fixée par d'autres, déclaration de l'intérêt."
+    "explanation_fr": "Un intérêt financier dans son propre travail = menace d'intérêt personnel (self-interest). Garde-fous : rémunération fixée par d'autres, déclaration de l'intérêt.",
+    "question_fr": "Une contrôleuse de gestion perçoit une prime fondée sur le chiffre de bénéfice publié qu'elle prépare. Selon le Code de déontologie du CIMA (CIMA Code of Ethics), quelle menace cela crée-t-il ?",
+    "options_fr": [
+      "Menace liée à l'intérêt personnel (self-interest threat)",
+      "Menace d'intimidation (intimidation threat)",
+      "Menace d'autorévision (self-review threat)",
+      "Menace de familiarité (familiarity threat)"
+    ]
   },
   {
     "id": "p2-ch12-015",
@@ -314,7 +410,14 @@
       3
     ],
     "explanation_en": "Pressure or threats from a superior to act against the fundamental principles is an intimidation threat. Safeguards include consulting those charged with governance or the professional body.",
-    "explanation_fr": "Pression d'un supérieur pour agir contre les principes = menace d'intimidation."
+    "explanation_fr": "Pression d'un supérieur pour agir contre les principes = menace d'intimidation.",
+    "question_fr": "Un directeur financier dit à un contrôleur de gestion qu'il perdra son emploi s'il ne rend pas les prévisions de ce trimestre plus optimistes que ce que les données justifient. De quelle menace s'agit-il ?",
+    "options_fr": [
+      "Menace liée à l'intérêt personnel (self-interest threat)",
+      "Menace de représentation (advocacy threat)",
+      "Menace d'autorévision (self-review threat)",
+      "Menace d'intimidation (intimidation threat)"
+    ]
   },
   {
     "id": "p2-ch12-016",
@@ -335,7 +438,14 @@
       2
     ],
     "explanation_en": "The five fundamental principles are integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Profitability is not an ethical principle.",
-    "explanation_fr": "Les cinq principes : intégrité, objectivité, compétence et diligence, confidentialité, comportement professionnel. La rentabilité n'en fait pas partie."
+    "explanation_fr": "Les cinq principes : intégrité, objectivité, compétence et diligence, confidentialité, comportement professionnel. La rentabilité n'en fait pas partie.",
+    "question_fr": "Lequel des éléments suivants N'est PAS l'un des cinq principes fondamentaux du Code de déontologie du CIMA ?",
+    "options_fr": [
+      "Objectivité",
+      "Confidentialité",
+      "Rentabilité",
+      "Comportement professionnel"
+    ]
   },
   {
     "id": "p2-ch12-017",
@@ -358,7 +468,14 @@
       3
     ],
     "explanation_en": "To protect professional competence, she can obtain advice or training, negotiate more time and get help from someone with the right expertise. Claiming expertise she does not have would breach integrity.",
-    "explanation_fr": "Garde-fous : se former ou demander conseil, négocier plus de temps, se faire aider par un expert. Prétendre avoir l'expertise violerait l'intégrité."
+    "explanation_fr": "Garde-fous : se former ou demander conseil, négocier plus de temps, se faire aider par un expert. Prétendre avoir l'expertise violerait l'intégrité.",
+    "question_fr": "On demande à une comptable de réaliser une tâche de trésorerie complexe pour laquelle elle n'a pas l'expérience nécessaire, dans des délais serrés. Lesquelles des mesures suivantes sont des sauvegardes (safeguards) appropriées ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Obtenir une formation ou des conseils supplémentaires",
+      "Négocier davantage de temps pour réaliser la tâche",
+      "Réaliser la tâche et déclarer qu'elle est experte",
+      "Se faire aider par un collègue disposant de l'expertise requise"
+    ]
   },
   {
     "id": "p2-ch12-018",
@@ -377,7 +494,12 @@
       0
     ],
     "explanation_en": "True. Unethical conduct, once public, can rapidly damage brand image and future sales. This is why ethical issues are treated as a source of business risk.",
-    "explanation_fr": "Vrai. Un comportement contraire à l'éthique peut détruire rapidement la réputation et les ventes futures."
+    "explanation_fr": "Vrai. Un comportement contraire à l'éthique peut détruire rapidement la réputation et les ventes futures.",
+    "question_fr": "Les manquements du personnel aux principes déontologiques sont une source de risque de réputation (reputation risk) pour l'organisation.",
+    "options_fr": [
+      "Vrai",
+      "Faux"
+    ]
   },
   {
     "id": "p2-ch12-019",
@@ -398,7 +520,14 @@
       2
     ],
     "explanation_en": "Veracity concerns the truthfulness and reliability of the data. Data from many sources raises the risk of bias and inconsistency, which can lead to poor decisions.",
-    "explanation_fr": "Véracité : fiabilité et exactitude des données. Plus les sources sont nombreuses, plus le risque d'erreur est élevé."
+    "explanation_fr": "Véracité : fiabilité et exactitude des données. Plus les sources sont nombreuses, plus le risque d'erreur est élevé.",
+    "question_fr": "La directrice marketing d'un détaillant craint que certaines données issues des réseaux sociaux et de tiers qu'elle collecte soient biaisées ou inexactes. Lequel des quatre V du Big Data concerne sa préoccupation ?",
+    "options_fr": [
+      "Volume",
+      "Vélocité (velocity)",
+      "Véracité (veracity)",
+      "Variété (variety)"
+    ]
   },
   {
     "id": "p2-ch12-020",
@@ -420,7 +549,14 @@
     ],
     "explanation_en": "Velocity is the speed at which data is generated and must be processed; constant streams can overwhelm systems designed for periodic batch processing.",
     "explanation_fr": "Vélocité : vitesse de production des données, qui peut dépasser la capacité de traitement en temps réel.",
-    "trap": "Choisir 'volume' : le problème décrit est la vitesse du flux, pas la quantité totale."
+    "trap": "Choisir 'volume' : le problème décrit est la vitesse du flux, pas la quantité totale.",
+    "question_fr": "Les données d'une application de VTC arrivent en flux continu, et les serveurs de l'entreprise ne peuvent pas les analyser assez vite pour permettre une tarification en temps réel. Quelle caractéristique du Big Data cause le problème ?",
+    "options_fr": [
+      "Vélocité (velocity)",
+      "Volume",
+      "Variété (variety)",
+      "Véracité (veracity)"
+    ]
   },
   {
     "id": "p2-ch12-021",
@@ -443,7 +579,14 @@
       2
     ],
     "explanation_en": "Key challenges are the shortage of skilled staff, data security and compliance with data protection law such as GDPR. Faster innovation is a benefit, not a risk.",
-    "explanation_fr": "Défis : manque de compétences, sécurité des données, protection des données (RGPD). L'innovation plus rapide est un avantage."
+    "explanation_fr": "Défis : manque de compétences, sécurité des données, protection des données (RGPD). L'innovation plus rapide est un avantage.",
+    "question_fr": "Lesquels des éléments suivants sont des risques ou des défis pour une organisation qui adopte le Big Data ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Pénurie de personnel ayant les compétences pour utiliser les systèmes Big Data",
+      "Sécurité des données collectées",
+      "Conformité à la législation sur la protection des données",
+      "Innovation plus rapide grâce à des réponses rapides aux questions de l'entreprise"
+    ]
   },
   {
     "id": "p2-ch12-022",
@@ -464,7 +607,14 @@
       1
     ],
     "explanation_en": "Hadoop is an open source framework for distributed storage and processing of large data sets across multiple servers.",
-    "explanation_fr": "Hadoop : cadre open source de traitement distribué des grands volumes de données sur plusieurs serveurs."
+    "explanation_fr": "Hadoop : cadre open source de traitement distribué des grands volumes de données sur plusieurs serveurs.",
+    "question_fr": "Lequel des éléments suivants est un framework open source qui traite de très grands ensembles de données en répartissant le travail sur de nombreux serveurs simultanément ?",
+    "options_fr": [
+      "Un tableur relationnel",
+      "Hadoop",
+      "Un intranet",
+      "Une bombe logique"
+    ]
   },
   {
     "id": "p2-ch12-023",
@@ -485,7 +635,14 @@
       3
     ],
     "explanation_en": "Reporting costs rise roughly with frequency, while benefits rise quickly at first and then level off. Beyond some point information overload sets in and net benefits fall, so the optimal frequency is where benefits minus costs are highest.",
-    "explanation_fr": "Les coûts croissent avec la fréquence, les bénéfices plafonnent puis baissent (surcharge d'information). Il existe une fréquence optimale."
+    "explanation_fr": "Les coûts croissent avec la fréquence, les bénéfices plafonnent puis baissent (surcharge d'information). Il existe une fréquence optimale.",
+    "question_fr": "Une entreprise fait passer la fréquence de ses rapports sur les coûts de production de mensuelle à quotidienne. Quel résultat est le plus probable si elle va trop loin ?",
+    "options_fr": [
+      "Les bénéfices augmentent toujours plus vite que les coûts",
+      "Les coûts baissent grâce aux économies d'échelle",
+      "La prise de décision s'améliore toujours",
+      "La surcharge d'information (information overload) réduit le bénéfice net"
+    ]
   },
   {
     "id": "p2-ch12-024",
@@ -502,7 +659,8 @@
     "tolerance": 0.05,
     "unit": "years",
     "explanation_en": "Payback = initial cost / annual net benefit = 84,000 / 35,000 = 2.4 years.",
-    "explanation_fr": "Délai de récupération = 84 000 / 35 000 = 2,4 ans."
+    "explanation_fr": "Délai de récupération = 84 000 / 35 000 = 2,4 ans.",
+    "question_fr": "Un nouveau système d'information commerciale coûtera 84 000 $ à l'achat, à l'installation et à la mise en place (formation comprise). Il devrait générer des bénéfices nets de 35 000 $ par an, répartis uniformément.\n\nQuel est le délai de récupération (payback period) en années (une décimale) ?"
   },
   {
     "id": "p2-ch12-025",
@@ -519,7 +677,8 @@
     "tolerance": 5,
     "unit": "$",
     "explanation_en": "PV of benefits = 50,000 x 2.487 = $124,350. NPV = 124,350 - 120,000 = $4,350. The value of the information exceeds its cost, so the system is worthwhile.",
-    "explanation_fr": "VA des bénéfices = 50 000 x 2,487 = 124 350 $. VAN = 4 350 $ : le système vaut son coût."
+    "explanation_fr": "VA des bénéfices = 50 000 x 2,487 = 124 350 $. VAN = 4 350 $ : le système vaut son coût.",
+    "question_fr": "Un système d'information coûte 120 000 $ aujourd'hui et produira des bénéfices de 50 000 $ par an pendant 3 ans. Le coût du capital est de 10 % et le facteur d'annuité sur 3 ans à 10 % est de 2,487.\n\nQuelle est la VAN (NPV) du système ?"
   },
   {
     "id": "p2-ch12-026",
@@ -544,7 +703,15 @@
       4
     ],
     "explanation_en": "Training costs include the trainer, wages of staff being trained, cover for their normal work, venue costs and lost or slower productivity. The purchase price of the software is an initial system cost, not a training cost.",
-    "explanation_fr": "Coûts de formation : formateur, salaires des formés, remplacement, salle, productivité perdue. Le prix du logiciel n'est pas un coût de formation."
+    "explanation_fr": "Coûts de formation : formateur, salaires des formés, remplacement, salle, productivité perdue. Le prix du logiciel n'est pas un coût de formation.",
+    "question_fr": "Une entreprise forme à nouveau son personnel à l'utilisation d'un nouveau système de reporting. Lesquels des éléments suivants sont des coûts de cette formation ? Sélectionnez TOUTES les réponses correctes.",
+    "options_fr": [
+      "Honoraires versés au formateur",
+      "Salaires du personnel pendant la formation",
+      "Salaires des remplaçants temporaires du personnel en formation",
+      "Prix d'achat de la licence logicielle",
+      "Baisse de productivité pendant que le personnel apprend sur le terrain"
+    ]
   },
   {
     "id": "p2-ch12-027",
@@ -566,7 +733,14 @@
     ],
     "explanation_en": "A time bomb is triggered on a set date. A logic bomb is triggered by an event; a trojan hides one program inside another; a trap door is an undocumented entry point that bypasses controls.",
     "explanation_fr": "Bombe à retardement (time bomb) : déclenchée à une date donnée. Bombe logique : déclenchée par un événement.",
-    "trap": "Choisir 'logic bomb' : elle dépend d'un événement, pas d'une date."
+    "trap": "Choisir 'logic bomb' : elle dépend d'un événement, pas d'une date.",
+    "question_fr": "Un programme a été implanté dans un système de paie pour supprimer automatiquement des fichiers le 31 décembre. De quel type de logiciel malveillant s'agit-il ?",
+    "options_fr": [
+      "Bombe logique (logic bomb)",
+      "Bombe à retardement (time bomb)",
+      "Porte dérobée (trap door)",
+      "Ver (worm)"
+    ]
   },
   {
     "id": "p2-ch12-028",
@@ -584,7 +758,8 @@
     "unit": "$",
     "explanation_en": "Expected loss before = 20% x 400,000 = $80,000. After = 5% x 400,000 = $20,000. Reduction = $60,000, so a risk-neutral company should pay at most $60,000 a year.",
     "explanation_fr": "Perte attendue avant = 80 000 $, après = 20 000 $. Gain = 60 000 $ : montant maximal à payer pour le contrôle.",
-    "trap": "Répondre 80 000 $ en oubliant le risque résiduel de 5 %."
+    "trap": "Répondre 80 000 $ en oubliant le risque résiduel de 5 %.",
+    "question_fr": "Un risque a chaque année 20 % de chances de causer une perte de 400 000 $. Un nouveau contrôle réduirait la probabilité à 5 % sans changer le montant de la perte. On suppose que l'entreprise est neutre au risque (risk neutral).\n\nQuel est le montant annuel maximum qu'elle devrait payer pour ce contrôle ?"
   },
   {
     "id": "p2-ch12-029",
@@ -601,6 +776,7 @@
     "tolerance": 0,
     "unit": "$",
     "explanation_en": "Expected annual loss = 4% x 750,000 = $30,000. A risk-neutral firm would pay up to its expected loss. A risk-averse firm might pay more to remove the chance of a large loss.",
-    "explanation_fr": "Perte attendue = 4 % x 750 000 = 30 000 $. Un décideur neutre au risque paie au plus ce montant ; un décideur averse peut payer davantage."
+    "explanation_fr": "Perte attendue = 4 % x 750 000 = 30 000 $. Un décideur neutre au risque paie au plus ce montant ; un décideur averse peut payer davantage.",
+    "question_fr": "Un producteur alimentaire estime à 4 % par an le risque qu'une contamination impose un rappel de produits coûtant 750 000 $. Un assureur propose une couverture intégrale de cette perte. On suppose que le producteur est neutre au risque (risk neutral) et on ignore la recherche de profit de l'assureur.\n\nQuelle est la prime annuelle maximum que le producteur devrait être prêt à payer ?"
   }
 ]

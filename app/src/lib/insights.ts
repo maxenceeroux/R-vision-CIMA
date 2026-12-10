@@ -383,3 +383,77 @@ export function examPlan(examDate: string | null, unmastered: number, now = new 
   const dailyGoal = Math.max(min, days > 0 ? Math.ceil(unmastered / days) : unmastered)
   return { days, dailyGoal }
 }
+
+/* ------------------------------------------------------------------ */
+/* Lacunes par thème et cartes jamais vues                             */
+/* ------------------------------------------------------------------ */
+
+export interface TopicGap {
+  topic: string
+  chapter: number
+  section: Section
+  attempts: number
+  errors: number
+  /** Taux de réussite, 0-1. */
+  accuracy: number
+  /** Taux d'erreur, 0-1. */
+  errorRate: number
+}
+
+/**
+ * Tous les thèmes (`card.topic`) travaillés au moins `min` fois, triés par taux
+ * d'erreur décroissant (puis nombre d'erreurs, puis chapitre). Sur tout l'historique.
+ * Les tentatives sur des cartes inconnues sont ignorées. Un thème présent dans
+ * plusieurs chapitres prend le chapitre le plus fréquent dans ses tentatives.
+ */
+export function topicGaps(cardById: Map<string, Card>, attempts: Attempt[], { min = 2 } = {}): TopicGap[] {
+  const groups = new Map<string, { n: number; errors: number; chapters: Map<number, { n: number; section: Section }> }>()
+  for (const a of attempts) {
+    const c = cardById.get(a.card_id)
+    if (!c?.topic) continue
+    const g = groups.get(c.topic) ?? { n: 0, errors: 0, chapters: new Map() }
+    g.n++
+    if (!a.correct) g.errors++
+    const ch = g.chapters.get(c.chapter) ?? { n: 0, section: c.section }
+    ch.n++
+    g.chapters.set(c.chapter, ch)
+    groups.set(c.topic, g)
+  }
+  const out: TopicGap[] = []
+  for (const [topic, g] of groups) {
+    if (g.n < min) continue
+    const [chapter, ch] = [...g.chapters].sort((x, y) => y[1].n - x[1].n || x[0] - y[0])[0]
+    out.push({
+      topic,
+      chapter,
+      section: ch.section,
+      attempts: g.n,
+      errors: g.errors,
+      accuracy: (g.n - g.errors) / g.n,
+      errorRate: g.errors / g.n,
+    })
+  }
+  return out.sort(
+    (a, b) => b.errorRate - a.errorRate || b.errors - a.errors || a.chapter - b.chapter || a.topic.localeCompare(b.topic),
+  )
+}
+
+export interface UnseenChapter {
+  chapter: number
+  section: Section
+  /** Cartes jamais vues (aucun état FSRS). */
+  unseen: number
+  total: number
+}
+
+/** Cartes jamais vues par chapitre (chapitres entièrement vus exclus), triées par chapitre. */
+export function unseenByChapter(cards: Card[], states: Record<string, CardState>): UnseenChapter[] {
+  const map = new Map<number, UnseenChapter>()
+  for (const c of cards) {
+    const b = map.get(c.chapter) ?? { chapter: c.chapter, section: c.section, unseen: 0, total: 0 }
+    b.total++
+    if (!states[c.id]) b.unseen++
+    map.set(c.chapter, b)
+  }
+  return [...map.values()].filter((b) => b.unseen > 0).sort((a, b) => a.chapter - b.chapter)
+}

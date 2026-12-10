@@ -268,6 +268,8 @@ export interface Settings {
   examDate: string | null
   /** Modifiée localement sans avoir encore été envoyée à profiles.exam_date. */
   examDateDirty: boolean
+  /** Langue d'affichage par défaut des questions (si la carte a une traduction). */
+  questionLang: 'en' | 'fr'
 }
 const SETTINGS_KEY = `${PREFIX}:settings`
 let settings: Settings = {
@@ -275,6 +277,7 @@ let settings: Settings = {
   sessionSize: 20,
   examDate: null,
   examDateDirty: false,
+  questionLang: 'en',
   ...read<Partial<Settings>>(SETTINGS_KEY, {}),
 }
 const settingsListeners = new Set<() => void>()
@@ -298,6 +301,8 @@ export interface ExamDetail {
   card_ids: string[]
   responses: (import('../lib/scoring').Response | null)[]
   flags: boolean[]
+  /** Questions affichées en français au moins une fois pendant l'épreuve. */
+  translated?: boolean[]
 }
 export function saveExamDetail(id: string, d: ExamDetail): void {
   write(`${PREFIX}:${uid}:exam:${id}`, d)
