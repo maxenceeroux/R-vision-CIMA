@@ -586,6 +586,7 @@ const syncAdapter: SyncStore = {
   applyRemoteLessons,
   getSettingsRow: () => (settings.updated_at ? settingsRow(settings) : null),
   applyRemoteSettings: (row) => applyRemoteSettings(row),
+  afterSettingsPull: () => reconcileOnboarding(),
   getMcsDrafts: () => Object.fromEntries(Object.entries(listMcsDrafts(uid)).map(([k, d]) => [k, mcsRow(k, d)])),
   applyRemoteMcsDrafts,
   subscribeUser: (fn) => {
@@ -760,6 +761,32 @@ function applyRemoteSettings(row: Record<string, unknown>): void {
   settings = { ...settings, ...clean }
   write(settingsKey(uid), settings)
   notifySettings()
+}
+
+/** Drapeau d'appareil « présentation vue » (posé avant la connexion : l'écran précède l'inscription). */
+export const DEVICE_ONBOARDING_KEY = 'cima.onboarding.v1'
+
+function deviceOnboardingSeen(): boolean {
+  try {
+    return localStorage.getItem(DEVICE_ONBOARDING_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+
+/**
+ * Après le pull des réglages d'un compte : une présentation vue sur cet appareil (avant l'inscription)
+ * est recopiée dans profiles.settings ; à l'inverse un compte qui l'a déjà vue repose le drapeau d'appareil.
+ */
+function reconcileOnboarding(): void {
+  if (uid === GUEST) return
+  if (settings.onboardingSeen) {
+    try {
+      localStorage.setItem(DEVICE_ONBOARDING_KEY, '1')
+    } catch {
+      /* stockage indisponible */
+    }
+  } else if (deviceOnboardingSeen()) updateSettings({ onboardingSeen: true })
 }
 
 export function getSettings(): Settings {

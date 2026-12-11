@@ -235,7 +235,7 @@
             "Une ligne au résultat ; pas d'addition ligne à ligne.",
             "Pertes limitées à zéro sauf engagements."
           ],
-          "trap_fr": "Piège : comptabiliser le dividende en produit au lieu de réduire la participation."
+          "trap_fr": "Comptabiliser le dividende en produit au lieu de réduire la participation."
         },
         {
           "type": "quiz",
@@ -496,7 +496,7 @@
             "L'investisseur vend : coût des ventes et participation réduits.",
             "En cours d'année : appliquer mois/12."
           ],
-          "trap_fr": "Piège : éliminer 100 % du PUP au lieu de la quote-part."
+          "trap_fr": "Éliminer 100 % du PUP au lieu de la quote-part."
         },
         {
           "type": "quiz",
@@ -761,7 +761,7 @@
             "Coentreprise : mise en équivalence.",
             "Classement : contrat et faits, pas seulement la forme juridique."
           ],
-          "trap_fr": "Piège : mettre en équivalence une activité conjointe."
+          "trap_fr": "Mettre en équivalence une activité conjointe."
         },
         {
           "type": "quiz",

@@ -237,7 +237,7 @@
             "Taux = coût du pool / total des unités d'inducteur.",
             "Les produits complexes à faible volume sont souvent sous-évalués par l'absorption au volume."
           ],
-          "trap_fr": "Piège : utilisez l'inducteur de l'énoncé (réglages ≠ lots, commandes ≠ unités)."
+          "trap_fr": "Utilisez l'inducteur de l'énoncé (réglages ≠ lots, commandes ≠ unités)."
         },
         {
           "type": "quiz",
@@ -530,7 +530,7 @@
             "Contribution par paliers = CA - unité - lot - soutien produit.",
             "Le soutien de la structure se déduit en dernier, sur le total."
           ],
-          "trap_fr": "Piège : la conception propre à un produit est du soutien produit, pas de la structure."
+          "trap_fr": "La conception propre à un produit est du soutien produit, pas de la structure."
         },
         {
           "type": "quiz",
@@ -768,7 +768,7 @@
             "Valeur ajoutée = le client paie ; contrôle, déplacement, attente : non.",
             "L'ABC échoue : projet abandonné, opposition de la finance, données médiocres."
           ],
-          "trap_fr": "Piège : l'ABM ne réduit pas les coûts à lui seul, il aide les managers à les comprendre."
+          "trap_fr": "L'ABM ne réduit pas les coûts à lui seul, il aide les managers à les comprendre."
         },
         {
           "type": "quiz",
@@ -1039,7 +1039,7 @@
             "La CPA déduit le coût de service : les petites commandes fréquentes peuvent perdre de l'argent.",
             "La rentabilité par canal compare direct et indirect avec l'ABC."
           ],
-          "trap_fr": "Piège : une marge brute positive ne prouve pas qu'un produit ou un client est rentable."
+          "trap_fr": "Une marge brute positive ne prouve pas qu'un produit ou un client est rentable."
         },
         {
           "type": "quiz",

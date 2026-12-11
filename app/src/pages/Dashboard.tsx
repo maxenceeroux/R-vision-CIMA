@@ -4,7 +4,7 @@ import { motion } from 'motion/react'
 import { CARDS, CARD_BY_ID, chapterTopic } from '../content/load'
 import { P2_SECTION_LABELS } from '../content/types'
 import { useData } from '../state/store'
-import { formatDuration, streak, timeSpentMs } from '../lib/stats'
+import { activeTimeMs, formatDuration, streak } from '../lib/stats'
 import {
   activity,
   bestStreak,
@@ -58,8 +58,9 @@ export default function Dashboard() {
       days: activity(attempts, 30, now),
       streak: streak(attempts, now),
       best: bestStreak(attempts),
-      time: timeSpentMs(attempts, exams),
-      time7: timeSpentSince(attempts, exams, 7, now),
+      // Temps actif toutes matières : même mesure que l'objectif du jour de l'accueil
+      time: activeTimeMs(data.attempts),
+      time7: timeSpentSince(data.attempts, 7, now),
     }
   }, [data, p2, now])
 

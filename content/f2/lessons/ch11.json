@@ -242,7 +242,7 @@
             "NCI à la JV : goodwill complet ; quote-part : goodwill partiel.",
             "Goodwill négatif : réévaluer puis produit."
           ],
-          "trap_fr": "Piège : mélanger NCI à la juste valeur et actif net à la quote-part."
+          "trap_fr": "Mélanger NCI à la juste valeur et actif net à la quote-part."
         },
         {
           "type": "quiz",
@@ -530,7 +530,7 @@
             "Frais d'émission en prime d'émission.",
             "Désactualisation = charge financière."
           ],
-          "trap_fr": "Piège : ajouter les frais d'acquisition au goodwill."
+          "trap_fr": "Ajouter les frais d'acquisition au goodwill."
         },
         {
           "type": "quiz",
@@ -811,7 +811,7 @@
             "NCI = NCI initial + NCI % x résultat ajusté.",
             "Actif groupe = valeur comptable + plus-value - amortissement suppl."
           ],
-          "trap_fr": "Piège : oublier l'amortissement supplémentaire dans les réserves ET dans le NCI."
+          "trap_fr": "Oublier l'amortissement supplémentaire dans les réserves ET dans le NCI."
         },
         {
           "type": "quiz",
@@ -1046,7 +1046,7 @@
             "Filiale vendeuse : le NCI partage.",
             "Dépréciation : tout à la mère si NCI quote-part ; partagée si NCI à la JV."
           ],
-          "trap_fr": "Piège : partager le PUP avec le NCI quand c'est la mère qui vend."
+          "trap_fr": "Partager le PUP avec le NCI quand c'est la mère qui vend."
         },
         {
           "type": "quiz",

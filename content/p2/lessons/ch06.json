@@ -234,7 +234,7 @@
             "ARR = profit moyen (après amortissement) / investissement.",
             "Investissement moyen = (initial + résiduel) / 2."
           ],
-          "trap_fr": "Piège : l'ARR n'utilise pas les flux de trésorerie mais les profits ; n'oubliez pas le résiduel."
+          "trap_fr": "L'ARR n'utilise pas les flux de trésorerie mais les profits ; n'oubliez pas le résiduel."
         },
         {
           "type": "quiz",
@@ -528,7 +528,7 @@
             "Flux = taux x déduction, même décalage.",
             "Année de cession : déduction complémentaire ou réintégration ; total = coût - produit."
           ],
-          "trap_fr": "Piège : oublier l'année supplémentaire de flux d'impôt, ou appliquer 25 % l'année de cession."
+          "trap_fr": "Oublier l'année supplémentaire de flux d'impôt, ou appliquer 25 % l'année de cession."
         },
         {
           "type": "quiz",
@@ -796,7 +796,7 @@
             "Inflation spécifique : inflater chaque poste, actualiser au taux nominal.",
             "BFR : seules les variations comptent ; libération totale à la fin."
           ],
-          "trap_fr": "Piège : prendre le niveau du BFR au lieu de sa variation."
+          "trap_fr": "Prendre le niveau du BFR au lieu de sa variation."
         },
         {
           "type": "quiz",
@@ -1055,7 +1055,7 @@
             "Les flux d'impôt vont jusqu'à T(n+1).",
             "Actualiser tous les flux nominaux au taux nominal."
           ],
-          "trap_fr": "Piège : oublier T(n+1), appliquer 25 % l'année de cession, inflater la déduction fiscale."
+          "trap_fr": "Oublier T(n+1), appliquer 25 % l'année de cession, inflater la déduction fiscale."
         },
         {
           "type": "quiz",
@@ -1279,7 +1279,7 @@
             "Ne jamais comparer les VA totales de durées différentes.",
             "La méthode suppose un remplacement identique à l'infini."
           ],
-          "trap_fr": "Piège : l'actif au plus faible coût total n'est pas forcément le moins cher par an."
+          "trap_fr": "L'actif au plus faible coût total n'est pas forcément le moins cher par an."
         },
         {
           "type": "quiz",

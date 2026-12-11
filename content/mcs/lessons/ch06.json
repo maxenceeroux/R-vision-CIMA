@@ -144,7 +144,7 @@
             "Niveau 5 : raisonnement et décision.",
             "Verbes bas : une phrase par point."
           ],
-          "trap_fr": "Piège : répondre à « conseillez » par une description."
+          "trap_fr": "Répondre à « conseillez » par une description."
         },
         {
           "type": "quiz",
@@ -354,7 +354,7 @@
             "Prioritise : classer avec critères.",
             "Evaluate : juger et décider."
           ],
-          "trap_fr": "Piège : répondre à « discutez » avec un seul côté."
+          "trap_fr": "Répondre à « discutez » avec un seul côté."
         },
         {
           "type": "quiz",
@@ -575,7 +575,7 @@
             "Le niveau 5 finit par une décision.",
             "Un titre par verbe."
           ],
-          "trap_fr": "Piège : oublier la partie après « et »."
+          "trap_fr": "Oublier la partie après « et »."
         },
         {
           "type": "quiz",

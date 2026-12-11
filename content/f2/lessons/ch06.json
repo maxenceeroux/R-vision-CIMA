@@ -180,7 +180,7 @@
             "Mandant : brut. Agent : commission nette.",
             "L'agent n'a ni risque de stock ni liberté de prix."
           ],
-          "trap_fr": "Piège : reconnaître le produit brut alors qu'on est agent."
+          "trap_fr": "Reconnaître le produit brut alors qu'on est agent."
         },
         {
           "type": "quiz",
@@ -473,7 +473,7 @@
             "Financement : produit à la VA ; intérêts en produits financiers.",
             "Retours : passif de remboursement."
           ],
-          "trap_fr": "Piège : donner toute la remise à un seul élément."
+          "trap_fr": "Donner toute la remise à un seul élément."
         },
         {
           "type": "quiz",
@@ -740,7 +740,7 @@
             "Produit = prix x %, puis cumul moins antérieur.",
             "Coût des ventes = coûts engagés."
           ],
-          "trap_fr": "Piège : oublier de déduire le produit des années précédentes."
+          "trap_fr": "Oublier de déduire le produit des années précédentes."
         },
         {
           "type": "quiz",
@@ -997,7 +997,7 @@
             "Issue incertaine : produit = coûts recouvrables.",
             "Perte totale = prix - coûts totaux."
           ],
-          "trap_fr": "Piège : ne reconnaître qu'une part de la perte."
+          "trap_fr": "Ne reconnaître qu'une part de la perte."
         },
         {
           "type": "quiz",

@@ -225,7 +225,7 @@
             "Ajouter le PUP au coût des ventes.",
             "Exclure le pré-acquisition."
           ],
-          "trap_fr": "Piège : soustraire le PUP du coût des ventes."
+          "trap_fr": "Soustraire le PUP du coût des ventes."
         },
         {
           "type": "quiz",
@@ -490,7 +490,7 @@
             "Cession d'actif : profit retiré, amortissement réduit.",
             "Éliminations : CA et coût baissent pareil ; seul le PUP touche le résultat."
           ],
-          "trap_fr": "Piège : oublier de libérer le PUP initial."
+          "trap_fr": "Oublier de libérer le PUP initial."
         },
         {
           "type": "quiz",
@@ -731,7 +731,7 @@
             "En méthode JV, le NCI supporte aussi une part de la dépréciation.",
             "Répartition du résultat, de l'OCI et du résultat global."
           ],
-          "trap_fr": "Piège : calculer la part du NCI sur le résultat consolidé."
+          "trap_fr": "Calculer la part du NCI sur le résultat consolidé."
         },
         {
           "type": "quiz",

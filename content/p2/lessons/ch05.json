@@ -252,7 +252,7 @@
             "La VAN est la meilleure méthode : tous les flux, valeur temps, richesse absolue.",
             "L'audit post-réalisation clôt le processus."
           ],
-          "trap_fr": "Piège : n'oubliez pas d'inclure la dépense en T0, non actualisée."
+          "trap_fr": "N'oubliez pas d'inclure la dépense en T0, non actualisée."
         },
         {
           "type": "quiz",
@@ -499,7 +499,7 @@
             "Perpétuité = flux / r, valeur un an avant le premier flux.",
             "Puis actualiser cette valeur à T0."
           ],
-          "trap_fr": "Piège : actualiser depuis un an AVANT le premier flux, pas depuis le premier."
+          "trap_fr": "Actualiser depuis un an AVANT le premier flux, pas depuis le premier."
         },
         {
           "type": "quiz",
@@ -772,7 +772,7 @@
             "Le TRIM suppose un réinvestissement au coût du capital et est unique.",
             "En cas de conflit, suivre la VAN."
           ],
-          "trap_fr": "Piège : dénominateur = NL + |NH|, pas NL - |NH|."
+          "trap_fr": "Dénominateur = NL + |NH|, pas NL - |NH|."
         },
         {
           "type": "quiz",
@@ -1039,7 +1039,7 @@
             "Taux mensuel = (1 + annuel)^(1/12) - 1.",
             "Annuel depuis trimestriel = (1 + t)^4 - 1."
           ],
-          "trap_fr": "Piège : 12 % / 12 = 1 % est faux."
+          "trap_fr": "12 % / 12 = 1 % est faux."
         },
         {
           "type": "quiz",
@@ -1321,7 +1321,7 @@
             "Options réelles : différer, étendre, abandonner, redéployer ; la valeur croît avec l'incertitude.",
             "L'audit post-réalisation sert à apprendre."
           ],
-          "trap_fr": "Piège : PI = VAN / dépense, pas valeur actuelle des flux / dépense."
+          "trap_fr": "PI = VAN / dépense, pas valeur actuelle des flux / dépense."
         },
         {
           "type": "quiz",

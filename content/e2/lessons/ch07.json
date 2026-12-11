@@ -200,7 +200,7 @@
             "Groupthink = consensus sans test critique.",
             "Risky shift = plus risqué que les individus ; Abilene = résultat que personne ne voulait."
           ],
-          "trap_fr": "Piège : ne confondez pas groupthink (cohésion) et Abilene (fausse croyance sur les autres)."
+          "trap_fr": "Ne confondez pas groupthink (cohésion) et Abilene (fausse croyance sur les autres)."
         },
         {
           "type": "quiz",
@@ -477,7 +477,7 @@
             "Belbin : neuf rôles ; l'équilibre compte.",
             "Plant = idées ; Resource Investigator = extérieur ; Monitor Evaluator = analyse ; Completer Finisher = vérification."
           ],
-          "trap_fr": "Piège : Plant crée les idées, Resource Investigator les rapporte de l'extérieur."
+          "trap_fr": "Plant crée les idées, Resource Investigator les rapporte de l'extérieur."
         },
         {
           "type": "quiz",
@@ -727,7 +727,7 @@
             "Leadership distribué = partagé, horizontal.",
             "Conflit = identification + différence + frustration ; les objectifs supraordonnés aident."
           ],
-          "trap_fr": "Piège : les objectifs supraordonnés résolvent le conflit, ils ne le provoquent pas."
+          "trap_fr": "Les objectifs supraordonnés résolvent le conflit, ils ne le provoquent pas."
         },
         {
           "type": "quiz",
@@ -974,7 +974,7 @@
             "Rotation = départs / effectif moyen x 100.",
             "Les taux signalent ; il faut chercher les causes."
           ],
-          "trap_fr": "Piège : utilisez l'effectif moyen, pas l'effectif de fin."
+          "trap_fr": "Utilisez l'effectif moyen, pas l'effectif de fin."
         },
         {
           "type": "quiz",

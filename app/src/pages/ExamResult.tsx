@@ -64,7 +64,7 @@ export default function ExamResult() {
                     <strong>{s}</strong> <span className="text-muted">{sectionLabel(exam.subject, s)}</span>
                   </span>
                   <span className="shrink-0 font-semibold tabular-nums">
-                    {sc.correct}/{sc.total} · {r >= TARGET_RATIO ? 'proficient' : 'not proficient'}
+                    {sc.correct}/{sc.total} · {r >= TARGET_RATIO ? 'maîtrisé' : 'non maîtrisé'}
                   </span>
                 </div>
                 <ProgressBar value={r} label={`Section ${s}`} tone={toneFor(r)} />

@@ -181,7 +181,7 @@
             "Objectifs SMART avec KPI.",
             "PMI : initialisation, planification, exécution, contrôle, clôture."
           ],
-          "trap_fr": "Piège : ajouter des ressources raccourcit le délai mais augmente le coût."
+          "trap_fr": "Ajouter des ressources raccourcit le délai mais augmente le coût."
         },
         {
           "type": "quiz",
@@ -432,7 +432,7 @@
             "Le PID est la baseline et autorise le projet.",
             "Le périmètre empêche la dérive."
           ],
-          "trap_fr": "Piège : social = personnes et opérations, pas l'environnement."
+          "trap_fr": "Social = personnes et opérations, pas l'environnement."
         },
         {
           "type": "quiz",
@@ -688,7 +688,7 @@
             "Contrôle des changements : prioriser, autoriser, budgéter, enregistrer, communiquer.",
             "PCA : des mois après la clôture ; bénéfices vs business case."
           ],
-          "trap_fr": "Piège : le contrôle des changements n'empêche pas le changement, il l'encadre."
+          "trap_fr": "Le contrôle des changements n'empêche pas le changement, il l'encadre."
         },
         {
           "type": "quiz",
@@ -947,7 +947,7 @@
             "Bénéfice net PCA = économies - coût de l'audit.",
             "Écart négatif = sous-dépense."
           ],
-          "trap_fr": "Piège : le pourcentage se calcule sur le budget."
+          "trap_fr": "Le pourcentage se calcule sur le budget."
         },
         {
           "type": "quiz",

@@ -35,7 +35,7 @@ const chapters = collectChapters({
   'content/p2/lessons/ch02.json': { subject: 'P2', chapter: 2, lessons: [lesson('b1')] },
 })
 const done = (at: string): LessonResult => ({ done: true, stars: 3, best: 3, total: 3, xp: 50, completed_at: at })
-const swipe = (at: string): Attempt => ({ card_id: 'x', subject: 'P2', chapter: 1, section: 'A', correct: true, mode: 'swipe', ms: 1000, created_at: at })
+const swipe = (at: string, ms = 1000, mode: Attempt['mode'] = 'swipe'): Attempt => ({ card_id: 'x', subject: 'P2', chapter: 1, section: 'A', correct: true, mode, ms, created_at: at })
 
 const cards = [
   ...Array.from({ length: 10 }, (_, i) => card(`c1-${i}`, 1)),
@@ -99,16 +99,22 @@ describe('session du jour', () => {
 
   it('une seule leçon nouvelle par jour et le temps déjà fait est déduit', () => {
     const progress: ProgressMap = { a1: done('2026-12-10T09:00:00') }
-    const attempts = Array.from({ length: 6 }, () => swipe('2026-12-10T09:30:00'))
+    // temps actif : 4 cartes × 30 s + 2 questions de leçon × 1 min + 1 pause plafonnée à 3 min + hier ignoré
+    const attempts = [
+      ...Array.from({ length: 4 }, () => swipe('2026-12-10T09:30:00', 30_000)),
+      ...Array.from({ length: 2 }, () => swipe('2026-12-10T09:10:00', 60_000, 'lesson')),
+      swipe('2026-12-10T10:00:00', 20 * 60_000, 'exam'),
+      swipe('2026-12-09T10:00:00', 60_000),
+    ]
     const plan = buildDailyPlan(base({ progress, attempts }))
     expect(plan.lesson).toBeNull()
-    expect(plan.doneMin).toBe(5 + 6 * CARD_MIN)
+    expect(plan.doneMin).toBe(4 * CARD_MIN + 2 + 3)
     expect(plan.fresh).toHaveLength(MAX_NEW_CARDS)
     expect(plan.doneMin + plan.estimatedMin).toBeLessThanOrEqual(15)
   })
 
   it('« fini pour aujourd’hui » quand l’objectif est atteint', () => {
-    const attempts = Array.from({ length: 30 }, () => swipe('2026-12-10T08:00:00'))
+    const attempts = Array.from({ length: 30 }, () => swipe('2026-12-10T08:00:00', 60_000))
     const plan = buildDailyPlan(base({ attempts }))
     expect(plan.finished).toBe(true)
     expect(plan.lesson).toBeNull()

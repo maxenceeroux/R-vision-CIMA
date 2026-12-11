@@ -46,6 +46,9 @@ export const ROCKET_MIN_ANSWERS = 30
 export interface Entry {
   user_id: string
   name: string
+  /** Pour les initiales d'avatar (prénom en priorité). */
+  first_name?: string | null
+  username?: string | null
   avatar_url: string | null
   /** Valeur de classement (pourcentage, jours, XP ou points selon la catégorie). */
   value: number
@@ -55,6 +58,9 @@ export interface Entry {
 export interface Unranked {
   user_id: string
   name: string
+  /** Pour les initiales d'avatar (prénom en priorité). */
+  first_name?: string | null
+  username?: string | null
   avatar_url: string | null
   /** Réponses manquantes pour entrer au classement (0 si la raison est autre). */
   missing: number
@@ -107,7 +113,7 @@ export function rankCategory(rows: LeaderboardRow[], cat: CategoryId): CategoryR
   const ranked: Entry[] = []
   const unranked: Unranked[] = []
   for (const r of rows) {
-    const base = { user_id: r.user_id, name: safeName(r), avatar_url: r.avatar_url ?? null }
+    const base = { user_id: r.user_id, name: safeName(r), first_name: r.first_name ?? null, username: r.username ?? null, avatar_url: r.avatar_url ?? null }
     const v = metricOf(r, cat)
     if (v === null) {
       const missing = cat === 'brain' ? Math.max(0, BRAIN_MIN_ANSWERS - (r.answered ?? 0)) : 0

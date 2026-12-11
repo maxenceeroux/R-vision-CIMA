@@ -233,9 +233,9 @@ describe('activité, temps, séries', () => {
   })
 
   it('compte le temps récent seulement', () => {
-    const at = [attempt('a1', true, 1), attempt('a1', true, 20)]
-    const ex = [exam('e', 1, 1, {}, 2)]
-    expect(timeSpentSince(at, ex, 7, NOW)).toBe(30_000 + 3600_000)
+    const at = [attempt('a1', true, 1), attempt('a1', true, 20), attempt('a2', true, 2, { mode: 'exam', ms: 10 * 60e3 })]
+    // l'attempt d'examen est plafonné à 3 min, celui d'il y a 20 jours est hors période
+    expect(timeSpentSince(at, 7, NOW)).toBe(30_000 + 3 * 60e3)
   })
 
   it('calcule la meilleure série', () => {

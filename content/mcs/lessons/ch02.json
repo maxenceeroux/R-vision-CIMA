@@ -169,7 +169,7 @@
             "Ajoutez un « so what » à chaque fait.",
             "Ne recopiez pas le pre-seen : il est à l'écran de toute façon."
           ],
-          "trap_fr": "Piège : relire sans annoter, puis figer sur un terme inconnu."
+          "trap_fr": "Relire sans annoter, puis figer sur un terme inconnu."
         },
         {
           "type": "quiz",
@@ -429,7 +429,7 @@
             "Ajoutez toujours le message, pas seulement le chiffre.",
             "Mettez à jour les ratios avec l'unseen."
           ],
-          "trap_fr": "Piège : mémoriser les chiffres au lieu de comprendre leurs moteurs."
+          "trap_fr": "Mémoriser les chiffres au lieu de comprendre leurs moteurs."
         },
         {
           "type": "quiz",
@@ -634,7 +634,7 @@
             "Prévoyez les événements inédits : squelettes, pas rédactions.",
             "Nommez la preuve qu'il vous faudrait."
           ],
-          "trap_fr": "Piège : réciter une réponse préparée sans tenir compte du nouveau contexte."
+          "trap_fr": "Réciter une réponse préparée sans tenir compte du nouveau contexte."
         },
         {
           "type": "quiz",

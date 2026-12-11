@@ -266,7 +266,7 @@
             "Marques internes, fichiers clients, formation : jamais activés.",
             "Amortir dès la mise en service, au prorata la première année."
           ],
-          "trap_fr": "Piège : ajouter le développement antérieur aux critères au montant activé."
+          "trap_fr": "Ajouter le développement antérieur aux critères au montant activé."
         },
         {
           "type": "quiz",
@@ -561,7 +561,7 @@
             "Durée indéterminée : pas d'amortissement, test annuel.",
             "Dépréciation : ramener au montant recouvrable, perte en résultat."
           ],
-          "trap_fr": "Piège : utiliser la durée légale quand la durée d'utilité est plus courte."
+          "trap_fr": "Utiliser la durée légale quand la durée d'utilité est plus courte."
         },
         {
           "type": "quiz",
@@ -845,7 +845,7 @@
             "Déficit : d'abord sur le surplus, puis en résultat.",
             "Goodwill : IFRS 3, jamais amorti, hors IAS 38."
           ],
-          "trap_fr": "Piège : mesurer le surplus par rapport au coût au lieu de la VNC."
+          "trap_fr": "Mesurer le surplus par rapport au coût au lieu de la VNC."
         },
         {
           "type": "quiz",

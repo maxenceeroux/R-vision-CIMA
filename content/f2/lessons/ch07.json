@@ -154,7 +154,7 @@
             "Passif probable : provision ; possible : annexe.",
             "Actif éventuel : seulement si quasi certain."
           ],
-          "trap_fr": "Piège : une décision du conseil n'est pas une obligation."
+          "trap_fr": "Une décision du conseil n'est pas une obligation."
         },
         {
           "type": "quiz",
@@ -441,7 +441,7 @@
             "Désactualisation : provision d'ouverture x taux.",
             "Clôture = ouverture + désactualisation - utilisations."
           ],
-          "trap_fr": "Piège : oublier la désactualisation."
+          "trap_fr": "Oublier la désactualisation."
         },
         {
           "type": "quiz",
@@ -688,7 +688,7 @@
             "Contrat onéreux : plus faible entre exécution et sortie.",
             "Pas de provision pour pertes futures."
           ],
-          "trap_fr": "Piège : provisionner reconversion ou marketing."
+          "trap_fr": "Provisionner reconversion ou marketing."
         },
         {
           "type": "quiz",
@@ -952,7 +952,7 @@
             "Désactualisation en charges financières.",
             "La provision croît jusqu'au coût futur."
           ],
-          "trap_fr": "Piège : confondre amortissement et désactualisation."
+          "trap_fr": "Confondre amortissement et désactualisation."
         },
         {
           "type": "quiz",

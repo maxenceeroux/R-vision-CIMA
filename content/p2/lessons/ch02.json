@@ -148,7 +148,7 @@
             "Il économise stockage et gaspillage, mais ajoute réglages, formation, livraisons.",
             "Sans tampon : un problème arrête la ligne et se corrige."
           ],
-          "trap_fr": "Piège : un « JIT » avec gros stock de sécurité n'est plus du JIT."
+          "trap_fr": "Un « JIT » avec gros stock de sécurité n'est plus du JIT."
         },
         {
           "type": "quiz",
@@ -368,7 +368,7 @@
             "Plus de prévention réduit en général le coût total.",
             "Limites : coût initial, gains lents, résistance."
           ],
-          "trap_fr": "Piège : l'étalonnage du matériel de test est de l'évaluation ; formation et audits fournisseurs, de la prévention."
+          "trap_fr": "L'étalonnage du matériel de test est de l'évaluation ; formation et audits fournisseurs, de la prévention."
         },
         {
           "type": "quiz",
@@ -671,7 +671,7 @@
             "TPAR > 1 : le produit gagne plus que le coût de l'usine.",
             "TOC : identifier, exploiter, subordonner, relever, recommencer."
           ],
-          "trap_fr": "Piège : ne jamais déduire la main-d'œuvre du débit ; ne pas diviser par le temps total."
+          "trap_fr": "Ne jamais déduire la main-d'œuvre du débit ; ne pas diviser par le temps total."
         },
         {
           "type": "quiz",
@@ -921,7 +921,7 @@
             "BPR : refonte radicale et descendante des processus.",
             "% VA = temps de fabrication / délai total."
           ],
-          "trap_fr": "Piège : BPR radical et descendant ≠ Kaizen incrémental et ascendant."
+          "trap_fr": "BPR radical et descendant ≠ Kaizen incrémental et ascendant."
         },
         {
           "type": "quiz",

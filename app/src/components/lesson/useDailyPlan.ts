@@ -1,16 +1,15 @@
 import { useMemo } from 'react'
 import { CARDS } from '../../content/load'
-import { useData } from '../../state/store'
+import { useData, useSettings } from '../../state/store'
 import { useLessonProgress } from '../../lib/lessonProgress'
-import { LESSON_CHAPTERS, subjectsWithLessons } from '../../lib/lessons'
+import { LESSON_CHAPTERS, resolveLearnSubject, subjectsWithLessons } from '../../lib/lessons'
 import { buildDailyPlan, type DailyPlan } from '../../lib/dailySession'
 import { useProfileLite } from './useProfileLite'
 
-/** Matière du parcours courant : dernière ouverte, sinon la première disponible. */
+/** Matière du parcours courant : dernière étudiée dans Apprendre, sinon sélecteur global, sinon P2. */
 export function useCurrentSubject(): string {
-  const { lastSubject } = useLessonProgress()
-  const subjects = subjectsWithLessons()
-  return lastSubject && subjects.includes(lastSubject) ? lastSubject : (subjects[0] ?? 'P2')
+  const { learnSubject, subject } = useSettings()
+  return resolveLearnSubject(learnSubject, subject, subjectsWithLessons())
 }
 
 export function useDailyPlan(): DailyPlan & { subject: string } {

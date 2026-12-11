@@ -134,7 +134,7 @@
             "Environ un point développé toutes les 2-3 minutes.",
             "Répartissez le temps selon les points de chaque sous-consigne."
           ],
-          "trap_fr": "Piège : 20 minutes de beau plan et rien d'écrit pour la dernière consigne."
+          "trap_fr": "20 minutes de beau plan et rien d'écrit pour la dernière consigne."
         },
         {
           "type": "quiz",
@@ -350,7 +350,7 @@
             "Commencez chaque partie par les points faciles.",
             "Ne laissez jamais une sous-consigne vide."
           ],
-          "trap_fr": "Piège : dépasser sur la partie qu'on aime, puis être coupé par l'écran."
+          "trap_fr": "Dépasser sur la partie qu'on aime, puis être coupé par l'écran."
         },
         {
           "type": "quiz",
@@ -532,7 +532,7 @@
             "Entraînez-vous au clavier, chronométré.",
             "Vérifiez d'abord le format demandé."
           ],
-          "trap_fr": "Piège : ne plus avoir de temps pour lire la consigne de format."
+          "trap_fr": "Ne plus avoir de temps pour lire la consigne de format."
         },
         {
           "type": "quiz",

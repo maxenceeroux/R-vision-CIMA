@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import fixture from '../dev-fixtures/lesson.json'
 import {
+  resolveLearnSubject,
   buildPath,
   checkBlank,
   collectChapters,
@@ -147,5 +148,15 @@ describe('score', () => {
     expect(checkAnswer(multi, { kind: 'choice', indexes: [2, 0] })).toBe(true)
     const num = questionCard(quiz.questions[0], 'n')
     expect(checkAnswer(num, { kind: 'numeric', raw: '9' })).toBe(true)
+  })
+})
+
+describe('matière du parcours', () => {
+  const av = ['P2', 'E2', 'F2']
+  it('learnSubject, puis sélecteur global, puis P2', () => {
+    expect(resolveLearnSubject('E2', 'F2', av)).toBe('E2')
+    expect(resolveLearnSubject(null, 'F2', av)).toBe('F2')
+    expect(resolveLearnSubject('XX', 'MCS', av)).toBe('P2')
+    expect(resolveLearnSubject(undefined, undefined, av)).toBe('P2')
   })
 })

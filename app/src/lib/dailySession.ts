@@ -5,7 +5,7 @@
  */
 import type { Card } from '../content/types'
 import type { CardState } from './srs'
-import type { Attempt } from './stats'
+import { activeTimeOnDay, type Attempt } from './stats'
 import { learnedChapters, nextLesson, type LessonChapter, type LessonRef, type ProgressMap } from './lessons'
 
 export const DEFAULT_GOAL_MIN = 15
@@ -27,7 +27,7 @@ export interface DailyInput {
 
 export interface DailyPlan {
   goalMin: number
-  /** Minutes déjà faites aujourd'hui (leçons + cartes). */
+  /** Minutes actives aujourd'hui (toutes réponses : cartes, examens, leçons ; voir `activeTimeMs`). */
   doneMin: number
   lesson: LessonRef | null
   due: Card[]
@@ -50,13 +50,7 @@ export function buildDailyPlan(input: DailyInput): DailyPlan {
   const subject = input.subject.toUpperCase()
 
   const lessonsToday = Object.entries(input.progress).filter(([, r]) => r.done && r.completed_at && sameDay(r.completed_at, now))
-  const minutesOf = (id: string) => {
-    for (const ch of input.chapters) for (const l of ch.lessons) if (l.id === id) return l.minutes
-    return 5
-  }
-  const lessonMin = lessonsToday.reduce((s, [id]) => s + minutesOf(id), 0)
-  const cardsToday = input.attempts.filter((a) => a.mode === 'swipe' && sameDay(a.created_at, now)).length
-  const doneMin = lessonMin + cardsToday * CARD_MIN
+  const doneMin = activeTimeOnDay(input.attempts, now) / 60000
   let budget = goalMin - doneMin
 
   // 1. Une leçon nouvelle par jour, si elle tient dans le temps restant

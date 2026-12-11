@@ -50,7 +50,7 @@
     ],
     "explanation_en": "JIT needs flexible workers, cells grouped by product line (not by function), a simple signal system such as kanban, zero defects and strong supplier relationships. Large safety inventories contradict JIT.",
     "explanation_fr": "Le JIT exige une main-d'oeuvre polyvalente, une organisation par ligne de produits (pas par fonction), un système simple type kanban, le zéro défaut et des fournisseurs peu nombreux et fiables.",
-    "trap": "Piège : en JIT on regroupe par ligne de produits pour supprimer les déplacements de stocks entre ateliers.",
+    "trap": "En JIT on regroupe par ligne de produits pour supprimer les déplacements de stocks entre ateliers.",
     "question_fr": "Parmi les éléments suivants, lesquels sont nécessaires au fonctionnement d'un système JIT ? Sélectionnez TOUTES les bonnes réponses.",
     "options_fr": [
       "Une production regroupée par fonction (tous les tours ensemble, toutes les presses ensemble)",

@@ -42,7 +42,7 @@ export function Podium({ top, me, cat }: { top: Entry[]; me: string | undefined;
                 </motion.span>
               )}
               <span className={`block rounded-full ring-2 ${s.ring} ${isMe ? 'ring-offset-2 ring-offset-surface' : ''}`}>
-                <Avatar url={e.avatar_url} name={e.name} size={i === 1 ? 64 : 48} />
+                <Avatar url={e.avatar_url} name={e.name} firstName={e.first_name} username={e.username} size={i === 1 ? 64 : 48} />
               </span>
               <span className="absolute -right-2 -bottom-1 text-lg leading-none" aria-hidden>
                 {s.medal}

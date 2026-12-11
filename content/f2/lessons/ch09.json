@@ -225,7 +225,7 @@
             "Sous-provision ajoutée, sur-provision déduite.",
             "Dr Charge d'impôt / Cr Dette d'impôt."
           ],
-          "trap_fr": "Piège : soustraire une sous-provision au lieu de l'ajouter."
+          "trap_fr": "Soustraire une sous-provision au lieu de l'ajouter."
         },
         {
           "type": "quiz",
@@ -501,7 +501,7 @@
             "IDF = différence x taux adopté ; pas d'actualisation.",
             "Comptabiliser la variation, pas le solde."
           ],
-          "trap_fr": "Piège : passer tout le solde de clôture en charge au lieu de la variation."
+          "trap_fr": "Passer tout le solde de clôture en charge au lieu de la variation."
         },
         {
           "type": "quiz",
@@ -798,7 +798,7 @@
             "IDF non courant ; compensation avec droit légal et même administration.",
             "Dr Charge / Cr Dette exigible / Cr IDF."
           ],
-          "trap_fr": "Piège : imputer en résultat l'IDF d'une réévaluation."
+          "trap_fr": "Imputer en résultat l'IDF d'une réévaluation."
         },
         {
           "type": "quiz",

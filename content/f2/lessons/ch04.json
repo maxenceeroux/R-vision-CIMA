@@ -192,7 +192,7 @@
             "Prix de marché : pondérer dès l'émission.",
             "Compter les mois jusqu'à la clôture."
           ],
-          "trap_fr": "Piège : utiliser le nombre d'actions de clôture."
+          "trap_fr": "Utiliser le nombre d'actions de clôture."
         },
         {
           "type": "quiz",
@@ -475,7 +475,7 @@
             "Droits : actions avant x CRP / TERP.",
             "Comparatif x TERP / CRP."
           ],
-          "trap_fr": "Piège : appliquer la fraction aux actions d'après l'émission."
+          "trap_fr": "Appliquer la fraction aux actions d'après l'émission."
         },
         {
           "type": "quiz",
@@ -723,7 +723,7 @@
             "Préférence : dividende, pas d'impôt.",
             "Émission en cours d'année : prorata."
           ],
-          "trap_fr": "Piège : utiliser le taux du coupon au lieu du taux effectif."
+          "trap_fr": "Utiliser le taux du coupon au lieu du taux effectif."
         },
         {
           "type": "quiz",
@@ -957,7 +957,7 @@
             "FV moyenne de la période.",
             "Options hors de la monnaie : ignorées."
           ],
-          "trap_fr": "Piège : ajouter toutes les options au lieu des seules actions gratuites."
+          "trap_fr": "Ajouter toutes les options au lieu des seules actions gratuites."
         },
         {
           "type": "quiz",

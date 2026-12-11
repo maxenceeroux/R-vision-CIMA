@@ -118,9 +118,9 @@ export const SwipeCard = forwardRef<
       <motion.div
         aria-hidden
         style={{ opacity: rightOpacity }}
-        className="pointer-events-none absolute left-5 top-14 -rotate-12 rounded-xl border-4 border-ok px-3 py-1 text-xl font-black uppercase text-ok"
+        className={`pointer-events-none absolute left-5 top-14 -rotate-12 rounded-xl border-4 px-3 py-1 text-xl font-black uppercase ${correct ? 'border-ok text-ok' : 'border-bad text-bad'}`}
       >
-        Maîtrisé
+        {correct ? 'Maîtrisé' : 'À revoir'}
       </motion.div>
       <motion.div
         aria-hidden

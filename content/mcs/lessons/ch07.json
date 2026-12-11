@@ -144,7 +144,7 @@
             "Vérifiez le verbe pour la profondeur.",
             "Complétez les chiffres par du non-financier."
           ],
-          "trap_fr": "Piège : utiliser un outil de calcul alors qu'une réponse qualitative courte était demandée."
+          "trap_fr": "Utiliser un outil de calcul alors qu'une réponse qualitative courte était demandée."
         },
         {
           "type": "quiz",
@@ -391,7 +391,7 @@
             "Ajoutez sensibilité et point non financier.",
             "Terminez par décision et condition."
           ],
-          "trap_fr": "Piège : accepter sur le seul signe de la VAN."
+          "trap_fr": "Accepter sur le seul signe de la VAN."
         },
         {
           "type": "quiz",
@@ -617,7 +617,7 @@
             "Le RI s'aligne mieux sur la création de valeur.",
             "Ajoutez des KPI non financiers."
           ],
-          "trap_fr": "Piège : utiliser le ROI pour comparer des divisions quand le RI convient mieux."
+          "trap_fr": "Utiliser le ROI pour comparer des divisions quand le RI convient mieux."
         },
         {
           "type": "quiz",

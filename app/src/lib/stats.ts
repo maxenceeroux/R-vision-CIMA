@@ -120,10 +120,32 @@ export function weakPoints(cards: Map<string, Card>, attempts: Attempt[], min = 
     .slice(0, 6)
 }
 
-export function timeSpentMs(attempts: Attempt[], exams: ExamRecord[]): number {
-  const swipe = attempts.filter((a) => a.mode === 'swipe').reduce((s, a) => s + Math.min(a.ms, 10 * 60e3), 0)
-  const exam = exams.reduce((s, e) => s + e.duration_s * 1000, 0)
-  return swipe + exam
+/** Plafond par réponse : au-delà, l'écran est resté ouvert (pause) et le surplus n'est pas compté. */
+export const MAX_ACTIVE_MS_PER_ATTEMPT = 3 * 60e3
+
+/**
+ * Temps actif, mesure unique de l'app (objectif du jour de l'accueil, Progrès) : somme des `ms` des
+ * réponses (cartes, examens blancs, leçons), chacune plafonnée à 3 min pour ignorer les pauses.
+ * `from` / `to` (inclus / exclu) restreignent à une période.
+ */
+export function activeTimeMs(attempts: Attempt[], from?: Date, to?: Date): number {
+  const a = from?.getTime() ?? -Infinity
+  const b = to?.getTime() ?? Infinity
+  let total = 0
+  for (const x of attempts) {
+    const t = new Date(x.created_at).getTime()
+    if (t < a || t >= b) continue
+    const ms = Number.isFinite(x.ms) ? Math.max(0, x.ms) : 0
+    total += Math.min(ms, MAX_ACTIVE_MS_PER_ATTEMPT)
+  }
+  return total
+}
+
+/** Temps actif du jour calendaire (local) de `day`. */
+export function activeTimeOnDay(attempts: Attempt[], day: Date = new Date()): number {
+  const start = new Date(day.getFullYear(), day.getMonth(), day.getDate())
+  const end = new Date(day.getFullYear(), day.getMonth(), day.getDate() + 1)
+  return activeTimeMs(attempts, start, end)
 }
 
 export function formatDuration(ms: number): string {

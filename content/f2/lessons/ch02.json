@@ -209,7 +209,7 @@
             "d1 = d0 (1 + g).",
             "g historique (géométrique) ou g = r x b."
           ],
-          "trap_fr": "Piège : oublier de multiplier d0 par (1 + g)."
+          "trap_fr": "Oublier de multiplier d0 par (1 + g)."
         },
         {
           "type": "quiz",
@@ -433,7 +433,7 @@
             "Prêt bancaire : kd = r (1 - T).",
             "YTM avant impôt : rendement de l'investisseur."
           ],
-          "trap_fr": "Piège : utiliser le coupon à la place du cours de marché."
+          "trap_fr": "Utiliser le coupon à la place du cours de marché."
         },
         {
           "type": "quiz",
@@ -687,7 +687,7 @@
             "Convertible : comparer remboursement et conversion.",
             "Utiliser la plus élevée dans le dernier flux."
           ],
-          "trap_fr": "Piège : la valeur de conversion se calcule sur le cours futur, pas le cours actuel."
+          "trap_fr": "La valeur de conversion se calcule sur le cours futur, pas le cours actuel."
         },
         {
           "type": "quiz",
@@ -939,7 +939,7 @@
             "kd après impôt ; kp sans effet fiscal.",
             "CMPC seulement si structure et risque constants."
           ],
-          "trap_fr": "Piège : pondérer avec les valeurs comptables."
+          "trap_fr": "Pondérer avec les valeurs comptables."
         },
         {
           "type": "quiz",

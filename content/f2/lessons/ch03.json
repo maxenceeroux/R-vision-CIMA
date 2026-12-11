@@ -205,7 +205,7 @@
             "Dividendes d'un passif = charge financière.",
             "Passif net des frais ; actif plus frais ; FVPL : frais en charges."
           ],
-          "trap_fr": "Piège : le nom juridique « action » ne fait pas des capitaux propres."
+          "trap_fr": "Le nom juridique « action » ne fait pas des capitaux propres."
         },
         {
           "type": "quiz",
@@ -479,7 +479,7 @@
             "Le passif converge vers le montant de remboursement.",
             "Dr Charge / Cr Passif, puis Dr Passif / Cr Banque."
           ],
-          "trap_fr": "Piège : charge au taux du coupon au lieu du taux effectif."
+          "trap_fr": "Charge au taux du coupon au lieu du taux effectif."
         },
         {
           "type": "quiz",
@@ -759,7 +759,7 @@
             "Part capitaux propres jamais réévaluée.",
             "Passif ensuite au coût amorti à ce taux."
           ],
-          "trap_fr": "Piège : actualiser au taux du coupon."
+          "trap_fr": "Actualiser au taux du coupon."
         },
         {
           "type": "quiz",
@@ -1017,7 +1017,7 @@
             "FVPL : frais en charges ; FVOCI : frais capitalisés.",
             "Dérivés : toujours FVPL."
           ],
-          "trap_fr": "Piège : une convertible détenue en actif est FVPL."
+          "trap_fr": "Une convertible détenue en actif est FVPL."
         },
         {
           "type": "quiz",

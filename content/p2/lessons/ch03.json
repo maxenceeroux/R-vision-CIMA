@@ -233,7 +233,7 @@
             "Marque sur le coût : diviser par (1 + m). Marge sur prix : multiplier par (1 - m).",
             "Perte : diviser par le rendement."
           ],
-          "trap_fr": "Piège : 90 / 1,2 = 75 mais 90 x 0,8 = 72."
+          "trap_fr": "90 / 1,2 = 75 mais 90 x 0,8 = 72."
         },
         {
           "type": "quiz",
@@ -516,7 +516,7 @@
             "Coût cible de la fonction = coût cible x pondération client.",
             "Ratio < 1 : modifier, remplacer ou supprimer la fonction."
           ],
-          "trap_fr": "Piège : le ratio se calcule cible / prévu, pas l'inverse."
+          "trap_fr": "Le ratio se calcule cible / prévu, pas l'inverse."
         },
         {
           "type": "quiz",
@@ -724,7 +724,7 @@
             "But : leadership par les coûts ou différenciation.",
             "Shank et Govindarajan : chaîne du secteur, inducteurs, avantage durable."
           ],
-          "trap_fr": "Piège : les achats sont une activité de soutien ; la logistique interne, une activité principale."
+          "trap_fr": "Les achats sont une activité de soutien ; la logistique interne, une activité principale."
         },
         {
           "type": "quiz",
@@ -957,7 +957,7 @@
             "80-90 % du coût est figé à la conception.",
             "Raccourcir le délai de lancement, allonger le cycle."
           ],
-          "trap_fr": "Piège : n'oubliez pas conception et démantèlement dans le total."
+          "trap_fr": "N'oubliez pas conception et démantèlement dans le total."
         },
         {
           "type": "quiz",

@@ -95,8 +95,10 @@ function Deck({ onRestart }: { onRestart: () => void }) {
   }
 
   const onSwiped = useCallback(
-    (dir: Swipe) => {
+    (swiped: Swipe) => {
       if (!card) return
+      // Après une erreur, les deux directions valent « à revoir » (Again) : pas de « je maîtrise ».
+      const dir: Swipe = correct ? swiped : 'left'
       haptic('swipe')
       void recordSwipe(card, correct, dir, answerMs.current, confidence)
       setResults((r) => [...r, { card, correct, swipe: dir, confidence }])
@@ -121,8 +123,12 @@ function Deck({ onRestart }: { onRestart: () => void }) {
       const target = e.target as HTMLElement
       const typing = target.tagName === 'INPUT' || target.tagName === 'TEXTAREA'
       if (flipped) {
-        if (e.key === 'ArrowRight') cardRef.current?.fling('right')
+        if (e.key === 'ArrowRight') cardRef.current?.fling(correct ? 'right' : 'left')
         else if (e.key === 'ArrowLeft') cardRef.current?.fling('left')
+        else if (!correct && e.key === 'Enter' && !typing) {
+          e.preventDefault()
+          cardRef.current?.fling('left')
+        }
         return
       }
       if (e.key === 'Enter' && !typing && isAnswered(response) && !settings.confidence) {
@@ -151,6 +157,18 @@ function Deck({ onRestart }: { onRestart: () => void }) {
 
   const footer = useMemo(() => {
     if (!card) return null
+    if (flipped && !correct) {
+      return (
+        <div>
+          <p className="mb-2 text-center text-xs font-medium text-muted" role="note">
+            Réponse incorrecte : la carte revient en fin de session et plus tôt dans tes révisions.
+          </p>
+          <Button variant="bad" onClick={() => cardRef.current?.fling('left')} aria-keyshortcuts="ArrowLeft ArrowRight Enter" className="w-full whitespace-nowrap px-3">
+            Compris, à revoir <Icon name="right" />
+          </Button>
+        </div>
+      )
+    }
     if (flipped) {
       return (
         <div className="grid grid-cols-2 gap-3">
@@ -192,7 +210,7 @@ function Deck({ onRestart }: { onRestart: () => void }) {
         Valider
       </Button>
     )
-  }, [card, flipped, response, settings.confidence, submit])
+  }, [card, flipped, correct, response, settings.confidence, submit])
 
   if (queue.length === 0) {
     return (
@@ -253,7 +271,7 @@ function Deck({ onRestart }: { onRestart: () => void }) {
         </AnimatePresence>
       </div>
       <p className="hidden py-3 text-center text-xs text-muted md:block">
-        {flipped ? '← à revoir · → je maîtrise' : card?.type === 'numeric' ? 'Saisis ta réponse puis valide' : settings.confidence ? 'Touches A-E pour choisir, puis 1-5 pour valider avec ta confiance' : 'Touches 1-5 ou A-E pour choisir'}
+        {flipped ? (correct ? '← à revoir · → je maîtrise' : '← → ou Entrée : compris, à revoir') : card?.type === 'numeric' ? 'Saisis ta réponse puis valide' : settings.confidence ? 'Touches A-E pour choisir, puis 1-5 pour valider avec ta confiance' : 'Touches 1-5 ou A-E pour choisir'}
       </p>
       <div className="h-3 md:hidden" />
     </div>

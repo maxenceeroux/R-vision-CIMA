@@ -3,9 +3,9 @@
  * d'appareil (l'écran de présentation s'affiche avant la connexion). localStorage peut être indisponible
  * (navigation privée, stockage bloqué).
  */
-import { getSettings, updateSettings } from '../../state/store'
+import { DEVICE_ONBOARDING_KEY, getSettings, updateSettings } from '../../state/store'
 
-export const ONBOARDING_KEY = 'cima.onboarding.v1'
+export const ONBOARDING_KEY = DEVICE_ONBOARDING_KEY
 
 export function hasSeenOnboarding(): boolean {
   if (getSettings().onboardingSeen) return true

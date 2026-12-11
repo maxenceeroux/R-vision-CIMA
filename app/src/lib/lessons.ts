@@ -276,6 +276,18 @@ export function subjectsWithLessons(chapters: LessonChapter[] = LESSON_CHAPTERS)
   return [...new Set(chapters.map((c) => c.subject))]
 }
 
+/**
+ * Matière du parcours (accueil, Apprendre, session du jour), déterministe : dernière matière étudiée dans
+ * Apprendre (`learnSubject`, synchronisé), sinon la matière du sélecteur global, sinon P2.
+ */
+export function resolveLearnSubject(learnSubject: string | null | undefined, globalSubject: string | null | undefined, available: string[]): string {
+  const ls = learnSubject?.toUpperCase()
+  if (ls && available.includes(ls)) return ls
+  const gs = globalSubject?.toUpperCase()
+  if (gs && available.includes(gs)) return gs
+  return 'P2'
+}
+
 export function chaptersFor(subject: string, chapters: LessonChapter[] = LESSON_CHAPTERS): LessonChapter[] {
   const s = subject.toUpperCase()
   return chapters.filter((c) => c.subject === s)

@@ -195,7 +195,7 @@
             "Mehrabian : 7 % mots, 93 % non verbal.",
             "Réunions : 80 % préparation ; compte rendu et responsables nommés."
           ],
-          "trap_fr": "Piège : ne pas inverser 7 % (mots) et 93 % (non verbal)."
+          "trap_fr": "Ne pas inverser 7 % (mots) et 93 % (non verbal)."
         },
         {
           "type": "quiz",
@@ -439,7 +439,7 @@
             "Cialdini : réciprocité, engagement, preuve sociale, sympathie, autorité, rareté.",
             "Négociation = parvenir à un accord."
           ],
-          "trap_fr": "Piège : la persuasion est toujours intentionnelle, l'influence pas forcément."
+          "trap_fr": "La persuasion est toujours intentionnelle, l'influence pas forcément."
         },
         {
           "type": "quiz",
@@ -704,7 +704,7 @@
             "Zone = maximum de l'acheteur - minimum du vendeur.",
             "Pas de zone si maximum acheteur < minimum vendeur."
           ],
-          "trap_fr": "Piège : multipliez par la quantité pour obtenir le surplus total."
+          "trap_fr": "Multipliez par la quantité pour obtenir le surplus total."
         },
         {
           "type": "quiz",
@@ -940,7 +940,7 @@
             "Collaboration = gagnant-gagnant ; compromis = chacun cède un peu.",
             "La suppression est court terme ; la résolution traite les causes."
           ],
-          "trap_fr": "Piège : évitement = faible/faible ; accommodation = coopération forte seulement."
+          "trap_fr": "Évitement = faible/faible ; accommodation = coopération forte seulement."
         },
         {
           "type": "quiz",

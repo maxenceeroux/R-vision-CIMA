@@ -190,7 +190,7 @@
             "Preneur : dette + droit d'utilisation.",
             "Intérêt = dette d'ouverture x taux."
           ],
-          "trap_fr": "Piège : ne pas oublier les coûts directs initiaux dans le droit d'utilisation."
+          "trap_fr": "Ne pas oublier les coûts directs initiaux dans le droit d'utilisation."
         },
         {
           "type": "quiz",
@@ -458,7 +458,7 @@
             "Écarts de cash : produits à recevoir ou constatés d'avance.",
             "L'amortissement est une charge du bailleur."
           ],
-          "trap_fr": "Piège : le cash encaissé n'est pas le produit."
+          "trap_fr": "Le cash encaissé n'est pas le produit."
         },
         {
           "type": "quiz",
@@ -745,7 +745,7 @@
             "Clôture = ouverture + produit - loyers.",
             "Pas d'amortissement chez le bailleur."
           ],
-          "trap_fr": "Piège : confondre loyers et produits."
+          "trap_fr": "Confondre loyers et produits."
         },
         {
           "type": "quiz",
@@ -995,7 +995,7 @@
             "Même formule de produit financier ensuite.",
             "Gain initial = investissement net - valeur comptable."
           ],
-          "trap_fr": "Piège : actualiser un loyer déjà reçu."
+          "trap_fr": "Actualiser un loyer déjà reçu."
         },
         {
           "type": "quiz",

@@ -159,7 +159,7 @@
             "Primaire = argent frais ; secondaire = échange de titres existants.",
             "Cotation : négociabilité et valorisation contre coûts, réglementation, dilution."
           ],
-          "trap_fr": "Piège : un dividende de préférence n'est jamais déductible, contrairement aux intérêts."
+          "trap_fr": "Un dividende de préférence n'est jamais déductible, contrairement aux intérêts."
         },
         {
           "type": "quiz",
@@ -450,7 +450,7 @@
             "Valeur du droit par action = (TERP - prix d'émission) / N.",
             "Souscrire ou vendre les droits ne change pas la richesse."
           ],
-          "trap_fr": "Piège : le TERP est une moyenne pondérée par le nombre d'actions, pas une moyenne simple."
+          "trap_fr": "Le TERP est une moyenne pondérée par le nombre d'actions, pas une moyenne simple."
         },
         {
           "type": "quiz",
@@ -715,7 +715,7 @@
             "Offre à prix minimum : cumuler les actions à partir de l'offre la plus haute.",
             "Prix = plus haut prix où actions cumulées x prix >= fonds requis."
           ],
-          "trap_fr": "Piège : ne prenez pas simplement la plus haute offre ; vérifiez les fonds levés."
+          "trap_fr": "Ne prenez pas simplement la plus haute offre ; vérifiez les fonds levés."
         },
         {
           "type": "quiz",
@@ -921,7 +921,7 @@
             "Covenants : limites sur dividendes, endettement, emprunts.",
             "Warrants détachables ; droit de conversion non."
           ],
-          "trap_fr": "Piège : bénéfices non distribués ne signifient pas trésorerie disponible."
+          "trap_fr": "Bénéfices non distribués ne signifient pas trésorerie disponible."
         },
         {
           "type": "quiz",

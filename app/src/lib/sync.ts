@@ -131,6 +131,8 @@ export interface SyncStore {
   applyRemoteLessons?(rows: LessonProgressRow[]): void
   getSettingsRow?(): SettingsRow | null
   applyRemoteSettings?(row: SettingsRow): void
+  /** Après chaque pull des réglages réussi (réglages fusionnés) : réconciliation des drapeaux d'appareil. */
+  afterSettingsPull?(): void
   getMcsDrafts?(): Record<string, McsDraftRow>
   applyRemoteMcsDrafts?(rows: McsDraftRow[]): void
   /** Notifie les changements d'utilisateur ; s'il existe, il fait foi (sinon : session Supabase). */
@@ -668,6 +670,7 @@ export function createSyncEngine(opts: EngineOptions) {
     const { apply: next, push } = mergeSettings(store.getSettingsRow?.() ?? null, remote)
     if (next) apply(next)
     if (push) queueItems(u, [{ table: 'profile_settings', row: push }])
+    store.afterSettingsPull?.()
   }
 
   async function pullMcs(sb: SupabaseClient, u: string, apply: NonNullable<SyncStore['applyRemoteMcsDrafts']>) {

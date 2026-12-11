@@ -40,7 +40,7 @@ function QuickStats({ badges }: { badges: number | null }) {
 }
 
 function AvatarEditor() {
-  const { session, displayName, avatarUrl, refreshProfile, profile } = useAuth()
+  const { session, displayName, firstName, username, avatarUrl, refreshProfile, profile } = useAuth()
   const uid = session!.user.id
   const input = useRef<HTMLInputElement>(null)
   const [image, setImage] = useState<Img | null>(null)
@@ -78,7 +78,7 @@ function AvatarEditor() {
   return (
     <div className="flex flex-col items-center text-center">
       <div className="relative">
-        <Avatar url={avatarUrl} name={displayName} size={104} label={avatarUrl ? `Photo de ${displayName}` : `Initiales de ${displayName}`} className="ring-4 ring-surface shadow-card" />
+        <Avatar url={avatarUrl} name={displayName} firstName={firstName} username={username} size={104} label={avatarUrl ? `Photo de ${displayName}` : `Initiales de ${displayName}`} className="ring-4 ring-surface shadow-card" />
         <button
           type="button"
           onClick={() => input.current?.click()}

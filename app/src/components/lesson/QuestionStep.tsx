@@ -11,7 +11,7 @@ import { ActionBar, BigButton, Kbd, LIcon, pick, useEnter } from './kit'
 
 export type QuestionKind = 'pretest' | 'check' | 'case' | 'quiz'
 
-const PRAISE = ['Bravo !', 'Exactement !', 'Bien vu !', 'Parfait !', 'Yes !']
+const PRAISE = ['Bravo !', 'Exactement !', 'Bien vu !', 'Parfait !', 'Excellent !']
 
 function filled(r: Response | null): boolean {
   if (!r) return false

@@ -176,7 +176,7 @@
             "Tâches chronométrées et verrouillées : pas de retour.",
             "Les points récompensent l'application au cas, pas la théorie."
           ],
-          "trap_fr": "Piège : traiter le MCS comme un test de connaissances."
+          "trap_fr": "Traiter le MCS comme un test de connaissances."
         },
         {
           "type": "quiz",
@@ -400,7 +400,7 @@
             "Les points viennent de points développés liés aux faits du cas (4i).",
             "Une réponse courte vaut mieux qu'un blanc."
           ],
-          "trap_fr": "Piège : viser la perfection sur une tâche et sacrifier les autres."
+          "trap_fr": "Viser la perfection sur une tâche et sacrifier les autres."
         },
         {
           "type": "quiz",
@@ -625,7 +625,7 @@
             "Nommer l'activité guide le choix des outils.",
             "Les chiffres seuls ratent les points de communication et de recommandation."
           ],
-          "trap_fr": "Piège : négliger E parce qu'elle semble « molle »."
+          "trap_fr": "Négliger E parce qu'elle semble « molle »."
         },
         {
           "type": "quiz",

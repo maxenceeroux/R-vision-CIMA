@@ -1,6 +1,6 @@
 import { SECTIONS, type Card, type Section } from '../content/types'
 import { isDue, type CardState } from './srs'
-import { confidentErrors, dayKey, timeSpentMs, type Attempt, type ExamRecord } from './stats'
+import { activeTimeMs, confidentErrors, dayKey, type Attempt, type ExamRecord } from './stats'
 import { P2_WEIGHTS, PASS_SCALED, estimateScaled } from './exam'
 
 /**
@@ -326,11 +326,9 @@ export function activity(attempts: Attempt[], days = 30, now = new Date()): Acti
   return out
 }
 
-/** Temps passé sur les `days` derniers jours (révision + examens). */
-export function timeSpentSince(attempts: Attempt[], exams: ExamRecord[], days: number, now = new Date()): number {
-  const since = now.getTime() - days * 86400e3
-  const recent = <T extends { created_at: string }>(xs: T[]) => xs.filter((x) => new Date(x.created_at).getTime() >= since)
-  return timeSpentMs(recent(attempts), recent(exams))
+/** Temps actif sur les `days` derniers jours (même mesure que l'accueil : `activeTimeMs`). */
+export function timeSpentSince(attempts: Attempt[], days: number, now = new Date()): number {
+  return activeTimeMs(attempts, new Date(now.getTime() - days * 86400e3))
 }
 
 /** Plus longue série (jours consécutifs stricts) de l'historique. */

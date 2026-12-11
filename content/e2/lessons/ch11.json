@@ -155,7 +155,7 @@
             "Champion : informel, sans autorité.",
             "Comité de pilotage : décisions de haut niveau."
           ],
-          "trap_fr": "Piège : le sponsor a le budget et le pouvoir formel ; le champion n'en a pas."
+          "trap_fr": "Le sponsor a le budget et le pouvoir formel ; le champion n'en a pas."
         },
         {
           "type": "quiz",
@@ -401,7 +401,7 @@
             "Médiation = tiers neutre ; partenariat = but commun ; compromis = chacun cède.",
             "Plus un changement est tardif, plus il coûte."
           ],
-          "trap_fr": "Piège : médiation et compromis ne sont pas synonymes."
+          "trap_fr": "Médiation et compromis ne sont pas synonymes."
         },
         {
           "type": "quiz",
@@ -618,7 +618,7 @@
             "Matrice = double rattachement.",
             "Pour : expertise, communication latérale. Contre : confusion, conflits."
           ],
-          "trap_fr": "Piège : ne renversez pas avantages et inconvénients de la matrice."
+          "trap_fr": "Ne renversez pas avantages et inconvénients de la matrice."
         },
         {
           "type": "quiz",
@@ -852,7 +852,7 @@
             "Le temps d'équipe est un vrai coût du projet.",
             "Ajouter séparément les rôles à temps plein."
           ],
-          "trap_fr": "Piège : ne prenez pas le salaire complet quand seule une fraction du temps est libérée."
+          "trap_fr": "Ne prenez pas le salaire complet quand seule une fraction du temps est libérée."
         },
         {
           "type": "quiz",

@@ -25,7 +25,7 @@ export const RankRow = forwardRef<HTMLLIElement, RowProps>(function RankRow({ e,
       } ${pinned ? 'shadow-card backdrop-blur-xl' : ''}`}
     >
       <span className="w-7 text-center text-sm font-bold text-muted tabular-nums">{e.rank}</span>
-      <Avatar url={e.avatar_url} name={e.name} size={36} />
+      <Avatar url={e.avatar_url} name={e.name} firstName={e.first_name} username={e.username} size={36} />
       <span className={`min-w-0 flex-1 truncate font-medium ${isMe ? 'text-accent' : ''}`}>
         {e.name}
         {isMe && <span className="ml-1.5 text-xs font-semibold">(toi)</span>}
@@ -60,7 +60,7 @@ export function UnrankedList({ list, me, reason }: { list: Unranked[]; me: strin
       <ul className="mt-2 space-y-1">
         {list.map((u) => (
           <li key={u.user_id} className="flex items-center gap-3 py-1 text-sm">
-            <Avatar url={u.avatar_url} name={u.name} size={28} />
+            <Avatar url={u.avatar_url} name={u.name} firstName={u.first_name} username={u.username} size={28} />
             <span className={`min-w-0 flex-1 truncate ${u.user_id === me ? 'font-semibold text-accent' : ''}`}>
               {u.user_id === me ? 'Toi' : u.name}
             </span>

@@ -242,7 +242,7 @@
     "explanation_en": "The task is cut at the limit; the second still has its 45 minutes. Overrunning only means losing content.",
     "explanation_fr": "La tâche est coupée à la limite ; la 2e garde ses 45 min. Dépasser fait seulement perdre du contenu.",
     "question_fr": "Quatre tâches égales sur 180 min. Si vous dépassez la 1re de 6 min, combien l'écran donne-t-il pour la 2e ?",
-    "trap": "Students assume overrun comes out of the next task. Locked sections prevent that."
+    "trap": "Croire qu'un dépassement se reprend sur la tâche suivante : les sections verrouillées l'empêchent."
   },
   {
     "id": "mcs-ch04-011",

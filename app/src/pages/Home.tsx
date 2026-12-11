@@ -30,7 +30,7 @@ function hello(now: Date): string {
 
 export default function Home() {
   const data = useData()
-  const { session } = useAuth()
+  const { session, displayName, firstName: authFirst, username } = useAuth()
   const { examDate } = useSettings()
   const { firstName, avatarUrl } = useProfileLite()
   const lessons = useLessonProgress()
@@ -59,7 +59,7 @@ export default function Home() {
       <header className="flex items-center justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
           <Link to="/profil" aria-label="Mon profil" className="rounded-full">
-            <Avatar url={avatarUrl} name={firstName} size={48} />
+            <Avatar url={avatarUrl} name={displayName} firstName={authFirst} username={username} size={48} />
           </Link>
           <div className="min-w-0">
             <p className="text-sm text-muted">{hello(now)}</p>

@@ -20,7 +20,7 @@ import {
   type LessonQuestion,
   type LessonStep,
 } from '../../lib/lessons'
-import { clearResume, completeLesson, getLessonProgress, saveResume, useLessonProgress } from '../../lib/lessonProgress'
+import { clearResume, completeLesson, getLessonProgress, saveResume, setLastSubject, useLessonProgress } from '../../lib/lessonProgress'
 
 type Screen = { kind: 'step'; step: LessonStep; key: string } | { kind: 'quiz'; q: LessonQuestion; n: number; total: number; key: string }
 
@@ -54,6 +54,10 @@ function LessonPlayer({ lessonId }: { lessonId: string }) {
   const screens = useMemo(() => (ref ? flatten(ref.lesson.steps) : []), [ref])
   const { questionLang } = useSettings()
   const [lang, setLang] = useState<QuestionLang>(questionLang)
+  // Leçon ouverte (aussi depuis la session du jour ou un lien direct) = dernière matière étudiée
+  useEffect(() => {
+    if (ref) setLastSubject(ref.subject)
+  }, [ref])
 
   // Reprise là où on s'était arrêté
   const resume = useRef(getLessonProgress().resume[lessonId])

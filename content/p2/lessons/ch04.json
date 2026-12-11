@@ -144,7 +144,7 @@
             "Coût d'opportunité = meilleure alternative abandonnée ; à ajouter.",
             "Les facteurs qualitatifs peuvent l'emporter."
           ],
-          "trap_fr": "Piège : un coût engagé est futur mais déjà décidé, donc non pertinent."
+          "trap_fr": "Un coût engagé est futur mais déjà décidé, donc non pertinent."
         },
         {
           "type": "quiz",
@@ -418,7 +418,7 @@
             "Main-d'œuvre : inactive = 0 ; heures sup. = supplément ; rare = salaire + contribution perdue.",
             "Ignorer le coût historique."
           ],
-          "trap_fr": "Piège : ne pas oublier le salaire quand la main-d'œuvre est rare."
+          "trap_fr": "Ne pas oublier le salaire quand la main-d'œuvre est rare."
         },
         {
           "type": "quiz",
@@ -649,7 +649,7 @@
             "Résultat négatif : garder le segment.",
             "Puis peser les facteurs qualitatifs."
           ],
-          "trap_fr": "Piège : fermer un segment « déficitaire » à cause de frais de siège inévitables."
+          "trap_fr": "Fermer un segment « déficitaire » à cause de frais de siège inévitables."
         },
         {
           "type": "quiz",
@@ -894,7 +894,7 @@
             "BI : sources → ETL → entrepôt → tableaux de bord.",
             "L'analytique prédit ; la fouille trouve des motifs cachés."
           ],
-          "trap_fr": "Piège : les bénéfices de la BI sont souvent intangibles."
+          "trap_fr": "Les bénéfices de la BI sont souvent intangibles."
         },
         {
           "type": "quiz",

@@ -148,7 +148,7 @@
             "Le lecteur décide ton et format.",
             "Des chiffres sans interprétation rapportent peu."
           ],
-          "trap_fr": "Piège : une réponse académique envoyée à un DG pressé."
+          "trap_fr": "Une réponse académique envoyée à un DG pressé."
         },
         {
           "type": "quiz",
@@ -401,7 +401,7 @@
             "Avec un collègue en désaccord, ouvrir sur l'objectif commun.",
             "Soyez honnête et proposez une alternative."
           ],
-          "trap_fr": "Piège : cacher un chiffre défavorable pour faire plaisir."
+          "trap_fr": "Cacher un chiffre défavorable pour faire plaisir."
         },
         {
           "type": "quiz",
@@ -620,7 +620,7 @@
             "Restez calme, pratique, respectueux.",
             "Les indices éthiques apparaissent dans toute tâche."
           ],
-          "trap_fr": "Piège : ignorer l'indice car « ce n'est pas une tâche de chiffres »."
+          "trap_fr": "Ignorer l'indice car « ce n'est pas une tâche de chiffres »."
         },
         {
           "type": "quiz",

@@ -181,7 +181,7 @@
             "Gantt : prévu vs réel, pas l'avancement ni les dépendances.",
             "L'histogramme montre les pics ; les gates sont go/no-go."
           ],
-          "trap_fr": "Piège : le CBS ne démarre pas la planification, le WBS si."
+          "trap_fr": "Le CBS ne démarre pas la planification, le WBS si."
         },
         {
           "type": "quiz",
@@ -451,7 +451,7 @@
             "Chemin critique = le plus long = durée du projet ; marge nulle.",
             "Marge = durée du projet - plus long chemin passant par l'activité."
           ],
-          "trap_fr": "Piège : ne mélangez pas EET (plus haut) et LET (plus bas)."
+          "trap_fr": "Ne mélangez pas EET (plus haut) et LET (plus bas)."
         },
         {
           "type": "quiz",
@@ -696,7 +696,7 @@
             "Risque : probabilités connues ; incertitude : inconnues.",
             "La bufferisation cache la marge ; à éviter."
           ],
-          "trap_fr": "Piège : x4 sur la durée probable, pas une moyenne simple."
+          "trap_fr": "X4 sur la durée probable, pas une moyenne simple."
         },
         {
           "type": "quiz",
@@ -920,7 +920,7 @@
             "PRINCE2 = processus ; PMBOK = boîte à outils.",
             "L'incertitude exige un plan de contingence."
           ],
-          "trap_fr": "Piège : réduire = forte probabilité et faible impact ; transférer = l'inverse."
+          "trap_fr": "Réduire = forte probabilité et faible impact ; transférer = l'inverse."
         },
         {
           "type": "quiz",

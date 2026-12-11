@@ -148,7 +148,7 @@
             "Ajoutez une limite ou hypothèse en une ligne.",
             "Terminez par une prochaine étape claire."
           ],
-          "trap_fr": "Piège : empiler des faits sans jamais dire ce qu'ils signifient."
+          "trap_fr": "Empiler des faits sans jamais dire ce qu'ils signifient."
         },
         {
           "type": "quiz",
@@ -377,7 +377,7 @@
             "Chaque point a besoin d'un fait du cas.",
             "Les généralités rapportent peu."
           ],
-          "trap_fr": "Piège : lister toute la théorie (ex. tout Porter) sans l'appliquer."
+          "trap_fr": "Lister toute la théorie (ex. tout Porter) sans l'appliquer."
         },
         {
           "type": "quiz",
@@ -579,7 +579,7 @@
             "Deux côtés, puis conclusion.",
             "Pas de longue introduction."
           ],
-          "trap_fr": "Piège : enterrer la recommandation à la dernière ligne ou l'omettre."
+          "trap_fr": "Enterrer la recommandation à la dernière ligne ou l'omettre."
         },
         {
           "type": "quiz",

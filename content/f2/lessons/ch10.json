@@ -259,7 +259,7 @@
             "Dette en hausse = perte ; créance en hausse = gain.",
             "Le règlement crée un second écart sur l'exercice du paiement."
           ],
-          "trap_fr": "Piège : multiplier au lieu de diviser (ou l'inverse) selon le sens de la cotation."
+          "trap_fr": "Multiplier au lieu de diviser (ou l'inverse) selon le sens de la cotation."
         },
         {
           "type": "quiz",
@@ -564,7 +564,7 @@
             "Stock : plus bas du coût et de la VNR, en dollars.",
             "Amortir sur le coût historique en dollars."
           ],
-          "trap_fr": "Piège : mettre l'écart de change d'un actif au coût dans le résultat."
+          "trap_fr": "Mettre l'écart de change d'un actif au coût dans le résultat."
         },
         {
           "type": "quiz",
@@ -835,7 +835,7 @@
             "Amortir ensuite sur le nouveau montant en $.",
             "Éléments au coût : cours historique."
           ],
-          "trap_fr": "Piège : séparer l'écart de change en résultat pour un actif réévalué en OCI."
+          "trap_fr": "Séparer l'écart de change en résultat pour un actif réévalué en OCI."
         },
         {
           "type": "quiz",

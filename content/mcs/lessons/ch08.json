@@ -144,7 +144,7 @@
             "Limitez le temps, lisez d'abord l'unseen.",
             "Ne recopiez jamais le pre-seen."
           ],
-          "trap_fr": "Piège : longue introduction qui répète la consigne."
+          "trap_fr": "Longue introduction qui répète la consigne."
         },
         {
           "type": "quiz",
@@ -350,7 +350,7 @@
             "Calculs : détail, hypothèses, arrondi, unité, commentaire.",
             "Restez calme et pratique."
           ],
-          "trap_fr": "Piège : un calcul juste sans commentaire."
+          "trap_fr": "Un calcul juste sans commentaire."
         },
         {
           "type": "quiz",
@@ -542,7 +542,7 @@
             "Jour J : pièce d'identité, connexion, tutoriel, brouillon, eau.",
             "Concentrez-vous sur la tâche en cours."
           ],
-          "trap_fr": "Piège : paniquer et vouloir corriger une tâche passée."
+          "trap_fr": "Paniquer et vouloir corriger une tâche passée."
         },
         {
           "type": "quiz",
