@@ -89,7 +89,7 @@ export function Shell() {
         className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface/90 pb-safe backdrop-blur-xl md:hidden"
       >
         <ul className="mx-auto flex max-w-lg">
-          {NAV.map((n) => (
+          {(session ? NAV.map((n) => (n.to === '/fiches' ? { to: '/leaderboard', label: 'Classement', icon: 'trophy' as IconName } : n)) : NAV).map((n) => (
             <li key={n.to} className="flex-1">
               <NavLink
                 to={n.to}

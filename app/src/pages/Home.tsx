@@ -161,7 +161,7 @@ export default function Home() {
         </h2>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
           <Quick to="/apprendre" icon={<LIcon name="path" />} label="Apprendre" />
-          <Quick to="/reviser" icon={<Icon name="cards" />} label="Réviser" />
+          <Quick to="/fiches" icon={<Icon name="book" />} label="Fiches" />
           <Quick to="/examen" icon={<Icon name="timer" />} label="Examen blanc" />
           {session ? (
             <Quick to="/leaderboard" icon={<Icon name="trophy" />} label="Classements" />
